@@ -1,0 +1,158 @@
+{
+ "with_latency": {
+  "passive": {
+   "t2_pass": {
+    "threshold": 0.9023556089335669,
+    "target_far": 0.01,
+    "resolved_on_dev": true,
+    "test_far": 0.004342857142857143,
+    "test_genuine_accept": 0.06666666666666667,
+    "far_by_group": {
+     "cosyvoice2_10": 0.011904761904761904,
+     "cosyvoice2_3": 0.005714285714285714,
+     "cosyvoice2_30": 0.015238095238095238,
+     "f5_10": 0.0014285714285714286,
+     "f5_3": 0.0,
+     "replay": 0.005714285714285714,
+     "xtts_10": 0.0,
+     "xtts_3": 0.0,
+     "xtts_30": 0.0
+    }
+   }
+  },
+  "full": {
+   "t2": {
+    "threshold": 0.8374314966503406,
+    "target_far": 0.01,
+    "resolved_on_dev": true,
+    "test_far": 0.007314285714285714,
+    "test_genuine_accept": 0.8519047619047619,
+    "far_by_group": {
+     "cosyvoice2_10": 0.0004761904761904762,
+     "cosyvoice2_3": 0.006190476190476191,
+     "cosyvoice2_30": 0.0,
+     "f5_10": 0.0014285714285714286,
+     "f5_3": 0.01,
+     "replay": 0.02,
+     "xtts_10": 0.01380952380952381,
+     "xtts_3": 0.010952380952380953,
+     "xtts_30": 0.011428571428571429
+    }
+   },
+   "t3": {
+    "threshold": 0.9484715734422066,
+    "target_far": 0.001,
+    "resolved_on_dev": true,
+    "test_far": 0.0008571428571428571,
+    "test_genuine_accept": 0.6685714285714286,
+    "far_by_group": {
+     "cosyvoice2_10": 0.0,
+     "cosyvoice2_3": 0.0,
+     "cosyvoice2_30": 0.0,
+     "f5_10": 0.0,
+     "f5_3": 0.0,
+     "replay": 0.012857142857142857,
+     "xtts_10": 0.0009523809523809524,
+     "xtts_3": 0.0004761904761904762,
+     "xtts_30": 0.0014285714285714286
+    }
+   },
+   "t3p": {
+    "threshold": 0.9828235312619628,
+    "target_far": 0.0001,
+    "resolved_on_dev": true,
+    "test_far": 0.00028571428571428574,
+    "test_genuine_accept": 0.42,
+    "far_by_group": {
+     "cosyvoice2_10": 0.0,
+     "cosyvoice2_3": 0.0,
+     "cosyvoice2_30": 0.0,
+     "f5_10": 0.0,
+     "f5_3": 0.0,
+     "replay": 0.007142857142857143,
+     "xtts_10": 0.0,
+     "xtts_3": 0.0,
+     "xtts_30": 0.0
+    }
+   }
+  }
+ },
+ "without_latency": {
+  "passive": {
+   "t2_pass": {
+    "threshold": 0.9023556089335669,
+    "target_far": 0.01,
+    "resolved_on_dev": true,
+    "test_far": 0.004342857142857143,
+    "test_genuine_accept": 0.06666666666666667,
+    "far_by_group": {
+     "cosyvoice2_10": 0.011904761904761904,
+     "cosyvoice2_3": 0.005714285714285714,
+     "cosyvoice2_30": 0.015238095238095238,
+     "f5_10": 0.0014285714285714286,
+     "f5_3": 0.0,
+     "replay": 0.005714285714285714,
+     "xtts_10": 0.0,
+     "xtts_3": 0.0,
+     "xtts_30": 0.0
+    }
+   }
+  },
+  "full": {
+   "t2": {
+    "threshold": 0.9190604506202554,
+    "target_far": 0.01,
+    "resolved_on_dev": true,
+    "test_far": 0.005714285714285714,
+    "test_genuine_accept": 0.14476190476190476,
+    "far_by_group": {
+     "cosyvoice2_10": 0.016666666666666666,
+     "cosyvoice2_3": 0.008571428571428572,
+     "cosyvoice2_30": 0.02142857142857143,
+     "f5_10": 0.0009523809523809524,
+     "f5_3": 0.0,
+     "replay": 0.0,
+     "xtts_10": 0.0,
+     "xtts_3": 0.0,
+     "xtts_30": 0.0
+    }
+   },
+   "t3": {
+    "threshold": 0.9595103318595606,
+    "target_far": 0.001,
+    "resolved_on_dev": true,
+    "test_far": 0.00017142857142857143,
+    "test_genuine_accept": 0.02261904761904762,
+    "far_by_group": {
+     "cosyvoice2_10": 0.0004761904761904762,
+     "cosyvoice2_3": 0.0,
+     "cosyvoice2_30": 0.0009523809523809524,
+     "f5_10": 0.0,
+     "f5_3": 0.0,
+     "replay": 0.0,
+     "xtts_10": 0.0,
+     "xtts_3": 0.0,
+     "xtts_30": 0.0
+    }
+   },
+   "t3p": {
+    "threshold": 0.9701127277664292,
+    "target_far": 0.0001,
+    "resolved_on_dev": true,
+    "test_far": 5.714285714285714e-05,
+    "test_genuine_accept": 0.0064285714285714285,
+    "far_by_group": {
+     "cosyvoice2_10": 0.0,
+     "cosyvoice2_3": 0.0,
+     "cosyvoice2_30": 0.0004761904761904762,
+     "f5_10": 0.0,
+     "f5_3": 0.0,
+     "replay": 0.0,
+     "xtts_10": 0.0,
+     "xtts_3": 0.0,
+     "xtts_30": 0.0
+    }
+   }
+  }
+ }
+}

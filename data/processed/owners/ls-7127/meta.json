@@ -1,0 +1,400 @@
+{
+ "owner_id": "ls-7127",
+ "corpus": "librispeech",
+ "speaker_id": "7127",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-7127/enroll_gate.wav",
+   "text": "TO SAY NOTHING SAID MONTALAIS SO THAT WHEN MADEMOISELLE DE TONNAY CHARENTE THINKS ATHENAIS IS THE ONLY ONE WHO KNOWS IT IT SEEMS THE KING WILL NOT CONSENT TO IT YOUR MAJESTY'S PLAN THEN IN THIS AFFAIR IS OH I AM SPEAKING SERIOUSLY REPLIED MONTALAIS AND MY OPINION IN THIS CASE IS QUITE AS GOOD AS THE KING'S I SUPPOSE IS IT NOT LOUISE YES SIRE AND READY DRESSED FOR THE BALLET I ALLUDE TO THE GODDESS",
+   "source_utts": [
+    "7127-75947-0027",
+    "7127-75947-0034",
+    "7127-75946-0010",
+    "7127-75947-0037",
+    "7127-75946-0021",
+    "7127-75947-0005"
+   ],
+   "duration_s": 29.699
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-7127/ref_3.wav",
+   "text": "WHAT ALREADY HERE THEY SAID TO HER",
+   "source_utts": [
+    "7127-75947-0017"
+   ],
+   "duration_s": 2.589
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-7127/ref_10.wav",
+   "text": "QUICK QUICK THEN AMONG THE HIGH REED GRASS SAID MONTALAIS STOOP ATHENAIS YOU ARE SO TALL EXPLAIN YOURSELF",
+   "source_utts": [
+    "7127-75947-0028",
+    "7127-75947-0004"
+   ],
+   "duration_s": 9.439
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-7127/ref_30.wav",
+   "text": "WELL SAID MADEMOISELLE DE TONNAY CHARENTE I ALSO THINK A GOOD DEAL BUT I TAKE CARE HIS LEGS THE BEST SHAPED AT COURT WERE DISPLAYED TO GREAT ADVANTAGE IN FLESH COLORED SILKEN HOSE OF SILK SO FINE AND SO TRANSPARENT THAT IT SEEMED ALMOST LIKE FLESH ITSELF DOES YOUR MAJESTY THEN NO LONGER BELIEVE THE DISLOYAL ATTEMPT SHE THEN ROSE HUMMING THE AIR TO WHICH SHE WAS PRESENTLY GOING TO DANCE",
+   "source_utts": [
+    "7127-75947-0026",
+    "7127-75946-0017",
+    "7127-75946-0008",
+    "7127-75947-0007"
+   ],
+   "duration_s": 29.255
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "7127-75947-0014",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0014.wav",
+   "text": "FORGIVE ME I HARDLY KNOW WHAT I AM SAYING A THOUSAND TIMES FORGIVE ME MADAME WAS RIGHT QUITE RIGHT THIS BRUTAL EXILE HAS COMPLETELY TURNED MY BRAIN",
+   "duration_s": 10.115
+  },
+  {
+   "utt_id": "7127-75947-0038",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0038.wav",
+   "text": "LET US RUN THEN SAID ALL THREE AND GRACEFULLY LIFTING UP THE LONG SKIRTS OF THEIR SILK DRESSES THEY LIGHTLY RAN ACROSS THE OPEN SPACE BETWEEN THE LAKE AND THE THICKEST COVERT OF THE PARK",
+   "duration_s": 11.184
+  },
+  {
+   "utt_id": "7127-75947-0013",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0013.wav",
+   "text": "I REMEMBER NOW AND I CONGRATULATE MYSELF DO YOU LOVE ANY ONE",
+   "duration_s": 5.045
+  },
+  {
+   "utt_id": "7127-75947-0019",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0019.wav",
+   "text": "DID NOT THE DANCING AMUSE YOU NO",
+   "duration_s": 3.875
+  },
+  {
+   "utt_id": "7127-75947-0002",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0002.wav",
+   "text": "DO YOU THINK SO SHE REPLIED WITH INDIFFERENCE",
+   "duration_s": 3.235
+  },
+  {
+   "utt_id": "7127-75947-0000",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0000.wav",
+   "text": "EVERY ONE COULD OBSERVE HIS AGITATION AND PROSTRATION A PROSTRATION WHICH WAS INDEED THE MORE REMARKABLE SINCE PEOPLE WERE NOT ACCUSTOMED TO SEE HIM WITH HIS ARMS HANGING LISTLESSLY BY HIS SIDE HIS HEAD BEWILDERED AND HIS EYES WITH ALL THEIR BRIGHT INTELLIGENCE BEDIMMED",
+   "duration_s": 17.97
+  },
+  {
+   "utt_id": "7127-75946-0028",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0028.wav",
+   "text": "BY DEGREES ALL HIS HAPPINESS ALL HIS BRILLIANCY SUBSIDED INTO REGRET AND UNEASINESS SO THAT HIS LIMBS LOST THEIR POWER HIS ARMS HUNG HEAVILY BY HIS SIDES AND HIS HEAD DROOPED AS THOUGH HE WAS STUPEFIED",
+   "duration_s": 16.063
+  },
+  {
+   "utt_id": "7127-75947-0021",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0021.wav",
+   "text": "LA VALLIERE IS QUITE A POETESS SAID TONNAY CHARENTE",
+   "duration_s": 3.995
+  },
+  {
+   "utt_id": "7127-75947-0029",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0029.wav",
+   "text": "THE YOUNG GIRLS HAD INDEED MADE THEMSELVES SMALL INDEED INVISIBLE",
+   "duration_s": 5.268
+  },
+  {
+   "utt_id": "7127-75946-0026",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0026.wav",
+   "text": "WHEN THE MUSIC BY ITS BURSTS OF MELODY CARRIED AWAY THESE ILLUSTRIOUS DANCERS WHEN THE SIMPLE UNTUTORED PANTOMIME OF THAT PERIOD ONLY THE MORE NATURAL ON ACCOUNT OF THE VERY INDIFFERENT ACTING OF THE AUGUST ACTORS HAD REACHED ITS CULMINATING POINT OF TRIUMPH THE THEATER SHOOK WITH TUMULTUOUS APPLAUSE",
+   "duration_s": 20.15
+  },
+  {
+   "utt_id": "7127-75946-0015",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0015.wav",
+   "text": "SUDDENLY FOR THE PURPOSE OF RESTORING PEACE AND ORDER SPRING ACCOMPANIED BY HIS WHOLE COURT MADE HIS APPEARANCE",
+   "duration_s": 7.515
+  },
+  {
+   "utt_id": "7127-75947-0010",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0010.wav",
+   "text": "WHEN SHE PERCEIVED THE YOUNG MAN SHE ROSE LIKE A WOMAN SURPRISED IN THE MIDST OF IDEAS SHE WAS DESIROUS OF CONCEALING FROM HERSELF",
+   "duration_s": 8.757
+  },
+  {
+   "utt_id": "7127-75947-0033",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0033.wav",
+   "text": "HOW IS IT LA VALLIERE SAID MADEMOISELLE DE TONNAY CHARENTE THAT THE VICOMTE DE BRAGELONNE SPOKE OF YOU AS LOUISE",
+   "duration_s": 8.725
+  },
+  {
+   "utt_id": "7127-75946-0024",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0024.wav",
+   "text": "MONSIEUR WAS THE ONLY ONE WHO DID NOT UNDERSTAND ANYTHING ABOUT THE MATTER",
+   "duration_s": 5.09
+  },
+  {
+   "utt_id": "7127-75946-0029",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0029.wav",
+   "text": "THE KING WHO HAD FROM THIS MOMENT BECOME IN REALITY THE PRINCIPAL DANCER IN THE QUADRILLE CAST A LOOK UPON HIS VANQUISHED RIVAL",
+   "duration_s": 9.285
+  },
+  {
+   "utt_id": "7127-75946-0025",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0025.wav",
+   "text": "THE BALLET BEGAN THE EFFECT WAS MORE THAN BEAUTIFUL",
+   "duration_s": 3.884
+  },
+  {
+   "utt_id": "7127-75946-0005",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0005.wav",
+   "text": "WHAT DO YOU MEAN INQUIRED LOUIS",
+   "duration_s": 2.67
+  },
+  {
+   "utt_id": "7127-75947-0039",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0039.wav",
+   "text": "IN FACT THE SOUND OF MADAME'S AND THE QUEEN'S CARRIAGES COULD BE HEARD IN THE DISTANCE UPON THE HARD DRY GROUND OF THE ROADS FOLLOWED BY THE MOUNTED CAVALIERS",
+   "duration_s": 10.07
+  },
+  {
+   "utt_id": "7127-75947-0016",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0016.wav",
+   "text": "OH MADEMOISELLE WHY HAVE I NOT A DEVOTED SISTER OR A TRUE FRIEND SUCH AS YOURSELF",
+   "duration_s": 7.48
+  },
+  {
+   "utt_id": "7127-75946-0022",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0022.wav",
+   "text": "SIRE HE SAID YOUR MAJESTY'S MOST DEVOTED SERVANT APPROACHES TO PERFORM A SERVICE ON THIS OCCASION WITH SIMILAR ZEAL THAT HE HAS ALREADY SHOWN ON THE FIELD OF BATTLE",
+   "duration_s": 10.94
+  },
+  {
+   "utt_id": "7127-75947-0036",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0036.wav",
+   "text": "I GIVE MY CONSENT",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "7127-75946-0023",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0023.wav",
+   "text": "THE KING SEEMED ONLY PLEASED WITH EVERY ONE PRESENT",
+   "duration_s": 3.637
+  },
+  {
+   "utt_id": "7127-75946-0018",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0018.wav",
+   "text": "THERE WAS SOMETHING IN HIS CARRIAGE WHICH RESEMBLED THE BUOYANT MOVEMENTS OF AN IMMORTAL AND HE DID NOT DANCE SO MUCH AS SEEM TO SOAR ALONG",
+   "duration_s": 9.096
+  },
+  {
+   "utt_id": "7127-75947-0040",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0040.wav",
+   "text": "IN THIS WAY THE FETE OF THE WHOLE COURT WAS A FETE ALSO FOR THE MYSTERIOUS INHABITANTS OF THE FOREST FOR CERTAINLY THE DEER IN THE BRAKE THE PHEASANT ON THE BRANCH THE FOX IN ITS HOLE WERE ALL LISTENING",
+   "duration_s": 13.79
+  },
+  {
+   "utt_id": "7127-75946-0014",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0014.wav",
+   "text": "THE QUEENS HAD TAKEN THEIR SEATS UPON A MAGNIFICENT DIAS OR PLATFORM ERECTED UPON THE BORDERS OF THE LAKE IN A THEATER OF WONDERFUL ELEGANCE OF CONSTRUCTION",
+   "duration_s": 10.175
+  },
+  {
+   "utt_id": "7127-75947-0030",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0030.wav",
+   "text": "SHE WAS HERE JUST NOW SAID THE COUNT",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "7127-75946-0001",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0001.wav",
+   "text": "AH VERY WELL",
+   "duration_s": 2.062
+  },
+  {
+   "utt_id": "7127-75947-0024",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0024.wav",
+   "text": "LOOK YONDER DO YOU NOT SEE THE MOON SLOWLY RISING SILVERING THE TOPMOST BRANCHES OF THE CHESTNUTS AND THE OAKS",
+   "duration_s": 7.33
+  },
+  {
+   "utt_id": "7127-75946-0016",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0016.wav",
+   "text": "THE SEASONS ALLIES OF SPRING FOLLOWED HIM CLOSELY TO FORM A QUADRILLE WHICH AFTER MANY WORDS OF MORE OR LESS FLATTERING IMPORT WAS THE COMMENCEMENT OF THE DANCE",
+   "duration_s": 11.21
+  },
+  {
+   "utt_id": "7127-75947-0022",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0022.wav",
+   "text": "I AM A WOMAN AND THERE ARE FEW LIKE ME WHOEVER LOVES ME FLATTERS ME WHOEVER FLATTERS ME PLEASES ME AND WHOEVER PLEASES WELL SAID MONTALAIS YOU DO NOT FINISH",
+   "duration_s": 12.35
+  },
+  {
+   "utt_id": "7127-75946-0011",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0011.wav",
+   "text": "YOU WILL TAKE THEM FROM MY PRIVATE TREASURE",
+   "duration_s": 3.03
+  },
+  {
+   "utt_id": "7127-75947-0006",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0006.wav",
+   "text": "THE PRINCESS INQUIRED NO",
+   "duration_s": 3.31
+  },
+  {
+   "utt_id": "7127-75946-0027",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0027.wav",
+   "text": "DISDAINFUL OF A SUCCESS OF WHICH MADAME SHOWED NO ACKNOWLEDGEMENT HE THOUGHT OF NOTHING BUT BOLDLY REGAINING THE MARKED PREFERENCE OF THE PRINCESS",
+   "duration_s": 9.599
+  },
+  {
+   "utt_id": "7127-75946-0020",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0020.wav",
+   "text": "FAR FROM IT SIRE YOUR MAJESTY HAVING GIVEN NO DIRECTIONS ABOUT IT THE MUSICIANS HAVE RETAINED IT",
+   "duration_s": 6.38
+  },
+  {
+   "utt_id": "7127-75947-0009",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0009.wav",
+   "text": "A QUARTER OF AN HOUR AFTERWARDS HE RETURNED TO THE THEATER BUT IT WILL BE READILY BELIEVED THAT IT WAS ONLY A POWERFUL EFFORT OF REASON OVER HIS GREAT EXCITEMENT THAT ENABLED HIM TO GO BACK OR PERHAPS FOR LOVE IS THUS STRANGELY CONSTITUTED HE FOUND IT IMPOSSIBLE EVEN TO REMAIN MUCH LONGER SEPARATED FROM THE PRESENCE OF ONE WHO HAD BROKEN HIS HEART",
+   "duration_s": 22.764
+  },
+  {
+   "utt_id": "7127-75947-0035",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0035.wav",
+   "text": "GOOD GRACIOUS HAS THE KING ANY RIGHT TO INTERFERE IN MATTERS OF THAT KIND",
+   "duration_s": 4.415
+  },
+  {
+   "utt_id": "7127-75946-0007",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0007.wav",
+   "text": "IT IS NECESSARY THEREFORE THAT HE SHOULD COMPLY THE KING FROWNED",
+   "duration_s": 4.755
+  },
+  {
+   "utt_id": "7127-75946-0003",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0003.wav",
+   "text": "GENTLEMEN TO YOUR POSTS WHEREUPON SAINT AIGNAN AND VILLEROY TOOK THEIR LEAVE",
+   "duration_s": 4.81
+  },
+  {
+   "utt_id": "7127-75947-0012",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0012.wav",
+   "text": "INDEED AH",
+   "duration_s": 1.609
+  },
+  {
+   "utt_id": "7127-75947-0025",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0025.wav",
+   "text": "EXQUISITE SOFT TURF OF THE WOODS THE HAPPINESS WHICH YOUR FRIENDSHIP CONFERS UPON ME",
+   "duration_s": 5.57
+  },
+  {
+   "utt_id": "7127-75947-0020",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0020.wav",
+   "text": "NO MORE THAN THE DANCING",
+   "duration_s": 2.163
+  },
+  {
+   "utt_id": "7127-75947-0015",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0015.wav",
+   "text": "THERE CANNOT BE A DOUBT HE RECEIVED YOU KINDLY FOR IN FACT YOU RETURNED WITHOUT HIS PERMISSION",
+   "duration_s": 6.184
+  },
+  {
+   "utt_id": "7127-75946-0000",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0000.wav",
+   "text": "AT THE CONCLUSION OF THE BANQUET WHICH WAS SERVED AT FIVE O'CLOCK THE KING ENTERED HIS CABINET WHERE HIS TAILORS WERE AWAITING HIM FOR THE PURPOSE OF TRYING ON THE CELEBRATED COSTUME REPRESENTING SPRING WHICH WAS THE RESULT OF SO MUCH IMAGINATION AND HAD COST SO MANY EFFORTS OF THOUGHT TO THE DESIGNERS AND ORNAMENT WORKERS OF THE COURT",
+   "duration_s": 19.431
+  },
+  {
+   "utt_id": "7127-75946-0019",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0019.wav",
+   "text": "YES IT IS SUPPRESSED",
+   "duration_s": 2.527
+  },
+  {
+   "utt_id": "7127-75947-0011",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0011.wav",
+   "text": "REMAIN I IMPLORE YOU THE EVENING IS MOST LOVELY",
+   "duration_s": 3.62
+  },
+  {
+   "utt_id": "7127-75947-0018",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0018.wav",
+   "text": "I HAVE BEEN HERE THIS QUARTER OF AN HOUR REPLIED LA VALLIERE",
+   "duration_s": 3.996
+  },
+  {
+   "utt_id": "7127-75947-0001",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0001.wav",
+   "text": "UPON THIS MADAME DEIGNED TO TURN HER EYES LANGUISHINGLY TOWARDS THE COMTE OBSERVING",
+   "duration_s": 6.64
+  },
+  {
+   "utt_id": "7127-75947-0031",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0031.wav",
+   "text": "YOU ARE POSITIVE THEN",
+   "duration_s": 1.92
+  },
+  {
+   "utt_id": "7127-75947-0023",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0023.wav",
+   "text": "IT IS TOO DIFFICULT REPLIED MADEMOISELLE DE TONNAY CHARENTE LAUGHING LOUDLY",
+   "duration_s": 5.034
+  },
+  {
+   "utt_id": "7127-75946-0013",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0013.wav",
+   "text": "THE KING HAD COMPLETED HIS TOILETTE BY NINE O'CLOCK HE APPEARED IN AN OPEN CARRIAGE DECORATED WITH BRANCHES OF TREES AND FLOWERS",
+   "duration_s": 8.568
+  },
+  {
+   "utt_id": "7127-75947-0003",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0003.wav",
+   "text": "YES THE CHARACTER WHICH YOUR ROYAL HIGHNESS ASSUMED IS IN PERFECT HARMONY WITH YOUR OWN",
+   "duration_s": 5.876
+  },
+  {
+   "utt_id": "7127-75947-0032",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0032.wav",
+   "text": "YES BUT PERHAPS I FRIGHTENED HER IN WHAT WAY",
+   "duration_s": 4.724
+  },
+  {
+   "utt_id": "7127-75946-0002",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0002.wav",
+   "text": "LET HIM COME IN THEN SAID THE KING AND AS IF COLBERT HAD BEEN LISTENING AT THE DOOR FOR THE PURPOSE OF KEEPING HIMSELF AU COURANT WITH THE CONVERSATION HE ENTERED AS SOON AS THE KING HAD PRONOUNCED HIS NAME TO THE TWO COURTIERS",
+   "duration_s": 13.082
+  },
+  {
+   "utt_id": "7127-75946-0006",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0006.wav",
+   "text": "HE HAS GIVEN THEM WITH TOO MUCH GRACE NOT TO HAVE OTHERS STILL TO GIVE IF THEY ARE REQUIRED WHICH IS THE CASE AT THE PRESENT MOMENT",
+   "duration_s": 7.98
+  },
+  {
+   "utt_id": "7127-75947-0008",
+   "path": "data/processed/owners/ls-7127/held_7127-75947-0008.wav",
+   "text": "THE ARROW PIERCED HIS HEART AND WOUNDED HIM MORTALLY",
+   "duration_s": 4.155
+  },
+  {
+   "utt_id": "7127-75946-0004",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0004.wav",
+   "text": "CERTAINLY SIRE BUT I MUST HAVE MONEY TO DO THAT WHAT",
+   "duration_s": 4.414
+  },
+  {
+   "utt_id": "7127-75946-0009",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0009.wav",
+   "text": "NOT AT ALL YOU ARE ON THE CONTRARY MOST AGREEABLE TO ME",
+   "duration_s": 4.58
+  },
+  {
+   "utt_id": "7127-75946-0012",
+   "path": "data/processed/owners/ls-7127/held_7127-75946-0012.wav",
+   "text": "THE NEWS CIRCULATED WITH THE RAPIDITY OF LIGHTNING DURING ITS PROGRESS IT KINDLED EVERY VARIETY OF COQUETRY DESIRE AND WILD AMBITION",
+   "duration_s": 9.87
+  }
+ ]
+}

@@ -1,0 +1,415 @@
+{
+ "owner_id": "ls-6829",
+ "corpus": "librispeech",
+ "speaker_id": "6829",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-6829/enroll_gate.wav",
+   "text": "AND THIS WAS WHY KENNETH AND BETH DISCOVERED HIM CONVERSING WITH THE YOUNG WOMAN IN THE BUGGY SHE SAT DOWN IN A ROCKING CHAIR AND CLASPING HER HANDS IN HER LAP ROCKED SLOWLY BACK AND FORTH I'M SORRY SAID BETH BETH UNEASY AT HIS SILENCE NUDGED HIM SHE ROSE QUICKLY TO HER FEET WITH AN IMPETUOUS GESTURE THAT MADE HER VISITOR CATCH HER BREATH HE SPOKE SIMPLY BUT PACED UP AND DOWN THE NARROW CELL IN FRONT OF THEM ELIZA PARSONS SHOOK HER HEAD",
+   "source_utts": [
+    "6829-68771-0006",
+    "6829-68771-0025",
+    "6829-68769-0050",
+    "6829-68771-0033",
+    "6829-68769-0026",
+    "6829-68771-0026"
+   ],
+   "duration_s": 29.63
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-6829/ref_3.wav",
+   "text": "AND IT RUINS A MAN'S DISPOSITION",
+   "source_utts": [
+    "6829-68769-0038"
+   ],
+   "duration_s": 2.505
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-6829/ref_10.wav",
+   "text": "HE DETESTED THE GRASPING DISPOSITION THAT WOULD ENDEAVOR TO TAKE ADVANTAGE OF HIS EVIDENT DESIRE TO HELP YOUNG GATES THE HOUSEKEEPER LED THE WAY AND BETH FOLLOWED",
+   "source_utts": [
+    "6829-68769-0049",
+    "6829-68771-0017"
+   ],
+   "duration_s": 9.94
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-6829/ref_30.wav",
+   "text": "I ATTEND TO THE HOUSEHOLD MENDING YOU KNOW AND CARE FOR THE LINEN HER EYES WANDERED TO THE MAID'S HANDS HE MIGHT HAVE HAD THAT FORGED CHECK FOR THE FACE OF IT IF HE'D BEEN SHARP THE WEAK KNEED CONTINGENCY MUST BE STRENGTHENED AND FORTIFIED AND A COUPLE OF HUNDRED VOTES IN ONE WAY OR ANOTHER SECURED FROM THE OPPOSITION IT HAS COST ME TWICE SIXTY DOLLARS IN ANNOYANCE THERE WAS A GRIM SMILE OF AMUSEMENT ON HIS SHREWD FACE IT'S A STOCK COMPANY AND RICH",
+   "source_utts": [
+    "6829-68771-0022",
+    "6829-68771-0031",
+    "6829-68769-0052",
+    "6829-68771-0002",
+    "6829-68769-0044",
+    "6829-68769-0051",
+    "6829-68769-0029"
+   ],
+   "duration_s": 29.565
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "6829-68771-0018",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0018.wav",
+   "text": "FOR A MOMENT BETH STOOD STARING WHILE THE NEW MAID REGARDED HER WITH COMPOSURE AND A SLIGHT SMILE UPON HER BEAUTIFUL FACE",
+   "duration_s": 8.445
+  },
+  {
+   "utt_id": "6829-68769-0043",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0043.wav",
+   "text": "AND HE DESERVES A TERM IN STATE'S PRISON",
+   "duration_s": 2.59
+  },
+  {
+   "utt_id": "6829-68769-0004",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0004.wav",
+   "text": "BUT THEY COULD NOT HAVE PROVEN A CASE AGAINST LUCY IF SHE WAS INNOCENT AND ALL THEIR THREATS OF ARRESTING HER WERE PROBABLY MERE BLUFF",
+   "duration_s": 7.145
+  },
+  {
+   "utt_id": "6829-68769-0006",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0006.wav",
+   "text": "IF THE PROSECUTION WERE WITHDRAWN AND THE CASE SETTLED WITH THE VICTIM OF THE FORGED CHECK THEN THE YOUNG MAN WOULD BE ALLOWED HIS FREEDOM",
+   "duration_s": 7.195
+  },
+  {
+   "utt_id": "6829-68771-0000",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0000.wav",
+   "text": "SO TO THE SURPRISE OF THE DEMOCRATIC COMMITTEE AND ALL HIS FRIENDS MISTER HOPKINS ANNOUNCED THAT HE WOULD OPPOSE FORBES'S AGGRESSIVE CAMPAIGN WITH AN EQUAL AGGRESSIVENESS AND SPEND AS MANY DOLLARS IN DOING SO AS MIGHT BE NECESSARY",
+   "duration_s": 13.303
+  },
+  {
+   "utt_id": "6829-68769-0010",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0010.wav",
+   "text": "WE WISH TO TALK WITH HIM ANSWERED KENNETH TALK",
+   "duration_s": 3.14
+  },
+  {
+   "utt_id": "6829-68769-0037",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0037.wav",
+   "text": "I'VE SEEN LOTS OF THAT KIND IN MY DAY",
+   "duration_s": 2.53
+  },
+  {
+   "utt_id": "6829-68769-0031",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0031.wav",
+   "text": "AS REGARDS MY ROBBING THE COMPANY I'LL SAY THAT I SAVED THEM A HEAVY LOSS ONE DAY",
+   "duration_s": 5.555
+  },
+  {
+   "utt_id": "6829-68769-0018",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0018.wav",
+   "text": "MISS DE GRAF SAID KENNETH NOTICING THE BOY'S FACE CRITICALLY AS HE STOOD WHERE THE LIGHT FROM THE PASSAGE FELL UPON IT",
+   "duration_s": 7.11
+  },
+  {
+   "utt_id": "6829-68771-0019",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0019.wav",
+   "text": "SHE WAS DRESSED IN THE REGULATION COSTUME OF THE MAIDS AT ELMHURST A PLAIN BLACK GOWN WITH WHITE APRON AND CAP",
+   "duration_s": 7.344
+  },
+  {
+   "utt_id": "6829-68771-0021",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0021.wav",
+   "text": "BUT IT CAN'T BE PROTESTED THE GIRL",
+   "duration_s": 2.61
+  },
+  {
+   "utt_id": "6829-68769-0016",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0016.wav",
+   "text": "HE UNLOCKED THE DOOR AND CALLED HERE'S VISITORS TOM",
+   "duration_s": 3.948
+  },
+  {
+   "utt_id": "6829-68771-0030",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0030.wav",
+   "text": "HER MANNER WAS NEITHER INDEPENDENT NOR ASSERTIVE BUT RATHER ONE OF WELL BRED COMPOSURE AND CALM RELIANCE",
+   "duration_s": 6.225
+  },
+  {
+   "utt_id": "6829-68769-0013",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0013.wav",
+   "text": "MAY WE SEE GATES AT ONCE ASKED KENNETH",
+   "duration_s": 2.725
+  },
+  {
+   "utt_id": "6829-68769-0011",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0011.wav",
+   "text": "I'M RUNNING FOR REPRESENTATIVE ON THE REPUBLICAN TICKET SAID KENNETH QUIETLY",
+   "duration_s": 4.685
+  },
+  {
+   "utt_id": "6829-68769-0027",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0027.wav",
+   "text": "WHOSE NAME DID YOU SIGN TO THE CHECK ASKED KENNETH",
+   "duration_s": 3.065
+  },
+  {
+   "utt_id": "6829-68771-0007",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0007.wav",
+   "text": "THE DESCRIPTION SHE GAVE OF THE COMING RECEPTION TO THE WOMAN'S POLITICAL LEAGUE WAS SO HUMOROUS AND DIVERTING THAT THEY WERE BOTH LAUGHING HEARTILY OVER THE THING WHEN THE YOUNG PEOPLE PASSED THEM AND THUS MISTER HOPKINS FAILED TO NOTICE WHO THE OCCUPANTS OF THE OTHER VEHICLE WERE",
+   "duration_s": 16.285
+  },
+  {
+   "utt_id": "6829-68771-0009",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0009.wav",
+   "text": "LOUISE HOPED FOR EXCELLENT RESULTS FROM THIS ORGANIZATION AND WISHED THE ENTERTAINMENT TO BE SO EFFECTIVE IN WINNING THEIR GOOD WILL THAT THEY WOULD WORK EARNESTLY FOR THE CAUSE IN WHICH THEY WERE ENLISTED",
+   "duration_s": 13.071
+  },
+  {
+   "utt_id": "6829-68769-0021",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0021.wav",
+   "text": "A FRESH WHOLESOME LOOKING BOY WAS TOM GATES WITH STEADY GRAY EYES AN INTELLIGENT FOREHEAD BUT A SENSITIVE RATHER WEAK MOUTH",
+   "duration_s": 7.895
+  },
+  {
+   "utt_id": "6829-68771-0010",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0010.wav",
+   "text": "THE FAIRVIEW BAND WAS ENGAGED TO DISCOURSE AS MUCH HARMONY AS IT COULD PRODUCE AND THE RESOURCES OF THE GREAT HOUSE WERE TAXED TO ENTERTAIN THE GUESTS",
+   "duration_s": 9.82
+  },
+  {
+   "utt_id": "6829-68771-0008",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0008.wav",
+   "text": "THESE WOMEN WERE FLATTERED BY THE ATTENTION OF THE YOUNG LADY AND HAD PROMISED TO ASSIST IN ELECTING MISTER FORBES",
+   "duration_s": 7.18
+  },
+  {
+   "utt_id": "6829-68769-0005",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0005.wav",
+   "text": "HE WAS SOFT HEARTED AND IMPETUOUS SAID BETH AND BEING IN LOVE HE DIDN'T STOP TO COUNT THE COST",
+   "duration_s": 6.644
+  },
+  {
+   "utt_id": "6829-68771-0001",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0001.wav",
+   "text": "ONE OF MISTER HOPKINS'S FIRST TASKS AFTER CALLING HIS FAITHFUL HENCHMEN AROUND HIM WAS TO MAKE A CAREFUL CANVASS OF THE VOTERS OF HIS DISTRICT TO SEE WHAT WAS STILL TO BE ACCOMPLISHED",
+   "duration_s": 10.355
+  },
+  {
+   "utt_id": "6829-68769-0045",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0045.wav",
+   "text": "I'LL PAY ALL THE COSTS BESIDES",
+   "duration_s": 2.135
+  },
+  {
+   "utt_id": "6829-68771-0015",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0015.wav",
+   "text": "WON'T YOU RUN INTO THE HOUSE AND SEE IF MARTHA CAN'T SPARE ONE OR TWO MORE MAIDS",
+   "duration_s": 4.525
+  },
+  {
+   "utt_id": "6829-68771-0012",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0012.wav",
+   "text": "THIS WAS THE FIRST OCCASION WITHIN A GENERATION WHEN SUCH AN ENTERTAINMENT HAD BEEN GIVEN AT ELMHURST AND THE ONLY ONE WITHIN THE MEMORY OF MAN WHERE THE NEIGHBORS AND COUNTRY PEOPLE HAD BEEN INVITED GUESTS",
+   "duration_s": 12.47
+  },
+  {
+   "utt_id": "6829-68771-0016",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0016.wav",
+   "text": "SHE WAS VERY FOND OF THE YOUNG LADIES WHOM SHE HAD KNOWN WHEN AUNT JANE WAS THE MISTRESS HERE AND BETH WAS HER ESPECIAL FAVORITE",
+   "duration_s": 6.99
+  },
+  {
+   "utt_id": "6829-68769-0025",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0025.wav",
+   "text": "THEN ROGERS WOULDN'T DO ANYTHING BUT LEAD HER AROUND AND WAIT UPON HER AND THE PLACE WENT TO RACK AND RUIN",
+   "duration_s": 5.735
+  },
+  {
+   "utt_id": "6829-68771-0013",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0013.wav",
+   "text": "THE ATTENDANCE WAS UNEXPECTEDLY LARGE AND THE GIRLS WERE DELIGHTED FORESEEING GREAT SUCCESS FOR THEIR FETE",
+   "duration_s": 7.19
+  },
+  {
+   "utt_id": "6829-68769-0032",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0032.wav",
+   "text": "I DISCOVERED AND PUT OUT A FIRE THAT WOULD HAVE DESTROYED THE WHOLE PLANT BUT MARSHALL NEVER EVEN THANKED ME",
+   "duration_s": 5.72
+  },
+  {
+   "utt_id": "6829-68769-0048",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0048.wav",
+   "text": "GIVE ME A CHECK FOR A HUNDRED AND FIFTY AND I'LL TURN OVER TO YOU THE FORGED CHECK AND QUASH FURTHER PROCEEDINGS",
+   "duration_s": 6.495
+  },
+  {
+   "utt_id": "6829-68769-0001",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0001.wav",
+   "text": "IT WAS A SERIOUS CRIME INDEED MISTER WATSON TOLD THEM AND TOM GATES BADE FAIR TO SERVE A LENGTHY TERM IN STATE'S PRISON AS A CONSEQUENCE OF HIS RASH ACT",
+   "duration_s": 9.315
+  },
+  {
+   "utt_id": "6829-68769-0017",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0017.wav",
+   "text": "WORSE TOM WORSE N EVER REPLIED THE JAILER GLOOMILY",
+   "duration_s": 3.545
+  },
+  {
+   "utt_id": "6829-68771-0020",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0020.wav",
+   "text": "THEN SHE GAVE A LITTLE LAUGH AND REPLIED NO MISS BETH I'M ELIZABETH PARSONS",
+   "duration_s": 4.615
+  },
+  {
+   "utt_id": "6829-68771-0023",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0023.wav",
+   "text": "YOU SPEAK LIKE AN EDUCATED PERSON SAID BETH WONDERINGLY WHERE IS YOUR HOME",
+   "duration_s": 5.349
+  },
+  {
+   "utt_id": "6829-68771-0027",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0027.wav",
+   "text": "THEY THEY EXCITE ME IN SOME WAY AND I I CAN'T BEAR THEM YOU MUST EXCUSE ME",
+   "duration_s": 5.32
+  },
+  {
+   "utt_id": "6829-68771-0032",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0032.wav",
+   "text": "HOWEVER HER FEATURES AND FORM MIGHT REPRESS ANY EVIDENCE OF NERVOUSNESS THESE HANDS TOLD A DIFFERENT STORY",
+   "duration_s": 6.555
+  },
+  {
+   "utt_id": "6829-68769-0014",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0014.wav",
+   "text": "THEY FOLLOWED THE JAILER ALONG A SUCCESSION OF PASSAGES",
+   "duration_s": 3.655
+  },
+  {
+   "utt_id": "6829-68769-0030",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0030.wav",
+   "text": "I WAS BOOKKEEPER SO IT WAS EASY TO GET A BLANK CHECK AND FORGE THE SIGNATURE",
+   "duration_s": 4.91
+  },
+  {
+   "utt_id": "6829-68769-0042",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0042.wav",
+   "text": "OH WELL SIR WHAT ABOUT HIM",
+   "duration_s": 2.175
+  },
+  {
+   "utt_id": "6829-68769-0015",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0015.wav",
+   "text": "SOMETIMES I'M THAT YEARNING FOR A SMOKE I'M NEARLY CRAZY AN I DUNNO WHICH IS WORST DYIN ONE WAY OR ANOTHER",
+   "duration_s": 6.525
+  },
+  {
+   "utt_id": "6829-68769-0023",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0023.wav",
+   "text": "I DIDN'T STOP TO THINK WHETHER IT WAS FOOLISH OR NOT I DID IT AND I'M GLAD I DID",
+   "duration_s": 4.89
+  },
+  {
+   "utt_id": "6829-68771-0036",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0036.wav",
+   "text": "ELIZA CLOSED THE DOOR BEHIND HER WITH A DECIDED SLAM AND A KEY CLICKED IN THE LOCK",
+   "duration_s": 5.2
+  },
+  {
+   "utt_id": "6829-68769-0033",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0033.wav",
+   "text": "IT WAS BETTER FOR HIM TO THINK THE GIRL UNFEELING THAN TO KNOW THE TRUTH",
+   "duration_s": 4.02
+  },
+  {
+   "utt_id": "6829-68771-0004",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0004.wav",
+   "text": "UNDER ORDINARY CONDITIONS REYNOLDS WAS SURE TO BE ELECTED BUT THE COMMITTEE PROPOSED TO SACRIFICE HIM IN ORDER TO ELECT HOPKINS",
+   "duration_s": 8.396
+  },
+  {
+   "utt_id": "6829-68769-0020",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0020.wav",
+   "text": "SIT DOWN PLEASE SAID GATES IN A CHEERFUL AND PLEASANT VOICE THERE'S A BENCH HERE",
+   "duration_s": 5.049
+  },
+  {
+   "utt_id": "6829-68771-0014",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0014.wav",
+   "text": "WE OUGHT TO HAVE MORE ATTENDANTS BETH SAID LOUISE APPROACHING HER COUSIN",
+   "duration_s": 4.694
+  },
+  {
+   "utt_id": "6829-68769-0047",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0047.wav",
+   "text": "I HAVE MY OWN REASONS MISTER MARSHALL",
+   "duration_s": 2.325
+  },
+  {
+   "utt_id": "6829-68769-0000",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0000.wav",
+   "text": "KENNETH AND BETH REFRAINED FROM TELLING THE OTHER GIRLS OR UNCLE JOHN OF OLD WILL ROGERS'S VISIT BUT THEY GOT MISTER WATSON IN THE LIBRARY AND QUESTIONED HIM CLOSELY ABOUT THE PENALTY FOR FORGING A CHECK",
+   "duration_s": 11.695
+  },
+  {
+   "utt_id": "6829-68769-0036",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0036.wav",
+   "text": "THEY LEFT HIM THEN FOR THE JAILER ARRIVED TO UNLOCK THE DOOR AND ESCORT THEM TO THE OFFICE",
+   "duration_s": 5.447
+  },
+  {
+   "utt_id": "6829-68769-0008",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0008.wav",
+   "text": "FAIRVIEW WAS TWELVE MILES AWAY BUT BY TEN O'CLOCK THEY DREW UP AT THE COUNTY JAIL",
+   "duration_s": 4.74
+  },
+  {
+   "utt_id": "6829-68771-0034",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0034.wav",
+   "text": "I WISH I KNEW MYSELF SHE CRIED FIERCELY",
+   "duration_s": 2.475
+  },
+  {
+   "utt_id": "6829-68771-0005",
+   "path": "data/processed/owners/ls-6829/held_6829-68771-0005.wav",
+   "text": "THE ONLY THING NECESSARY WAS TO FIX SETH REYNOLDS AND THIS HOPKINS ARRANGED PERSONALLY",
+   "duration_s": 6.165
+  },
+  {
+   "utt_id": "6829-68769-0022",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0022.wav",
+   "text": "WE HAVE HEARD SOMETHING OF YOUR STORY SAID KENNETH AND ARE INTERESTED IN IT",
+   "duration_s": 4.115
+  },
+  {
+   "utt_id": "6829-68769-0046",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0046.wav",
+   "text": "YOU'RE FOOLISH WHY SHOULD YOU DO ALL THIS",
+   "duration_s": 2.57
+  },
+  {
+   "utt_id": "6829-68769-0002",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0002.wav",
+   "text": "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER",
+   "duration_s": 3.075
+  },
+  {
+   "utt_id": "6829-68769-0035",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0035.wav",
+   "text": "IT WON'T BE MUCH BUT I'M GRATEFUL TO FIND A FRIEND",
+   "duration_s": 2.755
+  },
+  {
+   "utt_id": "6829-68769-0040",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0040.wav",
+   "text": "SOME GIRL HAS BEEN HERE TWICE TO INTERVIEW MY MEN AND I HAVE REFUSED TO ADMIT HER",
+   "duration_s": 4.77
+  },
+  {
+   "utt_id": "6829-68769-0041",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0041.wav",
+   "text": "I'M NOT ELECTIONEERING JUST NOW",
+   "duration_s": 2.66
+  },
+  {
+   "utt_id": "6829-68769-0053",
+   "path": "data/processed/owners/ls-6829/held_6829-68769-0053.wav",
+   "text": "AND TO THINK WE CAN SAVE ALL THAT MISERY AND DESPAIR BY THE PAYMENT OF A HUNDRED AND FIFTY DOLLARS",
+   "duration_s": 6.36
+  }
+ ]
+}

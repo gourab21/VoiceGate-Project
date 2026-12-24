@@ -1,0 +1,424 @@
+{
+ "owner_id": "vctk-p314",
+ "corpus": "vctk",
+ "speaker_id": "p314",
+ "split": "dev",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p314/enroll_gate.wav",
+   "text": "It's very tragic and traumatic. I was just getting over the time difference. Jackson may well be right. It's not unlike the millennium bug. Muslim leaders in Italy have denied the charge. What did we learn? We should do everything at a stroke. I just want to change my life. He will address the nation this evening. He's been here on numerous occasions. That's not fair to the supporters.",
+   "source_utts": [
+    "p314_130",
+    "p314_243",
+    "p314_415",
+    "p314_189",
+    "p314_385",
+    "p314_078",
+    "p314_088",
+    "p314_299",
+    "p314_326",
+    "p314_307",
+    "p314_120"
+   ],
+   "duration_s": 29.836
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p314/ref_3.wav",
+   "text": "A statement is expected in April.",
+   "source_utts": [
+    "p314_300"
+   ],
+   "duration_s": 2.856
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p314/ref_10.wav",
+   "text": "He was the deputy editor at the paper. I'll tell you honestly. This is good news for the Western Isles. His team management",
+   "source_utts": [
+    "p314_101",
+    "p314_324",
+    "p314_172",
+    "p314_100"
+   ],
+   "duration_s": 9.935
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p314/ref_30.wav",
+   "text": "There must be boundaries. Throughout the centuries people have explained the rainbow in various ways. This year, this month, will be special for Torrance. He was my big brother, my father, my grandfather. They want to avoid a flashpoint. Frankly, it was worth the booking. This is too much like Scotland. Drugs are getting through. I saw military vehicles in the distance.",
+   "source_utts": [
+    "p314_393",
+    "p314_012",
+    "p314_404",
+    "p314_267",
+    "p314_373",
+    "p314_168",
+    "p314_306",
+    "p314_204",
+    "p314_121"
+   ],
+   "duration_s": 28.563
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p314_273",
+   "path": "data/processed/owners/vctk-p314/held_p314_273.wav",
+   "text": "Blair is very positive at European Councils.",
+   "duration_s": 3.881
+  },
+  {
+   "utt_id": "p314_144",
+   "path": "data/processed/owners/vctk-p314/held_p314_144.wav",
+   "text": "Scotland has been caught in the crossfire.",
+   "duration_s": 2.877
+  },
+  {
+   "utt_id": "p314_027",
+   "path": "data/processed/owners/vctk-p314/held_p314_027.wav",
+   "text": "Her condition last night was described as critical.",
+   "duration_s": 3.528
+  },
+  {
+   "utt_id": "p314_246",
+   "path": "data/processed/owners/vctk-p314/held_p314_246.wav",
+   "text": "However, civil rights campaigners welcomed the ruling.",
+   "duration_s": 3.816
+  },
+  {
+   "utt_id": "p314_354",
+   "path": "data/processed/owners/vctk-p314/held_p314_354.wav",
+   "text": "There is access for disabled people.",
+   "duration_s": 2.887
+  },
+  {
+   "utt_id": "p314_244",
+   "path": "data/processed/owners/vctk-p314/held_p314_244.wav",
+   "text": "I don't have any answer for them.",
+   "duration_s": 2.498
+  },
+  {
+   "utt_id": "p314_177",
+   "path": "data/processed/owners/vctk-p314/held_p314_177.wav",
+   "text": "This will secure the future of our industry.",
+   "duration_s": 2.986
+  },
+  {
+   "utt_id": "p314_185",
+   "path": "data/processed/owners/vctk-p314/held_p314_185.wav",
+   "text": "It was an empowering journey.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p314_164",
+   "path": "data/processed/owners/vctk-p314/held_p314_164.wav",
+   "text": "The elections should have no role in this.",
+   "duration_s": 3.016
+  },
+  {
+   "utt_id": "p314_225",
+   "path": "data/processed/owners/vctk-p314/held_p314_225.wav",
+   "text": "The island will never recover.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p314_004",
+   "path": "data/processed/owners/vctk-p314/held_p314_004.wav",
+   "text": "We also need a small plastic snake and a big toy frog for the kids.",
+   "duration_s": 4.331
+  },
+  {
+   "utt_id": "p314_040",
+   "path": "data/processed/owners/vctk-p314/held_p314_040.wav",
+   "text": "We have reacted well to each other.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p314_234",
+   "path": "data/processed/owners/vctk-p314/held_p314_234.wav",
+   "text": "Of further privacy, he had no need.",
+   "duration_s": 3.276
+  },
+  {
+   "utt_id": "p314_399",
+   "path": "data/processed/owners/vctk-p314/held_p314_399.wav",
+   "text": "Instead, it is back to the drawing board.",
+   "duration_s": 2.812
+  },
+  {
+   "utt_id": "p314_166",
+   "path": "data/processed/owners/vctk-p314/held_p314_166.wav",
+   "text": "Many other Scottish locations also feature.",
+   "duration_s": 3.496
+  },
+  {
+   "utt_id": "p314_322",
+   "path": "data/processed/owners/vctk-p314/held_p314_322.wav",
+   "text": "He wasn't ready to cope with the pressures.",
+   "duration_s": 2.868
+  },
+  {
+   "utt_id": "p314_159",
+   "path": "data/processed/owners/vctk-p314/held_p314_159.wav",
+   "text": "We must move on.",
+   "duration_s": 1.896
+  },
+  {
+   "utt_id": "p314_064",
+   "path": "data/processed/owners/vctk-p314/held_p314_064.wav",
+   "text": "There are schoolboys in uniform.",
+   "duration_s": 2.484
+  },
+  {
+   "utt_id": "p314_134",
+   "path": "data/processed/owners/vctk-p314/held_p314_134.wav",
+   "text": "I'm not holding the club to ransom.",
+   "duration_s": 2.773
+  },
+  {
+   "utt_id": "p314_157",
+   "path": "data/processed/owners/vctk-p314/held_p314_157.wav",
+   "text": "It's all too short term.",
+   "duration_s": 2.408
+  },
+  {
+   "utt_id": "p314_353",
+   "path": "data/processed/owners/vctk-p314/held_p314_353.wav",
+   "text": "It took more than two years.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p314_058",
+   "path": "data/processed/owners/vctk-p314/held_p314_058.wav",
+   "text": "But he just carried on anyway.",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p314_176",
+   "path": "data/processed/owners/vctk-p314/held_p314_176.wav",
+   "text": "That nation is South Africa.",
+   "duration_s": 2.408
+  },
+  {
+   "utt_id": "p314_195",
+   "path": "data/processed/owners/vctk-p314/held_p314_195.wav",
+   "text": "Our customers come first.",
+   "duration_s": 2.225
+  },
+  {
+   "utt_id": "p314_247",
+   "path": "data/processed/owners/vctk-p314/held_p314_247.wav",
+   "text": "The death toll included five children.",
+   "duration_s": 2.885
+  },
+  {
+   "utt_id": "p314_240",
+   "path": "data/processed/owners/vctk-p314/held_p314_240.wav",
+   "text": "They scored a goal, but we have to keep playing.",
+   "duration_s": 3.154
+  },
+  {
+   "utt_id": "p314_219",
+   "path": "data/processed/owners/vctk-p314/held_p314_219.wav",
+   "text": "That it is a brand name.",
+   "duration_s": 2.241
+  },
+  {
+   "utt_id": "p314_343",
+   "path": "data/processed/owners/vctk-p314/held_p314_343.wav",
+   "text": "The event has now gone to Helsinki.",
+   "duration_s": 2.668
+  },
+  {
+   "utt_id": "p314_286",
+   "path": "data/processed/owners/vctk-p314/held_p314_286.wav",
+   "text": "Some may end up in hospital.",
+   "duration_s": 2.406
+  },
+  {
+   "utt_id": "p314_277",
+   "path": "data/processed/owners/vctk-p314/held_p314_277.wav",
+   "text": "There was no let-up for the minnows.",
+   "duration_s": 2.645
+  },
+  {
+   "utt_id": "p314_197",
+   "path": "data/processed/owners/vctk-p314/held_p314_197.wav",
+   "text": "It may be his last for a while, too.",
+   "duration_s": 3.07
+  },
+  {
+   "utt_id": "p314_329",
+   "path": "data/processed/owners/vctk-p314/held_p314_329.wav",
+   "text": "Motherwell have no such good fortune.",
+   "duration_s": 3.145
+  },
+  {
+   "utt_id": "p314_147",
+   "path": "data/processed/owners/vctk-p314/held_p314_147.wav",
+   "text": "There is no such thing.",
+   "duration_s": 1.96
+  },
+  {
+   "utt_id": "p314_311",
+   "path": "data/processed/owners/vctk-p314/held_p314_311.wav",
+   "text": "Clearly, she says, we would never resort to such devices.",
+   "duration_s": 4.383
+  },
+  {
+   "utt_id": "p314_228",
+   "path": "data/processed/owners/vctk-p314/held_p314_228.wav",
+   "text": "Those who are unwilling or unable to improve.",
+   "duration_s": 3.432
+  },
+  {
+   "utt_id": "p314_400",
+   "path": "data/processed/owners/vctk-p314/held_p314_400.wav",
+   "text": "This is usually done by the space shuttle.",
+   "duration_s": 2.771
+  },
+  {
+   "utt_id": "p314_253",
+   "path": "data/processed/owners/vctk-p314/held_p314_253.wav",
+   "text": "Not that Agassi was a believer.",
+   "duration_s": 2.859
+  },
+  {
+   "utt_id": "p314_408",
+   "path": "data/processed/owners/vctk-p314/held_p314_408.wav",
+   "text": "There is no smoking gun.",
+   "duration_s": 1.931
+  },
+  {
+   "utt_id": "p314_127",
+   "path": "data/processed/owners/vctk-p314/held_p314_127.wav",
+   "text": "I really hope he thinks that through.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p314_239",
+   "path": "data/processed/owners/vctk-p314/held_p314_239.wav",
+   "text": "But if they were there, they were keeping a low profile.",
+   "duration_s": 3.999
+  },
+  {
+   "utt_id": "p314_218",
+   "path": "data/processed/owners/vctk-p314/held_p314_218.wav",
+   "text": "I'd come back from London.",
+   "duration_s": 2.23
+  },
+  {
+   "utt_id": "p314_111",
+   "path": "data/processed/owners/vctk-p314/held_p314_111.wav",
+   "text": "Is my wife a racist?",
+   "duration_s": 2.196
+  },
+  {
+   "utt_id": "p314_097",
+   "path": "data/processed/owners/vctk-p314/held_p314_097.wav",
+   "text": "Correction, knowing him, he might.",
+   "duration_s": 3.4
+  },
+  {
+   "utt_id": "p314_380",
+   "path": "data/processed/owners/vctk-p314/held_p314_380.wav",
+   "text": "Even though the show is seriously exacting, physically demanding.",
+   "duration_s": 4.538
+  },
+  {
+   "utt_id": "p314_335",
+   "path": "data/processed/owners/vctk-p314/held_p314_335.wav",
+   "text": "Again the parallel with football can be drawn.",
+   "duration_s": 3.367
+  },
+  {
+   "utt_id": "p314_132",
+   "path": "data/processed/owners/vctk-p314/held_p314_132.wav",
+   "text": "That's a huge amount.",
+   "duration_s": 2.152
+  },
+  {
+   "utt_id": "p314_302",
+   "path": "data/processed/owners/vctk-p314/held_p314_302.wav",
+   "text": "CELTIC Connections is here again - and the great debate.",
+   "duration_s": 4.456
+  },
+  {
+   "utt_id": "p314_118",
+   "path": "data/processed/owners/vctk-p314/held_p314_118.wav",
+   "text": "He would just say it was terrible.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p314_384",
+   "path": "data/processed/owners/vctk-p314/held_p314_384.wav",
+   "text": "I am not obsessed with sex.",
+   "duration_s": 2.22
+  },
+  {
+   "utt_id": "p314_255",
+   "path": "data/processed/owners/vctk-p314/held_p314_255.wav",
+   "text": "Tourism is a vital industry for Scotland.",
+   "duration_s": 3.271
+  },
+  {
+   "utt_id": "p314_066",
+   "path": "data/processed/owners/vctk-p314/held_p314_066.wav",
+   "text": "They were later discharged from hospital.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p314_365",
+   "path": "data/processed/owners/vctk-p314/held_p314_365.wav",
+   "text": "It may encourage more people to prospect.",
+   "duration_s": 2.978
+  },
+  {
+   "utt_id": "p314_129",
+   "path": "data/processed/owners/vctk-p314/held_p314_129.wav",
+   "text": "For sure, you won't know unless you ask him.",
+   "duration_s": 3.208
+  },
+  {
+   "utt_id": "p314_199",
+   "path": "data/processed/owners/vctk-p314/held_p314_199.wav",
+   "text": "Mixing drugs and alcohol can be extremely dangerous.",
+   "duration_s": 3.75
+  },
+  {
+   "utt_id": "p314_156",
+   "path": "data/processed/owners/vctk-p314/held_p314_156.wav",
+   "text": "Racism has no place in any sport.",
+   "duration_s": 3.183
+  },
+  {
+   "utt_id": "p314_031",
+   "path": "data/processed/owners/vctk-p314/held_p314_031.wav",
+   "text": "We are just being flooded.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p314_312",
+   "path": "data/processed/owners/vctk-p314/held_p314_312.wav",
+   "text": "That only came out during a radio interview.",
+   "duration_s": 3.041
+  },
+  {
+   "utt_id": "p314_417",
+   "path": "data/processed/owners/vctk-p314/held_p314_417.wav",
+   "text": "They will run in tandem with New Work.",
+   "duration_s": 2.988
+  },
+  {
+   "utt_id": "p314_158",
+   "path": "data/processed/owners/vctk-p314/held_p314_158.wav",
+   "text": "It is believed she had serious head injuries.",
+   "duration_s": 3.432
+  },
+  {
+   "utt_id": "p314_148",
+   "path": "data/processed/owners/vctk-p314/held_p314_148.wav",
+   "text": "We've had an enjoyable adventure.",
+   "duration_s": 2.652
+  }
+ ]
+}

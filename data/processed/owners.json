@@ -1,0 +1,772 @@
+[
+ {
+  "owner_id": "ls-1673",
+  "corpus": "librispeech",
+  "speaker_id": "1673",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-174",
+  "corpus": "librispeech",
+  "speaker_id": "174",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-1993",
+  "corpus": "librispeech",
+  "speaker_id": "1993",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-2035",
+  "corpus": "librispeech",
+  "speaker_id": "2035",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-2078",
+  "corpus": "librispeech",
+  "speaker_id": "2078",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-2086",
+  "corpus": "librispeech",
+  "speaker_id": "2086",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-2277",
+  "corpus": "librispeech",
+  "speaker_id": "2277",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-2412",
+  "corpus": "librispeech",
+  "speaker_id": "2412",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-251",
+  "corpus": "librispeech",
+  "speaker_id": "251",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-2803",
+  "corpus": "librispeech",
+  "speaker_id": "2803",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-3000",
+  "corpus": "librispeech",
+  "speaker_id": "3000",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-3081",
+  "corpus": "librispeech",
+  "speaker_id": "3081",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-3170",
+  "corpus": "librispeech",
+  "speaker_id": "3170",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-3752",
+  "corpus": "librispeech",
+  "speaker_id": "3752",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-5338",
+  "corpus": "librispeech",
+  "speaker_id": "5338",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-5536",
+  "corpus": "librispeech",
+  "speaker_id": "5536",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-5895",
+  "corpus": "librispeech",
+  "speaker_id": "5895",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-6295",
+  "corpus": "librispeech",
+  "speaker_id": "6295",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-6319",
+  "corpus": "librispeech",
+  "speaker_id": "6319",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-8842",
+  "corpus": "librispeech",
+  "speaker_id": "8842",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p225",
+  "corpus": "vctk",
+  "speaker_id": "p225",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p233",
+  "corpus": "vctk",
+  "speaker_id": "p233",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p243",
+  "corpus": "vctk",
+  "speaker_id": "p243",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p256",
+  "corpus": "vctk",
+  "speaker_id": "p256",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p259",
+  "corpus": "vctk",
+  "speaker_id": "p259",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p263",
+  "corpus": "vctk",
+  "speaker_id": "p263",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p276",
+  "corpus": "vctk",
+  "speaker_id": "p276",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p279",
+  "corpus": "vctk",
+  "speaker_id": "p279",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p281",
+  "corpus": "vctk",
+  "speaker_id": "p281",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p302",
+  "corpus": "vctk",
+  "speaker_id": "p302",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p304",
+  "corpus": "vctk",
+  "speaker_id": "p304",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p306",
+  "corpus": "vctk",
+  "speaker_id": "p306",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p308",
+  "corpus": "vctk",
+  "speaker_id": "p308",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p313",
+  "corpus": "vctk",
+  "speaker_id": "p313",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p314",
+  "corpus": "vctk",
+  "speaker_id": "p314",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p329",
+  "corpus": "vctk",
+  "speaker_id": "p329",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p333",
+  "corpus": "vctk",
+  "speaker_id": "p333",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p335",
+  "corpus": "vctk",
+  "speaker_id": "p335",
+  "split": "dev",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p360",
+  "corpus": "vctk",
+  "speaker_id": "p360",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p374",
+  "corpus": "vctk",
+  "speaker_id": "p374",
+  "split": "dev",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-1089",
+  "corpus": "librispeech",
+  "speaker_id": "1089",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-1188",
+  "corpus": "librispeech",
+  "speaker_id": "1188",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-121",
+  "corpus": "librispeech",
+  "speaker_id": "121",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-1221",
+  "corpus": "librispeech",
+  "speaker_id": "1221",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-1284",
+  "corpus": "librispeech",
+  "speaker_id": "1284",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-1320",
+  "corpus": "librispeech",
+  "speaker_id": "1320",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-1580",
+  "corpus": "librispeech",
+  "speaker_id": "1580",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-1995",
+  "corpus": "librispeech",
+  "speaker_id": "1995",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-2094",
+  "corpus": "librispeech",
+  "speaker_id": "2094",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-2300",
+  "corpus": "librispeech",
+  "speaker_id": "2300",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-237",
+  "corpus": "librispeech",
+  "speaker_id": "237",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-260",
+  "corpus": "librispeech",
+  "speaker_id": "260",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-2830",
+  "corpus": "librispeech",
+  "speaker_id": "2830",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-2961",
+  "corpus": "librispeech",
+  "speaker_id": "2961",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-3570",
+  "corpus": "librispeech",
+  "speaker_id": "3570",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-3575",
+  "corpus": "librispeech",
+  "speaker_id": "3575",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-3729",
+  "corpus": "librispeech",
+  "speaker_id": "3729",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-4077",
+  "corpus": "librispeech",
+  "speaker_id": "4077",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-4446",
+  "corpus": "librispeech",
+  "speaker_id": "4446",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-4507",
+  "corpus": "librispeech",
+  "speaker_id": "4507",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-4970",
+  "corpus": "librispeech",
+  "speaker_id": "4970",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-4992",
+  "corpus": "librispeech",
+  "speaker_id": "4992",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-5105",
+  "corpus": "librispeech",
+  "speaker_id": "5105",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-5142",
+  "corpus": "librispeech",
+  "speaker_id": "5142",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-5639",
+  "corpus": "librispeech",
+  "speaker_id": "5639",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-5683",
+  "corpus": "librispeech",
+  "speaker_id": "5683",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-61",
+  "corpus": "librispeech",
+  "speaker_id": "61",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-672",
+  "corpus": "librispeech",
+  "speaker_id": "672",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-6829",
+  "corpus": "librispeech",
+  "speaker_id": "6829",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-6930",
+  "corpus": "librispeech",
+  "speaker_id": "6930",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-7021",
+  "corpus": "librispeech",
+  "speaker_id": "7021",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-7127",
+  "corpus": "librispeech",
+  "speaker_id": "7127",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-7176",
+  "corpus": "librispeech",
+  "speaker_id": "7176",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-7729",
+  "corpus": "librispeech",
+  "speaker_id": "7729",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-8224",
+  "corpus": "librispeech",
+  "speaker_id": "8224",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-8230",
+  "corpus": "librispeech",
+  "speaker_id": "8230",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-8455",
+  "corpus": "librispeech",
+  "speaker_id": "8455",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "ls-8463",
+  "corpus": "librispeech",
+  "speaker_id": "8463",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-8555",
+  "corpus": "librispeech",
+  "speaker_id": "8555",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "ls-908",
+  "corpus": "librispeech",
+  "speaker_id": "908",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p227",
+  "corpus": "vctk",
+  "speaker_id": "p227",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p228",
+  "corpus": "vctk",
+  "speaker_id": "p228",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p231",
+  "corpus": "vctk",
+  "speaker_id": "p231",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p239",
+  "corpus": "vctk",
+  "speaker_id": "p239",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p248",
+  "corpus": "vctk",
+  "speaker_id": "p248",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p249",
+  "corpus": "vctk",
+  "speaker_id": "p249",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p254",
+  "corpus": "vctk",
+  "speaker_id": "p254",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p258",
+  "corpus": "vctk",
+  "speaker_id": "p258",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p260",
+  "corpus": "vctk",
+  "speaker_id": "p260",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p262",
+  "corpus": "vctk",
+  "speaker_id": "p262",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p268",
+  "corpus": "vctk",
+  "speaker_id": "p268",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p270",
+  "corpus": "vctk",
+  "speaker_id": "p270",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p271",
+  "corpus": "vctk",
+  "speaker_id": "p271",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p274",
+  "corpus": "vctk",
+  "speaker_id": "p274",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p284",
+  "corpus": "vctk",
+  "speaker_id": "p284",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p285",
+  "corpus": "vctk",
+  "speaker_id": "p285",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p293",
+  "corpus": "vctk",
+  "speaker_id": "p293",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p295",
+  "corpus": "vctk",
+  "speaker_id": "p295",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p298",
+  "corpus": "vctk",
+  "speaker_id": "p298",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p300",
+  "corpus": "vctk",
+  "speaker_id": "p300",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p310",
+  "corpus": "vctk",
+  "speaker_id": "p310",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p316",
+  "corpus": "vctk",
+  "speaker_id": "p316",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p326",
+  "corpus": "vctk",
+  "speaker_id": "p326",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p330",
+  "corpus": "vctk",
+  "speaker_id": "p330",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p334",
+  "corpus": "vctk",
+  "speaker_id": "p334",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p343",
+  "corpus": "vctk",
+  "speaker_id": "p343",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p345",
+  "corpus": "vctk",
+  "speaker_id": "p345",
+  "split": "test",
+  "gender": "M"
+ },
+ {
+  "owner_id": "vctk-p351",
+  "corpus": "vctk",
+  "speaker_id": "p351",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p361",
+  "corpus": "vctk",
+  "speaker_id": "p361",
+  "split": "test",
+  "gender": "F"
+ },
+ {
+  "owner_id": "vctk-p376",
+  "corpus": "vctk",
+  "speaker_id": "p376",
+  "split": "test",
+  "gender": "M"
+ }
+]

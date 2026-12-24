@@ -1,0 +1,412 @@
+{
+ "owner_id": "ls-4446",
+ "corpus": "librispeech",
+ "speaker_id": "4446",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-4446/enroll_gate.wav",
+   "text": "HAVE I TOLD YOU ABOUT MY NEW PLAY THERE WAS WATERCRESS SOUP AND SOLE AND A DELIGHTFUL OMELETTE STUFFED WITH MUSHROOMS AND TRUFFLES AND TWO SMALL RARE DUCKLINGS AND ARTICHOKES AND A DRY YELLOW RHONE WINE OF WHICH BARTLEY HAD ALWAYS BEEN VERY FOND IT'S NOT PARTICULARLY RARE SHE SAID BUT SOME OF IT WAS MY MOTHER'S ALEXANDER PACED UP AND DOWN THE HALLWAY BUTTONING AND UNBUTTONING HIS OVERCOAT UNTIL SHE RETURNED AND TOOK HIM UP TO HILDA'S LIVING ROOM I MUST KNOW ABOUT YOU",
+   "source_utts": [
+    "4446-2273-0026",
+    "4446-2273-0010",
+    "4446-2273-0009",
+    "4446-2275-0002",
+    "4446-2275-0039"
+   ],
+   "duration_s": 28.58
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-4446/ref_3.wav",
+   "text": "THEY ARE ALL SKETCHES MADE ABOUT THE VILLA D'ESTE YOU SEE",
+   "source_utts": [
+    "4446-2273-0006"
+   ],
+   "duration_s": 2.94
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-4446/ref_10.wav",
+   "text": "MAINHALL VOUCHED FOR HER CONSTANCY WITH A LOFTINESS THAT MADE ALEXANDER SMILE EVEN WHILE A KIND OF RAPID EXCITEMENT WAS TINGLING THROUGH HIM ALEXANDER DID NOT SIT DOWN",
+   "source_utts": [
+    "4446-2271-0009",
+    "4446-2275-0004"
+   ],
+   "duration_s": 9.972
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-4446/ref_30.wav",
+   "text": "THE SIGHT OF YOU BARTLEY TO SEE YOU LIVING AND HAPPY AND SUCCESSFUL CAN I NEVER MAKE YOU UNDERSTAND WHAT THAT MEANS TO ME WHEN BARTLEY ARRIVED AT BEDFORD SQUARE ON SUNDAY EVENING MARIE THE PRETTY LITTLE FRENCH GIRL MET HIM AT THE DOOR AND CONDUCTED HIM UPSTAIRS HE STOOD A LITTLE BEHIND HER AND TRIED TO STEADY HIMSELF AS HE SAID IT'S SOFT AND MISTY SEE HOW WHITE THE STARS ARE DON'T I THOUGH I'M SO SORRY TO HEAR IT HOW DID HER SON TURN OUT SHE DOESN'T TAKE UP WITH ANYBODY YOU KNOW",
+   "source_utts": [
+    "4446-2275-0040",
+    "4446-2273-0003",
+    "4446-2273-0032",
+    "4446-2273-0015",
+    "4446-2271-0007"
+   ],
+   "duration_s": 29.725
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "4446-2275-0015",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0015.wav",
+   "text": "HE PULLED UP A WINDOW AS IF THE AIR WERE HEAVY",
+   "duration_s": 2.98
+  },
+  {
+   "utt_id": "4446-2273-0024",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0024.wav",
+   "text": "BARTLEY STARTED WHEN HILDA RANG THE LITTLE BELL BESIDE HER DEAR ME WHY DID YOU DO THAT",
+   "duration_s": 4.825
+  },
+  {
+   "utt_id": "4446-2271-0018",
+   "path": "data/processed/owners/ls-4446/held_4446-2271-0018.wav",
+   "text": "SHE CONSIDERED A MOMENT AND THEN SAID NO I THINK NOT THOUGH I AM GLAD YOU ASK ME",
+   "duration_s": 5.715
+  },
+  {
+   "utt_id": "4446-2275-0036",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0036.wav",
+   "text": "HE TOOK HER ROUGHLY IN HIS ARMS DO YOU KNOW WHAT I MEAN",
+   "duration_s": 2.905
+  },
+  {
+   "utt_id": "4446-2275-0044",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0044.wav",
+   "text": "DON'T CRY DON'T CRY HE WHISPERED",
+   "duration_s": 2.507
+  },
+  {
+   "utt_id": "4446-2271-0022",
+   "path": "data/processed/owners/ls-4446/held_4446-2271-0022.wav",
+   "text": "I'M GLAD SHE'S HELD HER OWN SINCE",
+   "duration_s": 2.325
+  },
+  {
+   "utt_id": "4446-2273-0029",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0029.wav",
+   "text": "IT'S REALLY TOO WARM IN THIS ROOM TO SING DON'T YOU FEEL IT",
+   "duration_s": 3.3
+  },
+  {
+   "utt_id": "4446-2275-0008",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0008.wav",
+   "text": "WHEN DID YOU COME BARTLEY AND HOW DID IT HAPPEN YOU HAVEN'T SPOKEN A WORD",
+   "duration_s": 4.13
+  },
+  {
+   "utt_id": "4446-2275-0043",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0043.wav",
+   "text": "BARTLEY BENT OVER AND TOOK HER IN HIS ARMS KISSING HER MOUTH AND HER WET TIRED EYES",
+   "duration_s": 5.836
+  },
+  {
+   "utt_id": "4446-2273-0014",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0014.wav",
+   "text": "THERE ARE FEW CHANGES IN THE OLD QUARTER",
+   "duration_s": 2.39
+  },
+  {
+   "utt_id": "4446-2275-0007",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0007.wav",
+   "text": "SHE PUSHED HIM TOWARD THE BIG CHAIR BY THE FIRE AND SAT DOWN ON A STOOL AT THE OPPOSITE SIDE OF THE HEARTH HER KNEES DRAWN UP TO HER CHIN LAUGHING LIKE A HAPPY LITTLE GIRL",
+   "duration_s": 8.975
+  },
+  {
+   "utt_id": "4446-2273-0000",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0000.wav",
+   "text": "HILDA WAS VERY NICE TO HIM AND HE SAT ON THE EDGE OF HIS CHAIR FLUSHED WITH HIS CONVERSATIONAL EFFORTS AND MOVING HIS CHIN ABOUT NERVOUSLY OVER HIS HIGH COLLAR",
+   "duration_s": 8.995
+  },
+  {
+   "utt_id": "4446-2275-0019",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0019.wav",
+   "text": "THE WORLD IS ALL THERE JUST AS IT USED TO BE BUT I CAN'T GET AT IT ANY MORE",
+   "duration_s": 4.93
+  },
+  {
+   "utt_id": "4446-2271-0002",
+   "path": "data/processed/owners/ls-4446/held_4446-2271-0002.wav",
+   "text": "IT'S TREMENDOUSLY WELL PUT ON TOO",
+   "duration_s": 2.385
+  },
+  {
+   "utt_id": "4446-2271-0004",
+   "path": "data/processed/owners/ls-4446/held_4446-2271-0004.wav",
+   "text": "DO YOU KNOW ALEXANDER MAINHALL LOOKED WITH PERPLEXITY UP INTO THE TOP OF THE HANSOM AND RUBBED HIS PINK CHEEK WITH HIS GLOVED FINGER DO YOU KNOW I SOMETIMES THINK OF TAKING TO CRITICISM SERIOUSLY MYSELF",
+   "duration_s": 12.01
+  },
+  {
+   "utt_id": "4446-2271-0014",
+   "path": "data/processed/owners/ls-4446/held_4446-2271-0014.wav",
+   "text": "WESTMERE AND I WERE BACK AFTER THE FIRST ACT AND WE THOUGHT SHE SEEMED QUITE UNCERTAIN OF HERSELF",
+   "duration_s": 5.34
+  },
+  {
+   "utt_id": "4446-2273-0030",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0030.wav",
+   "text": "ALEXANDER WENT OVER AND OPENED THE WINDOW FOR HER",
+   "duration_s": 2.885
+  },
+  {
+   "utt_id": "4446-2271-0011",
+   "path": "data/processed/owners/ls-4446/held_4446-2271-0011.wav",
+   "text": "SIR HARRY TOWNE MISTER BARTLEY ALEXANDER THE AMERICAN ENGINEER",
+   "duration_s": 3.945
+  },
+  {
+   "utt_id": "4446-2275-0029",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0029.wav",
+   "text": "PLEASE TELL ME ONE THING BARTLEY AT LEAST TELL ME THAT YOU BELIEVE I THOUGHT I WAS MAKING YOU HAPPY",
+   "duration_s": 6.28
+  },
+  {
+   "utt_id": "4446-2273-0035",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0035.wav",
+   "text": "BARTLEY LEANED OVER HER SHOULDER WITHOUT TOUCHING HER AND WHISPERED IN HER EAR YOU ARE GIVING ME A CHANCE YES",
+   "duration_s": 6.15
+  },
+  {
+   "utt_id": "4446-2273-0011",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0011.wav",
+   "text": "THERE IS NOTHING ELSE THAT LOOKS SO JOLLY",
+   "duration_s": 2.79
+  },
+  {
+   "utt_id": "4446-2273-0012",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0012.wav",
+   "text": "THANK YOU BUT I DON'T LIKE IT SO WELL AS THIS",
+   "duration_s": 2.98
+  },
+  {
+   "utt_id": "4446-2271-0016",
+   "path": "data/processed/owners/ls-4446/held_4446-2271-0016.wav",
+   "text": "HE WAS BEGINNING TO FEEL A KEEN INTEREST IN THE SLENDER BAREFOOT DONKEY GIRL WHO SLIPPED IN AND OUT OF THE PLAY SINGING LIKE SOME ONE WINDING THROUGH A HILLY FIELD",
+   "duration_s": 10.097
+  },
+  {
+   "utt_id": "4446-2273-0023",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0023.wav",
+   "text": "THE STRANGE WOMAN AND HER PASSIONATE SENTENCE THAT RANG OUT SO SHARPLY HAD FRIGHTENED THEM BOTH",
+   "duration_s": 6.1
+  },
+  {
+   "utt_id": "4446-2275-0012",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0012.wav",
+   "text": "SHE LOOKED AT HIS HEAVY SHOULDERS AND BIG DETERMINED HEAD THRUST FORWARD LIKE A CATAPULT IN LEASH",
+   "duration_s": 6.025
+  },
+  {
+   "utt_id": "4446-2271-0013",
+   "path": "data/processed/owners/ls-4446/held_4446-2271-0013.wav",
+   "text": "DO YOU KNOW I THOUGHT THE DANCE A BIT CONSCIOUS TO NIGHT FOR THE FIRST TIME",
+   "duration_s": 4.4
+  },
+  {
+   "utt_id": "4446-2273-0021",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0021.wav",
+   "text": "WHAT SHE WANTED FROM US WAS NEITHER OUR FLOWERS NOR OUR FRANCS BUT JUST OUR YOUTH",
+   "duration_s": 5.255
+  },
+  {
+   "utt_id": "4446-2273-0007",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0007.wav",
+   "text": "THOSE FELLOWS ARE ALL VERY LOYAL EVEN MAINHALL",
+   "duration_s": 3.095
+  },
+  {
+   "utt_id": "4446-2273-0034",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0034.wav",
+   "text": "HE FELT A TREMOR RUN THROUGH THE SLENDER YELLOW FIGURE IN FRONT OF HIM",
+   "duration_s": 3.59
+  },
+  {
+   "utt_id": "4446-2275-0005",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0005.wav",
+   "text": "I FELT IT IN MY BONES WHEN I WOKE THIS MORNING THAT SOMETHING SPLENDID WAS GOING TO TURN UP",
+   "duration_s": 4.445
+  },
+  {
+   "utt_id": "4446-2275-0042",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0042.wav",
+   "text": "AND THEN YOU CAME BACK NOT CARING VERY MUCH BUT IT MADE NO DIFFERENCE",
+   "duration_s": 5.324
+  },
+  {
+   "utt_id": "4446-2275-0003",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0003.wav",
+   "text": "THE ROOM WAS EMPTY WHEN HE ENTERED",
+   "duration_s": 2.06
+  },
+  {
+   "utt_id": "4446-2275-0011",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0011.wav",
+   "text": "BARTLEY BENT LOWER OVER THE FIRE",
+   "duration_s": 2.359
+  },
+  {
+   "utt_id": "4446-2275-0038",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0038.wav",
+   "text": "I WILL ASK THE LEAST IMAGINABLE BUT I MUST HAVE SOMETHING",
+   "duration_s": 4.53
+  },
+  {
+   "utt_id": "4446-2275-0024",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0024.wav",
+   "text": "SHE PRESSED HIS HAND GENTLY IN GRATITUDE",
+   "duration_s": 2.395
+  },
+  {
+   "utt_id": "4446-2275-0010",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0010.wav",
+   "text": "ALEXANDER LEANED FORWARD AND WARMED HIS HANDS BEFORE THE BLAZE",
+   "duration_s": 3.691
+  },
+  {
+   "utt_id": "4446-2273-0008",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0008.wav",
+   "text": "I'VE MANAGED TO SAVE SOMETHING EVERY YEAR AND THAT WITH HELPING MY THREE SISTERS NOW AND THEN AND TIDING POOR COUSIN MIKE OVER BAD SEASONS",
+   "duration_s": 7.715
+  },
+  {
+   "utt_id": "4446-2275-0028",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0028.wav",
+   "text": "YES YES SHE HURRIED PULLING HER HAND GENTLY AWAY FROM HIM",
+   "duration_s": 3.575
+  },
+  {
+   "utt_id": "4446-2271-0005",
+   "path": "data/processed/owners/ls-4446/held_4446-2271-0005.wav",
+   "text": "SHE SAVES HER HAND TOO SHE'S AT HER BEST IN THE SECOND ACT",
+   "duration_s": 3.395
+  },
+  {
+   "utt_id": "4446-2273-0033",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0033.wav",
+   "text": "FOR A LONG TIME NEITHER HILDA NOR BARTLEY SPOKE",
+   "duration_s": 3.16
+  },
+  {
+   "utt_id": "4446-2275-0022",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0022.wav",
+   "text": "BUT WHY DIDN'T YOU TELL ME WHEN YOU WERE HERE IN THE SUMMER",
+   "duration_s": 3.28
+  },
+  {
+   "utt_id": "4446-2275-0020",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0020.wav",
+   "text": "IT WAS MYSELF I WAS DEFYING HILDA",
+   "duration_s": 2.644
+  },
+  {
+   "utt_id": "4446-2273-0017",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0017.wav",
+   "text": "HOW JOLLY IT WAS BEING YOUNG HILDA",
+   "duration_s": 2.74
+  },
+  {
+   "utt_id": "4446-2273-0036",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0036.wav",
+   "text": "ALEXANDER UNCLENCHED THE TWO HANDS AT HIS SIDES",
+   "duration_s": 3.076
+  },
+  {
+   "utt_id": "4446-2271-0023",
+   "path": "data/processed/owners/ls-4446/held_4446-2271-0023.wav",
+   "text": "AFTER ALL WE WERE AWFULLY YOUNG",
+   "duration_s": 2.265
+  },
+  {
+   "utt_id": "4446-2275-0026",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0026.wav",
+   "text": "SHE CLOSED HER EYES AND TOOK A DEEP BREATH AS IF TO DRAW IN AGAIN THE FRAGRANCE OF THOSE DAYS",
+   "duration_s": 5.495
+  },
+  {
+   "utt_id": "4446-2275-0013",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0013.wav",
+   "text": "I'LL DO ANYTHING YOU WISH ME TO BARTLEY SHE SAID TREMULOUSLY",
+   "duration_s": 3.51
+  },
+  {
+   "utt_id": "4446-2275-0033",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0033.wav",
+   "text": "WHAT I MEAN IS THAT I WANT YOU TO PROMISE NEVER TO SEE ME AGAIN NO MATTER HOW OFTEN I COME NO MATTER HOW HARD I BEG",
+   "duration_s": 7.06
+  },
+  {
+   "utt_id": "4446-2273-0001",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0001.wav",
+   "text": "THEY ASKED HIM TO COME TO SEE THEM IN CHELSEA AND THEY SPOKE VERY TENDERLY OF HILDA",
+   "duration_s": 4.66
+  },
+  {
+   "utt_id": "4446-2273-0027",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0027.wav",
+   "text": "WHEN SHE FINISHED ALEXANDER SHOOK HIMSELF OUT OF A REVERIE",
+   "duration_s": 3.76
+  },
+  {
+   "utt_id": "4446-2273-0028",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0028.wav",
+   "text": "NONSENSE OF COURSE I CAN'T REALLY SING EXCEPT THE WAY MY MOTHER AND GRANDMOTHER DID BEFORE ME",
+   "duration_s": 5.405
+  },
+  {
+   "utt_id": "4446-2271-0015",
+   "path": "data/processed/owners/ls-4446/held_4446-2271-0015.wav",
+   "text": "A LITTLE ATTACK OF NERVES POSSIBLY",
+   "duration_s": 2.595
+  },
+  {
+   "utt_id": "4446-2275-0006",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0006.wav",
+   "text": "I THOUGHT IT MIGHT BE SISTER KATE OR COUSIN MIKE WOULD BE HAPPENING ALONG",
+   "duration_s": 3.54
+  },
+  {
+   "utt_id": "4446-2275-0023",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0023.wav",
+   "text": "ALEXANDER GROANED I MEANT TO BUT SOMEHOW I COULDN'T",
+   "duration_s": 3.697
+  },
+  {
+   "utt_id": "4446-2275-0016",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0016.wav",
+   "text": "HILDA WATCHED HIM FROM HER CORNER TREMBLING AND SCARCELY BREATHING DARK SHADOWS GROWING ABOUT HER EYES IT",
+   "duration_s": 7.256
+  },
+  {
+   "utt_id": "4446-2275-0000",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0000.wav",
+   "text": "THE STOP AT QUEENSTOWN THE TEDIOUS PASSAGE UP THE MERSEY WERE THINGS THAT HE NOTED DIMLY THROUGH HIS GROWING IMPATIENCE",
+   "duration_s": 6.34
+  },
+  {
+   "utt_id": "4446-2271-0010",
+   "path": "data/processed/owners/ls-4446/held_4446-2271-0010.wav",
+   "text": "HE'S ANOTHER WHO'S AWFULLY KEEN ABOUT HER LET ME INTRODUCE YOU",
+   "duration_s": 3.135
+  },
+  {
+   "utt_id": "4446-2275-0014",
+   "path": "data/processed/owners/ls-4446/held_4446-2275-0014.wav",
+   "text": "I CAN'T STAND SEEING YOU MISERABLE",
+   "duration_s": 2.51
+  },
+  {
+   "utt_id": "4446-2271-0019",
+   "path": "data/processed/owners/ls-4446/held_4446-2271-0019.wav",
+   "text": "AFTER THAT IT WAS EASY TO FORGET ACTUALLY TO FORGET",
+   "duration_s": 3.813
+  },
+  {
+   "utt_id": "4446-2273-0019",
+   "path": "data/processed/owners/ls-4446/held_4446-2273-0019.wav",
+   "text": "COME WE'LL HAVE OUR COFFEE IN THE OTHER ROOM AND YOU CAN SMOKE",
+   "duration_s": 3.115
+  }
+ ]
+}

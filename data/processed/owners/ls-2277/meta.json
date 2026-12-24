@@ -1,0 +1,411 @@
+{
+ "owner_id": "ls-2277",
+ "corpus": "librispeech",
+ "speaker_id": "2277",
+ "split": "dev",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-2277/enroll_gate.wav",
+   "text": "HE DECIDED TO WRITE HER CARE OF THE WEST SIDE POST OFFICE AND ASK FOR AN EXPLANATION AS WELL AS TO HAVE HER MEET HIM IT WAS WITH GREAT OPPOSITION AFTER TWO OR THREE HOURS OF THE MOST URGENT MENTAL AFFIRMATION AND DENIAL THAT AT LAST HE GOT AN ENVELOPE PLACED IN IT THE REQUESTED AMOUNT AND SLOWLY SEALED IT UP YOU TAKE THIS TO THIS ADDRESS HE SAID HANDING HIM THE ENVELOPE AND GIVE IT TO MISSUS HURSTWOOD YES SIR SAID THE BOY IT WAS THE WORST SUNDAY HE HAD SPENT IN HIS LIFE",
+   "source_utts": [
+    "2277-149897-0018",
+    "2277-149897-0005",
+    "2277-149897-0007",
+    "2277-149897-0023"
+   ],
+   "duration_s": 29.767
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-2277/ref_3.wav",
+   "text": "THE WALLS OF THE ROOMS WERE DISCORDANTLY PAPERED",
+   "source_utts": [
+    "2277-149874-0006"
+   ],
+   "duration_s": 2.745
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-2277/ref_10.wav",
+   "text": "ANYTHING WAS GOOD ENOUGH SO LONG AS IT PAID SAY FIVE DOLLARS A WEEK TO BEGIN WITH HURSTWOOD ALMOST EXCLAIMED OUT LOUD AT THE INSISTENCY OF THIS THING",
+   "source_utts": [
+    "2277-149874-0016",
+    "2277-149896-0027"
+   ],
+   "duration_s": 9.07
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-2277/ref_30.wav",
+   "text": "HE WAS IN A FEVERED STATE OF MIND OWING TO THE BLIGHT HIS WIFE'S ACTION THREATENED TO CAST UPON HIS ENTIRE FUTURE SHE ASKED MINNIE FOR INK AND PAPER WHICH WERE UPON THE MANTEL IN THE DINING ROOM AND WHEN THE LATTER HAD GONE TO BED AT TEN GOT OUT DROUET'S CARD AND WROTE HIM HE STAYED AT HIS DESK LONG AFTER ALL OTHERS HAD GONE AND ONLY QUITTED IT WHEN THE NIGHT WATCHMAN ON HIS ROUND PULLED AT THE FRONT DOOR TO SEE IF IT WAS SAFELY LOCKED LATER HOWEVER HIS OLD DISCRETION ASSERTED ITSELF HOW WOULD THE PAPERS TALK ABOUT IT",
+   "source_utts": [
+    "2277-149896-0000",
+    "2277-149874-0014",
+    "2277-149897-0032",
+    "2277-149896-0022",
+    "2277-149896-0004"
+   ],
+   "duration_s": 29.771
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "2277-149896-0015",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0015.wav",
+   "text": "HE WENT IN AND EXAMINED HIS LETTERS BUT THERE WAS NOTHING FROM CARRIE",
+   "duration_s": 3.675
+  },
+  {
+   "utt_id": "2277-149897-0016",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0016.wav",
+   "text": "HE FANCIED AS HE SAT AT HIS DESK THAT NOTHING WOULD BE DONE FOR A WEEK OR TWO MEANWHILE HE WOULD HAVE TIME TO THINK",
+   "duration_s": 6.516
+  },
+  {
+   "utt_id": "2277-149897-0034",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0034.wav",
+   "text": "DEAR SIR WE BEG TO INFORM YOU THAT WE ARE INSTRUCTED TO WAIT UNTIL TO MORROW THURSDAY AT ONE O'CLOCK BEFORE FILING SUIT AGAINST YOU ON BEHALF OF MISSUS JULIA HURSTWOOD FOR DIVORCE AND ALIMONY",
+   "duration_s": 12.16
+  },
+  {
+   "utt_id": "2277-149874-0017",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0017.wav",
+   "text": "A SHOP GIRL WAS THE DESTINY PREFIGURED FOR THE NEWCOMER",
+   "duration_s": 3.36
+  },
+  {
+   "utt_id": "2277-149897-0036",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0036.wav",
+   "text": "SO HERE IT WAS SPREAD OUT CLEAR BEFORE HIM AND NOW HE KNEW WHAT TO EXPECT",
+   "duration_s": 4.312
+  },
+  {
+   "utt_id": "2277-149896-0010",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0010.wav",
+   "text": "SO LITTLE DID HE CONSIDER DROUET THAT IT NEVER ONCE OCCURRED TO HIM TO WORRY ABOUT HIS FINDING OUT",
+   "duration_s": 5.275
+  },
+  {
+   "utt_id": "2277-149897-0026",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0026.wav",
+   "text": "HE HAD LOVED HER EARNESTLY ENOUGH BUT NOW THAT THE POSSIBILITY OF LOSING HER STARED HIM IN THE FACE SHE SEEMED MUCH MORE ATTRACTIVE",
+   "duration_s": 6.815
+  },
+  {
+   "utt_id": "2277-149897-0031",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0031.wav",
+   "text": "HE TROUBLED OVER MANY LITTLE DETAILS AND TALKED PERFUNCTORILY TO EVERYBODY",
+   "duration_s": 4.405
+  },
+  {
+   "utt_id": "2277-149896-0002",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0002.wav",
+   "text": "HURSTWOOD WALKED THE FLOOR MENTALLY ARRANGING THE CHIEF POINTS OF HIS SITUATION",
+   "duration_s": 4.727
+  },
+  {
+   "utt_id": "2277-149897-0003",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0003.wav",
+   "text": "HE SAW THAT IN THE EXCITEMENT OF RECENT EVENTS HE HAD NOT FORMULATED A PLAN UPON THAT SCORE",
+   "duration_s": 4.84
+  },
+  {
+   "utt_id": "2277-149897-0030",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0030.wav",
+   "text": "HE DID NOT GO WITHIN A BLOCK OF THE HOUSE",
+   "duration_s": 2.55
+  },
+  {
+   "utt_id": "2277-149896-0028",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0028.wav",
+   "text": "HE PUT ON HIS HAT AND LOOKED AROUND FOR HIS UMBRELLA",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "2277-149897-0035",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0035.wav",
+   "text": "VERY TRULY YOURS ET CETERA COMPROMISE",
+   "duration_s": 3.45
+  },
+  {
+   "utt_id": "2277-149897-0025",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0025.wav",
+   "text": "HE WAS QUITE CERTAIN NOW THAT SHE KNEW HE WAS MARRIED AND WAS ANGERED AT HIS PERFIDY",
+   "duration_s": 4.285
+  },
+  {
+   "utt_id": "2277-149874-0020",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0020.wav",
+   "text": "IT GAVE AN IMPOSING APPEARANCE TO MOST OF THE WHOLESALE HOUSES WHOSE OFFICES WERE UPON THE GROUND FLOOR AND IN PLAIN VIEW OF THE STREET",
+   "duration_s": 7.38
+  },
+  {
+   "utt_id": "2277-149896-0005",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0005.wav",
+   "text": "MANY LITTLE WRINKLES GATHERED BETWEEN HIS EYES AS HE CONTEMPLATED THIS AND HIS BROW MOISTENED",
+   "duration_s": 5.588
+  },
+  {
+   "utt_id": "2277-149874-0010",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0010.wav",
+   "text": "NOW NOW HE SAID WALKING THERE THERE AND THERE WAS A CERTAIN SWEDISH ACCENT NOTICEABLE IN HIS VOICE",
+   "duration_s": 7.412
+  },
+  {
+   "utt_id": "2277-149896-0016",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0016.wav",
+   "text": "FORTUNATELY THERE WAS NOTHING FROM HIS WIFE EITHER",
+   "duration_s": 2.785
+  },
+  {
+   "utt_id": "2277-149897-0008",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0008.wav",
+   "text": "ANY ANSWER I GUESS NOT",
+   "duration_s": 2.804
+  },
+  {
+   "utt_id": "2277-149874-0018",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0018.wav",
+   "text": "IT WAS UNDER SUCH AUSPICIOUS CIRCUMSTANCES THAT SHE STARTED OUT THIS MORNING TO LOOK FOR WORK",
+   "duration_s": 5.02
+  },
+  {
+   "utt_id": "2277-149874-0005",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0005.wav",
+   "text": "SHE HAD SOME SLIGHT GIFT OF OBSERVATION AND THAT SENSE SO RICH IN EVERY WOMAN INTUITION",
+   "duration_s": 6.37
+  },
+  {
+   "utt_id": "2277-149896-0033",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0033.wav",
+   "text": "THEN HE RANG THE BELL NO ANSWER",
+   "duration_s": 2.845
+  },
+  {
+   "utt_id": "2277-149896-0026",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0026.wav",
+   "text": "THE LONG DRIZZLE HAD BEGUN PEDESTRIANS HAD TURNED UP COLLARS AND TROUSERS AT THE BOTTOM",
+   "duration_s": 4.92
+  },
+  {
+   "utt_id": "2277-149874-0013",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0013.wav",
+   "text": "YOU COULD GET HOME EASY TOO IT ISN'T VERY FAR",
+   "duration_s": 3.16
+  },
+  {
+   "utt_id": "2277-149897-0012",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0012.wav",
+   "text": "IF HE ONLY HAD THAT LETTER BACK HE WOULDN'T SEND IT",
+   "duration_s": 3.046
+  },
+  {
+   "utt_id": "2277-149896-0032",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0032.wav",
+   "text": "BY THE TIME HE REACHED HIS OWN STREET HE WAS KEENLY ALIVE TO THE DIFFICULTIES OF HIS SITUATION AND WISHED OVER AND OVER THAT SOME SOLUTION WOULD OFFER ITSELF THAT HE COULD SEE HIS WAY OUT",
+   "duration_s": 10.77
+  },
+  {
+   "utt_id": "2277-149897-0020",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0020.wav",
+   "text": "THE HELPLESS MANAGER PACED THE FLOOR AND GRIMLY ENDURED THE GLOOM OF DEFEAT",
+   "duration_s": 4.62
+  },
+  {
+   "utt_id": "2277-149874-0001",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0001.wav",
+   "text": "TO CARRIE THE SOUND OF THE LITTLE BELLS UPON THE HORSE CARS AS THEY TINKLED IN AND OUT OF HEARING WAS AS PLEASING AS IT WAS NOVEL",
+   "duration_s": 7.04
+  },
+  {
+   "utt_id": "2277-149896-0014",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0014.wav",
+   "text": "AFTER A TIME HE GAVE UP WAITING AND DREARILY HEADED FOR THE MADISON CAR",
+   "duration_s": 3.994
+  },
+  {
+   "utt_id": "2277-149897-0029",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0029.wav",
+   "text": "HE DID MANAGE TO BRING HIMSELF INTO THE MOOD TO GO OUT TO CARRIE BUT WHEN HE GOT IN OGDEN PLACE HE THOUGHT HE SAW A MAN WATCHING HIM AND WENT AWAY",
+   "duration_s": 7.645
+  },
+  {
+   "utt_id": "2277-149897-0019",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0019.wav",
+   "text": "THREE O'CLOCK CAME FOUR FIVE SIX AND NO LETTER",
+   "duration_s": 4.774
+  },
+  {
+   "utt_id": "2277-149897-0000",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0000.wav",
+   "text": "WHEN HURSTWOOD GOT BACK TO HIS OFFICE AGAIN HE WAS IN A GREATER QUANDARY THAN EVER",
+   "duration_s": 4.351
+  },
+  {
+   "utt_id": "2277-149874-0019",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0019.wav",
+   "text": "NARROW BOARD WALKS EXTENDED OUT PASSING HERE A HOUSE AND THERE A STORE AT FAR INTERVALS EVENTUALLY ENDING ON THE OPEN PRAIRIE",
+   "duration_s": 8.45
+  },
+  {
+   "utt_id": "2277-149897-0027",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0027.wav",
+   "text": "HE WOULD GO TO HER AND TELL HER ALL HIS FAMILY COMPLICATIONS",
+   "duration_s": 3.515
+  },
+  {
+   "utt_id": "2277-149897-0021",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0021.wav",
+   "text": "HE SAW A BUSY SATURDAY USHERED OUT THE SABBATH IN AND NOTHING DONE",
+   "duration_s": 4.685
+  },
+  {
+   "utt_id": "2277-149897-0002",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0002.wav",
+   "text": "NO LETTER HAD COME NO WORD OF ANY KIND AND YET HERE IT WAS LATE IN THE EVENING AND SHE HAD AGREED TO MEET HIM THAT MORNING",
+   "duration_s": 6.54
+  },
+  {
+   "utt_id": "2277-149897-0004",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0004.wav",
+   "text": "HE WAS GETTING SOME VAGUE COMFORT OUT OF A GOOD CIGAR BUT IT WAS NO PANACEA FOR THE ILL WHICH AFFECTED HIM",
+   "duration_s": 5.735
+  },
+  {
+   "utt_id": "2277-149874-0004",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0004.wav",
+   "text": "HIS AMBITION WAS SOME DAY TO BUILD A HOUSE ON THEM",
+   "duration_s": 3.215
+  },
+  {
+   "utt_id": "2277-149874-0000",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0000.wav",
+   "text": "MINNIE'S FLAT AS THE ONE FLOOR RESIDENT APARTMENTS WERE THEN BEING CALLED WAS IN A PART OF WEST VAN BUREN STREET INHABITED BY FAMILIES OF LABOURERS AND CLERKS MEN WHO HAD COME AND WERE STILL COMING WITH THE RUSH OF POPULATION POURING IN AT THE RATE OF FIFTY THOUSAND A YEAR",
+   "duration_s": 15.505
+  },
+  {
+   "utt_id": "2277-149896-0001",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0001.wav",
+   "text": "HE WOULD HAVE TO PAY HER THE MONEY WHICH SHE WOULD NOW REGULARLY DEMAND OR THERE WOULD BE TROUBLE IT DID NOT MATTER WHAT HE DID",
+   "duration_s": 7.145
+  },
+  {
+   "utt_id": "2277-149897-0009",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0009.wav",
+   "text": "THE BOY HASTENED AWAY AND THE MANAGER FELL TO HIS MUSINGS",
+   "duration_s": 3.649
+  },
+  {
+   "utt_id": "2277-149897-0024",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0024.wav",
+   "text": "IT SEEMED AS IF HIS FAMILY TROUBLES WERE JUST BEGINNING",
+   "duration_s": 2.935
+  },
+  {
+   "utt_id": "2277-149896-0024",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0024.wav",
+   "text": "HE KNEW HER WELL ENOUGH TO KNOW THAT WHEN SHE HAD DECIDED UPON A PLAN SHE WOULD FOLLOW IT UP",
+   "duration_s": 4.5
+  },
+  {
+   "utt_id": "2277-149897-0006",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0006.wav",
+   "text": "THEN HE CALLED HARRY THE BOY OF ALL WORK AROUND THE PLACE",
+   "duration_s": 3.341
+  },
+  {
+   "utt_id": "2277-149897-0028",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0028.wav",
+   "text": "HE WOULD EXPLAIN TO HER JUST WHERE HE STOOD AND HOW MUCH HE NEEDED HER",
+   "duration_s": 3.625
+  },
+  {
+   "utt_id": "2277-149896-0023",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0023.wav",
+   "text": "SOMETHING HAD TO BE DONE A CLIMAX WAS NEAR AND SHE WOULD NOT SIT IDLE",
+   "duration_s": 3.89
+  },
+  {
+   "utt_id": "2277-149896-0031",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0031.wav",
+   "text": "HE WOULD GO IN AND SEE ANYHOW HE WOULD HAVE NO ROW",
+   "duration_s": 3.61
+  },
+  {
+   "utt_id": "2277-149874-0003",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0003.wav",
+   "text": "HE WAS OF A CLEAN SAVING DISPOSITION AND HAD ALREADY PAID A NUMBER OF MONTHLY INSTALMENTS ON TWO LOTS FAR OUT ON THE WEST SIDE",
+   "duration_s": 7.7
+  },
+  {
+   "utt_id": "2277-149874-0009",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0009.wav",
+   "text": "ONE COULD SEE THAT HE WAS VERY MUCH WRAPPED UP IN HIS OFFSPRING",
+   "duration_s": 3.35
+  },
+  {
+   "utt_id": "2277-149874-0015",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0015.wav",
+   "text": "SHE WANTED TO MAKE SOME REFERENCE TO THEIR RELATIONS UPON THE TRAIN BUT WAS TOO TIMID",
+   "duration_s": 4.73
+  },
+  {
+   "utt_id": "2277-149897-0017",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0017.wav",
+   "text": "HOW ABOUT THAT NOW HIS PAIN AT HER FAILURE TO MEET OR WRITE HIM RAPIDLY INCREASED AS HE DEVOTED HIMSELF TO THIS SUBJECT",
+   "duration_s": 7.224
+  },
+  {
+   "utt_id": "2277-149874-0012",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0012.wav",
+   "text": "MINNIE BEGAN TO EXPLAIN BUT HER HUSBAND TOOK THIS PART OF THE CONVERSATION TO HIMSELF",
+   "duration_s": 5.068
+  },
+  {
+   "utt_id": "2277-149896-0017",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0017.wav",
+   "text": "AT ONE THIRTY HE WENT TO RECTOR'S FOR LUNCH AND WHEN HE RETURNED A MESSENGER WAS WAITING FOR HIM",
+   "duration_s": 4.909
+  },
+  {
+   "utt_id": "2277-149897-0011",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0011.wav",
+   "text": "SHE WOULD TAKE THE ENVELOPE AND KNOW THAT SHE HAD TRIUMPHED",
+   "duration_s": 3.22
+  },
+  {
+   "utt_id": "2277-149896-0020",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0020.wav",
+   "text": "THEN HE SAT DOWN IN HIS CHAIR AND GAZED WITHOUT SEEING CONTEMPLATING THE RESULT OF HIS WORK",
+   "duration_s": 5.285
+  },
+  {
+   "utt_id": "2277-149874-0007",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0007.wav",
+   "text": "THE FLOORS WERE COVERED WITH MATTING AND THE HALL LAID WITH A THIN RAG CARPET",
+   "duration_s": 4.4
+  },
+  {
+   "utt_id": "2277-149896-0021",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0021.wav",
+   "text": "WHAT WOULD SHE DO ABOUT THAT THE CONFOUNDED WRETCH",
+   "duration_s": 3.37
+  },
+  {
+   "utt_id": "2277-149896-0029",
+   "path": "data/processed/owners/ls-2277/held_2277-149896-0029.wav",
+   "text": "HE WOULD HAVE SOME ARRANGEMENT OF THIS THING",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "2277-149874-0008",
+   "path": "data/processed/owners/ls-2277/held_2277-149874-0008.wav",
+   "text": "THEN SHE WALKED AND SANG TO IT UNTIL HANSON DISTURBED IN HIS READING CAME AND TOOK IT",
+   "duration_s": 5.385
+  },
+  {
+   "utt_id": "2277-149897-0033",
+   "path": "data/processed/owners/ls-2277/held_2277-149897-0033.wav",
+   "text": "ON WEDNESDAY HE RECEIVED ANOTHER POLITE NOTE FROM MC GREGOR JAMES AND HAY IT READ",
+   "duration_s": 5.065
+  }
+ ]
+}

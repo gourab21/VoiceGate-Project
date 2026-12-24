@@ -1,0 +1,7 @@
+{
+ "sources": [
+  "checkpoints/fusion/main/passive.json",
+  "checkpoints/fusion/main/full.json"
+ ],
+ "git_commit": "f95914ad8de117c29fece12b4b1b4efd00e3e05e"
+}

@@ -1,0 +1,4 @@
+gate: voicegate_-no_latency
+description: VoiceGate ablation no_latency (E4)
+base: voicegate
+ablate: no_latency

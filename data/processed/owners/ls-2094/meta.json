@@ -1,0 +1,355 @@
+{
+ "owner_id": "ls-2094",
+ "corpus": "librispeech",
+ "speaker_id": "2094",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-2094/enroll_gate.wav",
+   "text": "BUT NOT MORE THAN WHAT'S IN THE BIBLE AUNT SAID DINAH FOR THE GREAT BARN DOORS ARE THROWN WIDE OPEN AND MEN ARE BUSY THERE MENDING THE HARNESS UNDER THE SUPERINTENDENCE OF MISTER GOBY THE WHITTAW OTHERWISE SADDLER WHO ENTERTAINS THEM WITH THE LATEST TREDDLESTON GOSSIP DID EVER ANYBODY SEE THE LIKE SCREAMED MISSUS POYSER RUNNING TOWARDS THE TABLE WHEN HER EYE HAD FALLEN ON THE BLUE STREAM MISTER OTTLEY'S INDEED",
+   "source_utts": [
+    "2094-142345-0035",
+    "2094-142345-0009",
+    "2094-142345-0029",
+    "2094-142345-0022"
+   ],
+   "duration_s": 29.147
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-2094/ref_3.wav",
+   "text": "OH SIR DON'T MENTION IT SAID MISSUS POYSER",
+   "source_utts": [
+    "2094-142345-0045"
+   ],
+   "duration_s": 2.993
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-2094/ref_10.wav",
+   "text": "YOU'RE A RARE UN FOR SITTING DOWN TO YOUR WORK A LITTLE WHILE AFTER IT'S TIME TO PUT BY POYSER IS NOT AT HOME IS HE DIRECTION",
+   "source_utts": [
+    "2094-142345-0023",
+    "2094-142345-0047",
+    "2094-142345-0041"
+   ],
+   "duration_s": 8.926
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-2094/ref_30.wav",
+   "text": "WHEN SHE HAD THAT BAD ILLNESS AND I WAS ONLY ELEVEN YEARS OLD SHE USED TO SAY YOU'LL HAVE A FRIEND ON EARTH IN YOUR AUNT RACHEL IF I'M TAKEN FROM YOU FOR SHE HAS A KIND HEART AND I'M SURE I'VE FOUND IT SO THE FAMILY LIKENESS BETWEEN HER AND HER NIECE DINAH MORRIS WITH THE CONTRAST BETWEEN HER KEENNESS AND DINAH'S SERAPHIC GENTLENESS OF EXPRESSION MIGHT HAVE SERVED A PAINTER AS AN EXCELLENT SUGGESTION FOR A MARTHA AND MARY",
+   "source_utts": [
+    "2094-142345-0033",
+    "2094-142345-0012"
+   ],
+   "duration_s": 29.074
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "2094-142345-0003",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0003.wav",
+   "text": "A LARGE OPEN FIREPLACE WITH RUSTY DOGS IN IT AND A BARE BOARDED FLOOR AT THE FAR END FLEECES OF WOOL STACKED UP IN THE MIDDLE OF THE FLOOR SOME EMPTY CORN BAGS",
+   "duration_s": 14.663
+  },
+  {
+   "utt_id": "2094-142345-0049",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0049.wav",
+   "text": "NO SIR HE ISN'T HE'S GONE TO ROSSETER TO SEE MISTER WEST THE FACTOR ABOUT THE WOOL",
+   "duration_s": 6.081
+  },
+  {
+   "utt_id": "2094-142345-0024",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0024.wav",
+   "text": "MUNNY MY IRON'S TWITE TOLD PEASE PUT IT DOWN TO WARM",
+   "duration_s": 5.226
+  },
+  {
+   "utt_id": "2094-142345-0050",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0050.wav",
+   "text": "BUT THERE'S FATHER THE BARN SIR IF HE'D BE OF ANY USE",
+   "duration_s": 4.001
+  },
+  {
+   "utt_id": "2094-142345-0034",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0034.wav",
+   "text": "AND THERE'S LINEN IN THE HOUSE AS I COULD WELL SPARE YOU FOR I'VE GOT LOTS O SHEETING AND TABLE CLOTHING AND TOWELLING AS ISN'T MADE UP",
+   "duration_s": 7.946
+  },
+  {
+   "utt_id": "2094-142345-0039",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0039.wav",
+   "text": "I'VE STRONG ASSURANCE THAT NO EVIL WILL HAPPEN TO YOU AND MY UNCLE AND THE CHILDREN FROM ANYTHING I'VE DONE",
+   "duration_s": 6.28
+  },
+  {
+   "utt_id": "2094-142345-0008",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0008.wav",
+   "text": "BUT THERE IS ALWAYS A STRONGER SENSE OF LIFE WHEN THE SUN IS BRILLIANT AFTER RAIN AND NOW HE IS POURING DOWN HIS BEAMS AND MAKING SPARKLES AMONG THE WET STRAW AND LIGHTING UP EVERY PATCH OF VIVID GREEN MOSS ON THE RED TILES OF THE COW SHED AND TURNING EVEN THE MUDDY WATER THAT IS HURRYING ALONG THE CHANNEL TO THE DRAIN INTO A MIRROR FOR THE YELLOW BILLED DUCKS WHO ARE SEIZING THE OPPORTUNITY OF GETTING A DRINK WITH AS MUCH BODY IN IT AS POSSIBLE",
+   "duration_s": 31.56
+  },
+  {
+   "utt_id": "2094-142345-0044",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0044.wav",
+   "text": "SAID MISTER IRWINE WITH HIS STATELY CORDIALITY",
+   "duration_s": 3.52
+  },
+  {
+   "utt_id": "2094-142345-0032",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0032.wav",
+   "text": "I OFTEN HEARD HER TALK OF YOU IN THE SAME SORT OF WAY",
+   "duration_s": 3.24
+  },
+  {
+   "utt_id": "2094-142345-0020",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0020.wav",
+   "text": "THAT'S WHAT YOU'D LIKE TO BE DOING IS IT",
+   "duration_s": 2.435
+  },
+  {
+   "utt_id": "2094-142345-0027",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0027.wav",
+   "text": "MUNNY I TOULD IKE TO DO INTO DE BARN TO TOMMY TO SEE DE WHITTAWD",
+   "duration_s": 5.554
+  },
+  {
+   "utt_id": "2094-142345-0013",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0013.wav",
+   "text": "HER TONGUE WAS NOT LESS KEEN THAN HER EYE AND WHENEVER A DAMSEL CAME WITHIN EARSHOT SEEMED TO TAKE UP AN UNFINISHED LECTURE AS A BARREL ORGAN TAKES UP A TUNE PRECISELY AT THE POINT WHERE IT HAD LEFT OFF",
+   "duration_s": 14.184
+  },
+  {
+   "utt_id": "2094-142345-0059",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0059.wav",
+   "text": "THIS MISSUS POYSER SAID BLUSHING AND BELIEVING THAT THE CAPTAIN WAS REALLY INTERESTED IN HER MILK PANS AND WOULD ADJUST HIS OPINION OF HER TO THE APPEARANCE OF HER DAIRY",
+   "duration_s": 10.01
+  },
+  {
+   "utt_id": "2094-142345-0001",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0001.wav",
+   "text": "BUT THE WINDOWS ARE PATCHED WITH WOODEN PANES AND THE DOOR I THINK IS LIKE THE GATE IT IS NEVER OPENED",
+   "duration_s": 7.89
+  },
+  {
+   "utt_id": "2094-142345-0000",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0000.wav",
+   "text": "IT IS A VERY FINE OLD PLACE OF RED BRICK SOFTENED BY A PALE POWDERY LICHEN WHICH HAS DISPERSED ITSELF WITH HAPPY IRREGULARITY SO AS TO BRING THE RED BRICK INTO TERMS OF FRIENDLY COMPANIONSHIP WITH THE LIMESTONE ORNAMENTS SURROUNDING THE THREE GABLES THE WINDOWS AND THE DOOR PLACE",
+   "duration_s": 22.526
+  },
+  {
+   "utt_id": "2094-142345-0060",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0060.wav",
+   "text": "OH I'VE NO DOUBT IT'S IN CAPITAL ORDER",
+   "duration_s": 2.666
+  },
+  {
+   "utt_id": "2094-142345-0046",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0046.wav",
+   "text": "I DELIGHT IN YOUR KITCHEN",
+   "duration_s": 1.861
+  },
+  {
+   "utt_id": "2094-142345-0007",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0007.wav",
+   "text": "THE HISTORY OF THE HOUSE IS PLAIN NOW",
+   "duration_s": 2.624
+  },
+  {
+   "utt_id": "2094-142345-0058",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0058.wav",
+   "text": "BY THE BY I'VE NEVER SEEN YOUR DAIRY I MUST SEE YOUR DAIRY MISSUS POYSER",
+   "duration_s": 4.93
+  },
+  {
+   "utt_id": "2094-142345-0011",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0011.wav",
+   "text": "DO NOT SUPPOSE HOWEVER THAT MISSUS POYSER WAS ELDERLY OR SHREWISH IN HER APPEARANCE SHE WAS A GOOD LOOKING WOMAN NOT MORE THAN EIGHT AND THIRTY OF FAIR COMPLEXION AND SANDY HAIR WELL SHAPEN LIGHT FOOTED",
+   "duration_s": 16.184
+  },
+  {
+   "utt_id": "2094-142345-0021",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0021.wav",
+   "text": "THAT'S THE WAY WITH YOU THAT'S THE ROAD YOU'D ALL LIKE TO GO HEADLONGS TO RUIN",
+   "duration_s": 5.291
+  },
+  {
+   "utt_id": "2094-142345-0010",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0010.wav",
+   "text": "HETTY SORREL OFTEN TOOK THE OPPORTUNITY WHEN HER AUNT'S BACK WAS TURNED OF LOOKING AT THE PLEASING REFLECTION OF HERSELF IN THOSE POLISHED SURFACES FOR THE OAK TABLE WAS USUALLY TURNED UP LIKE A SCREEN AND WAS MORE FOR ORNAMENT THAN FOR USE AND SHE COULD SEE HERSELF SOMETIMES IN THE GREAT ROUND PEWTER DISHES THAT WERE RANGED ON THE SHELVES ABOVE THE LONG DEAL DINNER TABLE OR IN THE HOBS OF THE GRATE WHICH ALWAYS SHONE LIKE JASPER",
+   "duration_s": 30.612
+  },
+  {
+   "utt_id": "2094-142345-0004",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0004.wav",
+   "text": "AND WHAT THROUGH THE LEFT HAND WINDOW",
+   "duration_s": 2.564
+  },
+  {
+   "utt_id": "2094-142345-0057",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0057.wav",
+   "text": "I KNOW HIS FARM IS IN BETTER ORDER THAN ANY OTHER WITHIN TEN MILES OF US AND AS FOR THE KITCHEN HE ADDED SMILING I DON'T BELIEVE THERE'S ONE IN THE KINGDOM TO BEAT IT",
+   "duration_s": 10.08
+  },
+  {
+   "utt_id": "2094-142345-0036",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0036.wav",
+   "text": "NAY DEAR AUNT YOU NEVER HEARD ME SAY THAT ALL PEOPLE ARE CALLED TO FORSAKE THEIR WORK AND THEIR FAMILIES",
+   "duration_s": 6.839
+  },
+  {
+   "utt_id": "2094-142345-0005",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0005.wav",
+   "text": "SEVERAL CLOTHES HORSES A PILLION A SPINNING WHEEL AND AN OLD BOX WIDE OPEN AND STUFFED FULL OF COLOURED RAGS",
+   "duration_s": 8.968
+  },
+  {
+   "utt_id": "2094-142345-0025",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0025.wav",
+   "text": "COLD IS IT MY DARLING BLESS YOUR SWEET FACE",
+   "duration_s": 3.551
+  },
+  {
+   "utt_id": "2094-142345-0018",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0018.wav",
+   "text": "WHO TAUGHT YOU TO SCRUB A FLOOR I SHOULD LIKE TO KNOW",
+   "duration_s": 3.155
+  },
+  {
+   "utt_id": "2094-142345-0028",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0028.wav",
+   "text": "NO NO NO TOTTY UD GET HER FEET WET SAID MISSUS POYSER CARRYING AWAY HER IRON",
+   "duration_s": 6.84
+  },
+  {
+   "utt_id": "2094-142345-0042",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0042.wav",
+   "text": "I HANNA COMMON PATIENCE WITH YOU",
+   "duration_s": 2.455
+  },
+  {
+   "utt_id": "2094-142345-0019",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0019.wav",
+   "text": "COMB THE WOOL FOR THE WHITTAWS INDEED",
+   "duration_s": 2.648
+  },
+  {
+   "utt_id": "2094-142345-0037",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0037.wav",
+   "text": "WE CAN ALL BE SERVANTS OF GOD WHEREVER OUR LOT IS CAST BUT HE GIVES US DIFFERENT SORTS OF WORK ACCORDING AS HE FITS US FOR IT AND CALLS US TO IT",
+   "duration_s": 10.484
+  },
+  {
+   "utt_id": "2094-142345-0002",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0002.wav",
+   "text": "FOR IT IS A SOLID HEAVY HANDSOME DOOR AND MUST ONCE HAVE BEEN IN THE HABIT OF SHUTTING WITH A SONOROUS BANG BEHIND A LIVERIED LACKEY WHO HAD JUST SEEN HIS MASTER AND MISTRESS OFF THE GROUNDS IN A CARRIAGE AND PAIR",
+   "duration_s": 15.432
+  },
+  {
+   "utt_id": "2094-142345-0031",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0031.wav",
+   "text": "AND SHE WAS VERY FOND OF YOU TOO AUNT RACHEL",
+   "duration_s": 2.78
+  },
+  {
+   "utt_id": "2094-142345-0014",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0014.wav",
+   "text": "THE FACT THAT IT WAS CHURNING DAY WAS ANOTHER REASON WHY IT WAS INCONVENIENT TO HAVE THE WHITTAWS AND WHY CONSEQUENTLY MISSUS POYSER SHOULD SCOLD MOLLY THE HOUSEMAID WITH UNUSUAL SEVERITY",
+   "duration_s": 12.904
+  },
+  {
+   "utt_id": "2094-142345-0006",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0006.wav",
+   "text": "AT THE EDGE OF THIS BOX THERE LIES A GREAT WOODEN DOLL WHICH SO FAR AS MUTILATION IS CONCERNED BEARS A STRONG RESEMBLANCE TO THE FINEST GREEK SCULPTURE AND ESPECIALLY IN THE TOTAL LOSS OF ITS NOSE",
+   "duration_s": 13.776
+  },
+  {
+   "utt_id": "2094-142345-0053",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0053.wav",
+   "text": "FOR IF HE'S ANYWHERE ON THE FARM WE CAN SEND FOR HIM IN A MINUTE",
+   "duration_s": 3.395
+  },
+  {
+   "utt_id": "2094-142345-0051",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0051.wav",
+   "text": "NO THANK YOU I'LL JUST LOOK AT THE WHELPS AND LEAVE A MESSAGE ABOUT THEM WITH YOUR SHEPHERD",
+   "duration_s": 5.234
+  },
+  {
+   "utt_id": "2094-142345-0052",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0052.wav",
+   "text": "I MUST COME ANOTHER DAY AND SEE YOUR HUSBAND I WANT TO HAVE A CONSULTATION WITH HIM ABOUT HORSES",
+   "duration_s": 6.518
+  },
+  {
+   "utt_id": "2094-142345-0054",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0054.wav",
+   "text": "OH SIR SAID MISSUS POYSER RATHER ALARMED YOU WOULDN'T LIKE IT AT ALL",
+   "duration_s": 5.636
+  },
+  {
+   "utt_id": "2094-142345-0055",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0055.wav",
+   "text": "BUT YOU KNOW MORE ABOUT THAT THAN I DO SIR",
+   "duration_s": 2.655
+  },
+  {
+   "utt_id": "2094-142345-0030",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0030.wav",
+   "text": "TOTTY HOWEVER HAD DESCENDED FROM HER CHAIR WITH GREAT SWIFTNESS AND WAS ALREADY IN RETREAT TOWARDS THE DAIRY WITH A SORT OF WADDLING RUN AND AN AMOUNT OF FAT ON THE NAPE OF HER NECK WHICH MADE HER LOOK LIKE THE METAMORPHOSIS OF A WHITE SUCKLING PIG",
+   "duration_s": 16.008
+  },
+  {
+   "utt_id": "2094-142345-0015",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0015.wav",
+   "text": "TO ALL APPEARANCE MOLLY HAD GOT THROUGH HER AFTER DINNER WORK IN AN EXEMPLARY MANNER HAD CLEANED HERSELF WITH GREAT DISPATCH AND NOW CAME TO ASK SUBMISSIVELY IF SHE SHOULD SIT DOWN TO HER SPINNING TILL MILKING TIME",
+   "duration_s": 14.939
+  },
+  {
+   "utt_id": "2094-142345-0056",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0056.wav",
+   "text": "I THINK I SHOULD BE DOING YOU A SERVICE TO TURN YOU OUT OF SUCH A PLACE",
+   "duration_s": 3.84
+  },
+  {
+   "utt_id": "2094-142345-0040",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0040.wav",
+   "text": "I DIDN'T PREACH WITHOUT DIRECTION",
+   "duration_s": 2.385
+  },
+  {
+   "utt_id": "2094-142345-0048",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0048.wav",
+   "text": "SAID CAPTAIN DONNITHORNE SEATING HIMSELF WHERE HE COULD SEE ALONG THE SHORT PASSAGE TO THE OPEN DAIRY DOOR",
+   "duration_s": 6.39
+  },
+  {
+   "utt_id": "2094-142345-0017",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0017.wav",
+   "text": "I NEVER KNEW YOUR EQUALS FOR GALLOWSNESS",
+   "duration_s": 2.835
+  },
+  {
+   "utt_id": "2094-142345-0026",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0026.wav",
+   "text": "SHE'S GOING TO PUT THE IRONING THINGS AWAY",
+   "duration_s": 2.825
+  },
+  {
+   "utt_id": "2094-142345-0016",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0016.wav",
+   "text": "SPINNING INDEED",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "2094-142345-0043",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0043.wav",
+   "text": "BY THIS TIME THE TWO GENTLEMEN HAD REACHED THE PALINGS AND HAD GOT DOWN FROM THEIR HORSES IT WAS PLAIN THEY MEANT TO COME IN",
+   "duration_s": 7.272
+  },
+  {
+   "utt_id": "2094-142345-0038",
+   "path": "data/processed/owners/ls-2094/held_2094-142345-0038.wav",
+   "text": "I CAN NO MORE HELP SPENDING MY LIFE IN TRYING TO DO WHAT I CAN FOR THE SOULS OF OTHERS THAN YOU COULD HELP RUNNING IF YOU HEARD LITTLE TOTTY CRYING AT THE OTHER END OF THE HOUSE THE VOICE WOULD GO TO YOUR HEART YOU WOULD THINK THE DEAR CHILD WAS IN TROUBLE OR IN DANGER AND YOU COULDN'T REST WITHOUT RUNNING TO HELP HER AND COMFORT HER",
+   "duration_s": 20.168
+  }
+ ]
+}

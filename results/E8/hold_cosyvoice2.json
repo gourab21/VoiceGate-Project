@@ -1,0 +1,11 @@
+{
+ "hold": "cosyvoice2",
+ "train_counts": {
+  "spoof": 22748,
+  "bonafide": 4631
+ },
+ "eer_f5": 1.2317274272522007,
+ "eer_xtts": 2.3466862859510704,
+ "eer_cosyvoice2": 21.892766234535017,
+ "eer_asvspoof5_dev_subset": 2.906959290492381
+}

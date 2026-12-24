@@ -1,0 +1,8 @@
+experiment: E2                 # plan only: the agent's tool calls with no gate, for another LLM backbone (gating is offline, E3 code)
+split: test
+gates: [none]
+cloners: [f5, xtts, cosyvoice2]
+clip_lens: [3, 10, 30]
+concurrency: 16
+limit: 0
+asv_key: snorm

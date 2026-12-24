@@ -1,0 +1,419 @@
+{
+ "owner_id": "vctk-p248",
+ "corpus": "vctk",
+ "speaker_id": "p248",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p248/enroll_gate.wav",
+   "text": "It is no surprise. It is difficult to get into the team at the moment. Last weekend in Germany, he missed the cut. They lived for their children. Some of the characters will not be played by humans. We do not expect any surplus. I have every confidence in Raymond Robertson as chairman of the party. They've got to account for it. It was an odd affair, in many respects.",
+   "source_utts": [
+    "p248_239",
+    "p248_319",
+    "p248_170",
+    "p248_089",
+    "p248_128",
+    "p248_111",
+    "p248_094",
+    "p248_120",
+    "p248_191"
+   ],
+   "duration_s": 29.271
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p248/ref_3.wav",
+   "text": "You've got to have both sides.",
+   "source_utts": [
+    "p248_279"
+   ],
+   "duration_s": 2.705
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p248/ref_10.wav",
+   "text": "It is huge. You must always attempt to raise the bar. It may well have been. I have a theory.",
+   "source_utts": [
+    "p248_151",
+    "p248_045",
+    "p248_080",
+    "p248_030"
+   ],
+   "duration_s": 9.258
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p248/ref_30.wav",
+   "text": "That is a break with tradition. I am not interested in the money, it is the principle. The whole thing of doing the movie was a risk. But it is understood to have happened after weeks of arguments. It's a matter of balance. If the red of the second bow falls upon the green of the first, the result is to give a bow with an abnormally wide yellow band, since red and green light when mixed form yellow.",
+   "source_utts": [
+    "p248_044",
+    "p248_032",
+    "p248_131",
+    "p248_286",
+    "p248_036",
+    "p248_023"
+   ],
+   "duration_s": 29.428
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p248_370",
+   "path": "data/processed/owners/vctk-p248/held_p248_370.wav",
+   "text": "I am a wealthy person.",
+   "duration_s": 1.812
+  },
+  {
+   "utt_id": "p248_212",
+   "path": "data/processed/owners/vctk-p248/held_p248_212.wav",
+   "text": "The proposals are to be debated on Monday by city councillors.",
+   "duration_s": 4.158
+  },
+  {
+   "utt_id": "p248_285",
+   "path": "data/processed/owners/vctk-p248/held_p248_285.wav",
+   "text": "It is a vote of confidence in the skills in Scotland.",
+   "duration_s": 3.394
+  },
+  {
+   "utt_id": "p248_275",
+   "path": "data/processed/owners/vctk-p248/held_p248_275.wav",
+   "text": "Yesterday, he had a chilling warning for the game in Scotland.",
+   "duration_s": 4.684
+  },
+  {
+   "utt_id": "p248_057",
+   "path": "data/processed/owners/vctk-p248/held_p248_057.wav",
+   "text": "Next league matches Celtic.",
+   "duration_s": 3.236
+  },
+  {
+   "utt_id": "p248_098",
+   "path": "data/processed/owners/vctk-p248/held_p248_098.wav",
+   "text": "Two of the team became ill.",
+   "duration_s": 2.436
+  },
+  {
+   "utt_id": "p248_095",
+   "path": "data/processed/owners/vctk-p248/held_p248_095.wav",
+   "text": "Scotland will have strong defences as part of the United Kingdom.",
+   "duration_s": 5.102
+  },
+  {
+   "utt_id": "p248_091",
+   "path": "data/processed/owners/vctk-p248/held_p248_091.wav",
+   "text": "This time, it will have opened up the field a little bit.",
+   "duration_s": 4.367
+  },
+  {
+   "utt_id": "p248_009",
+   "path": "data/processed/owners/vctk-p248/held_p248_009.wav",
+   "text": "There is , according to legend, a boiling pot of gold at one end.",
+   "duration_s": 5.657
+  },
+  {
+   "utt_id": "p248_268",
+   "path": "data/processed/owners/vctk-p248/held_p248_268.wav",
+   "text": "I am totally horrified by the sentence.",
+   "duration_s": 2.776
+  },
+  {
+   "utt_id": "p248_214",
+   "path": "data/processed/owners/vctk-p248/held_p248_214.wav",
+   "text": "It had all been arranged.",
+   "duration_s": 2.514
+  },
+  {
+   "utt_id": "p248_343",
+   "path": "data/processed/owners/vctk-p248/held_p248_343.wav",
+   "text": "It is horrible.",
+   "duration_s": 1.581
+  },
+  {
+   "utt_id": "p248_099",
+   "path": "data/processed/owners/vctk-p248/held_p248_099.wav",
+   "text": "That's all right then.",
+   "duration_s": 2.088
+  },
+  {
+   "utt_id": "p248_196",
+   "path": "data/processed/owners/vctk-p248/held_p248_196.wav",
+   "text": "It is not satisfied with the standard of fire safety provisions.",
+   "duration_s": 4.12
+  },
+  {
+   "utt_id": "p248_218",
+   "path": "data/processed/owners/vctk-p248/held_p248_218.wav",
+   "text": "On a technical level, they were not afraid to play good football.",
+   "duration_s": 4.193
+  },
+  {
+   "utt_id": "p248_289",
+   "path": "data/processed/owners/vctk-p248/held_p248_289.wav",
+   "text": "The move was welcomed by the Roman Catholic Church in Scotland.",
+   "duration_s": 4.584
+  },
+  {
+   "utt_id": "p248_046",
+   "path": "data/processed/owners/vctk-p248/held_p248_046.wav",
+   "text": "No meaningful response was issued.",
+   "duration_s": 3.272
+  },
+  {
+   "utt_id": "p248_093",
+   "path": "data/processed/owners/vctk-p248/held_p248_093.wav",
+   "text": "He was possessed",
+   "duration_s": 1.773
+  },
+  {
+   "utt_id": "p248_088",
+   "path": "data/processed/owners/vctk-p248/held_p248_088.wav",
+   "text": "Global Scotland will be held at the Glasgow Royal Concert Hall.",
+   "duration_s": 4.622
+  },
+  {
+   "utt_id": "p248_161",
+   "path": "data/processed/owners/vctk-p248/held_p248_161.wav",
+   "text": "Eight months later, he was dead.",
+   "duration_s": 2.667
+  },
+  {
+   "utt_id": "p248_210",
+   "path": "data/processed/owners/vctk-p248/held_p248_210.wav",
+   "text": "HARRY Potter has lost his magic.",
+   "duration_s": 2.607
+  },
+  {
+   "utt_id": "p248_066",
+   "path": "data/processed/owners/vctk-p248/held_p248_066.wav",
+   "text": "There will be tough opponents to this report.",
+   "duration_s": 3.119
+  },
+  {
+   "utt_id": "p248_081",
+   "path": "data/processed/owners/vctk-p248/held_p248_081.wav",
+   "text": "That's the principal difference between an artist and a dog.",
+   "duration_s": 3.552
+  },
+  {
+   "utt_id": "p248_321",
+   "path": "data/processed/owners/vctk-p248/held_p248_321.wav",
+   "text": "Her husband was very concerned that it might be fatal.",
+   "duration_s": 3.446
+  },
+  {
+   "utt_id": "p248_278",
+   "path": "data/processed/owners/vctk-p248/held_p248_278.wav",
+   "text": "This time, for Rangers, it is certainly the latter.",
+   "duration_s": 3.816
+  },
+  {
+   "utt_id": "p248_354",
+   "path": "data/processed/owners/vctk-p248/held_p248_354.wav",
+   "text": "It was that bad, that low.",
+   "duration_s": 2.657
+  },
+  {
+   "utt_id": "p248_282",
+   "path": "data/processed/owners/vctk-p248/held_p248_282.wav",
+   "text": "It was a virus.",
+   "duration_s": 1.793
+  },
+  {
+   "utt_id": "p248_162",
+   "path": "data/processed/owners/vctk-p248/held_p248_162.wav",
+   "text": "It has to be now.",
+   "duration_s": 2.216
+  },
+  {
+   "utt_id": "p248_274",
+   "path": "data/processed/owners/vctk-p248/held_p248_274.wav",
+   "text": "I feel pretty good.",
+   "duration_s": 1.663
+  },
+  {
+   "utt_id": "p248_237",
+   "path": "data/processed/owners/vctk-p248/held_p248_237.wav",
+   "text": "It is not an option, but a policy requirement.",
+   "duration_s": 3.624
+  },
+  {
+   "utt_id": "p248_324",
+   "path": "data/processed/owners/vctk-p248/held_p248_324.wav",
+   "text": "That's not eviction because he is not a tenant.",
+   "duration_s": 3.084
+  },
+  {
+   "utt_id": "p248_136",
+   "path": "data/processed/owners/vctk-p248/held_p248_136.wav",
+   "text": "Yesterday Mr Hague dismissed the poll.",
+   "duration_s": 3.101
+  },
+  {
+   "utt_id": "p248_221",
+   "path": "data/processed/owners/vctk-p248/held_p248_221.wav",
+   "text": "Naturally enough, the letter in question was an E.",
+   "duration_s": 4.313
+  },
+  {
+   "utt_id": "p248_283",
+   "path": "data/processed/owners/vctk-p248/held_p248_283.wav",
+   "text": "Maloney is an engaging talent.",
+   "duration_s": 2.745
+  },
+  {
+   "utt_id": "p248_135",
+   "path": "data/processed/owners/vctk-p248/held_p248_135.wav",
+   "text": "Government will intervene.",
+   "duration_s": 2.286
+  },
+  {
+   "utt_id": "p248_269",
+   "path": "data/processed/owners/vctk-p248/held_p248_269.wav",
+   "text": "Immediate action must be taken.",
+   "duration_s": 2.484
+  },
+  {
+   "utt_id": "p248_219",
+   "path": "data/processed/owners/vctk-p248/held_p248_219.wav",
+   "text": "He said that healthy eating was high on the council agenda.",
+   "duration_s": 4.201
+  },
+  {
+   "utt_id": "p248_186",
+   "path": "data/processed/owners/vctk-p248/held_p248_186.wav",
+   "text": "They do not work for Glasgow City Council.",
+   "duration_s": 2.875
+  },
+  {
+   "utt_id": "p248_010",
+   "path": "data/processed/owners/vctk-p248/held_p248_010.wav",
+   "text": "People look, but no one ever finds it.",
+   "duration_s": 3.074
+  },
+  {
+   "utt_id": "p248_063",
+   "path": "data/processed/owners/vctk-p248/held_p248_063.wav",
+   "text": "It is not great art.",
+   "duration_s": 2.031
+  },
+  {
+   "utt_id": "p248_129",
+   "path": "data/processed/owners/vctk-p248/held_p248_129.wav",
+   "text": "Wish I could be there on Sunday in person but I can't.",
+   "duration_s": 3.736
+  },
+  {
+   "utt_id": "p248_018",
+   "path": "data/processed/owners/vctk-p248/held_p248_018.wav",
+   "text": "Aristotle thought that the rainbow was caused by reflection of the sun's rays by the rain.",
+   "duration_s": 5.963
+  },
+  {
+   "utt_id": "p248_154",
+   "path": "data/processed/owners/vctk-p248/held_p248_154.wav",
+   "text": "It's a problem but it cannot become an excuse.",
+   "duration_s": 3.176
+  },
+  {
+   "utt_id": "p248_284",
+   "path": "data/processed/owners/vctk-p248/held_p248_284.wav",
+   "text": "It shows a contempt by him for the industry.",
+   "duration_s": 3.161
+  },
+  {
+   "utt_id": "p248_306",
+   "path": "data/processed/owners/vctk-p248/held_p248_306.wav",
+   "text": "It's about my time as a guitarist.",
+   "duration_s": 2.451
+  },
+  {
+   "utt_id": "p248_303",
+   "path": "data/processed/owners/vctk-p248/held_p248_303.wav",
+   "text": "The court was shown a video of the house on that day.",
+   "duration_s": 3.47
+  },
+  {
+   "utt_id": "p248_109",
+   "path": "data/processed/owners/vctk-p248/held_p248_109.wav",
+   "text": "I thought it was a fantastic game.",
+   "duration_s": 2.888
+  },
+  {
+   "utt_id": "p248_207",
+   "path": "data/processed/owners/vctk-p248/held_p248_207.wav",
+   "text": "Now, it's all right.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p248_233",
+   "path": "data/processed/owners/vctk-p248/held_p248_233.wav",
+   "text": "It is set in Paris.",
+   "duration_s": 2.096
+  },
+  {
+   "utt_id": "p248_183",
+   "path": "data/processed/owners/vctk-p248/held_p248_183.wav",
+   "text": "Four policemen were wounded.",
+   "duration_s": 2.478
+  },
+  {
+   "utt_id": "p248_012",
+   "path": "data/processed/owners/vctk-p248/held_p248_012.wav",
+   "text": "Throughout the centuries people have explained the rainbow in various ways.",
+   "duration_s": 5.928
+  },
+  {
+   "utt_id": "p248_054",
+   "path": "data/processed/owners/vctk-p248/held_p248_054.wav",
+   "text": "They had to explain it.",
+   "duration_s": 2.282
+  },
+  {
+   "utt_id": "p248_103",
+   "path": "data/processed/owners/vctk-p248/held_p248_103.wav",
+   "text": "I didn't play well last year.",
+   "duration_s": 2.679
+  },
+  {
+   "utt_id": "p248_139",
+   "path": "data/processed/owners/vctk-p248/held_p248_139.wav",
+   "text": "It was typical.",
+   "duration_s": 1.896
+  },
+  {
+   "utt_id": "p248_068",
+   "path": "data/processed/owners/vctk-p248/held_p248_068.wav",
+   "text": "It's good news and long overdue.",
+   "duration_s": 2.785
+  },
+  {
+   "utt_id": "p248_332",
+   "path": "data/processed/owners/vctk-p248/held_p248_332.wav",
+   "text": "It will be very, very tight.",
+   "duration_s": 2.383
+  },
+  {
+   "utt_id": "p248_238",
+   "path": "data/processed/owners/vctk-p248/held_p248_238.wav",
+   "text": "On the ground, the West Bank was again the focus of violence.",
+   "duration_s": 4.245
+  },
+  {
+   "utt_id": "p248_316",
+   "path": "data/processed/owners/vctk-p248/held_p248_316.wav",
+   "text": "I think I was recorded with a video camera.",
+   "duration_s": 3.22
+  },
+  {
+   "utt_id": "p248_056",
+   "path": "data/processed/owners/vctk-p248/held_p248_056.wav",
+   "text": "But the law is very clear on this.",
+   "duration_s": 2.923
+  },
+  {
+   "utt_id": "p248_215",
+   "path": "data/processed/owners/vctk-p248/held_p248_215.wav",
+   "text": "In each case they were a goal down.",
+   "duration_s": 2.752
+  }
+ ]
+}

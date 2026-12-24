@@ -1,0 +1,424 @@
+{
+ "owner_id": "vctk-p343",
+ "corpus": "vctk",
+ "speaker_id": "p343",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p343/enroll_gate.wav",
+   "text": "I did not understand the dynamics of Scotland. I told that to the police. This happened on three days inside a week. The answer is maybe. But not all were so defiant. A compromise is essential. And so it goes on. You take a risk. So, it took me back to boarding school. Last night, the company could not be contacted. What can you do?",
+   "source_utts": [
+    "p343_210",
+    "p343_146",
+    "p343_066",
+    "p343_131",
+    "p343_144",
+    "p343_309",
+    "p343_095",
+    "p343_393",
+    "p343_045",
+    "p343_310",
+    "p343_034"
+   ],
+   "duration_s": 29.614
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p343/ref_3.wav",
+   "text": "The talking cannot go on too long.",
+   "source_utts": [
+    "p343_180"
+   ],
+   "duration_s": 2.703
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p343/ref_10.wav",
+   "text": "I expected a victory, the pain is enormous. I don't believe in gesture politics. I haven't been able to do it since.",
+   "source_utts": [
+    "p343_359",
+    "p343_059",
+    "p343_134"
+   ],
+   "duration_s": 9.497
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p343/ref_30.wav",
+   "text": "They made such decisions in London. The second aspect was the fear of failure. In the end, we did not spend a penny on him. And we have beaten them before. It is, though the law is not clear cut. He says it often enough. At the moment, Michael is in a class of his own. He was a one off. There is no point of looking any further. Well, you can have a tree.",
+   "source_utts": [
+    "p343_204",
+    "p343_288",
+    "p343_148",
+    "p343_104",
+    "p343_175",
+    "p343_254",
+    "p343_352",
+    "p343_331",
+    "p343_302",
+    "p343_198"
+   ],
+   "duration_s": 29.257
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p343_392",
+   "path": "data/processed/owners/vctk-p343/held_p343_392.wav",
+   "text": "It just isn't a defining issue for them.",
+   "duration_s": 3.432
+  },
+  {
+   "utt_id": "p343_295",
+   "path": "data/processed/owners/vctk-p343/held_p343_295.wav",
+   "text": "Strikers like to go to the ground.",
+   "duration_s": 2.761
+  },
+  {
+   "utt_id": "p343_057",
+   "path": "data/processed/owners/vctk-p343/held_p343_057.wav",
+   "text": "Thankfully, there were no reports of anything serious.",
+   "duration_s": 3.759
+  },
+  {
+   "utt_id": "p343_191",
+   "path": "data/processed/owners/vctk-p343/held_p343_191.wav",
+   "text": "That tells you something.",
+   "duration_s": 1.924
+  },
+  {
+   "utt_id": "p343_397",
+   "path": "data/processed/owners/vctk-p343/held_p343_397.wav",
+   "text": "I have hardly any commitments.",
+   "duration_s": 2.382
+  },
+  {
+   "utt_id": "p343_362",
+   "path": "data/processed/owners/vctk-p343/held_p343_362.wav",
+   "text": "So far, the scheme has not been used in Scotland.",
+   "duration_s": 3.511
+  },
+  {
+   "utt_id": "p343_013",
+   "path": "data/processed/owners/vctk-p343/held_p343_013.wav",
+   "text": "Some have accepted it as a miracle without physical explanation.",
+   "duration_s": 4.418
+  },
+  {
+   "utt_id": "p343_381",
+   "path": "data/processed/owners/vctk-p343/held_p343_381.wav",
+   "text": "It has happened, and that is the end of the story.",
+   "duration_s": 2.86
+  },
+  {
+   "utt_id": "p343_117",
+   "path": "data/processed/owners/vctk-p343/held_p343_117.wav",
+   "text": "He also has property interests in the country.",
+   "duration_s": 3.361
+  },
+  {
+   "utt_id": "p343_077",
+   "path": "data/processed/owners/vctk-p343/held_p343_077.wav",
+   "text": "I am about protecting the state pension.",
+   "duration_s": 3.04
+  },
+  {
+   "utt_id": "p343_127",
+   "path": "data/processed/owners/vctk-p343/held_p343_127.wav",
+   "text": "We are not with you.",
+   "duration_s": 1.766
+  },
+  {
+   "utt_id": "p343_231",
+   "path": "data/processed/owners/vctk-p343/held_p343_231.wav",
+   "text": "It's always the same, isn't it?",
+   "duration_s": 2.664
+  },
+  {
+   "utt_id": "p343_219",
+   "path": "data/processed/owners/vctk-p343/held_p343_219.wav",
+   "text": "He saw it all as a big game.",
+   "duration_s": 2.613
+  },
+  {
+   "utt_id": "p343_107",
+   "path": "data/processed/owners/vctk-p343/held_p343_107.wav",
+   "text": "I am not a paedophile.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p343_079",
+   "path": "data/processed/owners/vctk-p343/held_p343_079.wav",
+   "text": "I am looking forward to getting home.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p343_033",
+   "path": "data/processed/owners/vctk-p343/held_p343_033.wav",
+   "text": "Nor is it likely to do so.",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p343_296",
+   "path": "data/processed/owners/vctk-p343/held_p343_296.wav",
+   "text": "It makes no influence on the public.",
+   "duration_s": 2.892
+  },
+  {
+   "utt_id": "p343_183",
+   "path": "data/processed/owners/vctk-p343/held_p343_183.wav",
+   "text": "But experience is a wonderful thing.",
+   "duration_s": 2.786
+  },
+  {
+   "utt_id": "p343_368",
+   "path": "data/processed/owners/vctk-p343/held_p343_368.wav",
+   "text": "He is a visionary.",
+   "duration_s": 1.96
+  },
+  {
+   "utt_id": "p343_124",
+   "path": "data/processed/owners/vctk-p343/held_p343_124.wav",
+   "text": "We reckon we can do very well.",
+   "duration_s": 2.604
+  },
+  {
+   "utt_id": "p343_140",
+   "path": "data/processed/owners/vctk-p343/held_p343_140.wav",
+   "text": "That was a good effort.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p343_071",
+   "path": "data/processed/owners/vctk-p343/held_p343_071.wav",
+   "text": "We played too deeply.",
+   "duration_s": 2.408
+  },
+  {
+   "utt_id": "p343_154",
+   "path": "data/processed/owners/vctk-p343/held_p343_154.wav",
+   "text": "It's like a garage.",
+   "duration_s": 2.088
+  },
+  {
+   "utt_id": "p343_061",
+   "path": "data/processed/owners/vctk-p343/held_p343_061.wav",
+   "text": "He should be a great asset.",
+   "duration_s": 2.904
+  },
+  {
+   "utt_id": "p343_176",
+   "path": "data/processed/owners/vctk-p343/held_p343_176.wav",
+   "text": "He will want to utilise the midfield.",
+   "duration_s": 3.042
+  },
+  {
+   "utt_id": "p343_128",
+   "path": "data/processed/owners/vctk-p343/held_p343_128.wav",
+   "text": "Then came the crunch.",
+   "duration_s": 2.097
+  },
+  {
+   "utt_id": "p343_357",
+   "path": "data/processed/owners/vctk-p343/held_p343_357.wav",
+   "text": "Tenants will be unable to defend themselves.",
+   "duration_s": 3.112
+  },
+  {
+   "utt_id": "p343_341",
+   "path": "data/processed/owners/vctk-p343/held_p343_341.wav",
+   "text": "I started on fire a couple of times.",
+   "duration_s": 3.416
+  },
+  {
+   "utt_id": "p343_142",
+   "path": "data/processed/owners/vctk-p343/held_p343_142.wav",
+   "text": "He must not be removed from office.",
+   "duration_s": 3.101
+  },
+  {
+   "utt_id": "p343_323",
+   "path": "data/processed/owners/vctk-p343/held_p343_323.wav",
+   "text": "It is so out of character.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p343_334",
+   "path": "data/processed/owners/vctk-p343/held_p343_334.wav",
+   "text": "It is my last chance.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p343_379",
+   "path": "data/processed/owners/vctk-p343/held_p343_379.wav",
+   "text": "The call was ignored.",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p343_363",
+   "path": "data/processed/owners/vctk-p343/held_p343_363.wav",
+   "text": "Sure, that already happens in New Zealand.",
+   "duration_s": 3.152
+  },
+  {
+   "utt_id": "p343_143",
+   "path": "data/processed/owners/vctk-p343/held_p343_143.wav",
+   "text": "He had finally had enough.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p343_389",
+   "path": "data/processed/owners/vctk-p343/held_p343_389.wav",
+   "text": "The body follows the mind.",
+   "duration_s": 2.324
+  },
+  {
+   "utt_id": "p343_195",
+   "path": "data/processed/owners/vctk-p343/held_p343_195.wav",
+   "text": "The hotel was huge.",
+   "duration_s": 2.168
+  },
+  {
+   "utt_id": "p343_245",
+   "path": "data/processed/owners/vctk-p343/held_p343_245.wav",
+   "text": "They have not been named.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p343_080",
+   "path": "data/processed/owners/vctk-p343/held_p343_080.wav",
+   "text": "Painful, but only because it's true.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p343_063",
+   "path": "data/processed/owners/vctk-p343/held_p343_063.wav",
+   "text": "One thing is sure.",
+   "duration_s": 2.056
+  },
+  {
+   "utt_id": "p343_177",
+   "path": "data/processed/owners/vctk-p343/held_p343_177.wav",
+   "text": "Two others were also seriously injured.",
+   "duration_s": 3.107
+  },
+  {
+   "utt_id": "p343_292",
+   "path": "data/processed/owners/vctk-p343/held_p343_292.wav",
+   "text": "The clarity is vital.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p343_192",
+   "path": "data/processed/owners/vctk-p343/held_p343_192.wav",
+   "text": "It has been a magical moment.",
+   "duration_s": 2.476
+  },
+  {
+   "utt_id": "p343_238",
+   "path": "data/processed/owners/vctk-p343/held_p343_238.wav",
+   "text": "Our positions remains unchanged.",
+   "duration_s": 4.003
+  },
+  {
+   "utt_id": "p343_114",
+   "path": "data/processed/owners/vctk-p343/held_p343_114.wav",
+   "text": "After this, they were always in the driving seat.",
+   "duration_s": 3.492
+  },
+  {
+   "utt_id": "p343_197",
+   "path": "data/processed/owners/vctk-p343/held_p343_197.wav",
+   "text": "A handful of those restrictions are in Scotland.",
+   "duration_s": 3.816
+  },
+  {
+   "utt_id": "p343_257",
+   "path": "data/processed/owners/vctk-p343/held_p343_257.wav",
+   "text": "Horses are not affected.",
+   "duration_s": 2.102
+  },
+  {
+   "utt_id": "p343_355",
+   "path": "data/processed/owners/vctk-p343/held_p343_355.wav",
+   "text": "We will need to look at that.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p343_122",
+   "path": "data/processed/owners/vctk-p343/held_p343_122.wav",
+   "text": "Why is that?",
+   "duration_s": 1.881
+  },
+  {
+   "utt_id": "p343_178",
+   "path": "data/processed/owners/vctk-p343/held_p343_178.wav",
+   "text": "I am looking forward to this film.",
+   "duration_s": 2.656
+  },
+  {
+   "utt_id": "p343_313",
+   "path": "data/processed/owners/vctk-p343/held_p343_313.wav",
+   "text": "The children continue to talk to us.",
+   "duration_s": 3.144
+  },
+  {
+   "utt_id": "p343_137",
+   "path": "data/processed/owners/vctk-p343/held_p343_137.wav",
+   "text": "All the pressure will be on him.",
+   "duration_s": 2.316
+  },
+  {
+   "utt_id": "p343_228",
+   "path": "data/processed/owners/vctk-p343/held_p343_228.wav",
+   "text": "It is, however, an unlikely outcome.",
+   "duration_s": 3.298
+  },
+  {
+   "utt_id": "p343_112",
+   "path": "data/processed/owners/vctk-p343/held_p343_112.wav",
+   "text": "I would love to play in Europe again.",
+   "duration_s": 2.608
+  },
+  {
+   "utt_id": "p343_203",
+   "path": "data/processed/owners/vctk-p343/held_p343_203.wav",
+   "text": "Entries from the event are still being accepted.",
+   "duration_s": 3.168
+  },
+  {
+   "utt_id": "p343_093",
+   "path": "data/processed/owners/vctk-p343/held_p343_093.wav",
+   "text": "They were going through the motions, but that's about all.",
+   "duration_s": 3.56
+  },
+  {
+   "utt_id": "p343_229",
+   "path": "data/processed/owners/vctk-p343/held_p343_229.wav",
+   "text": "As it was a double, it was pretty expensive.",
+   "duration_s": 3.095
+  },
+  {
+   "utt_id": "p343_123",
+   "path": "data/processed/owners/vctk-p343/held_p343_123.wav",
+   "text": "Well, the big day has arrived.",
+   "duration_s": 2.485
+  },
+  {
+   "utt_id": "p343_110",
+   "path": "data/processed/owners/vctk-p343/held_p343_110.wav",
+   "text": "It's up to them to decide.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p343_166",
+   "path": "data/processed/owners/vctk-p343/held_p343_166.wav",
+   "text": "His is a success story by any standard.",
+   "duration_s": 3.236
+  },
+  {
+   "utt_id": "p343_354",
+   "path": "data/processed/owners/vctk-p343/held_p343_354.wav",
+   "text": "HARRY Potter has lost his magic.",
+   "duration_s": 2.698
+  }
+ ]
+}

@@ -1,0 +1,421 @@
+{
+ "owner_id": "vctk-p268",
+ "corpus": "vctk",
+ "speaker_id": "p268",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p268/enroll_gate.wav",
+   "text": "We feel very comfortable in this international environment. When she went off it was quite amazing. First, the programme was unbalanced. We also need a small plastic snake and a big toy frog for the kids. There is no change in principle from the White Paper. My father died in childbirth. Maybe this battle has been. This is a frightening development. And does it?",
+   "source_utts": [
+    "p268_160",
+    "p268_291",
+    "p268_277",
+    "p268_004",
+    "p268_402",
+    "p268_187",
+    "p268_105",
+    "p268_192",
+    "p268_097"
+   ],
+   "duration_s": 29.665
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p268/ref_3.wav",
+   "text": "People look, but no one ever finds it.",
+   "source_utts": [
+    "p268_010"
+   ],
+   "duration_s": 2.952
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p268/ref_10.wav",
+   "text": "You should try to have a laugh. Civic leaders yesterday praised the good behaviour of revellers across the country. Are they free?",
+   "source_utts": [
+    "p268_102",
+    "p268_388",
+    "p268_288"
+   ],
+   "duration_s": 9.86
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p268/ref_30.wav",
+   "text": "And they removed a Borderer. British Midland has applied for permission to fly to the US. What form did that take? He also had a Scottish grandfather. McCarthy said it would look at other means of tackling market abuse. We have reacted well to each other. He admitted afterwards that he didn't know much about it. We will turn the corner. Even the one she loved.",
+   "source_utts": [
+    "p268_237",
+    "p268_327",
+    "p268_287",
+    "p268_079",
+    "p268_205",
+    "p268_168",
+    "p268_083",
+    "p268_243",
+    "p268_111"
+   ],
+   "duration_s": 28.939
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p268_114",
+   "path": "data/processed/owners/vctk-p268/held_p268_114.wav",
+   "text": "Well, he is an artist.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p268_070",
+   "path": "data/processed/owners/vctk-p268/held_p268_070.wav",
+   "text": "The regional newspapers have outperformed the national titles.",
+   "duration_s": 4.584
+  },
+  {
+   "utt_id": "p268_258",
+   "path": "data/processed/owners/vctk-p268/held_p268_258.wav",
+   "text": "Allen is strong in every shape and form.",
+   "duration_s": 3.272
+  },
+  {
+   "utt_id": "p268_232",
+   "path": "data/processed/owners/vctk-p268/held_p268_232.wav",
+   "text": "Years ago it was really quite simple.",
+   "duration_s": 3.144
+  },
+  {
+   "utt_id": "p268_043",
+   "path": "data/processed/owners/vctk-p268/held_p268_043.wav",
+   "text": "Why do it otherwise?",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p268_334",
+   "path": "data/processed/owners/vctk-p268/held_p268_334.wav",
+   "text": "Walker plans to return indoors.",
+   "duration_s": 2.844
+  },
+  {
+   "utt_id": "p268_400",
+   "path": "data/processed/owners/vctk-p268/held_p268_400.wav",
+   "text": "We have no information on Iraq.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p268_323",
+   "path": "data/processed/owners/vctk-p268/held_p268_323.wav",
+   "text": "The Shadow Chancellor is away on holiday.",
+   "duration_s": 3.208
+  },
+  {
+   "utt_id": "p268_353",
+   "path": "data/processed/owners/vctk-p268/held_p268_353.wav",
+   "text": "Instead, he missed the lot.",
+   "duration_s": 2.466
+  },
+  {
+   "utt_id": "p268_275",
+   "path": "data/processed/owners/vctk-p268/held_p268_275.wav",
+   "text": "They made such decisions in London.",
+   "duration_s": 2.739
+  },
+  {
+   "utt_id": "p268_357",
+   "path": "data/processed/owners/vctk-p268/held_p268_357.wav",
+   "text": "William Hague delighted his party.",
+   "duration_s": 3.016
+  },
+  {
+   "utt_id": "p268_315",
+   "path": "data/processed/owners/vctk-p268/held_p268_315.wav",
+   "text": "Movie stars are public property.",
+   "duration_s": 2.697
+  },
+  {
+   "utt_id": "p268_031",
+   "path": "data/processed/owners/vctk-p268/held_p268_031.wav",
+   "text": "Carlton also declined to comment last night.",
+   "duration_s": 3.208
+  },
+  {
+   "utt_id": "p268_210",
+   "path": "data/processed/owners/vctk-p268/held_p268_210.wav",
+   "text": "The partnership was set up during the summer.",
+   "duration_s": 3.005
+  },
+  {
+   "utt_id": "p268_394",
+   "path": "data/processed/owners/vctk-p268/held_p268_394.wav",
+   "text": "Low pay is endemic in the National Health Service.",
+   "duration_s": 3.737
+  },
+  {
+   "utt_id": "p268_035",
+   "path": "data/processed/owners/vctk-p268/held_p268_035.wav",
+   "text": "It's as we were yesterday.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p268_088",
+   "path": "data/processed/owners/vctk-p268/held_p268_088.wav",
+   "text": "It is time for new ways for the church.",
+   "duration_s": 3.144
+  },
+  {
+   "utt_id": "p268_367",
+   "path": "data/processed/owners/vctk-p268/held_p268_367.wav",
+   "text": "Corporate banking would be based in Edinburgh.",
+   "duration_s": 3.272
+  },
+  {
+   "utt_id": "p268_042",
+   "path": "data/processed/owners/vctk-p268/held_p268_042.wav",
+   "text": "What do we do?",
+   "duration_s": 1.795
+  },
+  {
+   "utt_id": "p268_215",
+   "path": "data/processed/owners/vctk-p268/held_p268_215.wav",
+   "text": "The whole thing was just unreal.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p268_146",
+   "path": "data/processed/owners/vctk-p268/held_p268_146.wav",
+   "text": "Does the name matter?",
+   "duration_s": 1.992
+  },
+  {
+   "utt_id": "p268_270",
+   "path": "data/processed/owners/vctk-p268/held_p268_270.wav",
+   "text": "In the event, it proved a largely uplifting experience.",
+   "duration_s": 4.049
+  },
+  {
+   "utt_id": "p268_309",
+   "path": "data/processed/owners/vctk-p268/held_p268_309.wav",
+   "text": "This year, it will amount to a few hundred thousand pounds.",
+   "duration_s": 4.008
+  },
+  {
+   "utt_id": "p268_398",
+   "path": "data/processed/owners/vctk-p268/held_p268_398.wav",
+   "text": "The arrangement will avoid any conflicts of interest.",
+   "duration_s": 3.776
+  },
+  {
+   "utt_id": "p268_371",
+   "path": "data/processed/owners/vctk-p268/held_p268_371.wav",
+   "text": "He looked at me before replying.",
+   "duration_s": 2.664
+  },
+  {
+   "utt_id": "p268_110",
+   "path": "data/processed/owners/vctk-p268/held_p268_110.wav",
+   "text": "Instead, another depression came in.",
+   "duration_s": 3.062
+  },
+  {
+   "utt_id": "p268_359",
+   "path": "data/processed/owners/vctk-p268/held_p268_359.wav",
+   "text": "Being captain of this club is fantastic.",
+   "duration_s": 3.432
+  },
+  {
+   "utt_id": "p268_331",
+   "path": "data/processed/owners/vctk-p268/held_p268_331.wav",
+   "text": "We have an election in eight days.",
+   "duration_s": 2.623
+  },
+  {
+   "utt_id": "p268_058",
+   "path": "data/processed/owners/vctk-p268/held_p268_058.wav",
+   "text": "It was just too much for us.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p268_127",
+   "path": "data/processed/owners/vctk-p268/held_p268_127.wav",
+   "text": "The Breadwinner came home from Africa.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p268_211",
+   "path": "data/processed/owners/vctk-p268/held_p268_211.wav",
+   "text": "Bottling is now the core business.",
+   "duration_s": 2.873
+  },
+  {
+   "utt_id": "p268_149",
+   "path": "data/processed/owners/vctk-p268/held_p268_149.wav",
+   "text": "Dumfries and Galloway Council said it was not breaking the Government's directions.",
+   "duration_s": 4.963
+  },
+  {
+   "utt_id": "p268_230",
+   "path": "data/processed/owners/vctk-p268/held_p268_230.wav",
+   "text": "That proved enough to settle the home side down.",
+   "duration_s": 3.464
+  },
+  {
+   "utt_id": "p268_333",
+   "path": "data/processed/owners/vctk-p268/held_p268_333.wav",
+   "text": "Thereafter they were allowed to proceed.",
+   "duration_s": 3.415
+  },
+  {
+   "utt_id": "p268_133",
+   "path": "data/processed/owners/vctk-p268/held_p268_133.wav",
+   "text": "Monty is great in his own backyard.",
+   "duration_s": 3.112
+  },
+  {
+   "utt_id": "p268_182",
+   "path": "data/processed/owners/vctk-p268/held_p268_182.wav",
+   "text": "Strathclyde Police are expected to make an announcement next month.",
+   "duration_s": 4.936
+  },
+  {
+   "utt_id": "p268_197",
+   "path": "data/processed/owners/vctk-p268/held_p268_197.wav",
+   "text": "You've got to be vigilant.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p268_085",
+   "path": "data/processed/owners/vctk-p268/held_p268_085.wav",
+   "text": "Scottish football is finally on its way back.",
+   "duration_s": 3.208
+  },
+  {
+   "utt_id": "p268_257",
+   "path": "data/processed/owners/vctk-p268/held_p268_257.wav",
+   "text": "Bin Laden was not mentioned.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p268_034",
+   "path": "data/processed/owners/vctk-p268/held_p268_034.wav",
+   "text": "Nonetheless, the overall picture is healthy.",
+   "duration_s": 3.345
+  },
+  {
+   "utt_id": "p268_121",
+   "path": "data/processed/owners/vctk-p268/held_p268_121.wav",
+   "text": "Or so the story goes.",
+   "duration_s": 2.187
+  },
+  {
+   "utt_id": "p268_017",
+   "path": "data/processed/owners/vctk-p268/held_p268_017.wav",
+   "text": "Others have tried to explain the phenomenon physically.",
+   "duration_s": 3.774
+  },
+  {
+   "utt_id": "p268_172",
+   "path": "data/processed/owners/vctk-p268/held_p268_172.wav",
+   "text": "Do I think about them often?",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p268_234",
+   "path": "data/processed/owners/vctk-p268/held_p268_234.wav",
+   "text": "Kingfisher reports interim figures tomorrow.",
+   "duration_s": 3.096
+  },
+  {
+   "utt_id": "p268_322",
+   "path": "data/processed/owners/vctk-p268/held_p268_322.wav",
+   "text": "The result is utterly compelling.",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p268_289",
+   "path": "data/processed/owners/vctk-p268/held_p268_289.wav",
+   "text": "What are they for?",
+   "duration_s": 1.853
+  },
+  {
+   "utt_id": "p268_236",
+   "path": "data/processed/owners/vctk-p268/held_p268_236.wav",
+   "text": "The point is raised again that evening at the Assembly Rooms.",
+   "duration_s": 3.989
+  },
+  {
+   "utt_id": "p268_003",
+   "path": "data/processed/owners/vctk-p268/held_p268_003.wav",
+   "text": "Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+   "duration_s": 8.04
+  },
+  {
+   "utt_id": "p268_271",
+   "path": "data/processed/owners/vctk-p268/held_p268_271.wav",
+   "text": "A more exhaustive analysis is in progress.",
+   "duration_s": 3.427
+  },
+  {
+   "utt_id": "p268_225",
+   "path": "data/processed/owners/vctk-p268/held_p268_225.wav",
+   "text": "So I got a blood test.",
+   "duration_s": 2.216
+  },
+  {
+   "utt_id": "p268_186",
+   "path": "data/processed/owners/vctk-p268/held_p268_186.wav",
+   "text": "That was just one night.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p268_284",
+   "path": "data/processed/owners/vctk-p268/held_p268_284.wav",
+   "text": "Injuries have taken their toll.",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p268_290",
+   "path": "data/processed/owners/vctk-p268/held_p268_290.wav",
+   "text": "Is there a waiting list?",
+   "duration_s": 2.183
+  },
+  {
+   "utt_id": "p268_341",
+   "path": "data/processed/owners/vctk-p268/held_p268_341.wav",
+   "text": "We used to live with dignity in our country.",
+   "duration_s": 3.24
+  },
+  {
+   "utt_id": "p268_128",
+   "path": "data/processed/owners/vctk-p268/held_p268_128.wav",
+   "text": "Their season has been consigned to history.",
+   "duration_s": 3.144
+  },
+  {
+   "utt_id": "p268_242",
+   "path": "data/processed/owners/vctk-p268/held_p268_242.wav",
+   "text": "Meanwhile, the search continues for Ferguson's replacement.",
+   "duration_s": 4.232
+  },
+  {
+   "utt_id": "p268_387",
+   "path": "data/processed/owners/vctk-p268/held_p268_387.wav",
+   "text": "I have received no explanation.",
+   "duration_s": 2.581
+  },
+  {
+   "utt_id": "p268_267",
+   "path": "data/processed/owners/vctk-p268/held_p268_267.wav",
+   "text": "Bobby Williamson has been brilliant.",
+   "duration_s": 3.075
+  },
+  {
+   "utt_id": "p268_161",
+   "path": "data/processed/owners/vctk-p268/held_p268_161.wav",
+   "text": "Athletics is on a roll in the country.",
+   "duration_s": 3.048
+  },
+  {
+   "utt_id": "p268_216",
+   "path": "data/processed/owners/vctk-p268/held_p268_216.wav",
+   "text": "The music is therefore profoundly subversive.",
+   "duration_s": 3.592
+  }
+ ]
+}

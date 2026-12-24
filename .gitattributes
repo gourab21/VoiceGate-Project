@@ -1,0 +1,5 @@
+# Keep LF line endings on every system: shell scripts break with CRLF.
+* text=auto eol=lf
+*.gz  binary
+*.pdf binary
+*.png binary

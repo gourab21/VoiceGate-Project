@@ -1,0 +1,4 @@
+gate: voicegate_-no_challenge
+description: VoiceGate ablation no_challenge (E4)
+base: voicegate
+ablate: no_challenge

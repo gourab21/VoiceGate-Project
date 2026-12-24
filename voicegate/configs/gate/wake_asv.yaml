@@ -1,0 +1,2 @@
+gate: wake_asv
+threshold: checkpoints/gate/wake_asv/threshold.json

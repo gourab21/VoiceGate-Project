@@ -1,0 +1,22 @@
+# downloaded or generated locally; see REPRODUCE.md
+/miniforge3/
+/envs/
+/cache/
+/models/
+/logs/
+/tmp/
+/data/raw/
+voicegate/third_party/
+*.wav
+*.flac
+*.pt
+*.sqlite
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# keep released compressed results
+!*.tsv.gz
+!*.csv.gz
+!*.jsonl.gz

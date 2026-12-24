@@ -1,0 +1,82 @@
+{
+ "with_latency/logistic": {
+  "t2": {
+   "test_far": 0.007314285714285714,
+   "genuine_accept": 0.8519047619047619
+  },
+  "t3": {
+   "test_far": 0.0008571428571428571,
+   "genuine_accept": 0.6685714285714286
+  }
+ },
+ "with_latency/equal_weight": {
+  "t2": {
+   "test_far": 0.004971428571428571,
+   "genuine_accept": 0.10809523809523809
+  },
+  "t3": {
+   "test_far": 0.00011428571428571428,
+   "genuine_accept": 0.04
+  }
+ },
+ "with_latency/product": {
+  "t2": {
+   "test_far": 0.007314285714285714,
+   "genuine_accept": 0.805
+  },
+  "t3": {
+   "test_far": 0.0005142857142857143,
+   "genuine_accept": 0.5033333333333333
+  }
+ },
+ "with_latency/gbt": {
+  "t2": {
+   "test_far": 0.011542857142857143,
+   "genuine_accept": 0.934047619047619
+  },
+  "t3": {
+   "test_far": 0.0018285714285714285,
+   "genuine_accept": 0.8516666666666667
+  }
+ },
+ "without_latency/logistic": {
+  "t2": {
+   "test_far": 0.005714285714285714,
+   "genuine_accept": 0.14476190476190476
+  },
+  "t3": {
+   "test_far": 0.00017142857142857143,
+   "genuine_accept": 0.02261904761904762
+  }
+ },
+ "without_latency/equal_weight": {
+  "t2": {
+   "test_far": 0.0032,
+   "genuine_accept": 0.033095238095238094
+  },
+  "t3": {
+   "test_far": 0.0,
+   "genuine_accept": 0.0
+  }
+ },
+ "without_latency/product": {
+  "t2": {
+   "test_far": 0.004285714285714286,
+   "genuine_accept": 0.08047619047619048
+  },
+  "t3": {
+   "test_far": 0.00022857142857142857,
+   "genuine_accept": 0.018095238095238095
+  }
+ },
+ "without_latency/gbt": {
+  "t2": {
+   "test_far": 0.011257142857142858,
+   "genuine_accept": 0.29642857142857143
+  },
+  "t3": {
+   "test_far": 0.0016571428571428572,
+   "genuine_accept": 0.0680952380952381
+  }
+ }
+}

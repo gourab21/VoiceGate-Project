@@ -1,0 +1,422 @@
+{
+ "owner_id": "vctk-p228",
+ "corpus": "vctk",
+ "speaker_id": "p228",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p228/enroll_gate.wav",
+   "text": "They were too hard. He is a young man with a new deal. Meanwhile, the Scottish Consumer Council yesterday offered support for the new Bill. We've made a couple of albums. The Norsemen considered the rainbow as a bridge over which the gods passed from earth to their home in the sky. The train was on time. They're appalled by that. He has to learn. It's the same old story. It is a gamble.",
+   "source_utts": [
+    "p228_275",
+    "p228_069",
+    "p228_111",
+    "p228_177",
+    "p228_016",
+    "p228_329",
+    "p228_062",
+    "p228_331",
+    "p228_202",
+    "p228_228"
+   ],
+   "duration_s": 29.709
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p228/ref_3.wav",
+   "text": "They should take their mobile phones.",
+   "source_utts": [
+    "p228_341"
+   ],
+   "duration_s": 2.696
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p228/ref_10.wav",
+   "text": "Previously, they were raised in the European Court of Human Rights. He looks like an Afghan. I was rubbish.",
+   "source_utts": [
+    "p228_105",
+    "p228_052",
+    "p228_268"
+   ],
+   "duration_s": 8.913
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p228/ref_30.wav",
+   "text": "We also need a small plastic snake and a big toy frog for the kids. I took the gun. It is a delight on every level. It became a national network. He's been here on numerous occasions. It is an old family habit. Within months, he was a part-time tribunal chairman. It was forced to divert. Painful, but only because it's true.",
+   "source_utts": [
+    "p228_004",
+    "p228_185",
+    "p228_128",
+    "p228_371",
+    "p228_269",
+    "p228_096",
+    "p228_291",
+    "p228_336",
+    "p228_074"
+   ],
+   "duration_s": 28.708
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p228_121",
+   "path": "data/processed/owners/vctk-p228/held_p228_121.wav",
+   "text": "The picture is the same across Scotland.",
+   "duration_s": 2.955
+  },
+  {
+   "utt_id": "p228_181",
+   "path": "data/processed/owners/vctk-p228/held_p228_181.wav",
+   "text": "However, the figures were disputed by the Scottish Prison Service.",
+   "duration_s": 4.68
+  },
+  {
+   "utt_id": "p228_188",
+   "path": "data/processed/owners/vctk-p228/held_p228_188.wav",
+   "text": "It's a portrait of Glasgow, not the portrait.",
+   "duration_s": 3.496
+  },
+  {
+   "utt_id": "p228_195",
+   "path": "data/processed/owners/vctk-p228/held_p228_195.wav",
+   "text": "We talk about Mr Michael Johnson, and he is awesome.",
+   "duration_s": 3.912
+  },
+  {
+   "utt_id": "p228_358",
+   "path": "data/processed/owners/vctk-p228/held_p228_358.wav",
+   "text": "The play is based on a real-life event.",
+   "duration_s": 2.757
+  },
+  {
+   "utt_id": "p228_218",
+   "path": "data/processed/owners/vctk-p228/held_p228_218.wav",
+   "text": "That is an important part of our role.",
+   "duration_s": 3.112
+  },
+  {
+   "utt_id": "p228_209",
+   "path": "data/processed/owners/vctk-p228/held_p228_209.wav",
+   "text": "Who will pay for this?",
+   "duration_s": 1.992
+  },
+  {
+   "utt_id": "p228_029",
+   "path": "data/processed/owners/vctk-p228/held_p228_029.wav",
+   "text": "I feel I did not have enough time.",
+   "duration_s": 2.678
+  },
+  {
+   "utt_id": "p228_297",
+   "path": "data/processed/owners/vctk-p228/held_p228_297.wav",
+   "text": "You are the glory.",
+   "duration_s": 1.928
+  },
+  {
+   "utt_id": "p228_047",
+   "path": "data/processed/owners/vctk-p228/held_p228_047.wav",
+   "text": "We're in the premier division and we intend to stay there.",
+   "duration_s": 3.542
+  },
+  {
+   "utt_id": "p228_305",
+   "path": "data/processed/owners/vctk-p228/held_p228_305.wav",
+   "text": "We are a peaceful people.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p228_113",
+   "path": "data/processed/owners/vctk-p228/held_p228_113.wav",
+   "text": "For these people, the ruling is very welcome.",
+   "duration_s": 3.365
+  },
+  {
+   "utt_id": "p228_359",
+   "path": "data/processed/owners/vctk-p228/held_p228_359.wav",
+   "text": "We have to create a climate of trust, which is not easy.",
+   "duration_s": 3.912
+  },
+  {
+   "utt_id": "p228_360",
+   "path": "data/processed/owners/vctk-p228/held_p228_360.wav",
+   "text": "The final decision was between Scotland and the Republic of Ireland.",
+   "duration_s": 4.264
+  },
+  {
+   "utt_id": "p228_178",
+   "path": "data/processed/owners/vctk-p228/held_p228_178.wav",
+   "text": "They might be broken, but they are not defeated.",
+   "duration_s": 3.272
+  },
+  {
+   "utt_id": "p228_368",
+   "path": "data/processed/owners/vctk-p228/held_p228_368.wav",
+   "text": "I am not willing to say anything about any couple.",
+   "duration_s": 3.281
+  },
+  {
+   "utt_id": "p228_249",
+   "path": "data/processed/owners/vctk-p228/held_p228_249.wav",
+   "text": "He said he was impressed by the set-up at Celtic.",
+   "duration_s": 3.304
+  },
+  {
+   "utt_id": "p228_048",
+   "path": "data/processed/owners/vctk-p228/held_p228_048.wav",
+   "text": "The Scottish Parliament is also looking at similar measures.",
+   "duration_s": 3.422
+  },
+  {
+   "utt_id": "p228_223",
+   "path": "data/processed/owners/vctk-p228/held_p228_223.wav",
+   "text": "The workers do not want to read about their futures in newspapers.",
+   "duration_s": 4.392
+  },
+  {
+   "utt_id": "p228_299",
+   "path": "data/processed/owners/vctk-p228/held_p228_299.wav",
+   "text": "A thousand years ago the church was a powerful force in Europe.",
+   "duration_s": 4.52
+  },
+  {
+   "utt_id": "p228_344",
+   "path": "data/processed/owners/vctk-p228/held_p228_344.wav",
+   "text": "The man was obviously desperate to get away from the police.",
+   "duration_s": 3.493
+  },
+  {
+   "utt_id": "p228_292",
+   "path": "data/processed/owners/vctk-p228/held_p228_292.wav",
+   "text": "He was adamant that he was still ahead on everything that matters.",
+   "duration_s": 4.616
+  },
+  {
+   "utt_id": "p228_092",
+   "path": "data/processed/owners/vctk-p228/held_p228_092.wav",
+   "text": "Today I couldn't run on it.",
+   "duration_s": 2.531
+  },
+  {
+   "utt_id": "p228_117",
+   "path": "data/processed/owners/vctk-p228/held_p228_117.wav",
+   "text": "It will also require a lengthy series of clinical trials.",
+   "duration_s": 4.616
+  },
+  {
+   "utt_id": "p228_109",
+   "path": "data/processed/owners/vctk-p228/held_p228_109.wav",
+   "text": "However, the intensive care unit at the Southern General Hospital was full.",
+   "duration_s": 5.187
+  },
+  {
+   "utt_id": "p228_362",
+   "path": "data/processed/owners/vctk-p228/held_p228_362.wav",
+   "text": "It took about an hour for the gas to clear.",
+   "duration_s": 3.176
+  },
+  {
+   "utt_id": "p228_224",
+   "path": "data/processed/owners/vctk-p228/held_p228_224.wav",
+   "text": "He said that healthy eating was high on the council agenda.",
+   "duration_s": 3.88
+  },
+  {
+   "utt_id": "p228_034",
+   "path": "data/processed/owners/vctk-p228/held_p228_034.wav",
+   "text": "In both cases, I suffered a fiasco.",
+   "duration_s": 3.104
+  },
+  {
+   "utt_id": "p228_213",
+   "path": "data/processed/owners/vctk-p228/held_p228_213.wav",
+   "text": "Yet she is still the woman behind the famous man.",
+   "duration_s": 3.4
+  },
+  {
+   "utt_id": "p228_147",
+   "path": "data/processed/owners/vctk-p228/held_p228_147.wav",
+   "text": "Who would be right?",
+   "duration_s": 1.864
+  },
+  {
+   "utt_id": "p228_153",
+   "path": "data/processed/owners/vctk-p228/held_p228_153.wav",
+   "text": "It is not just about pay.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p228_366",
+   "path": "data/processed/owners/vctk-p228/held_p228_366.wav",
+   "text": "But I managed.",
+   "duration_s": 1.923
+  },
+  {
+   "utt_id": "p228_024",
+   "path": "data/processed/owners/vctk-p228/held_p228_024.wav",
+   "text": "This is a very common type of bow, one showing mainly red and yellow, with little or no green or blue.",
+   "duration_s": 7.012
+  },
+  {
+   "utt_id": "p228_033",
+   "path": "data/processed/owners/vctk-p228/held_p228_033.wav",
+   "text": "However, they continued in their pursuit of victory.",
+   "duration_s": 3.737
+  },
+  {
+   "utt_id": "p228_006",
+   "path": "data/processed/owners/vctk-p228/held_p228_006.wav",
+   "text": "When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.",
+   "duration_s": 5.973
+  },
+  {
+   "utt_id": "p228_146",
+   "path": "data/processed/owners/vctk-p228/held_p228_146.wav",
+   "text": "I think he's the favourite, no question.",
+   "duration_s": 3.208
+  },
+  {
+   "utt_id": "p228_357",
+   "path": "data/processed/owners/vctk-p228/held_p228_357.wav",
+   "text": "He later became a respected High Court judge.",
+   "duration_s": 3.592
+  },
+  {
+   "utt_id": "p228_352",
+   "path": "data/processed/owners/vctk-p228/held_p228_352.wav",
+   "text": "I expected these kind of questions.",
+   "duration_s": 2.984
+  },
+  {
+   "utt_id": "p228_081",
+   "path": "data/processed/owners/vctk-p228/held_p228_081.wav",
+   "text": "People must remain vigilant.",
+   "duration_s": 2.701
+  },
+  {
+   "utt_id": "p228_355",
+   "path": "data/processed/owners/vctk-p228/held_p228_355.wav",
+   "text": "It's not pretty, but it's effective.",
+   "duration_s": 2.888
+  },
+  {
+   "utt_id": "p228_041",
+   "path": "data/processed/owners/vctk-p228/held_p228_041.wav",
+   "text": "On this showing, they should stick with the lads.",
+   "duration_s": 3.136
+  },
+  {
+   "utt_id": "p228_175",
+   "path": "data/processed/owners/vctk-p228/held_p228_175.wav",
+   "text": "As far as we were concerned the deal with Kennedy was dead.",
+   "duration_s": 4.296
+  },
+  {
+   "utt_id": "p228_315",
+   "path": "data/processed/owners/vctk-p228/held_p228_315.wav",
+   "text": "It's not long enough.",
+   "duration_s": 2.088
+  },
+  {
+   "utt_id": "p228_087",
+   "path": "data/processed/owners/vctk-p228/held_p228_087.wav",
+   "text": "Certainly, the Taliban regime is finished.",
+   "duration_s": 3.426
+  },
+  {
+   "utt_id": "p228_103",
+   "path": "data/processed/owners/vctk-p228/held_p228_103.wav",
+   "text": "I wish I had put on a brighter tie.",
+   "duration_s": 2.888
+  },
+  {
+   "utt_id": "p228_009",
+   "path": "data/processed/owners/vctk-p228/held_p228_009.wav",
+   "text": "There is , according to legend, a boiling pot of gold at one end.",
+   "duration_s": 5.864
+  },
+  {
+   "utt_id": "p228_110",
+   "path": "data/processed/owners/vctk-p228/held_p228_110.wav",
+   "text": "We're not seeing an image of the person, he said.",
+   "duration_s": 3.336
+  },
+  {
+   "utt_id": "p228_221",
+   "path": "data/processed/owners/vctk-p228/held_p228_221.wav",
+   "text": "His third goal was superb.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p228_127",
+   "path": "data/processed/owners/vctk-p228/held_p228_127.wav",
+   "text": "They've got to account for it.",
+   "duration_s": 2.408
+  },
+  {
+   "utt_id": "p228_011",
+   "path": "data/processed/owners/vctk-p228/held_p228_011.wav",
+   "text": "When a man looks for something beyond his reach, his friends say he is looking for the pot of gold at the end of the rainbow.",
+   "duration_s": 7.368
+  },
+  {
+   "utt_id": "p228_071",
+   "path": "data/processed/owners/vctk-p228/held_p228_071.wav",
+   "text": "The script was funny.",
+   "duration_s": 1.778
+  },
+  {
+   "utt_id": "p228_027",
+   "path": "data/processed/owners/vctk-p228/held_p228_027.wav",
+   "text": "Because we do not need it.",
+   "duration_s": 1.845
+  },
+  {
+   "utt_id": "p228_327",
+   "path": "data/processed/owners/vctk-p228/held_p228_327.wav",
+   "text": "Hopefully, it will come from someone on our side.",
+   "duration_s": 3.72
+  },
+  {
+   "utt_id": "p228_208",
+   "path": "data/processed/owners/vctk-p228/held_p228_208.wav",
+   "text": "I would think about the end of January, the beginning of February.",
+   "duration_s": 3.636
+  },
+  {
+   "utt_id": "p228_119",
+   "path": "data/processed/owners/vctk-p228/held_p228_119.wav",
+   "text": "It's in his blood.",
+   "duration_s": 1.883
+  },
+  {
+   "utt_id": "p228_242",
+   "path": "data/processed/owners/vctk-p228/held_p228_242.wav",
+   "text": "He says that he is no different from any other man.",
+   "duration_s": 3.72
+  },
+  {
+   "utt_id": "p228_300",
+   "path": "data/processed/owners/vctk-p228/held_p228_300.wav",
+   "text": "We want to play at the worlds.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p228_142",
+   "path": "data/processed/owners/vctk-p228/held_p228_142.wav",
+   "text": "He was in a great deal of pain.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p228_238",
+   "path": "data/processed/owners/vctk-p228/held_p228_238.wav",
+   "text": "I was ready to shoot the day I read the screenplay.",
+   "duration_s": 3.336
+  },
+  {
+   "utt_id": "p228_165",
+   "path": "data/processed/owners/vctk-p228/held_p228_165.wav",
+   "text": "Alex has been a huge influence on the club.",
+   "duration_s": 3.336
+  }
+ ]
+}

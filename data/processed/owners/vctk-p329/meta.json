@@ -1,0 +1,423 @@
+{
+ "owner_id": "vctk-p329",
+ "corpus": "vctk",
+ "speaker_id": "p329",
+ "split": "dev",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p329/enroll_gate.wav",
+   "text": "The woman is basically off her head. I have so much respect for him. We told them in August. I'd never heard him in person before. She admitted the theft of letters and deception. I'm feeling very pleased. There are big names. The actual primary rainbow observed is said to be the effect of super-imposition of a number of bows. I joined a group. i am aware that somebody",
+   "source_utts": [
+    "p329_318",
+    "p329_135",
+    "p329_249",
+    "p329_274",
+    "p329_297",
+    "p329_302",
+    "p329_042",
+    "p329_022",
+    "p329_371",
+    "p329_203"
+   ],
+   "duration_s": 29.683
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p329/ref_3.wav",
+   "text": "He also has a Scottish grandfather.",
+   "source_utts": [
+    "p329_267"
+   ],
+   "duration_s": 2.702
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p329/ref_10.wav",
+   "text": "As often as not, the cause remains a mystery. But these were the nights. We will not break even. Who has he fought?",
+   "source_utts": [
+    "p329_331",
+    "p329_200",
+    "p329_206",
+    "p329_403"
+   ],
+   "duration_s": 9.941
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p329/ref_30.wav",
+   "text": "He lost his job, but it was not just a job. That their music is truly, truly, truly great. Six of the asylum seekers left the offices, it was reported. She is, however, fully conscious and able to speak. It is so elusive and light. He was not seeking special advantage. The referee had been right. I get to work with very good people. There was even a joke.",
+   "source_utts": [
+    "p329_105",
+    "p329_030",
+    "p329_198",
+    "p329_183",
+    "p329_417",
+    "p329_414",
+    "p329_294",
+    "p329_217",
+    "p329_170"
+   ],
+   "duration_s": 29.83
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p329_405",
+   "path": "data/processed/owners/vctk-p329/held_p329_405.wav",
+   "text": "They've been here before.",
+   "duration_s": 2.277
+  },
+  {
+   "utt_id": "p329_134",
+   "path": "data/processed/owners/vctk-p329/held_p329_134.wav",
+   "text": "Is that too much to ask?",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p329_009",
+   "path": "data/processed/owners/vctk-p329/held_p329_009.wav",
+   "text": "There is , according to legend, a boiling pot of gold at one end.",
+   "duration_s": 4.567
+  },
+  {
+   "utt_id": "p329_044",
+   "path": "data/processed/owners/vctk-p329/held_p329_044.wav",
+   "text": "Normally, they have been a pack of lies.",
+   "duration_s": 3.107
+  },
+  {
+   "utt_id": "p329_024",
+   "path": "data/processed/owners/vctk-p329/held_p329_024.wav",
+   "text": "This is a very common type of bow, one showing mainly red and yellow, with little or no green or blue.",
+   "duration_s": 7.624
+  },
+  {
+   "utt_id": "p329_364",
+   "path": "data/processed/owners/vctk-p329/held_p329_364.wav",
+   "text": "We didn't enjoy the first game, but today they were excellent.",
+   "duration_s": 3.88
+  },
+  {
+   "utt_id": "p329_363",
+   "path": "data/processed/owners/vctk-p329/held_p329_363.wav",
+   "text": "It is playing long, but it is also in beautiful condition.",
+   "duration_s": 3.879
+  },
+  {
+   "utt_id": "p329_085",
+   "path": "data/processed/owners/vctk-p329/held_p329_085.wav",
+   "text": "There are no excuses.",
+   "duration_s": 2.351
+  },
+  {
+   "utt_id": "p329_344",
+   "path": "data/processed/owners/vctk-p329/held_p329_344.wav",
+   "text": "Our house was very small.",
+   "duration_s": 2.399
+  },
+  {
+   "utt_id": "p329_108",
+   "path": "data/processed/owners/vctk-p329/held_p329_108.wav",
+   "text": "It may be argued.",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p329_163",
+   "path": "data/processed/owners/vctk-p329/held_p329_163.wav",
+   "text": "Trading Places was too obvious.",
+   "duration_s": 2.684
+  },
+  {
+   "utt_id": "p329_334",
+   "path": "data/processed/owners/vctk-p329/held_p329_334.wav",
+   "text": "That is not the way we should operate.",
+   "duration_s": 2.729
+  },
+  {
+   "utt_id": "p329_314",
+   "path": "data/processed/owners/vctk-p329/held_p329_314.wav",
+   "text": "However, in October another partnership was announced.",
+   "duration_s": 3.593
+  },
+  {
+   "utt_id": "p329_214",
+   "path": "data/processed/owners/vctk-p329/held_p329_214.wav",
+   "text": "However, they continued in their pursuit of victory.",
+   "duration_s": 3.228
+  },
+  {
+   "utt_id": "p329_378",
+   "path": "data/processed/owners/vctk-p329/held_p329_378.wav",
+   "text": "I see no reason for them to be.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p329_230",
+   "path": "data/processed/owners/vctk-p329/held_p329_230.wav",
+   "text": "Several hundred people attended yesterday.",
+   "duration_s": 3.048
+  },
+  {
+   "utt_id": "p329_058",
+   "path": "data/processed/owners/vctk-p329/held_p329_058.wav",
+   "text": "I have had no social life at all.",
+   "duration_s": 2.658
+  },
+  {
+   "utt_id": "p329_116",
+   "path": "data/processed/owners/vctk-p329/held_p329_116.wav",
+   "text": "She had been sexually assaulted.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p329_050",
+   "path": "data/processed/owners/vctk-p329/held_p329_050.wav",
+   "text": "Thames Valley police decided not to prosecute.",
+   "duration_s": 3.45
+  },
+  {
+   "utt_id": "p329_310",
+   "path": "data/processed/owners/vctk-p329/held_p329_310.wav",
+   "text": "The campaign was raucous.",
+   "duration_s": 2.711
+  },
+  {
+   "utt_id": "p329_004",
+   "path": "data/processed/owners/vctk-p329/held_p329_004.wav",
+   "text": "We also need a small plastic snake and a big toy frog for the kids.",
+   "duration_s": 5.8
+  },
+  {
+   "utt_id": "p329_245",
+   "path": "data/processed/owners/vctk-p329/held_p329_245.wav",
+   "text": "We went on to become very successful.",
+   "duration_s": 2.984
+  },
+  {
+   "utt_id": "p329_360",
+   "path": "data/processed/owners/vctk-p329/held_p329_360.wav",
+   "text": "No, is the answer to your first question.",
+   "duration_s": 3.076
+  },
+  {
+   "utt_id": "p329_333",
+   "path": "data/processed/owners/vctk-p329/held_p329_333.wav",
+   "text": "Overall, though, it has been a pretty good week.",
+   "duration_s": 3.136
+  },
+  {
+   "utt_id": "p329_094",
+   "path": "data/processed/owners/vctk-p329/held_p329_094.wav",
+   "text": "Nothing like this has ever happened here before.",
+   "duration_s": 3.19
+  },
+  {
+   "utt_id": "p329_048",
+   "path": "data/processed/owners/vctk-p329/held_p329_048.wav",
+   "text": "He was just a journalist.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p329_125",
+   "path": "data/processed/owners/vctk-p329/held_p329_125.wav",
+   "text": "More patience and composure was required.",
+   "duration_s": 3.464
+  },
+  {
+   "utt_id": "p329_393",
+   "path": "data/processed/owners/vctk-p329/held_p329_393.wav",
+   "text": "My father died in childbirth.",
+   "duration_s": 2.661
+  },
+  {
+   "utt_id": "p329_424",
+   "path": "data/processed/owners/vctk-p329/held_p329_424.wav",
+   "text": "In this case, the farmer had actually given permission.",
+   "duration_s": 3.816
+  },
+  {
+   "utt_id": "p329_031",
+   "path": "data/processed/owners/vctk-p329/held_p329_031.wav",
+   "text": "I had found my vision.",
+   "duration_s": 2.255
+  },
+  {
+   "utt_id": "p329_304",
+   "path": "data/processed/owners/vctk-p329/held_p329_304.wav",
+   "text": "She had kept the news from him.",
+   "duration_s": 2.408
+  },
+  {
+   "utt_id": "p329_190",
+   "path": "data/processed/owners/vctk-p329/held_p329_190.wav",
+   "text": "Who is going to be penalised?",
+   "duration_s": 2.201
+  },
+  {
+   "utt_id": "p329_066",
+   "path": "data/processed/owners/vctk-p329/held_p329_066.wav",
+   "text": "Apart from that, they would not be making any comment.",
+   "duration_s": 3.585
+  },
+  {
+   "utt_id": "p329_171",
+   "path": "data/processed/owners/vctk-p329/held_p329_171.wav",
+   "text": "Tony Blair, can you see her face?",
+   "duration_s": 2.424
+  },
+  {
+   "utt_id": "p329_127",
+   "path": "data/processed/owners/vctk-p329/held_p329_127.wav",
+   "text": "There is no smoking gun.",
+   "duration_s": 2.323
+  },
+  {
+   "utt_id": "p329_054",
+   "path": "data/processed/owners/vctk-p329/held_p329_054.wav",
+   "text": "She has a wonderful mind.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p329_197",
+   "path": "data/processed/owners/vctk-p329/held_p329_197.wav",
+   "text": "Just see where the blood is coming from.",
+   "duration_s": 2.573
+  },
+  {
+   "utt_id": "p329_172",
+   "path": "data/processed/owners/vctk-p329/held_p329_172.wav",
+   "text": "You probably have never seen them before.",
+   "duration_s": 2.569
+  },
+  {
+   "utt_id": "p329_138",
+   "path": "data/processed/owners/vctk-p329/held_p329_138.wav",
+   "text": "The Devil is the creator of weapons.",
+   "duration_s": 3.144
+  },
+  {
+   "utt_id": "p329_111",
+   "path": "data/processed/owners/vctk-p329/held_p329_111.wav",
+   "text": "They agree to meet.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p329_373",
+   "path": "data/processed/owners/vctk-p329/held_p329_373.wav",
+   "text": "They probably expected something special from me.",
+   "duration_s": 3.231
+  },
+  {
+   "utt_id": "p329_385",
+   "path": "data/processed/owners/vctk-p329/held_p329_385.wav",
+   "text": "We knew their goalkeeper would take a chance.",
+   "duration_s": 2.526
+  },
+  {
+   "utt_id": "p329_070",
+   "path": "data/processed/owners/vctk-p329/held_p329_070.wav",
+   "text": "It was not the greatest performance, but it was effective.",
+   "duration_s": 3.656
+  },
+  {
+   "utt_id": "p329_300",
+   "path": "data/processed/owners/vctk-p329/held_p329_300.wav",
+   "text": "In all cases computer equipment was seized.",
+   "duration_s": 3.559
+  },
+  {
+   "utt_id": "p329_083",
+   "path": "data/processed/owners/vctk-p329/held_p329_083.wav",
+   "text": "I don't know why she is not here.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p329_279",
+   "path": "data/processed/owners/vctk-p329/held_p329_279.wav",
+   "text": "That's a very strong element.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p329_299",
+   "path": "data/processed/owners/vctk-p329/held_p329_299.wav",
+   "text": "This is a long-term discussion paper.",
+   "duration_s": 2.985
+  },
+  {
+   "utt_id": "p329_072",
+   "path": "data/processed/owners/vctk-p329/held_p329_072.wav",
+   "text": "Partly, but only partly, this is their own fault.",
+   "duration_s": 3.573
+  },
+  {
+   "utt_id": "p329_356",
+   "path": "data/processed/owners/vctk-p329/held_p329_356.wav",
+   "text": "We do not expect any surplus.",
+   "duration_s": 2.633
+  },
+  {
+   "utt_id": "p329_265",
+   "path": "data/processed/owners/vctk-p329/held_p329_265.wav",
+   "text": "The reason is the thought of Olympic gold.",
+   "duration_s": 3.233
+  },
+  {
+   "utt_id": "p329_123",
+   "path": "data/processed/owners/vctk-p329/held_p329_123.wav",
+   "text": "They are so easy for youngsters to open.",
+   "duration_s": 3.096
+  },
+  {
+   "utt_id": "p329_047",
+   "path": "data/processed/owners/vctk-p329/held_p329_047.wav",
+   "text": "The bill would be massive.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p329_296",
+   "path": "data/processed/owners/vctk-p329/held_p329_296.wav",
+   "text": "That would have been too easy.",
+   "duration_s": 2.188
+  },
+  {
+   "utt_id": "p329_347",
+   "path": "data/processed/owners/vctk-p329/held_p329_347.wav",
+   "text": "Clearly, it is time to meet this young man.",
+   "duration_s": 2.905
+  },
+  {
+   "utt_id": "p329_275",
+   "path": "data/processed/owners/vctk-p329/held_p329_275.wav",
+   "text": "From a marketing standpoint, you can understand their concern.",
+   "duration_s": 4.056
+  },
+  {
+   "utt_id": "p329_365",
+   "path": "data/processed/owners/vctk-p329/held_p329_365.wav",
+   "text": "We have been preparing all year.",
+   "duration_s": 2.664
+  },
+  {
+   "utt_id": "p329_164",
+   "path": "data/processed/owners/vctk-p329/held_p329_164.wav",
+   "text": "What if the confession is, after all, a fake?",
+   "duration_s": 3.382
+  },
+  {
+   "utt_id": "p329_071",
+   "path": "data/processed/owners/vctk-p329/held_p329_071.wav",
+   "text": "Europe has lost its way under the socialists.",
+   "duration_s": 3.321
+  },
+  {
+   "utt_id": "p329_282",
+   "path": "data/processed/owners/vctk-p329/held_p329_282.wav",
+   "text": "He was at home with his pals.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p329_326",
+   "path": "data/processed/owners/vctk-p329/held_p329_326.wav",
+   "text": "There was barely a handful of chances.",
+   "duration_s": 3.289
+  }
+ ]
+}

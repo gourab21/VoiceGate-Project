@@ -1,0 +1,20 @@
+# Main CM: wav2vec2 XLS-R 300M front end + AASIST graph back end, fine-tuned end to end.
+name: xlsr_aasist
+model: xlsr_aasist
+seed: 0
+batch: 28
+accum: 1
+epochs: 10
+patience: 3
+lr_frontend: 1.0e-6
+lr_backend: 1.0e-4
+lr_floor: 0.05
+weight_decay: 1.0e-4
+clip_norm: 5.0
+grad_checkpoint: false
+workers: 16
+dev_subset: 20000
+limit_train: 0
+save_every: 500
+log_every: 100
+augment: {rir: 0.2, noise: 0.3, rawboost: 0.5, codec: 0.3}

@@ -1,0 +1,6 @@
+experiment: E0
+split: dev          # prompts may only be adjusted on dev
+variant: genuine
+modes: [oracle, tts]
+concurrency: 16
+limit: 0            # 0 = all commands

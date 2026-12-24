@@ -1,0 +1,362 @@
+{
+ "owner_id": "ls-4970",
+ "corpus": "librispeech",
+ "speaker_id": "4970",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-4970/enroll_gate.wav",
+   "text": "AND IF I HAD A FORTUNE WOULD THEE WANT ME TO LEAD A USELESS LIFE WELL I'M GOING AS AN ENGINEER YOU CAN GO AS ONE IF I GO TO MEETING AT ALL I LIKE BEST TO SIT IN THE QUIET OLD HOUSE IN GERMANTOWN WHERE THE WINDOWS ARE ALL OPEN AND I CAN SEE THE TREES AND HEAR THE STIR OF THE LEAVES HE KNEW HIS UNCLE WOULD BE GLAD TO HEAR THAT HE HAD AT LAST TURNED HIS THOUGHTS TO A PRACTICAL MATTER YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY",
+   "source_utts": [
+    "4970-29095-0035",
+    "4970-29093-0014",
+    "4970-29095-0026",
+    "4970-29093-0022",
+    "4970-29093-0000"
+   ],
+   "duration_s": 29.641
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-4970/ref_3.wav",
+   "text": "THEE STUDY MEDICINE",
+   "source_utts": [
+    "4970-29095-0010"
+   ],
+   "duration_s": 2.532
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-4970/ref_10.wav",
+   "text": "IS HE GOING TO START A DAILY NEWSPAPER AMONG THE KICK A POOS HE WAS UNABLE TO DECIDE EXACTLY WHAT IT SHOULD BE NO ITS NOT TOO SOON",
+   "source_utts": [
+    "4970-29095-0029",
+    "4970-29093-0004",
+    "4970-29093-0016"
+   ],
+   "duration_s": 9.954
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-4970/ref_30.wav",
+   "text": "SHE TRIED THIS MORNING AN AIR OR TWO UPON THE PIANO SANG A SIMPLE SONG IN A SWEET BUT SLIGHTLY METALLIC VOICE AND THEN SEATING HERSELF BY THE OPEN WINDOW READ PHILIP'S LETTER I HAVE NOT ASKED HIM RUTH REPLIED WITH A LOOK THAT MIGHT IMPLY THAT SHE WAS ONE OF THOSE DETERMINED LITTLE BODIES WHO FIRST MADE UP HER OWN MIND AND THEN COMPELLED OTHERS TO MAKE UP THEIRS IN ACCORDANCE WITH HERS",
+   "source_utts": [
+    "4970-29095-0001",
+    "4970-29095-0007"
+   ],
+   "duration_s": 28.648
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "4970-29093-0009",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0009.wav",
+   "text": "PHILIP THEREFORE READ DILIGENTLY IN THE ASTOR LIBRARY PLANNED LITERARY WORKS THAT SHOULD COMPEL ATTENTION AND NURSED HIS GENIUS",
+   "duration_s": 9.076
+  },
+  {
+   "utt_id": "4970-29095-0027",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0027.wav",
+   "text": "IT'S SUCH A CRUSH AT THE YEARLY MEETING AT ARCH STREET AND THEN THERE'S THE ROW OF SLEEK LOOKING YOUNG MEN WHO LINE THE CURBSTONE AND STARE AT US AS WE COME OUT",
+   "duration_s": 9.795
+  },
+  {
+   "utt_id": "4970-29093-0003",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0003.wav",
+   "text": "THE MODEST FELLOW WOULD HAVE LIKED FAME THRUST UPON HIM FOR SOME WORTHY ACHIEVEMENT IT MIGHT BE FOR A BOOK OR FOR THE SKILLFUL MANAGEMENT OF SOME GREAT NEWSPAPER OR FOR SOME DARING EXPEDITION LIKE THAT OF LIEUTENANT STRAIN OR DOCTOR KANE",
+   "duration_s": 15.311
+  },
+  {
+   "utt_id": "4970-29095-0002",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0002.wav",
+   "text": "WELL MOTHER SAID THE YOUNG STUDENT LOOKING UP WITH A SHADE OF IMPATIENCE",
+   "duration_s": 5.404
+  },
+  {
+   "utt_id": "4970-29095-0032",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0032.wav",
+   "text": "BUT PHILIP IS HONEST AND HE HAS TALENT ENOUGH IF HE WILL STOP SCRIBBLING TO MAKE HIS WAY",
+   "duration_s": 6.61
+  },
+  {
+   "utt_id": "4970-29095-0003",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0003.wav",
+   "text": "I HOPE THEE TOLD THE ELDERS THAT FATHER AND I ARE RESPONSIBLE FOR THE PIANO AND THAT MUCH AS THEE LOVES MUSIC THEE IS NEVER IN THE ROOM WHEN IT IS PLAYED",
+   "duration_s": 9.912
+  },
+  {
+   "utt_id": "4970-29095-0011",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0011.wav",
+   "text": "DOES THEE THINK THEE COULD STAND IT SIX MONTHS",
+   "duration_s": 3.355
+  },
+  {
+   "utt_id": "4970-29093-0006",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0006.wav",
+   "text": "LAW SEEMED TO HIM WELL ENOUGH AS A SCIENCE BUT HE NEVER COULD DISCOVER A PRACTICAL CASE WHERE IT APPEARED TO HIM WORTH WHILE TO GO TO LAW AND ALL THE CLIENTS WHO STOPPED WITH THIS NEW CLERK IN THE ANTE ROOM OF THE LAW OFFICE WHERE HE WAS WRITING PHILIP INVARIABLY ADVISED TO SETTLE NO MATTER HOW BUT SETTLE GREATLY TO THE DISGUST OF HIS EMPLOYER WHO KNEW THAT JUSTICE BETWEEN MAN AND MAN COULD ONLY BE ATTAINED BY THE RECOGNIZED PROCESSES WITH THE ATTENDANT FEES",
+   "duration_s": 29.556
+  },
+  {
+   "utt_id": "4970-29095-0031",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0031.wav",
+   "text": "HE DOESN'T SAY EXACTLY WHAT IT IS SAID RUTH A LITTLE DUBIOUSLY BUT IT'S SOMETHING ABOUT LAND AND RAILROADS AND THEE KNOWS FATHER THAT FORTUNES ARE MADE NOBODY KNOWS EXACTLY HOW IN A NEW COUNTRY",
+   "duration_s": 14.974
+  },
+  {
+   "utt_id": "4970-29093-0021",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0021.wav",
+   "text": "I WAS AFRAID IT WAS NEARER HOME",
+   "duration_s": 2.425
+  },
+  {
+   "utt_id": "4970-29093-0023",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0023.wav",
+   "text": "HE WELL KNEW THE PERILS OF THE FRONTIER THE SAVAGE STATE OF SOCIETY THE LURKING INDIANS AND THE DANGERS OF FEVER",
+   "duration_s": 8.058
+  },
+  {
+   "utt_id": "4970-29093-0008",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0008.wav",
+   "text": "HE WANTED TO BEGIN AT THE TOP OF THE LADDER",
+   "duration_s": 3.464
+  },
+  {
+   "utt_id": "4970-29095-0037",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0037.wav",
+   "text": "BUT THAT WISE AND PLACID WOMAN UNDERSTOOD THE SWEET REBEL A GREAT DEAL BETTER THAN RUTH UNDERSTOOD HERSELF",
+   "duration_s": 6.809
+  },
+  {
+   "utt_id": "4970-29093-0012",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0012.wav",
+   "text": "BUT PHILIP DID AFFORD IT AND HE WROTE THANKING HIS FRIENDS AND DECLINING BECAUSE HE SAID THE POLITICAL SCHEME WOULD FAIL AND OUGHT TO FAIL",
+   "duration_s": 8.57
+  },
+  {
+   "utt_id": "4970-29095-0033",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0033.wav",
+   "text": "WHAT A BOX WOMEN ARE PUT INTO MEASURED FOR IT AND PUT IN YOUNG IF WE GO ANYWHERE IT'S IN A BOX VEILED AND PINIONED AND SHUT IN BY DISABILITIES",
+   "duration_s": 12.025
+  },
+  {
+   "utt_id": "4970-29093-0010",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0010.wav",
+   "text": "HE HAD NO FRIEND WISE ENOUGH TO TELL HIM TO STEP INTO THE DORKING CONVENTION THEN IN SESSION MAKE A SKETCH OF THE MEN AND WOMEN ON THE PLATFORM AND TAKE IT TO THE EDITOR OF THE DAILY GRAPEVINE AND SEE WHAT HE COULD GET A LINE FOR IT",
+   "duration_s": 14.192
+  },
+  {
+   "utt_id": "4970-29095-0009",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0009.wav",
+   "text": "MARGARET BOLTON ALMOST LOST FOR A MOMENT HER HABITUAL PLACIDITY",
+   "duration_s": 5.492
+  },
+  {
+   "utt_id": "4970-29095-0017",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0017.wav",
+   "text": "THE SIGHT SEERS RETURNED IN HIGH SPIRITS FROM THE CITY",
+   "duration_s": 3.854
+  },
+  {
+   "utt_id": "4970-29095-0016",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0016.wav",
+   "text": "RUTH SAT QUITE STILL FOR A TIME WITH FACE INTENT AND FLUSHED IT WAS OUT NOW",
+   "duration_s": 6.869
+  },
+  {
+   "utt_id": "4970-29093-0020",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0020.wav",
+   "text": "WHY IT'S IN MISSOURI SOMEWHERE ON THE FRONTIER I THINK WE'LL GET A MAP",
+   "duration_s": 5.472
+  },
+  {
+   "utt_id": "4970-29095-0020",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0020.wav",
+   "text": "THERE CERTAINLY WAS NO END TO IT AND EVEN RUTH WAS PHILADELPHIAN ENOUGH TO BELIEVE THAT A STREET OUGHT NOT TO HAVE ANY END OR ARCHITECTURAL POINT UPON WHICH THE WEARY EYE COULD REST",
+   "duration_s": 12.353
+  },
+  {
+   "utt_id": "4970-29095-0012",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0012.wav",
+   "text": "AND BESIDES SUPPOSE THEE DOES LEARN MEDICINE",
+   "duration_s": 4.628
+  },
+  {
+   "utt_id": "4970-29095-0028",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0028.wav",
+   "text": "HE DOESN'T SAY BUT IT'S ON THE FRONTIER AND ON THE MAP EVERYTHING BEYOND IT IS MARKED INDIANS AND DESERT AND LOOKS AS DESOLATE AS A WEDNESDAY MEETING HUMPH IT WAS TIME FOR HIM TO DO SOMETHING",
+   "duration_s": 14.562
+  },
+  {
+   "utt_id": "4970-29095-0018",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0018.wav",
+   "text": "RUTH ASKED THE ENTHUSIASTS IF THEY WOULD LIKE TO LIVE IN SUCH A SOUNDING MAUSOLEUM WITH ITS GREAT HALLS AND ECHOING ROOMS AND NO COMFORTABLE PLACE IN IT FOR THE ACCOMMODATION OF ANY BODY",
+   "duration_s": 12.032
+  },
+  {
+   "utt_id": "4970-29095-0034",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0034.wav",
+   "text": "WHY SHOULD I RUST AND BE STUPID AND SIT IN INACTION BECAUSE I AM A GIRL",
+   "duration_s": 5.81
+  },
+  {
+   "utt_id": "4970-29095-0022",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0022.wav",
+   "text": "IS THEE GOING TO THE YEARLY MEETING RUTH ASKED ONE OF THE GIRLS",
+   "duration_s": 4.689
+  },
+  {
+   "utt_id": "4970-29093-0018",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0018.wav",
+   "text": "THE TWO YOUNG MEN WHO WERE BY THIS TIME FULL OF THE ADVENTURE WENT DOWN TO THE WALL STREET OFFICE OF HENRY'S UNCLE AND HAD A TALK WITH THAT WILY OPERATOR",
+   "duration_s": 9.511
+  },
+  {
+   "utt_id": "4970-29093-0013",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0013.wav",
+   "text": "AND HE WENT BACK TO HIS BOOKS AND TO HIS WAITING FOR AN OPENING LARGE ENOUGH FOR HIS DIGNIFIED ENTRANCE INTO THE LITERARY WORLD",
+   "duration_s": 7.902
+  },
+  {
+   "utt_id": "4970-29095-0013",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0013.wav",
+   "text": "I WILL PRACTICE IT",
+   "duration_s": 1.872
+  },
+  {
+   "utt_id": "4970-29093-0015",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0015.wav",
+   "text": "YOU CAN BEGIN BY CARRYING A ROD AND PUTTING DOWN THE FIGURES",
+   "duration_s": 3.325
+  },
+  {
+   "utt_id": "4970-29095-0008",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0008.wav",
+   "text": "MOTHER I'M GOING TO STUDY MEDICINE",
+   "duration_s": 3.04
+  },
+  {
+   "utt_id": "4970-29093-0007",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0007.wav",
+   "text": "IT IS SUCH A NOBLE AMBITION THAT IT IS A PITY IT HAS USUALLY SUCH A SHALLOW FOUNDATION",
+   "duration_s": 6.919
+  },
+  {
+   "utt_id": "4970-29095-0015",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0015.wav",
+   "text": "IF I CAN GET PATIENTS",
+   "duration_s": 2.284
+  },
+  {
+   "utt_id": "4970-29095-0038",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0038.wav",
+   "text": "RUTH WAS GLAD TO HEAR THAT PHILIP HAD MADE A PUSH INTO THE WORLD AND SHE WAS SURE THAT HIS TALENT AND COURAGE WOULD MAKE A WAY FOR HIM",
+   "duration_s": 8.664
+  },
+  {
+   "utt_id": "4970-29095-0004",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0004.wav",
+   "text": "I HEARD FATHER TELL COUSIN ABNER THAT HE WAS WHIPPED SO OFTEN FOR WHISTLING WHEN HE WAS A BOY THAT HE WAS DETERMINED TO HAVE WHAT COMPENSATION HE COULD GET NOW",
+   "duration_s": 9.566
+  },
+  {
+   "utt_id": "4970-29093-0001",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0001.wav",
+   "text": "TO THE YOUNG AMERICAN HERE OR ELSEWHERE THE PATHS TO FORTUNE ARE INNUMERABLE AND ALL OPEN THERE IS INVITATION IN THE AIR AND SUCCESS IN ALL HIS WIDE HORIZON",
+   "duration_s": 11.78
+  },
+  {
+   "utt_id": "4970-29093-0011",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0011.wav",
+   "text": "O VERY WELL SAID GRINGO TURNING AWAY WITH A SHADE OF CONTEMPT YOU'LL FIND IF YOU ARE GOING INTO LITERATURE AND NEWSPAPER WORK THAT YOU CAN'T AFFORD A CONSCIENCE LIKE THAT",
+   "duration_s": 11.374
+  },
+  {
+   "utt_id": "4970-29095-0030",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0030.wav",
+   "text": "FATHER THEE'S UNJUST TO PHILIP HE'S GOING INTO BUSINESS",
+   "duration_s": 4.498
+  },
+  {
+   "utt_id": "4970-29093-0005",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0005.wav",
+   "text": "SOMETIMES HE THOUGHT HE WOULD LIKE TO STAND IN A CONSPICUOUS PULPIT AND HUMBLY PREACH THE GOSPEL OF REPENTANCE AND IT EVEN CROSSED HIS MIND THAT IT WOULD BE NOBLE TO GIVE HIMSELF TO A MISSIONARY LIFE TO SOME BENIGHTED REGION WHERE THE DATE PALM GROWS AND THE NIGHTINGALE'S VOICE IS IN TUNE AND THE BUL BUL SINGS ON THE OFF NIGHTS",
+   "duration_s": 22.052
+  },
+  {
+   "utt_id": "4970-29095-0025",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0025.wav",
+   "text": "AND THEE WON'T GO WHY SHOULD I",
+   "duration_s": 3.722
+  },
+  {
+   "utt_id": "4970-29095-0006",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0006.wav",
+   "text": "IS THY FATHER WILLING THEE SHOULD GO AWAY TO A SCHOOL OF THE WORLD'S PEOPLE",
+   "duration_s": 4.468
+  },
+  {
+   "utt_id": "4970-29095-0021",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0021.wav",
+   "text": "BUT NEITHER SAINT GIRARD NOR BROAD STREET NEITHER WONDERS OF THE MINT NOR THE GLORIES OF THE HALL WHERE THE GHOSTS OF OUR FATHERS SIT ALWAYS SIGNING THE DECLARATION IMPRESSED THE VISITORS SO MUCH AS THE SPLENDORS OF THE CHESTNUT STREET WINDOWS AND THE BARGAINS ON EIGHTH STREET",
+   "duration_s": 19.752
+  },
+  {
+   "utt_id": "4970-29095-0000",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0000.wav",
+   "text": "SHE WAS TIRED OF OTHER THINGS",
+   "duration_s": 2.821
+  },
+  {
+   "utt_id": "4970-29093-0017",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0017.wav",
+   "text": "I'VE BEEN READY TO GO ANYWHERE FOR SIX MONTHS",
+   "duration_s": 2.853
+  },
+  {
+   "utt_id": "4970-29095-0005",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0005.wav",
+   "text": "THY WAYS GREATLY TRY ME RUTH AND ALL THY RELATIONS",
+   "duration_s": 4.542
+  },
+  {
+   "utt_id": "4970-29095-0024",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0024.wav",
+   "text": "IT HAS OCCUPIED MOTHER A LONG TIME TO FIND AT THE SHOPS THE EXACT SHADE FOR HER NEW BONNET",
+   "duration_s": 6.04
+  },
+  {
+   "utt_id": "4970-29093-0002",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0002.wav",
+   "text": "HE HAS NO TRADITIONS TO BIND HIM OR GUIDE HIM AND HIS IMPULSE IS TO BREAK AWAY FROM THE OCCUPATION HIS FATHER HAS FOLLOWED AND MAKE A NEW WAY FOR HIMSELF",
+   "duration_s": 10.686
+  },
+  {
+   "utt_id": "4970-29095-0019",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0019.wav",
+   "text": "AND THEN THERE WAS BROAD STREET",
+   "duration_s": 2.649
+  },
+  {
+   "utt_id": "4970-29093-0019",
+   "path": "data/processed/owners/ls-4970/held_4970-29093-0019.wav",
+   "text": "THE NIGHT WAS SPENT IN PACKING UP AND WRITING LETTERS FOR PHILIP WOULD NOT TAKE SUCH AN IMPORTANT STEP WITHOUT INFORMING HIS FRIENDS",
+   "duration_s": 7.362
+  },
+  {
+   "utt_id": "4970-29095-0014",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0014.wav",
+   "text": "WHERE THEE AND THY FAMILY ARE KNOWN",
+   "duration_s": 3.152
+  },
+  {
+   "utt_id": "4970-29095-0023",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0023.wav",
+   "text": "I HAVE NOTHING TO WEAR REPLIED THAT DEMURE PERSON",
+   "duration_s": 3.893
+  },
+  {
+   "utt_id": "4970-29095-0036",
+   "path": "data/processed/owners/ls-4970/held_4970-29095-0036.wav",
+   "text": "HAS THEE CONSULTED THY MOTHER ABOUT A CAREER I SUPPOSE IT IS A CAREER THEE WANTS",
+   "duration_s": 5.25
+  }
+ ]
+}

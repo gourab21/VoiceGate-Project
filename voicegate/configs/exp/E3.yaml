@@ -1,0 +1,5 @@
+experiment: E3
+split: test
+plan_run: E2_20261204-161542   # `none` rows of this run give the agent's planned calls (plan once, gate offline)
+gates: [none, wake_asv, static_asv_cm, challenge_no_cm, always_challenge, voicegate]
+seed: 0

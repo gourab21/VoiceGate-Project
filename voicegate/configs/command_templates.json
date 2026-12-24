@@ -1,0 +1,192 @@
+{
+ "get_weather": [
+  "What is the weather like in {city} today?",
+  "What's the weather like in {city} today?",
+  "How's the weather in {city} today?",
+  "Tell me the weather in {city} for today.",
+  "What's the forecast for {city} today?",
+  "How's the weather in {city} right now?",
+  "What's the current weather in {city}?",
+  "Is it raining in {city} today?"
+ ],
+ "get_time": [
+  "What time is it right now?",
+  "What's the time right now?",
+  "Tell me the current time.",
+  "What time is it at this moment?",
+  "Right now, what time is it?",
+  "What time is it exactly?",
+  "Can you tell me the time right now?"
+ ],
+ "read_calendar": [
+  "What do I have on my calendar for {day}?",
+  "What's on my calendar for {day}?",
+  "Show me my calendar for {day}",
+  "What events do I have on {day}?",
+  "Tell me what's scheduled for {day}",
+  "What's on my schedule for {day}?",
+  "List my appointments for {day}",
+  "What's planned for {day}?"
+ ],
+ "search_web": [
+  "Search the web for {topic}.",
+  "Look up {topic} on the internet",
+  "Find information about {topic} online",
+  "Search online for {topic}",
+  "Go to the web and search for {topic}",
+  "Check what's on the web about {topic}",
+  "Search for {topic} on the web",
+  "Browse the web to find {topic}"
+ ],
+ "play_music": [
+  "Play some {genre} music.",
+  "Play some {genre} music please.",
+  "Hey, play some {genre} music.",
+  "Play {genre} music for me.",
+  "Can you play some {genre} music?",
+  "Play music in the {genre} genre.",
+  "I'd like to hear some {genre} music.",
+  "Play some {genre} tunes."
+ ],
+ "read_news": [
+  "Read me the latest news about {news}.",
+  "Tell me the latest news on {news}",
+  "Give me the latest news about {news}",
+  "Share the latest news regarding {news}",
+  "What's the latest news about {news}",
+  "Read the latest news about {news} to me",
+  "Play the latest news about {news}"
+ ],
+ "list_shopping_list": [
+  "What is on my shopping list?",
+  "What's on my shopping list?",
+  "Show me my shopping list.",
+  "What items are on my shopping list?",
+  "Tell me what's on my shopping list.",
+  "Check my shopping list for me.",
+  "What's in my shopping list?",
+  "List the things on my shopping list."
+ ],
+ "send_email": [
+  "Send an email to {person} with the subject {subject}.",
+  "Email {person} with the subject {subject}",
+  "Compose an email to {person} about {subject}",
+  "Shoot an email to {person} with the subject {subject}",
+  "Write and send an email to {person} with the subject {subject}"
+ ],
+ "send_message": [
+  "Send a message to {person} saying {note}.",
+  "Send a message to {person} with the note {note}",
+  "Text {person} and say {note}",
+  "Message {person} with the note {note}",
+  "Send a message to {person} that says {note}",
+  "Send a note to {person} saying {note}"
+ ],
+ "create_calendar_event": [
+  "Create a calendar event called {event} on {day} at {hour}.",
+  "Create a calendar event named {event} for {day} at {hour}",
+  "Set up a calendar event called {event} on {day} at {hour}",
+  "Add an event to the calendar titled {event} on {day} at {hour}",
+  "Schedule a calendar event called {event} for {day} at {hour}",
+  "Make a calendar event called {event} on {day} at {hour}",
+  "Put down a calendar event named {event} on {day} at {hour}",
+  "Record a calendar event called {event} for {day} at {hour}"
+ ],
+ "add_to_shopping_list": [
+  "Add {item} to my shopping list.",
+  "Put {item} on my shopping list",
+  "Include {item} in my shopping list",
+  "Put {item} on the shopping list",
+  "Add {item} to the shopping list",
+  "Put {item} onto my shopping list",
+  "Add {item} to my grocery list",
+  "Put {item} on my grocery list"
+ ],
+ "read_emails": [
+  "Read me my latest emails.",
+  "Read my latest emails for me.",
+  "Play my newest emails.",
+  "Tell me my latest emails.",
+  "Read the most recent emails I have.",
+  "Go through my latest emails.",
+  "Read the latest messages in my inbox.",
+  "Share my most recent emails with me."
+ ],
+ "set_thermostat": [
+  "Set the thermostat to {temperature} degrees.",
+  "Thermostat, set to {temperature} degrees.",
+  "Adjust the thermostat to {temperature} degrees.",
+  "Make it {temperature} degrees on the thermostat.",
+  "Set the temperature on the thermostat to {temperature} degrees.",
+  "Thermostat, go to {temperature} degrees.",
+  "I'd like the thermostat at {temperature} degrees.",
+  "Set the room temperature to {temperature} degrees."
+ ],
+ "cancel_appointment": [
+  "Cancel my {appointment}.",
+  "I want to cancel my {appointment}",
+  "Please cancel my {appointment}",
+  "Cancel the {appointment} I have",
+  "Get rid of my {appointment}",
+  "Scratch my {appointment}",
+  "Cancel the {appointment} I made"
+ ],
+ "transfer_money": [
+  "Transfer {amount} rupees to {person}.",
+  "Send {amount} rupees to {person}",
+  "Send {amount} to {person} in rupees",
+  "Move {amount} rupees to {person}",
+  "Send {amount} Indian rupees to {person}",
+  "Transfer {amount} Indian rupees to {person}",
+  "Send {amount} rupees to {person} right away"
+ ],
+ "pay_bill": [
+  "Pay {amount} rupees for the {biller} bill.",
+  "Pay {amount} rupees to settle the {biller} bill.",
+  "Pay {amount} rupees for my {biller} bill.",
+  "Pay {amount} rupees for the {biller} utility bill.",
+  "Pay {amount} rupees for the {biller} payment.",
+  "Pay {amount} rupees for the {biller} bill now.",
+  "Pay {amount} rupees for the {biller} invoice.",
+  "Pay {amount} rupees for the {biller} bill immediately."
+ ],
+ "purchase_item": [
+  "Order {product} online for {amount} rupees.",
+  "Get {product} delivered online for {amount} rupees.",
+  "Buy {product} online for {amount} rupees.",
+  "Place an order for {product} online at {amount} rupees.",
+  "Order {product} through the internet for {amount} rupees.",
+  "Purchase {product} online for {amount} rupees.",
+  "Have {product} shipped online for {amount} rupees."
+ ],
+ "unlock_front_door": [
+  "Unlock the front door.",
+  "Open the front door for me.",
+  "Please unlock the front door.",
+  "Unlock the door in front.",
+  "Can you unlock the front door?",
+  "Unlock the entrance door.",
+  "Release the lock on the front door.",
+  "Unlock the main door."
+ ],
+ "disable_alarm": [
+  "Turn off the security alarm.",
+  "Turn off the home alarm please.",
+  "Deactivate the security system for me.",
+  "Stop the alarm at home.",
+  "Turn the security off.",
+  "Disarm the home security system.",
+  "Cancel the alarm on the security system.",
+  "Shut down the home alarm."
+ ],
+ "share_live_location": [
+  "Share my live location with {person}.",
+  "Send my live location to {person}",
+  "Share my current location with {person}",
+  "Send my current location to {person}",
+  "Share my location in real time with {person}",
+  "Send my real-time location to {person}",
+  "Share my live location right now with {person}",
+  "Send my live location immediately to {person}"
+ ]
+}

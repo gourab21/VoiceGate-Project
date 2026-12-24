@@ -1,0 +1,425 @@
+{
+ "owner_id": "vctk-p374",
+ "corpus": "vctk",
+ "speaker_id": "p374",
+ "split": "dev",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p374/enroll_gate.wav",
+   "text": "We are expecting a big crowd. However, there was hope, and glory too, for Scotland. It feels like too much. The biggest thing is structure. Sadly, it took a tragedy to change things. His name is Michael Owen. That is bad enough. We were very much a happy family. That money could have been coming to Scotland. I was very fortunate. We need to think.",
+   "source_utts": [
+    "p374_035",
+    "p374_396",
+    "p374_420",
+    "p374_327",
+    "p374_104",
+    "p374_198",
+    "p374_229",
+    "p374_066",
+    "p374_074",
+    "p374_131",
+    "p374_232"
+   ],
+   "duration_s": 29.259
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p374/ref_3.wav",
+   "text": "I foolishly had done nothing about it.",
+   "source_utts": [
+    "p374_202"
+   ],
+   "duration_s": 2.838
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p374/ref_10.wav",
+   "text": "I didn't mean to kill her. It was the first time they met. All of the names are familiar to me. Because we do not need it.",
+   "source_utts": [
+    "p374_072",
+    "p374_279",
+    "p374_222",
+    "p374_300"
+   ],
+   "duration_s": 9.872
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p374/ref_30.wav",
+   "text": "Three months or so later, they are returning. It really is good to be back. Everyone here is very sad. Some old favourites remain in varying forms. That's what we're trying to achieve. However, in Orkney, there was a mixed response. At the end of the day, two men have been shot. The quality of work is very impressive. He did very well, but didn't win. The game today is",
+   "source_utts": [
+    "p374_271",
+    "p374_323",
+    "p374_377",
+    "p374_417",
+    "p374_299",
+    "p374_056",
+    "p374_278",
+    "p374_119",
+    "p374_282",
+    "p374_027"
+   ],
+   "duration_s": 29.816
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p374_257",
+   "path": "data/processed/owners/vctk-p374/held_p374_257.wav",
+   "text": "Our thoughts are with his family.",
+   "duration_s": 2.243
+  },
+  {
+   "utt_id": "p374_115",
+   "path": "data/processed/owners/vctk-p374/held_p374_115.wav",
+   "text": "They have just got to believe in themselves.",
+   "duration_s": 3.107
+  },
+  {
+   "utt_id": "p374_374",
+   "path": "data/processed/owners/vctk-p374/held_p374_374.wav",
+   "text": "This is the goal.",
+   "duration_s": 1.992
+  },
+  {
+   "utt_id": "p374_109",
+   "path": "data/processed/owners/vctk-p374/held_p374_109.wav",
+   "text": "Of course we know them, from their work in the theatre.",
+   "duration_s": 3.434
+  },
+  {
+   "utt_id": "p374_124",
+   "path": "data/processed/owners/vctk-p374/held_p374_124.wav",
+   "text": "It is too early to speculate.",
+   "duration_s": 2.411
+  },
+  {
+   "utt_id": "p374_055",
+   "path": "data/processed/owners/vctk-p374/held_p374_055.wav",
+   "text": "I suspect the latter.",
+   "duration_s": 1.844
+  },
+  {
+   "utt_id": "p374_169",
+   "path": "data/processed/owners/vctk-p374/held_p374_169.wav",
+   "text": "That's the kind of production it was.",
+   "duration_s": 2.592
+  },
+  {
+   "utt_id": "p374_127",
+   "path": "data/processed/owners/vctk-p374/held_p374_127.wav",
+   "text": "I am happy to play for Aberdeen.",
+   "duration_s": 2.476
+  },
+  {
+   "utt_id": "p374_091",
+   "path": "data/processed/owners/vctk-p374/held_p374_091.wav",
+   "text": "I am confident of the outcome this week.",
+   "duration_s": 2.975
+  },
+  {
+   "utt_id": "p374_045",
+   "path": "data/processed/owners/vctk-p374/held_p374_045.wav",
+   "text": "As a player you have to move on.",
+   "duration_s": 3.097
+  },
+  {
+   "utt_id": "p374_269",
+   "path": "data/processed/owners/vctk-p374/held_p374_269.wav",
+   "text": "We don't need to change the law.",
+   "duration_s": 2.564
+  },
+  {
+   "utt_id": "p374_191",
+   "path": "data/processed/owners/vctk-p374/held_p374_191.wav",
+   "text": "The number never came.",
+   "duration_s": 1.655
+  },
+  {
+   "utt_id": "p374_204",
+   "path": "data/processed/owners/vctk-p374/held_p374_204.wav",
+   "text": "It was so unfair.",
+   "duration_s": 1.974
+  },
+  {
+   "utt_id": "p374_021",
+   "path": "data/processed/owners/vctk-p374/held_p374_021.wav",
+   "text": "The difference in the rainbow depends considerably upon the size of the drops, and the width of the colored band increases as the size of the drops increases.",
+   "duration_s": 10.08
+  },
+  {
+   "utt_id": "p374_230",
+   "path": "data/processed/owners/vctk-p374/held_p374_230.wav",
+   "text": "We used to keep our business rates.",
+   "duration_s": 2.368
+  },
+  {
+   "utt_id": "p374_227",
+   "path": "data/processed/owners/vctk-p374/held_p374_227.wav",
+   "text": "He is doing just that.",
+   "duration_s": 1.844
+  },
+  {
+   "utt_id": "p374_370",
+   "path": "data/processed/owners/vctk-p374/held_p374_370.wav",
+   "text": "I can't believe the buzz.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p374_020",
+   "path": "data/processed/owners/vctk-p374/held_p374_020.wav",
+   "text": "Many complicated ideas about the rainbow have been formed.",
+   "duration_s": 4.488
+  },
+  {
+   "utt_id": "p374_392",
+   "path": "data/processed/owners/vctk-p374/held_p374_392.wav",
+   "text": "These days are over.",
+   "duration_s": 2.216
+  },
+  {
+   "utt_id": "p374_185",
+   "path": "data/processed/owners/vctk-p374/held_p374_185.wav",
+   "text": "She has been unable to work since.",
+   "duration_s": 2.488
+  },
+  {
+   "utt_id": "p374_311",
+   "path": "data/processed/owners/vctk-p374/held_p374_311.wav",
+   "text": "It was just awful.",
+   "duration_s": 2.005
+  },
+  {
+   "utt_id": "p374_224",
+   "path": "data/processed/owners/vctk-p374/held_p374_224.wav",
+   "text": "Does a lot of drawing.",
+   "duration_s": 1.945
+  },
+  {
+   "utt_id": "p374_092",
+   "path": "data/processed/owners/vctk-p374/held_p374_092.wav",
+   "text": "It's not right of Labour.",
+   "duration_s": 2.339
+  },
+  {
+   "utt_id": "p374_341",
+   "path": "data/processed/owners/vctk-p374/held_p374_341.wav",
+   "text": "I'm looking forward to that.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p374_026",
+   "path": "data/processed/owners/vctk-p374/held_p374_026.wav",
+   "text": "This isn't some form of commission.",
+   "duration_s": 2.905
+  },
+  {
+   "utt_id": "p374_037",
+   "path": "data/processed/owners/vctk-p374/held_p374_037.wav",
+   "text": "He didn't want me to leave the house.",
+   "duration_s": 2.55
+  },
+  {
+   "utt_id": "p374_112",
+   "path": "data/processed/owners/vctk-p374/held_p374_112.wav",
+   "text": "It was a sickening sight.",
+   "duration_s": 2.21
+  },
+  {
+   "utt_id": "p374_010",
+   "path": "data/processed/owners/vctk-p374/held_p374_010.wav",
+   "text": "People look, but no one ever finds it.",
+   "duration_s": 2.952
+  },
+  {
+   "utt_id": "p374_351",
+   "path": "data/processed/owners/vctk-p374/held_p374_351.wav",
+   "text": "I did not have a bet on myself.",
+   "duration_s": 2.677
+  },
+  {
+   "utt_id": "p374_371",
+   "path": "data/processed/owners/vctk-p374/held_p374_371.wav",
+   "text": "Sport is good for you.",
+   "duration_s": 1.838
+  },
+  {
+   "utt_id": "p374_314",
+   "path": "data/processed/owners/vctk-p374/held_p374_314.wav",
+   "text": "I am not a threat to coaches.",
+   "duration_s": 2.443
+  },
+  {
+   "utt_id": "p374_097",
+   "path": "data/processed/owners/vctk-p374/held_p374_097.wav",
+   "text": "However, this is only the start.",
+   "duration_s": 2.702
+  },
+  {
+   "utt_id": "p374_099",
+   "path": "data/processed/owners/vctk-p374/held_p374_099.wav",
+   "text": "He loved it, and so did they.",
+   "duration_s": 2.764
+  },
+  {
+   "utt_id": "p374_410",
+   "path": "data/processed/owners/vctk-p374/held_p374_410.wav",
+   "text": "He said it was the worst possible result.",
+   "duration_s": 3.304
+  },
+  {
+   "utt_id": "p374_122",
+   "path": "data/processed/owners/vctk-p374/held_p374_122.wav",
+   "text": "The course is in great condition.",
+   "duration_s": 2.518
+  },
+  {
+   "utt_id": "p374_142",
+   "path": "data/processed/owners/vctk-p374/held_p374_142.wav",
+   "text": "I was a spectator, that is as far as it goes.",
+   "duration_s": 3.775
+  },
+  {
+   "utt_id": "p374_235",
+   "path": "data/processed/owners/vctk-p374/held_p374_235.wav",
+   "text": "For once it wasn't about money.",
+   "duration_s": 2.319
+  },
+  {
+   "utt_id": "p374_280",
+   "path": "data/processed/owners/vctk-p374/held_p374_280.wav",
+   "text": "I am also delighted for all the players.",
+   "duration_s": 2.914
+  },
+  {
+   "utt_id": "p374_120",
+   "path": "data/processed/owners/vctk-p374/held_p374_120.wav",
+   "text": "That's not going to happen again.",
+   "duration_s": 2.473
+  },
+  {
+   "utt_id": "p374_258",
+   "path": "data/processed/owners/vctk-p374/held_p374_258.wav",
+   "text": "It is a technique.",
+   "duration_s": 1.644
+  },
+  {
+   "utt_id": "p374_236",
+   "path": "data/processed/owners/vctk-p374/held_p374_236.wav",
+   "text": "It's not the end of the matter, of course.",
+   "duration_s": 2.659
+  },
+  {
+   "utt_id": "p374_397",
+   "path": "data/processed/owners/vctk-p374/held_p374_397.wav",
+   "text": "You can't have both.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p374_378",
+   "path": "data/processed/owners/vctk-p374/held_p374_378.wav",
+   "text": "It was located on the remote control.",
+   "duration_s": 3.04
+  },
+  {
+   "utt_id": "p374_165",
+   "path": "data/processed/owners/vctk-p374/held_p374_165.wav",
+   "text": "Something has got to change.",
+   "duration_s": 2.079
+  },
+  {
+   "utt_id": "p374_422",
+   "path": "data/processed/owners/vctk-p374/held_p374_422.wav",
+   "text": "Next year this time  we will be home.",
+   "duration_s": 3.093
+  },
+  {
+   "utt_id": "p374_137",
+   "path": "data/processed/owners/vctk-p374/held_p374_137.wav",
+   "text": "Now, that would impress the kids.",
+   "duration_s": 2.455
+  },
+  {
+   "utt_id": "p374_250",
+   "path": "data/processed/owners/vctk-p374/held_p374_250.wav",
+   "text": "The members have clearly spoken.",
+   "duration_s": 2.392
+  },
+  {
+   "utt_id": "p374_047",
+   "path": "data/processed/owners/vctk-p374/held_p374_047.wav",
+   "text": "I am inclined to play it down.",
+   "duration_s": 2.271
+  },
+  {
+   "utt_id": "p374_150",
+   "path": "data/processed/owners/vctk-p374/held_p374_150.wav",
+   "text": "News of the funding was broadly welcomed yesterday.",
+   "duration_s": 3.573
+  },
+  {
+   "utt_id": "p374_418",
+   "path": "data/processed/owners/vctk-p374/held_p374_418.wav",
+   "text": "And well he might.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p374_187",
+   "path": "data/processed/owners/vctk-p374/held_p374_187.wav",
+   "text": "I know nothing about that.",
+   "duration_s": 2.086
+  },
+  {
+   "utt_id": "p374_367",
+   "path": "data/processed/owners/vctk-p374/held_p374_367.wav",
+   "text": "Then came the collision with Sergio.",
+   "duration_s": 2.702
+  },
+  {
+   "utt_id": "p374_005",
+   "path": "data/processed/owners/vctk-p374/held_p374_005.wav",
+   "text": "She can scoop these things into three red bags, and we will go meet her Wednesday at the train station.",
+   "duration_s": 6.952
+  },
+  {
+   "utt_id": "p374_313",
+   "path": "data/processed/owners/vctk-p374/held_p374_313.wav",
+   "text": "We are satisfied with this outcome.",
+   "duration_s": 2.561
+  },
+  {
+   "utt_id": "p374_044",
+   "path": "data/processed/owners/vctk-p374/held_p374_044.wav",
+   "text": "Does that put pressure on us?",
+   "duration_s": 2.38
+  },
+  {
+   "utt_id": "p374_172",
+   "path": "data/processed/owners/vctk-p374/held_p374_172.wav",
+   "text": "Councillor Gordon has refused to stand down.",
+   "duration_s": 3.56
+  },
+  {
+   "utt_id": "p374_083",
+   "path": "data/processed/owners/vctk-p374/held_p374_083.wav",
+   "text": "They might be broken, but they are not defeated.",
+   "duration_s": 3.057
+  },
+  {
+   "utt_id": "p374_305",
+   "path": "data/processed/owners/vctk-p374/held_p374_305.wav",
+   "text": "There have been different reports from different people.",
+   "duration_s": 3.396
+  },
+  {
+   "utt_id": "p374_309",
+   "path": "data/processed/owners/vctk-p374/held_p374_309.wav",
+   "text": "This is as bad as it can get.",
+   "duration_s": 2.529
+  },
+  {
+   "utt_id": "p374_136",
+   "path": "data/processed/owners/vctk-p374/held_p374_136.wav",
+   "text": "Does it make a profit?",
+   "duration_s": 1.898
+  }
+ ]
+}

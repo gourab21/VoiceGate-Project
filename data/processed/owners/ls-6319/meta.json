@@ -1,0 +1,304 @@
+{
+ "owner_id": "ls-6319",
+ "corpus": "librispeech",
+ "speaker_id": "6319",
+ "split": "dev",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-6319/enroll_gate.wav",
+   "text": "OH THAT SHE WERE ONCE MORE CLIMBING UP THE FRIENDLY FIR POLE WE SHOULD LIKE ABOVE ALL THINGS SAID DEUCALION TO SEE THIS LAND FULL OF PEOPLE ONCE MORE FOR WITHOUT NEIGHBORS AND FRIENDS THE WORLD IS A VERY LONELY PLACE INDEED SURELY I DO NOT KNOW SAID DEUCALION ECHOED THE FLOWERS TREMULOUSLY AS WITH A SORT OF FEARFUL PLEASURE THEY AWAITED HIS APPROACH my young plants",
+   "source_utts": [
+    "6319-275224-0013",
+    "6319-57405-0008",
+    "6319-57405-0011",
+    "6319-275224-0010",
+    "6319-275224-0003"
+   ],
+   "duration_s": 29.748
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-6319/ref_3.wav",
+   "text": "HE REALLY GRIEVED TO SEE IT",
+   "source_utts": [
+    "6319-275224-0007"
+   ],
+   "duration_s": 2.753
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-6319/ref_10.wav",
+   "text": "NO ONE BUT DEUCALION THE SON OF PROMETHEUS WAS READY FOR SUCH A STORM I HAVE WAITED LONG FOR YOU the turn of the old",
+   "source_utts": [
+    "6319-57405-0004",
+    "6319-64726-0014",
+    "6319-64726-0002"
+   ],
+   "duration_s": 9.812
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-6319/ref_30.wav",
+   "text": "THE HONEYSUCKLE ESCAPED NO BETTER AND THE CARNATION WAS READY TO DIE OF VEXATION AT FINDING THAT HER COVETED FREEDOM HAD LEVELLED HER TO THE DIRT HE ENTERED THE GUARD ROOM THERE THE GUARDS STOOD DRAWN UP IN LINE WITH CARBINES AT THEIR SHOULDERS BUT THEY WERE SOUND ASLEEP WHY NOT ALLOW YOUR SILVER TUFTS TO LUXURIATE IN A NATURAL MANNER IS THERE ANYTHING THAT YOU WISH HE ASKED",
+   "source_utts": [
+    "6319-275224-0014",
+    "6319-64726-0012",
+    "6319-275224-0004",
+    "6319-57405-0007"
+   ],
+   "duration_s": 29.784
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "6319-275224-0018",
+   "path": "data/processed/owners/ls-6319/held_6319-275224-0018.wav",
+   "text": "THE MISTRESS HAD RETURNED AND THE YOUNG LADY WAS WITH HER AND HURRIED AT ONCE TO HER FAVOURITE GARDEN",
+   "duration_s": 6.711
+  },
+  {
+   "utt_id": "6319-64726-0003",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0003.wav",
+   "text": "IT IS TRUE I CANNOT ENTIRELY UNDO WHAT MY ELDER HAS DONE",
+   "duration_s": 4.486
+  },
+  {
+   "utt_id": "6319-64726-0015",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0015.wav",
+   "text": "THEY TALKED FOR FOUR HOURS AND HAD NOT THEN SAID HALF THAT WAS IN THEIR HEADS TO SAY",
+   "duration_s": 5.544
+  },
+  {
+   "utt_id": "6319-275224-0009",
+   "path": "data/processed/owners/ls-6319/held_6319-275224-0009.wav",
+   "text": "INDEED NOT A FLOWER ESCAPED HIS MISCHIEVOUS SUGGESTIONS",
+   "duration_s": 4.469
+  },
+  {
+   "utt_id": "6319-64726-0013",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0013.wav",
+   "text": "HE PASSED THROUGH ONE APARTMENT AFTER ANOTHER WHERE WERE LADIES AND GENTLEMEN ASLEEP IN THEIR CHAIRS OR STANDING",
+   "duration_s": 7.692
+  },
+  {
+   "utt_id": "6319-64726-0005",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0005.wav",
+   "text": "SHE HAD NO SOONER TAKEN UP THE SPINDLE THAN BEING HASTY AND CARELESS SHE PIERCED HER HAND WITH THE POINT OF IT AND FAINTED AWAY",
+   "duration_s": 9.512
+  },
+  {
+   "utt_id": "6319-64726-0008",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0008.wav",
+   "text": "THE YOUNG PRINCE AT THESE WORDS FELT HIMSELF ON FIRE",
+   "duration_s": 4.252
+  },
+  {
+   "utt_id": "6319-57405-0000",
+   "path": "data/processed/owners/ls-6319/held_6319-57405-0000.wav",
+   "text": "IN THOSE VERY EARLY TIMES THERE WAS A MAN NAMED DEUCALION AND HE WAS THE SON OF PROMETHEUS",
+   "duration_s": 7.219
+  },
+  {
+   "utt_id": "6319-57405-0001",
+   "path": "data/processed/owners/ls-6319/held_6319-57405-0001.wav",
+   "text": "AFTER JUPITER HAD BOUND PROMETHEUS ON MOUNT CAUCASUS AND HAD SENT DISEASES AND CARES INTO THE WORLD MEN BECAME VERY VERY WICKED",
+   "duration_s": 10.037
+  },
+  {
+   "utt_id": "6319-64726-0004",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0004.wav",
+   "text": "NOW FIFTEEN YEARS AFTER THE PRINCESS WAS BORN SHE WAS WITH THE KING AND QUEEN AT ONE OF THEIR CASTLES AND AS SHE WAS RUNNING ABOUT BY HERSELF SHE CAME TO A LITTLE CHAMBER AT THE TOP OF A TOWER AND THERE SAT AN HONEST OLD WOMAN SPINNING FOR SHE HAD NEVER HEARD OF THE KING'S EDICT",
+   "duration_s": 18.888
+  },
+  {
+   "utt_id": "6319-57405-0010",
+   "path": "data/processed/owners/ls-6319/held_6319-57405-0010.wav",
+   "text": "WHAT DID HE MEAN ASKED PYRRHA",
+   "duration_s": 3.232
+  },
+  {
+   "utt_id": "6319-64726-0019",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0019.wav",
+   "text": "THE VIOLINS AND HAUT BOYS PLAYED OLD BUT EXCELLENT PIECES OF MUSIC AND AFTER SUPPER TO LOSE NO TIME THE GRAND ALMONER MARRIED THE ROYAL LOVERS IN THE CHAPEL OF THE CASTLE",
+   "duration_s": 12.712
+  },
+  {
+   "utt_id": "6319-64726-0011",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0011.wav",
+   "text": "BUT THE FACES OF THE MEN WERE ROSY AND THE GOBLETS BY THEM HAD A FEW DROPS OF WINE LEFT",
+   "duration_s": 6.579
+  },
+  {
+   "utt_id": "6319-275224-0016",
+   "path": "data/processed/owners/ls-6319/held_6319-275224-0016.wav",
+   "text": "BUT FOR THE SIGHT THAT AWAITED HIM HE WAS NOT PREPARED AT ALL",
+   "duration_s": 4.904
+  },
+  {
+   "utt_id": "6319-57405-0003",
+   "path": "data/processed/owners/ls-6319/held_6319-57405-0003.wav",
+   "text": "BUT MEN KEPT ON FIGHTING AND ROBBING EVEN WHILE THE RAIN WAS POURING DOWN AND THE SEA WAS COMING UP OVER THE LAND",
+   "duration_s": 8.262
+  },
+  {
+   "utt_id": "6319-275224-0020",
+   "path": "data/processed/owners/ls-6319/held_6319-275224-0020.wav",
+   "text": "I AM NOT THINKING ABOUT THE GARDEN MAMMA REPLIED THE YOUNG GIRL WITHOUT LIFTING UP HER FACE WE CAN PLANT NEW FLOWERS AND TIE UP EVEN SOME OF THESE AFRESH",
+   "duration_s": 11.8
+  },
+  {
+   "utt_id": "6319-64726-0020",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0020.wav",
+   "text": "HE TURNED TO SHOW THEM THE CASTLE BUT BEHOLD",
+   "duration_s": 3.567
+  },
+  {
+   "utt_id": "6319-275224-0017",
+   "path": "data/processed/owners/ls-6319/held_6319-275224-0017.wav",
+   "text": "WEEDS MEANWHILE SPRANG UP AND A DREARY CONFUSION REIGNED IN THE ONCE ORDERLY AND BRILLIANT LITTLE GARDEN",
+   "duration_s": 8.334
+  },
+  {
+   "utt_id": "6319-57405-0009",
+   "path": "data/processed/owners/ls-6319/held_6319-57405-0009.wav",
+   "text": "GO ON DOWN THE MOUNTAIN SAID MERCURY AND AS YOU GO CAST THE BONES OF YOUR MOTHER OVER YOUR SHOULDERS BEHIND YOU AND WITH THESE WORDS HE LEAPED INTO THE AIR AND WAS SEEN NO MORE",
+   "duration_s": 15.304
+  },
+  {
+   "utt_id": "6319-275224-0006",
+   "path": "data/processed/owners/ls-6319/held_6319-275224-0006.wav",
+   "text": "THEN THE WIND TOOK ANOTHER FROLIC ROUND THE GARDEN AND MADE UP TO THE LARGE WHITE LILY INTO WHOSE REFINED EAR HE WHISPERED A DOUBT AS TO THE NECESSITY OR ADVANTAGE OF HER THICK POWERFUL STEM BEING PROPPED UP AGAINST A STUPID UGLY STICK",
+   "duration_s": 17.014
+  },
+  {
+   "utt_id": "6319-64726-0018",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0018.wav",
+   "text": "THEN THE PRINCE TOOK THE PRINCESS BY THE HAND SHE WAS DRESSED IN GREAT SPLENDOUR BUT HE DID NOT HINT THAT SHE LOOKED AS HE HAD SEEN PICTURES OF HIS GREAT GRANDMOTHER LOOK HE THOUGHT HER ALL THE MORE CHARMING FOR THAT",
+   "duration_s": 14.002
+  },
+  {
+   "utt_id": "6319-275224-0008",
+   "path": "data/processed/owners/ls-6319/held_6319-275224-0008.wav",
+   "text": "DID THAT LOVELY CREATURE SUPPOSE THAT NATURE WHO HAD DONE SO MUCH FOR HER THAT THE FAME OF HER BEAUTY EXTENDED THROUGHOUT THE WORLD HAD YET LEFT HER SO WEAK AND FEEBLE THAT SHE COULD NOT SUPPORT HERSELF IN THE POSITION MOST CALCULATED TO GIVE HER EASE AND PLEASURE",
+   "duration_s": 18.401
+  },
+  {
+   "utt_id": "6319-64726-0001",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0001.wav",
+   "text": "ONE OF THE YOUNG FAIRIES OVERHEARING HER AND FANCYING SHE MIGHT WORK SOME MISCHIEF TO THE LITTLE BABY WENT AND HID HERSELF BEHIND THE HANGINGS IN THE HALL SO AS TO BE ABLE TO HAVE THE LAST WORD AND UNDO ANY HARM THE OLD FAIRY MIGHT WISH TO WORK",
+   "duration_s": 15.862
+  },
+  {
+   "utt_id": "6319-57405-0006",
+   "path": "data/processed/owners/ls-6319/held_6319-57405-0006.wav",
+   "text": "BUT DEUCALION AND PYRRHA WERE VERY SAD FOR THEY KNEW THAT THEY WERE THE ONLY PERSONS WHO WERE LEFT ALIVE IN ALL THE LAND",
+   "duration_s": 8.814
+  },
+  {
+   "utt_id": "6319-275224-0015",
+   "path": "data/processed/owners/ls-6319/held_6319-275224-0015.wav",
+   "text": "BEFORE THE DAY CLOSED THE GARDENER CAME WHISTLING FROM HIS FARM WORK TO LOOK OVER HIS PRETTY CHARGES",
+   "duration_s": 7.384
+  },
+  {
+   "utt_id": "6319-57405-0012",
+   "path": "data/processed/owners/ls-6319/held_6319-57405-0012.wav",
+   "text": "WHEN AT LAST THEY REACHED THE PLAIN THEY FOUND THEMSELVES AT THE HEAD OF A NOBLE COMPANY OF HUMAN BEINGS ALL EAGER TO SERVE THEM",
+   "duration_s": 8.364
+  },
+  {
+   "utt_id": "6319-275224-0005",
+   "path": "data/processed/owners/ls-6319/held_6319-275224-0005.wav",
+   "text": "STILL THE ROSE TREE STOOD OUT THAT THERE MUST BE SOME GREAT ADVANTAGES IN A GARDENER'S CARE FOR SHE COULD NOT PRETEND TO BE IGNORANT OF HER OWN SUPERIORITY TO ALL HER WILD RELATIONS IN THE WOODS",
+   "duration_s": 12.642
+  },
+  {
+   "utt_id": "6319-57405-0002",
+   "path": "data/processed/owners/ls-6319/held_6319-57405-0002.wav",
+   "text": "THESE MEN HE SAID TO HIS MIGHTY COMPANY ARE NOTHING BUT A SOURCE OF TROUBLE",
+   "duration_s": 6.348
+  },
+  {
+   "utt_id": "6319-275224-0012",
+   "path": "data/processed/owners/ls-6319/held_6319-275224-0012.wav",
+   "text": "MEANWHILE HOW FARED IT WITH THE FLOWERS",
+   "duration_s": 4.039
+  },
+  {
+   "utt_id": "6319-64726-0007",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0007.wav",
+   "text": "ONE SAID IT WAS AN ENCHANTED CASTLE ANOTHER THAT WITCHES LIVED THERE BUT MOST BELIEVED THAT IT WAS OCCUPIED BY A GREAT OGRE WHICH CARRIED THITHER ALL THE CHILDREN HE COULD CATCH AND ATE THEM UP ONE AT A TIME FOR NOBODY COULD GET AT HIM THROUGH THE WOOD",
+   "duration_s": 16.649
+  },
+  {
+   "utt_id": "6319-275224-0019",
+   "path": "data/processed/owners/ls-6319/held_6319-275224-0019.wav",
+   "text": "IN THIS POSITION SHE REMAINED UNTIL A GENTLE HAND WAS LAID UPON HER SHOULDER",
+   "duration_s": 5.704
+  },
+  {
+   "utt_id": "6319-275224-0002",
+   "path": "data/processed/owners/ls-6319/held_6319-275224-0002.wav",
+   "text": "YOUR COUSIN THE WILD CONVOLVULUS WHOM I LEFT IN THE FIELDS THIS MORNING DOES NO SUCH THING I ASSURE YOU",
+   "duration_s": 7.455
+  },
+  {
+   "utt_id": "6319-275224-0011",
+   "path": "data/processed/owners/ls-6319/held_6319-275224-0011.wav",
+   "text": "MAKING A SORT OF EDDYING CIRCUIT ROUND THE GARDEN HE KNOCKED OVER THE CONVOLVULUS POLE TORE THE STRIPS FROM THE STICK THAT HELD UP THE WHITE LILY LOOSED ALL THE CARNATION FLOWERS FROM THEIR FASTENINGS BROKE THE ROSE TREE DOWN AND LEVELLED THE SWEET PEAS TO THE GROUND",
+   "duration_s": 18.303
+  },
+  {
+   "utt_id": "6319-57405-0005",
+   "path": "data/processed/owners/ls-6319/held_6319-57405-0005.wav",
+   "text": "THE DAY IS COMING SAID PROMETHEUS WHEN JUPITER WILL SEND A FLOOD TO DESTROY MANKIND FROM THE EARTH",
+   "duration_s": 8.517
+  },
+  {
+   "utt_id": "6319-64726-0009",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0009.wav",
+   "text": "SCARCELY HAD HE COME TO THE WOOD WHEN ALL THE TREES AND THORNS WHICH HAD MADE SUCH AN IMPENETRABLE THICKET OPENED ON ONE SIDE AND THE OTHER TO OFFER HIM A PATH",
+   "duration_s": 10.132
+  },
+  {
+   "utt_id": "6319-275224-0000",
+   "path": "data/processed/owners/ls-6319/held_6319-275224-0000.wav",
+   "text": "WHAT A FUSS IS MADE ABOUT YOU MY DEAR LITTLE FRIENDS",
+   "duration_s": 4.653
+  },
+  {
+   "utt_id": "6319-64726-0006",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0006.wav",
+   "text": "HE KNEW THAT SHE WOULD NOT AWAKE FOR A HUNDRED YEARS",
+   "duration_s": 3.716
+  },
+  {
+   "utt_id": "6319-64726-0017",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0017.wav",
+   "text": "THE LADY IN WAITING BECAME VERY IMPATIENT AND AT LENGTH ANNOUNCED TO THE PRINCESS THAT THEY ALL WAITED FOR HER",
+   "duration_s": 6.783
+  },
+  {
+   "utt_id": "6319-275224-0001",
+   "path": "data/processed/owners/ls-6319/held_6319-275224-0001.wav",
+   "text": "YOU SURELY CANNOT SUPPOSE THAT IN A NATURAL STATE YOU WOULD BE FORCED TO CLIMB REGULARLY UP ONE TALL BARE STICK SUCH AS I SEE YOU UPON NOW",
+   "duration_s": 12.131
+  },
+  {
+   "utt_id": "6319-64726-0010",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0010.wav",
+   "text": "HE ENTERED A LARGE FORECOURT AND STOOD STILL WITH AMAZEMENT AND AWE",
+   "duration_s": 4.852
+  },
+  {
+   "utt_id": "6319-64726-0016",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0016.wav",
+   "text": "MEANWHILE ALL THE REST OF THE PEOPLE IN THE CASTLE HAD BEEN WAKENED AT THE SAME MOMENT AS THE PRINCESS AND THEY WERE NOW EXTREMELY HUNGRY",
+   "duration_s": 8.727
+  },
+  {
+   "utt_id": "6319-64726-0000",
+   "path": "data/processed/owners/ls-6319/held_6319-64726-0000.wav",
+   "text": "WHEN AT LAST THE QUEEN GAVE BIRTH TO A DAUGHTER THE KING WAS SO OVERJOYED THAT HE GAVE A GREAT CHRISTENING FEAST THE LIKE OF WHICH HAD NEVER BEFORE BEEN KNOWN",
+   "duration_s": 10.137
+  }
+ ]
+}

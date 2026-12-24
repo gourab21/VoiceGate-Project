@@ -1,0 +1,424 @@
+{
+ "owner_id": "vctk-p351",
+ "corpus": "vctk",
+ "speaker_id": "p351",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p351/enroll_gate.wav",
+   "text": "This is a successful outcome. His was the best performance of the day, after all. The criminal justice system doesn't deliver. The whole thing in general is moving on. That's the most important thing for me. It will carry on. It's got to come from me. It's a fantastic achievement. Many other areas are coming up. This is not a message from ministers. That's the way things are heading.",
+   "source_utts": [
+    "p351_414",
+    "p351_222",
+    "p351_281",
+    "p351_159",
+    "p351_212",
+    "p351_345",
+    "p351_268",
+    "p351_385",
+    "p351_179",
+    "p351_275",
+    "p351_182"
+   ],
+   "duration_s": 28.779
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p351/ref_3.wav",
+   "text": "This time it was out of the blue.",
+   "source_utts": [
+    "p351_119"
+   ],
+   "duration_s": 2.504
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p351/ref_10.wav",
+   "text": "That is not the case. I won't go back. We are not the first to be affected. The way forward is working with other disciplines.",
+   "source_utts": [
+    "p351_048",
+    "p351_052",
+    "p351_061",
+    "p351_234"
+   ],
+   "duration_s": 9.468
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p351/ref_30.wav",
+   "text": "She didn't tell me anything the night before. It was the crowning point of my career. This was not the show for me. We have no excuses. What's it for, after all? It would have very little impact on them. The salary changes are long overdue. This was a great result for us, a big result. The difference in the rainbow depends considerably upon the size of the drops, and the width of the colored band increases as the size of the drops increases.",
+   "source_utts": [
+    "p351_181",
+    "p351_143",
+    "p351_369",
+    "p351_106",
+    "p351_419",
+    "p351_180",
+    "p351_416",
+    "p351_191",
+    "p351_021"
+   ],
+   "duration_s": 28.789
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p351_100",
+   "path": "data/processed/owners/vctk-p351/held_p351_100.wav",
+   "text": "He confirmed that the document was valid.",
+   "duration_s": 3.025
+  },
+  {
+   "utt_id": "p351_424",
+   "path": "data/processed/owners/vctk-p351/held_p351_424.wav",
+   "text": "I kept going for her.",
+   "duration_s": 2.088
+  },
+  {
+   "utt_id": "p351_232",
+   "path": "data/processed/owners/vctk-p351/held_p351_232.wav",
+   "text": "Perhaps that was their mistake.",
+   "duration_s": 2.11
+  },
+  {
+   "utt_id": "p351_150",
+   "path": "data/processed/owners/vctk-p351/held_p351_150.wav",
+   "text": "Bin Laden is believed to be left-handed.",
+   "duration_s": 2.984
+  },
+  {
+   "utt_id": "p351_065",
+   "path": "data/processed/owners/vctk-p351/held_p351_065.wav",
+   "text": "His handling raises a wider issue.",
+   "duration_s": 2.704
+  },
+  {
+   "utt_id": "p351_360",
+   "path": "data/processed/owners/vctk-p351/held_p351_360.wav",
+   "text": "It may be his last for a while, too.",
+   "duration_s": 2.458
+  },
+  {
+   "utt_id": "p351_229",
+   "path": "data/processed/owners/vctk-p351/held_p351_229.wav",
+   "text": "It was the train coming.",
+   "duration_s": 1.969
+  },
+  {
+   "utt_id": "p351_123",
+   "path": "data/processed/owners/vctk-p351/held_p351_123.wav",
+   "text": "Last night he became one of the hunted.",
+   "duration_s": 2.575
+  },
+  {
+   "utt_id": "p351_249",
+   "path": "data/processed/owners/vctk-p351/held_p351_249.wav",
+   "text": "It has become a way of life.",
+   "duration_s": 1.94
+  },
+  {
+   "utt_id": "p351_110",
+   "path": "data/processed/owners/vctk-p351/held_p351_110.wav",
+   "text": "This is wrong, but it's what is believed.",
+   "duration_s": 2.683
+  },
+  {
+   "utt_id": "p351_141",
+   "path": "data/processed/owners/vctk-p351/held_p351_141.wav",
+   "text": "We will be victorious.",
+   "duration_s": 2.073
+  },
+  {
+   "utt_id": "p351_064",
+   "path": "data/processed/owners/vctk-p351/held_p351_064.wav",
+   "text": "The devil is in the detail.",
+   "duration_s": 2.105
+  },
+  {
+   "utt_id": "p351_391",
+   "path": "data/processed/owners/vctk-p351/held_p351_391.wav",
+   "text": "All were believed to be adults.",
+   "duration_s": 2.182
+  },
+  {
+   "utt_id": "p351_071",
+   "path": "data/processed/owners/vctk-p351/held_p351_071.wav",
+   "text": "It's really good, as long as we play well.",
+   "duration_s": 2.722
+  },
+  {
+   "utt_id": "p351_264",
+   "path": "data/processed/owners/vctk-p351/held_p351_264.wav",
+   "text": "No other country has ever won this tournament.",
+   "duration_s": 3.13
+  },
+  {
+   "utt_id": "p351_365",
+   "path": "data/processed/owners/vctk-p351/held_p351_365.wav",
+   "text": "I believe she was elected unopposed.",
+   "duration_s": 2.734
+  },
+  {
+   "utt_id": "p351_371",
+   "path": "data/processed/owners/vctk-p351/held_p351_371.wav",
+   "text": "Frustration is not the word.",
+   "duration_s": 2.002
+  },
+  {
+   "utt_id": "p351_412",
+   "path": "data/processed/owners/vctk-p351/held_p351_412.wav",
+   "text": "Everything else is second.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p351_042",
+   "path": "data/processed/owners/vctk-p351/held_p351_042.wav",
+   "text": "What are the barriers?",
+   "duration_s": 1.996
+  },
+  {
+   "utt_id": "p351_243",
+   "path": "data/processed/owners/vctk-p351/held_p351_243.wav",
+   "text": "This is excellent news for the workforce.",
+   "duration_s": 2.555
+  },
+  {
+   "utt_id": "p351_377",
+   "path": "data/processed/owners/vctk-p351/held_p351_377.wav",
+   "text": "She makes me so happy.",
+   "duration_s": 2.04
+  },
+  {
+   "utt_id": "p351_003",
+   "path": "data/processed/owners/vctk-p351/held_p351_003.wav",
+   "text": "Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+   "duration_s": 6.76
+  },
+  {
+   "utt_id": "p351_185",
+   "path": "data/processed/owners/vctk-p351/held_p351_185.wav",
+   "text": "He needed a kidney - it is as simple as that.",
+   "duration_s": 3.458
+  },
+  {
+   "utt_id": "p351_381",
+   "path": "data/processed/owners/vctk-p351/held_p351_381.wav",
+   "text": "Finally, he paid for the movie.",
+   "duration_s": 2.542
+  },
+  {
+   "utt_id": "p351_313",
+   "path": "data/processed/owners/vctk-p351/held_p351_313.wav",
+   "text": "Here, the fans have been fantastic.",
+   "duration_s": 2.575
+  },
+  {
+   "utt_id": "p351_306",
+   "path": "data/processed/owners/vctk-p351/held_p351_306.wav",
+   "text": "Who can predict?",
+   "duration_s": 1.472
+  },
+  {
+   "utt_id": "p351_148",
+   "path": "data/processed/owners/vctk-p351/held_p351_148.wav",
+   "text": "My neighbours are horrified.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p351_007",
+   "path": "data/processed/owners/vctk-p351/held_p351_007.wav",
+   "text": "The rainbow is a division of white light into many beautiful colors.",
+   "duration_s": 4.02
+  },
+  {
+   "utt_id": "p351_318",
+   "path": "data/processed/owners/vctk-p351/held_p351_318.wav",
+   "text": "He had no access to the database.",
+   "duration_s": 2.68
+  },
+  {
+   "utt_id": "p351_006",
+   "path": "data/processed/owners/vctk-p351/held_p351_006.wav",
+   "text": "When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.",
+   "duration_s": 5.224
+  },
+  {
+   "utt_id": "p351_060",
+   "path": "data/processed/owners/vctk-p351/held_p351_060.wav",
+   "text": "They have been very lucky with the ice.",
+   "duration_s": 2.468
+  },
+  {
+   "utt_id": "p351_292",
+   "path": "data/processed/owners/vctk-p351/held_p351_292.wav",
+   "text": "Brady lost to Sullivan one hole.",
+   "duration_s": 2.384
+  },
+  {
+   "utt_id": "p351_033",
+   "path": "data/processed/owners/vctk-p351/held_p351_033.wav",
+   "text": "As a schoolteacher he was an excellent coach.",
+   "duration_s": 3.011
+  },
+  {
+   "utt_id": "p351_388",
+   "path": "data/processed/owners/vctk-p351/held_p351_388.wav",
+   "text": "He, too, was not satisfied.",
+   "duration_s": 2.722
+  },
+  {
+   "utt_id": "p351_262",
+   "path": "data/processed/owners/vctk-p351/held_p351_262.wav",
+   "text": "I certainly hope not.",
+   "duration_s": 2.071
+  },
+  {
+   "utt_id": "p351_342",
+   "path": "data/processed/owners/vctk-p351/held_p351_342.wav",
+   "text": "I am proud of my team.",
+   "duration_s": 1.53
+  },
+  {
+   "utt_id": "p351_294",
+   "path": "data/processed/owners/vctk-p351/held_p351_294.wav",
+   "text": "Does it matter?",
+   "duration_s": 1.389
+  },
+  {
+   "utt_id": "p351_055",
+   "path": "data/processed/owners/vctk-p351/held_p351_055.wav",
+   "text": "There was mystery back then.",
+   "duration_s": 2.14
+  },
+  {
+   "utt_id": "p351_016",
+   "path": "data/processed/owners/vctk-p351/held_p351_016.wav",
+   "text": "The Norsemen considered the rainbow as a bridge over which the gods passed from earth to their home in the sky.",
+   "duration_s": 6.056
+  },
+  {
+   "utt_id": "p351_411",
+   "path": "data/processed/owners/vctk-p351/held_p351_411.wav",
+   "text": "You need a licence to run a pub.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p351_297",
+   "path": "data/processed/owners/vctk-p351/held_p351_297.wav",
+   "text": "You are going to go to jail.",
+   "duration_s": 1.967
+  },
+  {
+   "utt_id": "p351_236",
+   "path": "data/processed/owners/vctk-p351/held_p351_236.wav",
+   "text": "The case was continued.",
+   "duration_s": 2.068
+  },
+  {
+   "utt_id": "p351_009",
+   "path": "data/processed/owners/vctk-p351/held_p351_009.wav",
+   "text": "There is , according to legend, a boiling pot of gold at one end.",
+   "duration_s": 4.182
+  },
+  {
+   "utt_id": "p351_175",
+   "path": "data/processed/owners/vctk-p351/held_p351_175.wav",
+   "text": "In many ways, that is as important.",
+   "duration_s": 2.984
+  },
+  {
+   "utt_id": "p351_378",
+   "path": "data/processed/owners/vctk-p351/held_p351_378.wav",
+   "text": "They promised to fight the plans.",
+   "duration_s": 2.326
+  },
+  {
+   "utt_id": "p351_085",
+   "path": "data/processed/owners/vctk-p351/held_p351_085.wav",
+   "text": "He promised a final decision within a fortnight.",
+   "duration_s": 3.024
+  },
+  {
+   "utt_id": "p351_037",
+   "path": "data/processed/owners/vctk-p351/held_p351_037.wav",
+   "text": "Both sides will be aware of this.",
+   "duration_s": 2.367
+  },
+  {
+   "utt_id": "p351_081",
+   "path": "data/processed/owners/vctk-p351/held_p351_081.wav",
+   "text": "The band was good, and it's been a great day.",
+   "duration_s": 2.884
+  },
+  {
+   "utt_id": "p351_384",
+   "path": "data/processed/owners/vctk-p351/held_p351_384.wav",
+   "text": "This should include procedures for personal imports.",
+   "duration_s": 3.065
+  },
+  {
+   "utt_id": "p351_250",
+   "path": "data/processed/owners/vctk-p351/held_p351_250.wav",
+   "text": "They seem to turn up for them.",
+   "duration_s": 2.272
+  },
+  {
+   "utt_id": "p351_225",
+   "path": "data/processed/owners/vctk-p351/held_p351_225.wav",
+   "text": "I think it is a scandal.",
+   "duration_s": 2.181
+  },
+  {
+   "utt_id": "p351_289",
+   "path": "data/processed/owners/vctk-p351/held_p351_289.wav",
+   "text": "I feel it is very irrational.",
+   "duration_s": 2.419
+  },
+  {
+   "utt_id": "p351_049",
+   "path": "data/processed/owners/vctk-p351/held_p351_049.wav",
+   "text": "He met his wife and married in England.",
+   "duration_s": 2.576
+  },
+  {
+   "utt_id": "p351_097",
+   "path": "data/processed/owners/vctk-p351/held_p351_097.wav",
+   "text": "This is a defining moment in this parliament.",
+   "duration_s": 3.176
+  },
+  {
+   "utt_id": "p351_193",
+   "path": "data/processed/owners/vctk-p351/held_p351_193.wav",
+   "text": "This was an hour before the show.",
+   "duration_s": 2.297
+  },
+  {
+   "utt_id": "p351_301",
+   "path": "data/processed/owners/vctk-p351/held_p351_301.wav",
+   "text": "It was an ongoing exercise.",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p351_331",
+   "path": "data/processed/owners/vctk-p351/held_p351_331.wav",
+   "text": "That has not been the case, as we now know.",
+   "duration_s": 2.984
+  },
+  {
+   "utt_id": "p351_254",
+   "path": "data/processed/owners/vctk-p351/held_p351_254.wav",
+   "text": "I want to create events.",
+   "duration_s": 2.282
+  },
+  {
+   "utt_id": "p351_068",
+   "path": "data/processed/owners/vctk-p351/held_p351_068.wav",
+   "text": "That just wasn't good enough.",
+   "duration_s": 2.123
+  },
+  {
+   "utt_id": "p351_001",
+   "path": "data/processed/owners/vctk-p351/held_p351_001.wav",
+   "text": "Please call Stella.",
+   "duration_s": 1.847
+  }
+ ]
+}

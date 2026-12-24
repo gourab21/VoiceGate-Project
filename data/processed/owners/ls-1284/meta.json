@@ -1,0 +1,352 @@
+{
+ "owner_id": "ls-1284",
+ "corpus": "librispeech",
+ "speaker_id": "1284",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-1284/enroll_gate.wav",
+   "text": "OJO BECAME A BIT UNEASY AT THIS FOR HE HAD ALREADY PUT QUITE A LOT OF THE CLEVERNESS POWDER IN THE DISH BUT HE DARED NOT INTERFERE AND SO HE COMFORTED HIMSELF WITH THE THOUGHT THAT ONE CANNOT HAVE TOO MUCH CLEVERNESS DEAR ME WHAT A CHATTERBOX YOU'RE GETTING TO BE UNC REMARKED THE MAGICIAN WHO WAS PLEASED WITH THE COMPLIMENT THAT IS ONE REASON YOU ARE OJO THE UNLUCKY SAID THE WOMAN IN A SYMPATHETIC TONE YET THAT TASK WAS NOT SO EASY AS YOU MAY SUPPOSE He selected a",
+   "source_utts": [
+    "1284-1181-0013",
+    "1284-1181-0020",
+    "1284-1180-0024",
+    "1284-1180-0027",
+    "1284-1181-0014"
+   ],
+   "duration_s": 29.68
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-1284/ref_3.wav",
+   "text": "ASKED THE VOICE IN SCORNFUL ACCENTS",
+   "source_utts": [
+    "1284-1181-0021"
+   ],
+   "duration_s": 2.7
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-1284/ref_10.wav",
+   "text": "NO ONE WOULD DISTURB THEIR LITTLE HOUSE EVEN IF ANYONE CAME SO FAR INTO THE THICK FOREST WHILE THEY WERE GONE I NOW USE THEM AS ORNAMENTAL STATUARY IN MY GARDEN",
+   "source_utts": [
+    "1284-1180-0005",
+    "1284-1181-0019"
+   ],
+   "duration_s": 9.9
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-1284/ref_30.wav",
+   "text": "GOLD IS THE MOST COMMON METAL IN THE LAND OF OZ AND IS USED FOR MANY PURPOSES BECAUSE IT IS SOFT AND PLIABLE MOST PEOPLE TALK TOO MUCH SO IT IS A RELIEF TO FIND ONE WHO TALKS TOO LITTLE ALL THE MORNING THEY TRUDGED UP THE MOUNTAIN PATH AND AT NOON UNC AND OJO SAT ON A FALLEN TREE TRUNK AND ATE THE LAST OF THE BREAD WHICH THE OLD MUNCHKIN HAD PLACED IN HIS POCKET SHE POURED INTO THE DISH A QUANTITY FROM EACH OF THESE BOTTLES THE WOMAN SEEMED THOUGHTFUL",
+   "source_utts": [
+    "1284-1181-0004",
+    "1284-1181-0015",
+    "1284-1180-0008",
+    "1284-1181-0007",
+    "1284-1180-0016"
+   ],
+   "duration_s": 29.277
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "1284-1180-0017",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0017.wav",
+   "text": "AT ONE END STOOD A GREAT FIREPLACE IN WHICH A BLUE LOG WAS BLAZING WITH A BLUE FLAME AND OVER THE FIRE HUNG FOUR KETTLES IN A ROW ALL BUBBLING AND STEAMING AT A GREAT RATE",
+   "duration_s": 10.68
+  },
+  {
+   "utt_id": "1284-1181-0011",
+   "path": "data/processed/owners/ls-1284/held_1284-1181-0011.wav",
+   "text": "VERY CAREFULLY THE MAGICIAN REMOVED THIS POWDER PLACING IT ALL TOGETHER IN A GOLDEN DISH WHERE HE MIXED IT WITH A GOLDEN SPOON",
+   "duration_s": 7.75
+  },
+  {
+   "utt_id": "1284-1180-0001",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0001.wav",
+   "text": "HIS HAT HAD A PEAKED CROWN AND A FLAT BRIM AND AROUND THE BRIM WAS A ROW OF TINY GOLDEN BELLS THAT TINKLED WHEN HE MOVED",
+   "duration_s": 7.755
+  },
+  {
+   "utt_id": "1284-134647-0005",
+   "path": "data/processed/owners/ls-1284/held_1284-134647-0005.wav",
+   "text": "THEY ASSERTED WITH CONFIDENCE AND ALMOST WITH EXULTATION THAT THE APOSTOLICAL SUCCESSION WAS INTERRUPTED THAT ALL THE BISHOPS OF EUROPE AND ASIA WERE INFECTED BY THE CONTAGION OF GUILT AND SCHISM AND THAT THE PREROGATIVES OF THE CATHOLIC CHURCH WERE CONFINED TO THE CHOSEN PORTION OF THE AFRICAN BELIEVERS WHO ALONE HAD PRESERVED INVIOLATE THE INTEGRITY OF THEIR FAITH AND DISCIPLINE",
+   "duration_s": 23.335
+  },
+  {
+   "utt_id": "1284-1181-0000",
+   "path": "data/processed/owners/ls-1284/held_1284-1181-0000.wav",
+   "text": "OJO EXAMINED THIS CURIOUS CONTRIVANCE WITH WONDER",
+   "duration_s": 3.889
+  },
+  {
+   "utt_id": "1284-1180-0018",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0018.wav",
+   "text": "IT TAKES ME SEVERAL YEARS TO MAKE THIS MAGIC POWDER BUT AT THIS MOMENT I AM PLEASED TO SAY IT IS NEARLY DONE YOU SEE I AM MAKING IT FOR MY GOOD WIFE MARGOLOTTE WHO WANTS TO USE SOME OF IT FOR A PURPOSE OF HER OWN",
+   "duration_s": 12.005
+  },
+  {
+   "utt_id": "1284-1181-0008",
+   "path": "data/processed/owners/ls-1284/held_1284-1181-0008.wav",
+   "text": "I THINK THAT WILL DO SHE CONTINUED FOR THE OTHER QUALITIES ARE NOT NEEDED IN A SERVANT",
+   "duration_s": 6.08
+  },
+  {
+   "utt_id": "1284-1180-0000",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0000.wav",
+   "text": "HE WORE BLUE SILK STOCKINGS BLUE KNEE PANTS WITH GOLD BUCKLES A BLUE RUFFLED WAIST AND A JACKET OF BRIGHT BLUE BRAIDED WITH GOLD",
+   "duration_s": 8.12
+  },
+  {
+   "utt_id": "1284-1181-0002",
+   "path": "data/processed/owners/ls-1284/held_1284-1181-0002.wav",
+   "text": "THE HEAD OF THE PATCHWORK GIRL WAS THE MOST CURIOUS PART OF HER",
+   "duration_s": 3.835
+  },
+  {
+   "utt_id": "1284-1180-0007",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0007.wav",
+   "text": "HE KNEW IT WOULD TAKE THEM TO THE HOUSE OF THE CROOKED MAGICIAN WHOM HE HAD NEVER SEEN BUT WHO WAS THEIR NEAREST NEIGHBOR",
+   "duration_s": 6.265
+  },
+  {
+   "utt_id": "1284-1181-0016",
+   "path": "data/processed/owners/ls-1284/held_1284-1181-0016.wav",
+   "text": "I AM NOT ALLOWED TO PERFORM MAGIC EXCEPT FOR MY OWN AMUSEMENT HE TOLD HIS VISITORS AS HE LIGHTED A PIPE WITH A CROOKED STEM AND BEGAN TO SMOKE",
+   "duration_s": 9.439
+  },
+  {
+   "utt_id": "1284-1180-0023",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0023.wav",
+   "text": "YOU SEE I'VE LIVED ALL MY LIFE WITH UNC NUNKIE THE SILENT ONE AND THERE WAS NO ONE TO TELL ME ANYTHING",
+   "duration_s": 5.61
+  },
+  {
+   "utt_id": "1284-1181-0018",
+   "path": "data/processed/owners/ls-1284/held_1284-1181-0018.wav",
+   "text": "IT TRULY IS ASSERTED THE MAGICIAN",
+   "duration_s": 3.16
+  },
+  {
+   "utt_id": "1284-1180-0004",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0004.wav",
+   "text": "WHEN THEY WERE OUTSIDE UNC SIMPLY LATCHED THE DOOR AND STARTED UP THE PATH",
+   "duration_s": 4.285
+  },
+  {
+   "utt_id": "1284-134647-0002",
+   "path": "data/processed/owners/ls-1284/held_1284-134647-0002.wav",
+   "text": "BUT THIS INESTIMABLE PRIVILEGE WAS SOON VIOLATED WITH THE KNOWLEDGE OF TRUTH THE EMPEROR IMBIBED THE MAXIMS OF PERSECUTION AND THE SECTS WHICH DISSENTED FROM THE CATHOLIC CHURCH WERE AFFLICTED AND OPPRESSED BY THE TRIUMPH OF CHRISTIANITY",
+   "duration_s": 15.11
+  },
+  {
+   "utt_id": "1284-1180-0019",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0019.wav",
+   "text": "YOU MUST KNOW SAID MARGOLOTTE WHEN THEY WERE ALL SEATED TOGETHER ON THE BROAD WINDOW SEAT THAT MY HUSBAND FOOLISHLY GAVE AWAY ALL THE POWDER OF LIFE HE FIRST MADE TO OLD MOMBI THE WITCH WHO USED TO LIVE IN THE COUNTRY OF THE GILLIKINS TO THE NORTH OF HERE",
+   "duration_s": 15.025
+  },
+  {
+   "utt_id": "1284-1180-0028",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0028.wav",
+   "text": "A BED QUILT MADE OF PATCHES OF DIFFERENT KINDS AND COLORS OF CLOTH ALL NEATLY SEWED TOGETHER",
+   "duration_s": 6.045
+  },
+  {
+   "utt_id": "1284-1180-0031",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0031.wav",
+   "text": "AT THE EMERALD CITY WHERE OUR PRINCESS OZMA LIVES GREEN IS THE POPULAR COLOR",
+   "duration_s": 4.825
+  },
+  {
+   "utt_id": "1284-1180-0021",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0021.wav",
+   "text": "I THINK THE NEXT GLASS CAT THE MAGICIAN MAKES WILL HAVE NEITHER BRAINS NOR HEART FOR THEN IT WILL NOT OBJECT TO CATCHING MICE AND MAY PROVE OF SOME USE TO US",
+   "duration_s": 9.84
+  },
+  {
+   "utt_id": "1284-1180-0014",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0014.wav",
+   "text": "OJO HAD NEVER EATEN SUCH A FINE MEAL IN ALL HIS LIFE",
+   "duration_s": 3.589
+  },
+  {
+   "utt_id": "1284-1180-0025",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0025.wav",
+   "text": "I THINK I MUST SHOW YOU MY PATCHWORK GIRL SAID MARGOLOTTE LAUGHING AT THE BOY'S ASTONISHMENT FOR SHE IS RATHER DIFFICULT TO EXPLAIN",
+   "duration_s": 8.705
+  },
+  {
+   "utt_id": "1284-1180-0009",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0009.wav",
+   "text": "THEN THEY STARTED ON AGAIN AND TWO HOURS LATER CAME IN SIGHT OF THE HOUSE OF DOCTOR PIPT",
+   "duration_s": 6.285
+  },
+  {
+   "utt_id": "1284-134647-0000",
+   "path": "data/processed/owners/ls-1284/held_1284-134647-0000.wav",
+   "text": "THE GRATEFUL APPLAUSE OF THE CLERGY HAS CONSECRATED THE MEMORY OF A PRINCE WHO INDULGED THEIR PASSIONS AND PROMOTED THEIR INTEREST",
+   "duration_s": 8.486
+  },
+  {
+   "utt_id": "1284-1181-0010",
+   "path": "data/processed/owners/ls-1284/held_1284-1181-0010.wav",
+   "text": "THEIR CONTENTS HAD ALL BOILED AWAY LEAVING IN THE BOTTOM OF EACH KETTLE A FEW GRAINS OF FINE WHITE POWDER",
+   "duration_s": 6.435
+  },
+  {
+   "utt_id": "1284-1181-0006",
+   "path": "data/processed/owners/ls-1284/held_1284-1181-0006.wav",
+   "text": "WELL THAT MAY BE TRUE AGREED MARGOLOTTE BUT ON THE CONTRARY A SERVANT WITH TOO MUCH BRAINS IS SURE TO BECOME INDEPENDENT AND HIGH AND MIGHTY AND FEEL ABOVE HER WORK",
+   "duration_s": 11.405
+  },
+  {
+   "utt_id": "1284-1181-0017",
+   "path": "data/processed/owners/ls-1284/held_1284-1181-0017.wav",
+   "text": "THE WIZARD OF OZ WHO USED TO BE A HUMBUG AND KNEW NO MAGIC AT ALL HAS BEEN TAKING LESSONS OF GLINDA AND I'M TOLD HE IS GETTING TO BE A PRETTY GOOD WIZARD BUT HE IS MERELY THE ASSISTANT OF THE GREAT SORCERESS",
+   "duration_s": 11.775
+  },
+  {
+   "utt_id": "1284-134647-0006",
+   "path": "data/processed/owners/ls-1284/held_1284-134647-0006.wav",
+   "text": "BISHOPS VIRGINS AND EVEN SPOTLESS INFANTS WERE SUBJECTED TO THE DISGRACE OF A PUBLIC PENANCE BEFORE THEY COULD BE ADMITTED TO THE COMMUNION OF THE DONATISTS",
+   "duration_s": 10.155
+  },
+  {
+   "utt_id": "1284-1180-0002",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0002.wav",
+   "text": "INSTEAD OF SHOES THE OLD MAN WORE BOOTS WITH TURNOVER TOPS AND HIS BLUE COAT HAD WIDE CUFFS OF GOLD BRAID",
+   "duration_s": 7.68
+  },
+  {
+   "utt_id": "1284-1181-0001",
+   "path": "data/processed/owners/ls-1284/held_1284-1181-0001.wav",
+   "text": "MARGOLOTTE HAD FIRST MADE THE GIRL'S FORM FROM THE PATCHWORK QUILT AND THEN SHE HAD DRESSED IT WITH A PATCHWORK SKIRT AND AN APRON WITH POCKETS IN IT USING THE SAME GAY MATERIAL THROUGHOUT",
+   "duration_s": 11.43
+  },
+  {
+   "utt_id": "1284-1180-0010",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0010.wav",
+   "text": "UNC KNOCKED AT THE DOOR OF THE HOUSE AND A CHUBBY PLEASANT FACED WOMAN DRESSED ALL IN BLUE OPENED IT AND GREETED THE VISITORS WITH A SMILE",
+   "duration_s": 8.635
+  },
+  {
+   "utt_id": "1284-1180-0029",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0029.wav",
+   "text": "SOMETIMES IT IS CALLED A CRAZY QUILT BECAUSE THE PATCHES AND COLORS ARE SO MIXED UP",
+   "duration_s": 5.335
+  },
+  {
+   "utt_id": "1284-1180-0030",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0030.wav",
+   "text": "WHEN I FOUND IT I SAID TO MYSELF THAT IT WOULD DO NICELY FOR MY SERVANT GIRL FOR WHEN SHE WAS BROUGHT TO LIFE SHE WOULD NOT BE PROUD NOR HAUGHTY AS THE GLASS CAT IS FOR SUCH A DREADFUL MIXTURE OF COLORS WOULD DISCOURAGE HER FROM TRYING TO BE AS DIGNIFIED AS THE BLUE MUNCHKINS ARE",
+   "duration_s": 16.22
+  },
+  {
+   "utt_id": "1284-1180-0011",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0011.wav",
+   "text": "I AM MY DEAR AND ALL STRANGERS ARE WELCOME TO MY HOME",
+   "duration_s": 4.263
+  },
+  {
+   "utt_id": "1284-1180-0032",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0032.wav",
+   "text": "I WILL SHOW YOU WHAT A GOOD JOB I DID AND SHE WENT TO A TALL CUPBOARD AND THREW OPEN THE DOORS",
+   "duration_s": 5.78
+  },
+  {
+   "utt_id": "1284-1181-0003",
+   "path": "data/processed/owners/ls-1284/held_1284-1181-0003.wav",
+   "text": "THE HAIR WAS OF BROWN YARN AND HUNG DOWN ON HER NECK IN SEVERAL NEAT BRAIDS",
+   "duration_s": 4.505
+  },
+  {
+   "utt_id": "1284-1180-0026",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0026.wav",
+   "text": "BUT FIRST I WILL TELL YOU THAT FOR MANY YEARS I HAVE LONGED FOR A SERVANT TO HELP ME WITH THE HOUSEWORK AND TO COOK THE MEALS AND WASH THE DISHES",
+   "duration_s": 8.29
+  },
+  {
+   "utt_id": "1284-134647-0004",
+   "path": "data/processed/owners/ls-1284/held_1284-134647-0004.wav",
+   "text": "SOME OF THE PENAL REGULATIONS WERE COPIED FROM THE EDICTS OF DIOCLETIAN AND THIS METHOD OF CONVERSION WAS APPLAUDED BY THE SAME BISHOPS WHO HAD FELT THE HAND OF OPPRESSION AND PLEADED FOR THE RIGHTS OF HUMANITY",
+   "duration_s": 12.835
+  },
+  {
+   "utt_id": "1284-134647-0001",
+   "path": "data/processed/owners/ls-1284/held_1284-134647-0001.wav",
+   "text": "THE EDICT OF MILAN THE GREAT CHARTER OF TOLERATION HAD CONFIRMED TO EACH INDIVIDUAL OF THE ROMAN WORLD THE PRIVILEGE OF CHOOSING AND PROFESSING HIS OWN RELIGION",
+   "duration_s": 10.199
+  },
+  {
+   "utt_id": "1284-134647-0003",
+   "path": "data/processed/owners/ls-1284/held_1284-134647-0003.wav",
+   "text": "CONSTANTINE EASILY BELIEVED THAT THE HERETICS WHO PRESUMED TO DISPUTE HIS OPINIONS OR TO OPPOSE HIS COMMANDS WERE GUILTY OF THE MOST ABSURD AND CRIMINAL OBSTINACY AND THAT A SEASONABLE APPLICATION OF MODERATE SEVERITIES MIGHT SAVE THOSE UNHAPPY MEN FROM THE DANGER OF AN EVERLASTING CONDEMNATION",
+   "duration_s": 20.037
+  },
+  {
+   "utt_id": "1284-1180-0006",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0006.wav",
+   "text": "AT THE FOOT OF THE MOUNTAIN THAT SEPARATED THE COUNTRY OF THE MUNCHKINS FROM THE COUNTRY OF THE GILLIKINS THE PATH DIVIDED",
+   "duration_s": 6.853
+  },
+  {
+   "utt_id": "1284-1180-0020",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0020.wav",
+   "text": "THE FIRST LOT WE TESTED ON OUR GLASS CAT WHICH NOT ONLY BEGAN TO LIVE BUT HAS LIVED EVER SINCE",
+   "duration_s": 5.87
+  },
+  {
+   "utt_id": "1284-1181-0005",
+   "path": "data/processed/owners/ls-1284/held_1284-1181-0005.wav",
+   "text": "NO I FORGOT ALL ABOUT THE BRAINS EXCLAIMED THE WOMAN",
+   "duration_s": 3.855
+  },
+  {
+   "utt_id": "1284-1180-0003",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0003.wav",
+   "text": "FOR A LONG TIME HE HAD WISHED TO EXPLORE THE BEAUTIFUL LAND OF OZ IN WHICH THEY LIVED",
+   "duration_s": 4.835
+  },
+  {
+   "utt_id": "1284-1180-0012",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0012.wav",
+   "text": "WE HAVE COME FROM A FAR LONELIER PLACE THAN THIS A LONELIER PLACE",
+   "duration_s": 4.88
+  },
+  {
+   "utt_id": "1284-134647-0007",
+   "path": "data/processed/owners/ls-1284/held_1284-134647-0007.wav",
+   "text": "PROSCRIBED BY THE CIVIL AND ECCLESIASTICAL POWERS OF THE EMPIRE THE DONATISTS STILL MAINTAINED IN SOME PROVINCES PARTICULARLY IN NUMIDIA THEIR SUPERIOR NUMBERS AND FOUR HUNDRED BISHOPS ACKNOWLEDGED THE JURISDICTION OF THEIR PRIMATE",
+   "duration_s": 14.17
+  },
+  {
+   "utt_id": "1284-1181-0009",
+   "path": "data/processed/owners/ls-1284/held_1284-1181-0009.wav",
+   "text": "SHE RAN TO HER HUSBAND'S SIDE AT ONCE AND HELPED HIM LIFT THE FOUR KETTLES FROM THE FIRE",
+   "duration_s": 5.105
+  },
+  {
+   "utt_id": "1284-1180-0015",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0015.wav",
+   "text": "WE ARE TRAVELING REPLIED OJO AND WE STOPPED AT YOUR HOUSE JUST TO REST AND REFRESH OURSELVES",
+   "duration_s": 5.823
+  },
+  {
+   "utt_id": "1284-1180-0022",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0022.wav",
+   "text": "I'M AFRAID I DON'T KNOW MUCH ABOUT THE LAND OF OZ",
+   "duration_s": 2.885
+  },
+  {
+   "utt_id": "1284-1181-0012",
+   "path": "data/processed/owners/ls-1284/held_1284-1181-0012.wav",
+   "text": "NO ONE SAW HIM DO THIS FOR ALL WERE LOOKING AT THE POWDER OF LIFE BUT SOON THE WOMAN REMEMBERED WHAT SHE HAD BEEN DOING AND CAME BACK TO THE CUPBOARD",
+   "duration_s": 8.51
+  },
+  {
+   "utt_id": "1284-1180-0013",
+   "path": "data/processed/owners/ls-1284/held_1284-1180-0013.wav",
+   "text": "AND YOU MUST BE OJO THE UNLUCKY SHE ADDED",
+   "duration_s": 3.705
+  }
+ ]
+}

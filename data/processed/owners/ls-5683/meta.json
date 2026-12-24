@@ -1,0 +1,410 @@
+{
+ "owner_id": "ls-5683",
+ "corpus": "librispeech",
+ "speaker_id": "5683",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-5683/enroll_gate.wav",
+   "text": "YOU RESEMBLE ME RACHEL YOU ARE FEARLESS AND INFLEXIBLE AND GENEROUS AND HE ADDED SOMETHING STILL LESS COMPLIMENTARY THERE WAS SOMETHING OF SWEETNESS AND FONDNESS IN HER TONES AND MANNER WHICH WAS NEW TO RACHEL AND COMFORTING AND SHE RETURNED THE GREETING AS KINDLY AND FELT MORE LIKE HER FORMER SELF ALL THE TIME HE WAS TALKING TO ME HIS ANGRY LITTLE EYES WERE FOLLOWING LAKE HE'S NOT A MAN FOR COUNTRY QUARTERS",
+   "source_utts": [
+    "5683-32879-0023",
+    "5683-32866-0001",
+    "5683-32879-0006",
+    "5683-32865-0017",
+    "5683-32865-0014"
+   ],
+   "duration_s": 28.976
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-5683/ref_3.wav",
+   "text": "MISS LAKE DECLINED THE CARRIAGE TO NIGHT",
+   "source_utts": [
+    "5683-32866-0000"
+   ],
+   "duration_s": 2.645
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-5683/ref_10.wav",
+   "text": "I WAS THINKING IT'S VERY LIKE THE ACE OF HEARTS ANSWERED THE CAPTAIN SOFTLY SMILING ON THANK YOU DORCAS DEAR the sombre old trees",
+   "source_utts": [
+    "5683-32865-0010",
+    "5683-32879-0025",
+    "5683-32866-0028"
+   ],
+   "duration_s": 9.92
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-5683/ref_30.wav",
+   "text": "AND WYLDER LAUGHED TOO MORE SUDDENLY AND NOISILY THAN THE HUMOUR OF THE JOKE SEEMED QUITE TO CALL FOR AND GLANCED A GRIM LOOK FROM THE CORNERS OF HIS EYES ON LAKE BUT THE GALLANT CAPTAIN DID NOT SEEM TO PERCEIVE IT AND AFTER A FEW SECONDS MORE HE HANDED IT VERY INNOCENTLY BACK TO MISSUS DOROTHY ONLY REMARKING DO YOU KNOW LAKE OH I REALLY CAN'T TELL BUT HE'LL SOON TIRE OF COUNTRY LIFE",
+   "source_utts": [
+    "5683-32865-0012",
+    "5683-32865-0013"
+   ],
+   "duration_s": 28.755
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "5683-32879-0022",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0022.wav",
+   "text": "I LIKE YOU STILL RACHEL I'M SURE I'LL ALWAYS LIKE YOU",
+   "duration_s": 4.099
+  },
+  {
+   "utt_id": "5683-32865-0009",
+   "path": "data/processed/owners/ls-5683/held_5683-32865-0009.wav",
+   "text": "AND HE PLACED IT IN THAT GENTLEMAN'S FINGERS WHO NOW TOOK HIS TURN AT THE LAMP AND CONTEMPLATED THE LITTLE PARALLELOGRAM WITH A GLEAM OF SLY AMUSEMENT",
+   "duration_s": 9.89
+  },
+  {
+   "utt_id": "5683-32866-0014",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0014.wav",
+   "text": "DON'T INSULT ME STANLEY BY TALKING AGAIN AS YOU DID THIS MORNING",
+   "duration_s": 3.97
+  },
+  {
+   "utt_id": "5683-32865-0007",
+   "path": "data/processed/owners/ls-5683/held_5683-32865-0007.wav",
+   "text": "I'M GLAD YOU LIKE IT SAYS WYLDER CHUCKLING BENIGNANTLY ON IT OVER HIS SHOULDER",
+   "duration_s": 6.021
+  },
+  {
+   "utt_id": "5683-32865-0002",
+   "path": "data/processed/owners/ls-5683/held_5683-32865-0002.wav",
+   "text": "HE HAD HIS HAND UPON LAKE'S SHOULDER",
+   "duration_s": 2.78
+  },
+  {
+   "utt_id": "5683-32866-0025",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0025.wav",
+   "text": "I DID NOT EVEN TAKE THE PRECAUTION OF SMOKING UP THE CHIMNEY",
+   "duration_s": 3.47
+  },
+  {
+   "utt_id": "5683-32866-0005",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0005.wav",
+   "text": "AND HE MADE A LITTLE DIP OF HIS CANE TOWARDS BRANDON HALL OVER HIS SHOULDER",
+   "duration_s": 4.59
+  },
+  {
+   "utt_id": "5683-32866-0029",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0029.wav",
+   "text": "SOMEHOW I HAD GROWN NERVOUS",
+   "duration_s": 2.275
+  },
+  {
+   "utt_id": "5683-32879-0019",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0019.wav",
+   "text": "I HAVE VERY FEW TO LOVE ME NOW AND I THOUGHT YOU MIGHT LOVE ME AS I HAVE BEGUN TO LOVE YOU",
+   "duration_s": 6.35
+  },
+  {
+   "utt_id": "5683-32866-0002",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0002.wav",
+   "text": "BUT DON'T THESE VERY WISE THINGS SOMETIMES TURN OUT VERY FOOLISHLY",
+   "duration_s": 5.125
+  },
+  {
+   "utt_id": "5683-32865-0011",
+   "path": "data/processed/owners/ls-5683/held_5683-32865-0011.wav",
+   "text": "WHEREUPON LAKE LAUGHED QUIETLY STILL LOOKING ON THE ACE OF HEARTS WITH HIS SLY EYES",
+   "duration_s": 6.355
+  },
+  {
+   "utt_id": "5683-32879-0007",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0007.wav",
+   "text": "RACHEL'S PALE AND SHARPENED FEATURES AND DILATED EYE STRUCK HER WITH A PAINFUL SURPRISE",
+   "duration_s": 6.783
+  },
+  {
+   "utt_id": "5683-32866-0023",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0023.wav",
+   "text": "ALL THE FURNITURE BELONGED TO OTHER TIMES",
+   "duration_s": 2.745
+  },
+  {
+   "utt_id": "5683-32865-0001",
+   "path": "data/processed/owners/ls-5683/held_5683-32865-0001.wav",
+   "text": "SAID LORD CHELFORD ADDRESSING ME",
+   "duration_s": 2.58
+  },
+  {
+   "utt_id": "5683-32879-0012",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0012.wav",
+   "text": "THANK YOU RACHEL MY COUSIN RACHEL MY ONLY FRIEND",
+   "duration_s": 4.304
+  },
+  {
+   "utt_id": "5683-32866-0024",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0024.wav",
+   "text": "I SHAN'T TROUBLE YOU ABOUT MY TRAIN OF THOUGHTS OR FANCIES BUT I BEGAN TO FEEL VERY LIKE A GENTLEMAN IN A GHOST STORY WATCHING EXPERIMENTALLY IN A HAUNTED CHAMBER",
+   "duration_s": 9.747
+  },
+  {
+   "utt_id": "5683-32879-0018",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0018.wav",
+   "text": "IT IS AN ANTIPATHY AN ANTIPATHY I CANNOT GET OVER DEAR DORCAS YOU MAY THINK IT A MADNESS BUT DON'T BLAME ME",
+   "duration_s": 7.364
+  },
+  {
+   "utt_id": "5683-32865-0008",
+   "path": "data/processed/owners/ls-5683/held_5683-32865-0008.wav",
+   "text": "I BELIEVE I HAVE A LITTLE TASTE THAT WAY THOSE ARE ALL REAL YOU KNOW THOSE JEWELS",
+   "duration_s": 6.12
+  },
+  {
+   "utt_id": "5683-32879-0008",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0008.wav",
+   "text": "YOU HAVE BEEN SO ILL MY POOR RACHEL",
+   "duration_s": 2.906
+  },
+  {
+   "utt_id": "5683-32879-0024",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0024.wav",
+   "text": "YES RACHEL I DO LOVE YOU",
+   "duration_s": 2.37
+  },
+  {
+   "utt_id": "5683-32865-0005",
+   "path": "data/processed/owners/ls-5683/held_5683-32865-0005.wav",
+   "text": "BUT HER GREETING TO CAPTAIN LAKE WAS MORE THAN USUALLY HAUGHTY AND FROZEN AND HER FEATURES I FANCIED PARTICULARLY PROUD AND PALE",
+   "duration_s": 10.12
+  },
+  {
+   "utt_id": "5683-32866-0010",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0010.wav",
+   "text": "WELL YOU KNOW RADIE WOMEN LIKE WICKED FELLOWS IT IS CONTRAST I SUPPOSE BUT THEY DO AND I'M SURE FROM WHAT BRACTON HAS SAID TO ME I KNOW HIM INTIMATELY THAT DORCAS LIKES HIM AND I CAN'T CONCEIVE WHY THEY ARE NOT MARRIED",
+   "duration_s": 14.996
+  },
+  {
+   "utt_id": "5683-32866-0003",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0003.wav",
+   "text": "IN THE MEANTIME I HAD FORMED A NEW IDEA OF HER",
+   "duration_s": 2.865
+  },
+  {
+   "utt_id": "5683-32866-0008",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0008.wav",
+   "text": "BRACTON'S A VERY GOOD FELLOW I CAN ASSURE YOU",
+   "duration_s": 3.3
+  },
+  {
+   "utt_id": "5683-32865-0004",
+   "path": "data/processed/owners/ls-5683/held_5683-32865-0004.wav",
+   "text": "WHATEVER LORD CHELFORD SAID MISS BRANDON RECEIVED IT VERY GRACIOUSLY AND EVEN WITH A MOMENTARY SMILE",
+   "duration_s": 7.353
+  },
+  {
+   "utt_id": "5683-32866-0019",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0019.wav",
+   "text": "THE MYSTERY OF THEIR ORIGIN THEIR CAPACITY FOR EVOLVING LATENT FACULTIES OF CRIME AND THE STEADY VITALITY WITH WHICH THEY SURVIVE THE HEARSE AND SPEAK THEIR DEEP MOUTHED MALIGNITIES IN EVERY NEW BORN GENERATION HAVE ASSOCIATED THEM SOMEHOW IN MY MIND WITH A SPELL OF LIFE EXCEEDING AND DISTINCT FROM HUMAN AND A SPECIAL SATANIC ACTION",
+   "duration_s": 20.855
+  },
+  {
+   "utt_id": "5683-32865-0000",
+   "path": "data/processed/owners/ls-5683/held_5683-32865-0000.wav",
+   "text": "YOU KNOW CAPTAIN LAKE",
+   "duration_s": 2.114
+  },
+  {
+   "utt_id": "5683-32879-0004",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0004.wav",
+   "text": "BUT POOR RACHEL LAKE HAD MORE THAN THAT STOICAL HYPOCRISY WHICH ENABLES THE TORTURED SPIRITS OF HER SEX TO LIFT A PALE FACE THROUGH THE FLAMES AND SMILE",
+   "duration_s": 11.21
+  },
+  {
+   "utt_id": "5683-32866-0011",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0011.wav",
+   "text": "THEIR WALK CONTINUED SILENT FOR THE GREATER PART NEITHER WAS QUITE SATISFIED WITH THE OTHER BUT RACHEL AT LAST SAID",
+   "duration_s": 7.294
+  },
+  {
+   "utt_id": "5683-32865-0006",
+   "path": "data/processed/owners/ls-5683/held_5683-32865-0006.wav",
+   "text": "AT DINNER LAKE WAS EASY AND AMUSING",
+   "duration_s": 3.274
+  },
+  {
+   "utt_id": "5683-32879-0005",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0005.wav",
+   "text": "THIS TRANSIENT SPRING AND LIGHTING UP ARE BEAUTIFUL A GLAMOUR BEGUILING OUR SENSES",
+   "duration_s": 6.11
+  },
+  {
+   "utt_id": "5683-32865-0003",
+   "path": "data/processed/owners/ls-5683/held_5683-32865-0003.wav",
+   "text": "THEY ARE COUSINS YOU KNOW WE ARE ALL COUSINS",
+   "duration_s": 3.498
+  },
+  {
+   "utt_id": "5683-32879-0010",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0010.wav",
+   "text": "POOR RACHEL HER NATURE RECOILED FROM DECEIT AND SHE TOLD AT ALL EVENTS AS MUCH OF THE TRUTH AS SHE DARED",
+   "duration_s": 7.642
+  },
+  {
+   "utt_id": "5683-32866-0007",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0007.wav",
+   "text": "IF A FELLOW'S BEEN A LITTLE BIT WILD HE'S BEELZEBUB AT ONCE",
+   "duration_s": 4.12
+  },
+  {
+   "utt_id": "5683-32866-0016",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0016.wav",
+   "text": "MARK MY WORDS YOU'LL FIND HIM TOO STRONG FOR YOU AYE AND TOO DEEP",
+   "duration_s": 4.88
+  },
+  {
+   "utt_id": "5683-32879-0021",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0021.wav",
+   "text": "DORCAS IN HER STRANGE WAY WAS MOVED",
+   "duration_s": 4.084
+  },
+  {
+   "utt_id": "5683-32866-0027",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0027.wav",
+   "text": "A COLD BRIGHT MOON WAS SHINING WITH CLEAR SHARP LIGHTS AND SHADOWS",
+   "duration_s": 4.755
+  },
+  {
+   "utt_id": "5683-32866-0012",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0012.wav",
+   "text": "NOW THAT'S IMPOSSIBLE RADIE FOR I REALLY DON'T THINK I ONCE THOUGHT OF HIM ALL THIS EVENING EXCEPT JUST WHILE WE WERE TALKING",
+   "duration_s": 8.2
+  },
+  {
+   "utt_id": "5683-32879-0013",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0013.wav",
+   "text": "CHELFORD HAD A NOTE FROM MISTER WYLDER THIS MORNING ANOTHER NOTE HIS COMING DELAYED AND SOMETHING OF HIS HAVING TO SEE SOME PERSON WHO IS ABROAD CONTINUED DORCAS AFTER A LITTLE PAUSE",
+   "duration_s": 11.495
+  },
+  {
+   "utt_id": "5683-32866-0018",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0018.wav",
+   "text": "TO MY MIND THERE HAS ALWAYS BEEN SOMETHING INEXPRESSIBLY AWFUL IN FAMILY FEUDS",
+   "duration_s": 5.347
+  },
+  {
+   "utt_id": "5683-32866-0004",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0004.wav",
+   "text": "BY THIS TIME LORD CHELFORD AND WYLDER RETURNED AND DISGUSTED RATHER WITH MYSELF I RUMINATED ON MY WANT OF GENERAL SHIP",
+   "duration_s": 9.225
+  },
+  {
+   "utt_id": "5683-32865-0015",
+   "path": "data/processed/owners/ls-5683/held_5683-32865-0015.wav",
+   "text": "I HAD A HORRID DREAM ABOUT HIM LAST NIGHT THAT",
+   "duration_s": 4.145
+  },
+  {
+   "utt_id": "5683-32866-0015",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0015.wav",
+   "text": "WHAT I SAY IS ALTOGETHER ON YOUR OWN ACCOUNT",
+   "duration_s": 2.83
+  },
+  {
+   "utt_id": "5683-32866-0017",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0017.wav",
+   "text": "I AM VERY UNEASY ABOUT IT WHATEVER IT IS I CAN'T HELP IT",
+   "duration_s": 4.585
+  },
+  {
+   "utt_id": "5683-32866-0013",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0013.wav",
+   "text": "THERE WAS A BRIGHT MOONLIGHT BROKEN BY THE SHADOWS OF OVERHANGING BOUGHS AND WITHERED LEAVES AND THE MOTTLED LIGHTS AND SHADOWS GLIDED ODDLY ACROSS HIS PALE FEATURES",
+   "duration_s": 9.93
+  },
+  {
+   "utt_id": "5683-32866-0030",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0030.wav",
+   "text": "A LITTLE BIT OF PLASTER TUMBLED DOWN THE CHIMNEY AND STARTLED ME CONFOUNDEDLY",
+   "duration_s": 4.845
+  },
+  {
+   "utt_id": "5683-32879-0000",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0000.wav",
+   "text": "IT WAS NOT VERY MUCH PAST ELEVEN THAT MORNING WHEN THE PONY CARRIAGE FROM BRANDON DREW UP BEFORE THE LITTLE GARDEN WICKET OF REDMAN'S FARM",
+   "duration_s": 8.844
+  },
+  {
+   "utt_id": "5683-32879-0020",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0020.wav",
+   "text": "AND SHE THREW HER ARMS ROUND HER COUSIN'S NECK AND BRAVE RACHEL AT LAST BURST INTO TEARS",
+   "duration_s": 6.545
+  },
+  {
+   "utt_id": "5683-32866-0026",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0026.wav",
+   "text": "I BOLDLY LIGHTED MY CHEROOT",
+   "duration_s": 2.34
+  },
+  {
+   "utt_id": "5683-32879-0017",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0017.wav",
+   "text": "OF MARK WYLDER I SAY THIS HIS NAME HAS BEEN FOR YEARS HATEFUL TO ME AND RECENTLY IT HAS BECOME FRIGHTFUL AND YOU WILL PROMISE ME SIMPLY THIS THAT YOU WILL NEVER ASK ME TO SPEAK AGAIN ABOUT HIM",
+   "duration_s": 14.59
+  },
+  {
+   "utt_id": "5683-32879-0011",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0011.wav",
+   "text": "SHE SPOKE WITH A SUDDEN ENERGY WHICH PARTOOK OF FEAR AND PASSION AND FLUSHED HER THIN CHEEK AND MADE HER LANGUID EYES FLASH",
+   "duration_s": 9.128
+  },
+  {
+   "utt_id": "5683-32866-0006",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0006.wav",
+   "text": "YES SO THEY SAID BUT THAT WOULD I THINK HAVE BEEN WORSE",
+   "duration_s": 4.171
+  },
+  {
+   "utt_id": "5683-32879-0001",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0001.wav",
+   "text": "WELL SHE WAS BETTER THOUGH SHE HAD HAD A BAD NIGHT",
+   "duration_s": 3.616
+  },
+  {
+   "utt_id": "5683-32866-0022",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0022.wav",
+   "text": "ITS CURTAINS WERE OF THICK AND FADED TAPESTRY",
+   "duration_s": 3.188
+  },
+  {
+   "utt_id": "5683-32866-0021",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0021.wav",
+   "text": "MY BED WAS UNEXCEPTIONABLY COMFORTABLE BUT IN MY THEN MOOD I COULD HAVE WISHED IT A GREAT DEAL MORE MODERN",
+   "duration_s": 7.9
+  },
+  {
+   "utt_id": "5683-32866-0020",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0020.wav",
+   "text": "THE FLOOR MORE THAN ANYTHING ELSE SHOWED THE GREAT AGE OF THE ROOM",
+   "duration_s": 3.854
+  },
+  {
+   "utt_id": "5683-32879-0015",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0015.wav",
+   "text": "YES SAID RACHEL",
+   "duration_s": 2.01
+  },
+  {
+   "utt_id": "5683-32879-0014",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0014.wav",
+   "text": "YES SOMETHING EVERYTHING SAID RACHEL HURRIEDLY LOOKING FROWNINGLY AT A FLOWER WHICH SHE WAS TWIRLING IN HER FINGERS",
+   "duration_s": 8.392
+  },
+  {
+   "utt_id": "5683-32879-0016",
+   "path": "data/processed/owners/ls-5683/held_5683-32879-0016.wav",
+   "text": "AND THE WAN ORACLE HAVING SPOKEN SHE SATE DOWN IN THE SAME SORT OF ABSTRACTION AGAIN BESIDE DORCAS AND SHE LOOKED FULL IN HER COUSIN'S EYES",
+   "duration_s": 10.109
+  },
+  {
+   "utt_id": "5683-32866-0009",
+   "path": "data/processed/owners/ls-5683/held_5683-32866-0009.wav",
+   "text": "I DON'T KNOW AND CAN'T SAY HOW YOU FINE GENTLEMEN DEFINE WICKEDNESS ONLY AS AN OBSCURE FEMALE I SPEAK ACCORDING TO MY LIGHTS AND HE IS GENERALLY THOUGHT THE WICKEDEST MAN IN THIS COUNTY",
+   "duration_s": 13.184
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voicegate"
+version = "0.1.0"
+description = "Risk-tiered spoken challenges for tool calls of voice-controlled LLM agents"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["voicegate*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["third_party"]
+
+[tool.ruff.lint]
+ignore = ["DTZ"]  # run folders are named with local time on purpose

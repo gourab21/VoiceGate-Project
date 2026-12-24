@@ -1,0 +1,417 @@
+{
+ "owner_id": "vctk-p256",
+ "corpus": "vctk",
+ "speaker_id": "p256",
+ "split": "dev",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p256/enroll_gate.wav",
+   "text": "If the red of the second bow falls upon the green of the first, the result is to give a bow with an abnormally wide yellow band, since red and green light when mixed form yellow. No meaningful response was issued. We will need to study the report before any decision is taken. My wife and family are the support system. One was a lawyer. It is a mark of respect from the inmates. Who can predict?",
+   "source_utts": [
+    "p256_023",
+    "p256_045",
+    "p256_247",
+    "p256_231",
+    "p256_300",
+    "p256_260",
+    "p256_294"
+   ],
+   "duration_s": 29.704
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p256/ref_3.wav",
+   "text": "A web site is planned for November.",
+   "source_utts": [
+    "p256_034"
+   ],
+   "duration_s": 2.984
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p256/ref_10.wav",
+   "text": "It is a terrible loss. People look, but no one ever finds it. I have the first six months of next season to prove myself.",
+   "source_utts": [
+    "p256_189",
+    "p256_010",
+    "p256_179"
+   ],
+   "duration_s": 9.936
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p256/ref_30.wav",
+   "text": "It may well have been. Indeed, he does. We will be victorious. The rainbow is a division of white light into many beautiful colors. The difference in the rainbow depends considerably upon the size of the drops, and the width of the colored band increases as the size of the drops increases. There is no other solution to congestion in Edinburgh. At this stage, we think the air campaign is enough.",
+   "source_utts": [
+    "p256_085",
+    "p256_042",
+    "p256_221",
+    "p256_007",
+    "p256_021",
+    "p256_316",
+    "p256_037"
+   ],
+   "duration_s": 28.829
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p256_233",
+   "path": "data/processed/owners/vctk-p256/held_p256_233.wav",
+   "text": "It is set in Paris.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p256_067",
+   "path": "data/processed/owners/vctk-p256/held_p256_067.wav",
+   "text": "George Robertson described the plan as an outrageous and disgraceful decision.",
+   "duration_s": 5.128
+  },
+  {
+   "utt_id": "p256_166",
+   "path": "data/processed/owners/vctk-p256/held_p256_166.wav",
+   "text": "It's hard enough for a father, anyway, and I was forever grateful.",
+   "duration_s": 5.384
+  },
+  {
+   "utt_id": "p256_028",
+   "path": "data/processed/owners/vctk-p256/held_p256_028.wav",
+   "text": "Suggestions of the action being a punishment were dismissed.",
+   "duration_s": 4.033
+  },
+  {
+   "utt_id": "p256_128",
+   "path": "data/processed/owners/vctk-p256/held_p256_128.wav",
+   "text": "Child abuse is a dreadful thing.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p256_227",
+   "path": "data/processed/owners/vctk-p256/held_p256_227.wav",
+   "text": "My neighbours are horrified.",
+   "duration_s": 2.408
+  },
+  {
+   "utt_id": "p256_050",
+   "path": "data/processed/owners/vctk-p256/held_p256_050.wav",
+   "text": "It's a blessing.",
+   "duration_s": 1.864
+  },
+  {
+   "utt_id": "p256_232",
+   "path": "data/processed/owners/vctk-p256/held_p256_232.wav",
+   "text": "The body follows the mind.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p256_102",
+   "path": "data/processed/owners/vctk-p256/held_p256_102.wav",
+   "text": "They are now divorced.",
+   "duration_s": 2.179
+  },
+  {
+   "utt_id": "p256_168",
+   "path": "data/processed/owners/vctk-p256/held_p256_168.wav",
+   "text": "Yet it is unlikely to be either full, or final.",
+   "duration_s": 4.008
+  },
+  {
+   "utt_id": "p256_126",
+   "path": "data/processed/owners/vctk-p256/held_p256_126.wav",
+   "text": "There were no grounds for his action.",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p256_044",
+   "path": "data/processed/owners/vctk-p256/held_p256_044.wav",
+   "text": "This film will be totally awesome.",
+   "duration_s": 3.144
+  },
+  {
+   "utt_id": "p256_002",
+   "path": "data/processed/owners/vctk-p256/held_p256_002.wav",
+   "text": "Ask her to bring these things with her from the store.",
+   "duration_s": 3.816
+  },
+  {
+   "utt_id": "p256_070",
+   "path": "data/processed/owners/vctk-p256/held_p256_070.wav",
+   "text": "They are real.",
+   "duration_s": 1.768
+  },
+  {
+   "utt_id": "p256_142",
+   "path": "data/processed/owners/vctk-p256/held_p256_142.wav",
+   "text": "And the Farmer is worried about another aspect of farming life.",
+   "duration_s": 4.424
+  },
+  {
+   "utt_id": "p256_143",
+   "path": "data/processed/owners/vctk-p256/held_p256_143.wav",
+   "text": "The way he took his second goal was brilliant.",
+   "duration_s": 3.304
+  },
+  {
+   "utt_id": "p256_004",
+   "path": "data/processed/owners/vctk-p256/held_p256_004.wav",
+   "text": "We also need a small plastic snake and a big toy frog for the kids.",
+   "duration_s": 4.904
+  },
+  {
+   "utt_id": "p256_190",
+   "path": "data/processed/owners/vctk-p256/held_p256_190.wav",
+   "text": "Suddenly, the rugby world had changed.",
+   "duration_s": 3.336
+  },
+  {
+   "utt_id": "p256_248",
+   "path": "data/processed/owners/vctk-p256/held_p256_248.wav",
+   "text": "In the meantime, the fans would settle for a derby win.",
+   "duration_s": 3.88
+  },
+  {
+   "utt_id": "p256_130",
+   "path": "data/processed/owners/vctk-p256/held_p256_130.wav",
+   "text": "They keep the atmosphere in mind.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p256_147",
+   "path": "data/processed/owners/vctk-p256/held_p256_147.wav",
+   "text": "The home side didn't stand a chance.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p256_225",
+   "path": "data/processed/owners/vctk-p256/held_p256_225.wav",
+   "text": "I am immensely sad.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p256_074",
+   "path": "data/processed/owners/vctk-p256/held_p256_074.wav",
+   "text": "Charles Kennedy had an effective outing.",
+   "duration_s": 3.24
+  },
+  {
+   "utt_id": "p256_283",
+   "path": "data/processed/owners/vctk-p256/held_p256_283.wav",
+   "text": "The attacker died in the crash.",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p256_061",
+   "path": "data/processed/owners/vctk-p256/held_p256_061.wav",
+   "text": "That is very hard, alone.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p256_138",
+   "path": "data/processed/owners/vctk-p256/held_p256_138.wav",
+   "text": "We never said that we would walk through the third division.",
+   "duration_s": 3.688
+  },
+  {
+   "utt_id": "p256_161",
+   "path": "data/processed/owners/vctk-p256/held_p256_161.wav",
+   "text": "A Labour insider said it was far too close to call.",
+   "duration_s": 4.04
+  },
+  {
+   "utt_id": "p256_215",
+   "path": "data/processed/owners/vctk-p256/held_p256_215.wav",
+   "text": "A final decision will be taken by First Minister Donald Dewar.",
+   "duration_s": 4.616
+  },
+  {
+   "utt_id": "p256_259",
+   "path": "data/processed/owners/vctk-p256/held_p256_259.wav",
+   "text": "One MP said he feared the job losses were only the beginning.",
+   "duration_s": 4.104
+  },
+  {
+   "utt_id": "p256_212",
+   "path": "data/processed/owners/vctk-p256/held_p256_212.wav",
+   "text": "It had all been arranged.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p256_033",
+   "path": "data/processed/owners/vctk-p256/held_p256_033.wav",
+   "text": "Then, suddenly, they weren't.",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p256_030",
+   "path": "data/processed/owners/vctk-p256/held_p256_030.wav",
+   "text": "I was an athlete.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p256_206",
+   "path": "data/processed/owners/vctk-p256/held_p256_206.wav",
+   "text": "It was worth a photograph.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p256_319",
+   "path": "data/processed/owners/vctk-p256/held_p256_319.wav",
+   "text": "Henman has been warned.",
+   "duration_s": 2.216
+  },
+  {
+   "utt_id": "p256_026",
+   "path": "data/processed/owners/vctk-p256/held_p256_026.wav",
+   "text": "We have to pull together, or we will hang apart.",
+   "duration_s": 3.656
+  },
+  {
+   "utt_id": "p256_295",
+   "path": "data/processed/owners/vctk-p256/held_p256_295.wav",
+   "text": "They are a total disgrace to the loyalist cause.",
+   "duration_s": 3.432
+  },
+  {
+   "utt_id": "p256_273",
+   "path": "data/processed/owners/vctk-p256/held_p256_273.wav",
+   "text": "And Michael was just great.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p256_038",
+   "path": "data/processed/owners/vctk-p256/held_p256_038.wav",
+   "text": "They're just different.",
+   "duration_s": 2.024
+  },
+  {
+   "utt_id": "p256_211",
+   "path": "data/processed/owners/vctk-p256/held_p256_211.wav",
+   "text": "She should not be blamed.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p256_301",
+   "path": "data/processed/owners/vctk-p256/held_p256_301.wav",
+   "text": "Our task is to complete the picture.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p256_306",
+   "path": "data/processed/owners/vctk-p256/held_p256_306.wav",
+   "text": "Funding for the science centre has come from a number of sources.",
+   "duration_s": 4.264
+  },
+  {
+   "utt_id": "p256_270",
+   "path": "data/processed/owners/vctk-p256/held_p256_270.wav",
+   "text": "He has not created a Festival resource.",
+   "duration_s": 3.24
+  },
+  {
+   "utt_id": "p256_263",
+   "path": "data/processed/owners/vctk-p256/held_p256_263.wav",
+   "text": "The pensioners did not want to know.",
+   "duration_s": 2.664
+  },
+  {
+   "utt_id": "p256_202",
+   "path": "data/processed/owners/vctk-p256/held_p256_202.wav",
+   "text": "Tommy is not a problem.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p256_133",
+   "path": "data/processed/owners/vctk-p256/held_p256_133.wav",
+   "text": "Who will attend?",
+   "duration_s": 1.832
+  },
+  {
+   "utt_id": "p256_047",
+   "path": "data/processed/owners/vctk-p256/held_p256_047.wav",
+   "text": "A neighbour said.",
+   "duration_s": 1.928
+  },
+  {
+   "utt_id": "p256_136",
+   "path": "data/processed/owners/vctk-p256/held_p256_136.wav",
+   "text": "Our intentions are real.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p256_191",
+   "path": "data/processed/owners/vctk-p256/held_p256_191.wav",
+   "text": "If the director is with you.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p256_199",
+   "path": "data/processed/owners/vctk-p256/held_p256_199.wav",
+   "text": "People acted too quickly.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p256_230",
+   "path": "data/processed/owners/vctk-p256/held_p256_230.wav",
+   "text": "They are the innocent victims.",
+   "duration_s": 2.412
+  },
+  {
+   "utt_id": "p256_277",
+   "path": "data/processed/owners/vctk-p256/held_p256_277.wav",
+   "text": "They were on holiday in Egypt.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p256_198",
+   "path": "data/processed/owners/vctk-p256/held_p256_198.wav",
+   "text": "It was served by sheriff officers, not by the council.",
+   "duration_s": 4.04
+  },
+  {
+   "utt_id": "p256_145",
+   "path": "data/processed/owners/vctk-p256/held_p256_145.wav",
+   "text": "Alice, the girl, was said by doctors to be in good condition.",
+   "duration_s": 4.552
+  },
+  {
+   "utt_id": "p256_285",
+   "path": "data/processed/owners/vctk-p256/held_p256_285.wav",
+   "text": "It's like a high school play.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p256_036",
+   "path": "data/processed/owners/vctk-p256/held_p256_036.wav",
+   "text": "Other members of the family were too upset to comment last night.",
+   "duration_s": 4.264
+  },
+  {
+   "utt_id": "p256_171",
+   "path": "data/processed/owners/vctk-p256/held_p256_171.wav",
+   "text": "Waiting times for these services are too long.",
+   "duration_s": 3.653
+  },
+  {
+   "utt_id": "p256_101",
+   "path": "data/processed/owners/vctk-p256/held_p256_101.wav",
+   "text": "We could not get any possession.",
+   "duration_s": 2.664
+  },
+  {
+   "utt_id": "p256_169",
+   "path": "data/processed/owners/vctk-p256/held_p256_169.wav",
+   "text": "The post will be unpaid.",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p256_219",
+   "path": "data/processed/owners/vctk-p256/held_p256_219.wav",
+   "text": "We've got the bronze.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p256_123",
+   "path": "data/processed/owners/vctk-p256/held_p256_123.wav",
+   "text": "There will be a beginning, a middle, and an end.",
+   "duration_s": 3.496
+  }
+ ]
+}

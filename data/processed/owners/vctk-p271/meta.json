@@ -1,0 +1,426 @@
+{
+ "owner_id": "vctk-p271",
+ "corpus": "vctk",
+ "speaker_id": "p271",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p271/enroll_gate.wav",
+   "text": "Well, it did last time, he was reminded. It has only been rumours. They said she was stable. That could be in place by next year. But I felt it was important to introduce the element of tradition. He's delighted, too, with the new premises. For the moment, our position remains the same. Now, though, he has an incentive. We could easily be cut again. That may be. It was a virus. We were awful.",
+   "source_utts": [
+    "p271_390",
+    "p271_366",
+    "p271_044",
+    "p271_258",
+    "p271_222",
+    "p271_241",
+    "p271_321",
+    "p271_369",
+    "p271_223",
+    "p271_418",
+    "p271_290",
+    "p271_237"
+   ],
+   "duration_s": 29.765
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p271/ref_3.wav",
+   "text": "But, in fact, the reverse is true.",
+   "source_utts": [
+    "p271_399"
+   ],
+   "duration_s": 2.591
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p271/ref_10.wav",
+   "text": "By then, a massive legal battle is likely to have started. Among them are many criminals. It is home-grown. Paris is",
+   "source_utts": [
+    "p271_395",
+    "p271_045",
+    "p271_099",
+    "p271_423"
+   ],
+   "duration_s": 9.913
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p271/ref_30.wav",
+   "text": "They had a confession. Clearly, the stakes are high. This court has made an order which has not been observed. It is hard won. His son has been travelling with the Tartan Army for years. I've been in two finals, and I've got a medal. There is no signature. That idea is rubbish. The Greeks used to imagine that it was a sign from the gods to foretell war or heavy rain. Tell it like it was?",
+   "source_utts": [
+    "p271_322",
+    "p271_227",
+    "p271_265",
+    "p271_250",
+    "p271_125",
+    "p271_185",
+    "p271_372",
+    "p271_220",
+    "p271_015",
+    "p271_171"
+   ],
+   "duration_s": 29.808
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p271_294",
+   "path": "data/processed/owners/vctk-p271/held_p271_294.wav",
+   "text": "This is a national crisis.",
+   "duration_s": 2.069
+  },
+  {
+   "utt_id": "p271_039",
+   "path": "data/processed/owners/vctk-p271/held_p271_039.wav",
+   "text": "People come into the Borders for the beauty of the background.",
+   "duration_s": 3.622
+  },
+  {
+   "utt_id": "p271_023",
+   "path": "data/processed/owners/vctk-p271/held_p271_023.wav",
+   "text": "If the red of the second bow falls upon the green of the first, the result is to give a bow with an abnormally wide yellow band, since red and green light when mixed form yellow.",
+   "duration_s": 16.136
+  },
+  {
+   "utt_id": "p271_081",
+   "path": "data/processed/owners/vctk-p271/held_p271_081.wav",
+   "text": "Even the one she loved.",
+   "duration_s": 2.32
+  },
+  {
+   "utt_id": "p271_333",
+   "path": "data/processed/owners/vctk-p271/held_p271_333.wav",
+   "text": "They should take their mobile phones.",
+   "duration_s": 2.425
+  },
+  {
+   "utt_id": "p271_403",
+   "path": "data/processed/owners/vctk-p271/held_p271_403.wav",
+   "text": "It is an absolute nonsense.",
+   "duration_s": 2.155
+  },
+  {
+   "utt_id": "p271_410",
+   "path": "data/processed/owners/vctk-p271/held_p271_410.wav",
+   "text": "He scored a touchdown.",
+   "duration_s": 2.152
+  },
+  {
+   "utt_id": "p271_375",
+   "path": "data/processed/owners/vctk-p271/held_p271_375.wav",
+   "text": "I am a wealthy person.",
+   "duration_s": 2.233
+  },
+  {
+   "utt_id": "p271_198",
+   "path": "data/processed/owners/vctk-p271/held_p271_198.wav",
+   "text": "I think the Commission has been very, very slow to react.",
+   "duration_s": 3.935
+  },
+  {
+   "utt_id": "p271_160",
+   "path": "data/processed/owners/vctk-p271/held_p271_160.wav",
+   "text": "Inside, the atmosphere was quiet.",
+   "duration_s": 2.574
+  },
+  {
+   "utt_id": "p271_116",
+   "path": "data/processed/owners/vctk-p271/held_p271_116.wav",
+   "text": "It was the eighties.",
+   "duration_s": 2.231
+  },
+  {
+   "utt_id": "p271_283",
+   "path": "data/processed/owners/vctk-p271/held_p271_283.wav",
+   "text": "We are a grandmother.",
+   "duration_s": 1.851
+  },
+  {
+   "utt_id": "p271_253",
+   "path": "data/processed/owners/vctk-p271/held_p271_253.wav",
+   "text": "The scene is about this?",
+   "duration_s": 1.709
+  },
+  {
+   "utt_id": "p271_373",
+   "path": "data/processed/owners/vctk-p271/held_p271_373.wav",
+   "text": "Washington is consumed by the crisis.",
+   "duration_s": 3.648
+  },
+  {
+   "utt_id": "p271_330",
+   "path": "data/processed/owners/vctk-p271/held_p271_330.wav",
+   "text": "Last night, he pledged to clear his name.",
+   "duration_s": 2.936
+  },
+  {
+   "utt_id": "p271_308",
+   "path": "data/processed/owners/vctk-p271/held_p271_308.wav",
+   "text": "The report will go before the Scottish Parliament, probably in early autumn.",
+   "duration_s": 5.094
+  },
+  {
+   "utt_id": "p271_299",
+   "path": "data/processed/owners/vctk-p271/held_p271_299.wav",
+   "text": "In spite of recent advances, the language is still under threat.",
+   "duration_s": 3.967
+  },
+  {
+   "utt_id": "p271_337",
+   "path": "data/processed/owners/vctk-p271/held_p271_337.wav",
+   "text": "Who will do it?",
+   "duration_s": 1.463
+  },
+  {
+   "utt_id": "p271_020",
+   "path": "data/processed/owners/vctk-p271/held_p271_020.wav",
+   "text": "Many complicated ideas about the rainbow have been formed.",
+   "duration_s": 3.895
+  },
+  {
+   "utt_id": "p271_284",
+   "path": "data/processed/owners/vctk-p271/held_p271_284.wav",
+   "text": "He looked very sharp.",
+   "duration_s": 1.974
+  },
+  {
+   "utt_id": "p271_215",
+   "path": "data/processed/owners/vctk-p271/held_p271_215.wav",
+   "text": "I had decided to quit the show.",
+   "duration_s": 2.227
+  },
+  {
+   "utt_id": "p271_156",
+   "path": "data/processed/owners/vctk-p271/held_p271_156.wav",
+   "text": "Work has started.",
+   "duration_s": 1.668
+  },
+  {
+   "utt_id": "p271_406",
+   "path": "data/processed/owners/vctk-p271/held_p271_406.wav",
+   "text": "In a way he was.",
+   "duration_s": 1.784
+  },
+  {
+   "utt_id": "p271_291",
+   "path": "data/processed/owners/vctk-p271/held_p271_291.wav",
+   "text": "She is an expert on medical ethics.",
+   "duration_s": 2.684
+  },
+  {
+   "utt_id": "p271_049",
+   "path": "data/processed/owners/vctk-p271/held_p271_049.wav",
+   "text": "They were on holiday in Egypt.",
+   "duration_s": 2.669
+  },
+  {
+   "utt_id": "p271_402",
+   "path": "data/processed/owners/vctk-p271/held_p271_402.wav",
+   "text": "He will be judged by his actions.",
+   "duration_s": 2.453
+  },
+  {
+   "utt_id": "p271_115",
+   "path": "data/processed/owners/vctk-p271/held_p271_115.wav",
+   "text": "He leaves a wife, a son and a daughter.",
+   "duration_s": 2.946
+  },
+  {
+   "utt_id": "p271_041",
+   "path": "data/processed/owners/vctk-p271/held_p271_041.wav",
+   "text": "It is great to have this beautiful new site in wonderful countryside.",
+   "duration_s": 4.729
+  },
+  {
+   "utt_id": "p271_133",
+   "path": "data/processed/owners/vctk-p271/held_p271_133.wav",
+   "text": "Police could not say if the two incidents were connected.",
+   "duration_s": 3.701
+  },
+  {
+   "utt_id": "p271_280",
+   "path": "data/processed/owners/vctk-p271/held_p271_280.wav",
+   "text": "He has already suffered a good deal of unwanted attention.",
+   "duration_s": 3.826
+  },
+  {
+   "utt_id": "p271_085",
+   "path": "data/processed/owners/vctk-p271/held_p271_085.wav",
+   "text": "Obviously, we were pretty close in a couple of games.",
+   "duration_s": 3.562
+  },
+  {
+   "utt_id": "p271_029",
+   "path": "data/processed/owners/vctk-p271/held_p271_029.wav",
+   "text": "They have no history.",
+   "duration_s": 1.742
+  },
+  {
+   "utt_id": "p271_207",
+   "path": "data/processed/owners/vctk-p271/held_p271_207.wav",
+   "text": "I would think about the end of January, the beginning of February.",
+   "duration_s": 4.025
+  },
+  {
+   "utt_id": "p271_401",
+   "path": "data/processed/owners/vctk-p271/held_p271_401.wav",
+   "text": "I never won a penny throughout my career.",
+   "duration_s": 2.788
+  },
+  {
+   "utt_id": "p271_058",
+   "path": "data/processed/owners/vctk-p271/held_p271_058.wav",
+   "text": "It's so awful.",
+   "duration_s": 1.572
+  },
+  {
+   "utt_id": "p271_005",
+   "path": "data/processed/owners/vctk-p271/held_p271_005.wav",
+   "text": "She can scoop these things into three red bags, and we will go meet her Wednesday at the train station.",
+   "duration_s": 6.839
+  },
+  {
+   "utt_id": "p271_166",
+   "path": "data/processed/owners/vctk-p271/held_p271_166.wav",
+   "text": "I haven't had a lesson in four years.",
+   "duration_s": 2.571
+  },
+  {
+   "utt_id": "p271_392",
+   "path": "data/processed/owners/vctk-p271/held_p271_392.wav",
+   "text": "The compromise is entirely on the arrival at that position.",
+   "duration_s": 5.191
+  },
+  {
+   "utt_id": "p271_142",
+   "path": "data/processed/owners/vctk-p271/held_p271_142.wav",
+   "text": "Suddenly, the Fir Park side were in disarray.",
+   "duration_s": 3.349
+  },
+  {
+   "utt_id": "p271_350",
+   "path": "data/processed/owners/vctk-p271/held_p271_350.wav",
+   "text": "He met Mr Davies to establish the scale of the scandal.",
+   "duration_s": 4.5
+  },
+  {
+   "utt_id": "p271_183",
+   "path": "data/processed/owners/vctk-p271/held_p271_183.wav",
+   "text": "The event was held in the council's headquarters in Hamilton.",
+   "duration_s": 3.788
+  },
+  {
+   "utt_id": "p271_234",
+   "path": "data/processed/owners/vctk-p271/held_p271_234.wav",
+   "text": "Her condition was yesterday described as critical, but stable.",
+   "duration_s": 3.978
+  },
+  {
+   "utt_id": "p271_451",
+   "path": "data/processed/owners/vctk-p271/held_p271_451.wav",
+   "text": "It was ignored.",
+   "duration_s": 1.51
+  },
+  {
+   "utt_id": "p271_432",
+   "path": "data/processed/owners/vctk-p271/held_p271_432.wav",
+   "text": "I know the worry over Iraq.",
+   "duration_s": 2.514
+  },
+  {
+   "utt_id": "p271_452",
+   "path": "data/processed/owners/vctk-p271/held_p271_452.wav",
+   "text": "It is bizarre.",
+   "duration_s": 1.577
+  },
+  {
+   "utt_id": "p271_329",
+   "path": "data/processed/owners/vctk-p271/held_p271_329.wav",
+   "text": "It is a job creation scheme.",
+   "duration_s": 2.202
+  },
+  {
+   "utt_id": "p271_071",
+   "path": "data/processed/owners/vctk-p271/held_p271_071.wav",
+   "text": "Try to save us.",
+   "duration_s": 1.506
+  },
+  {
+   "utt_id": "p271_239",
+   "path": "data/processed/owners/vctk-p271/held_p271_239.wav",
+   "text": "We are so proud.",
+   "duration_s": 1.752
+  },
+  {
+   "utt_id": "p271_031",
+   "path": "data/processed/owners/vctk-p271/held_p271_031.wav",
+   "text": "Their courage, and their honesty, should be respected.",
+   "duration_s": 3.434
+  },
+  {
+   "utt_id": "p271_022",
+   "path": "data/processed/owners/vctk-p271/held_p271_022.wav",
+   "text": "The actual primary rainbow observed is said to be the effect of super-imposition of a number of bows.",
+   "duration_s": 9.14
+  },
+  {
+   "utt_id": "p271_167",
+   "path": "data/processed/owners/vctk-p271/held_p271_167.wav",
+   "text": "As, indeed, they would be.",
+   "duration_s": 2.01
+  },
+  {
+   "utt_id": "p271_149",
+   "path": "data/processed/owners/vctk-p271/held_p271_149.wav",
+   "text": "Note the date.",
+   "duration_s": 1.506
+  },
+  {
+   "utt_id": "p271_448",
+   "path": "data/processed/owners/vctk-p271/held_p271_448.wav",
+   "text": "We are certainly moving in the right direction as a club.",
+   "duration_s": 3.52
+  },
+  {
+   "utt_id": "p271_145",
+   "path": "data/processed/owners/vctk-p271/held_p271_145.wav",
+   "text": "He realises his mistake.",
+   "duration_s": 2.202
+  },
+  {
+   "utt_id": "p271_030",
+   "path": "data/processed/owners/vctk-p271/held_p271_030.wav",
+   "text": "However, the following year the cancer returned.",
+   "duration_s": 3.233
+  },
+  {
+   "utt_id": "p271_376",
+   "path": "data/processed/owners/vctk-p271/held_p271_376.wav",
+   "text": "The BBC was a disgrace.",
+   "duration_s": 2.506
+  },
+  {
+   "utt_id": "p271_263",
+   "path": "data/processed/owners/vctk-p271/held_p271_263.wav",
+   "text": "This is the first step.",
+   "duration_s": 1.693
+  },
+  {
+   "utt_id": "p271_405",
+   "path": "data/processed/owners/vctk-p271/held_p271_405.wav",
+   "text": "They recorded their debut album in New York.",
+   "duration_s": 2.841
+  },
+  {
+   "utt_id": "p271_281",
+   "path": "data/processed/owners/vctk-p271/held_p271_281.wav",
+   "text": "In fact, he was talking about the survival business.",
+   "duration_s": 3.275
+  },
+  {
+   "utt_id": "p271_002",
+   "path": "data/processed/owners/vctk-p271/held_p271_002.wav",
+   "text": "Ask her to bring these things with her from the store.",
+   "duration_s": 3.447
+  }
+ ]
+}

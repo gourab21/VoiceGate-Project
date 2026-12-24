@@ -1,0 +1,406 @@
+{
+ "owner_id": "ls-1995",
+ "corpus": "librispeech",
+ "speaker_id": "1995",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-1995/enroll_gate.wav",
+   "text": "COTTON SHE PAUSED FIND SOME CRESSWELLS THERE BIG PLANTATIONS RATED AT TWO HUNDRED AND FIFTY THOUSAND DOLLARS THE GLIMMERING SEA OF DELICATE LEAVES WHISPERED AND MURMURED BEFORE HER STRETCHING AWAY TO THE NORTHWARD HE GAZED ABOUT PERPLEXED ASTONISHED FOR A WHILE SHE LAY IN HER CHAIR IN HAPPY DREAMY PLEASURE AT SUN AND BIRD AND TREE I SUPPOSE THOUGH IT'S TOO EARLY FOR THEM THEN CAME THE EXPLOSION",
+   "source_utts": [
+    "1995-1826-0014",
+    "1995-1826-0007",
+    "1995-1826-0016",
+    "1995-1837-0017",
+    "1995-1837-0024",
+    "1995-1826-0022"
+   ],
+   "duration_s": 29.44
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-1995/ref_3.wav",
+   "text": "THE WORLD WAS WATER VEILED IN MISTS",
+   "source_utts": [
+    "1995-1837-0006"
+   ],
+   "duration_s": 2.955
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-1995/ref_10.wav",
+   "text": "SHE ROSE WITH A FLEETING GLANCE GATHERED THE SHAWL ROUND HER THEN GLIDING FORWARD WAVERING TREMULOUS SLIPPED ACROSS THE ROAD AND INTO THE SWAMP",
+   "source_utts": [
+    "1995-1837-0025"
+   ],
+   "duration_s": 9.505
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-1995/ref_30.wav",
+   "text": "THE SOUTH SHE HAD NOT THOUGHT OF SERIOUSLY AND YET KNOWING OF ITS DELIGHTFUL HOSPITALITY AND MILD CLIMATE SHE WAS NOT AVERSE TO CHARLESTON OR NEW ORLEANS POSITIVELY HEROIC ADDED CRESSWELL AVOIDING HIS SISTER'S EYES SOME TIME YOU'LL TELL ME PLEASE WON'T YOU HER REGARD SHIFTED TO THE GREEN STALKS AND LEAVES AGAIN AND SHE STARTED TO MOVE AWAY HE SAT DOWN WEAK BEWILDERED AND ONE THOUGHT WAS UPPERMOST ZORA",
+   "source_utts": [
+    "1995-1826-0001",
+    "1995-1836-0011",
+    "1995-1826-0025",
+    "1995-1826-0018",
+    "1995-1837-0019"
+   ],
+   "duration_s": 29.052
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "1995-1836-0010",
+   "path": "data/processed/owners/ls-1995/held_1995-1836-0010.wav",
+   "text": "THE VANDERPOOLS WERE SURE OF THIS AND THE ENGLISHMAN INSTANCING INDIA BECAME QUITE ELOQUENT MISSUS GREY WAS MYSTIFIED BUT HARDLY DARED ADMIT IT THE GENERAL TREND OF THE CONVERSATION SEEMED TO BE THAT MOST INDIVIDUALS NEEDED TO BE SUBMITTED TO THE SHARPEST SCRUTINY BEFORE BEING ALLOWED MUCH EDUCATION AND AS FOR THE LOWER RACES IT WAS SIMPLY CRIMINAL TO OPEN SUCH USELESS OPPORTUNITIES TO THEM",
+   "duration_s": 24.45
+  },
+  {
+   "utt_id": "1995-1836-0005",
+   "path": "data/processed/owners/ls-1995/held_1995-1836-0005.wav",
+   "text": "MISSUS GREY HAD MET SOUTHERNERS BEFORE BUT NOT INTIMATELY AND SHE ALWAYS HAD IN MIND VIVIDLY THEIR CRUELTY TO POOR NEGROES A SUBJECT SHE MADE A POINT OF INTRODUCING FORTHWITH",
+   "duration_s": 10.9
+  },
+  {
+   "utt_id": "1995-1837-0016",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0016.wav",
+   "text": "FOR ONE LONG MOMENT HE PAUSED STUPID AGAPE WITH UTTER AMAZEMENT THEN LEANED DIZZILY AGAINST A TREE",
+   "duration_s": 7.19
+  },
+  {
+   "utt_id": "1995-1837-0001",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0001.wav",
+   "text": "IT WAS THE FIRST GREAT SORROW OF HIS LIFE IT WAS NOT SO MUCH THE LOSS OF THE COTTON ITSELF BUT THE FANTASY THE HOPES THE DREAMS BUILT AROUND IT",
+   "duration_s": 8.73
+  },
+  {
+   "utt_id": "1995-1837-0020",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0020.wav",
+   "text": "THE YEARS OF THE DAYS OF HER DYING WERE TEN",
+   "duration_s": 3.21
+  },
+  {
+   "utt_id": "1995-1837-0012",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0012.wav",
+   "text": "HE SPLASHED AND STAMPED ALONG FARTHER AND FARTHER ONWARD UNTIL HE NEARED THE RAMPART OF THE CLEARING AND PUT FOOT UPON THE TREE BRIDGE",
+   "duration_s": 8.245
+  },
+  {
+   "utt_id": "1995-1837-0013",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0013.wav",
+   "text": "THEN HE LOOKED DOWN THE LAGOON WAS DRY",
+   "duration_s": 3.195
+  },
+  {
+   "utt_id": "1995-1836-0001",
+   "path": "data/processed/owners/ls-1995/held_1995-1836-0001.wav",
+   "text": "AT LAST THE COTTON COMBINE WAS TO ALL APPEARANCES AN ASSURED FACT AND HE WAS SLATED FOR THE SENATE",
+   "duration_s": 6.0
+  },
+  {
+   "utt_id": "1995-1836-0008",
+   "path": "data/processed/owners/ls-1995/held_1995-1836-0008.wav",
+   "text": "I BELIEVE IN THE TRAINING OF PEOPLE TO THEIR HIGHEST CAPACITY THE ENGLISHMAN HERE HEARTILY SECONDED HIM",
+   "duration_s": 6.985
+  },
+  {
+   "utt_id": "1995-1836-0009",
+   "path": "data/processed/owners/ls-1995/held_1995-1836-0009.wav",
+   "text": "BUT CRESSWELL ADDED SIGNIFICANTLY CAPACITY DIFFERS ENORMOUSLY BETWEEN RACES",
+   "duration_s": 6.71
+  },
+  {
+   "utt_id": "1995-1826-0013",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0013.wav",
+   "text": "SO FOR THE HUNDREDTH TIME SHE WAS THINKING TODAY AS SHE WALKED ALONE UP THE LANE BACK OF THE BARN AND THEN SLOWLY DOWN THROUGH THE BOTTOMS",
+   "duration_s": 8.77
+  },
+  {
+   "utt_id": "1995-1836-0002",
+   "path": "data/processed/owners/ls-1995/held_1995-1836-0002.wav",
+   "text": "WHY SHOULD HE NOT BE AS OTHER MEN",
+   "duration_s": 2.315
+  },
+  {
+   "utt_id": "1995-1837-0022",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0022.wav",
+   "text": "UP IN THE SICK ROOM ZORA LAY ON THE LITTLE WHITE BED",
+   "duration_s": 3.415
+  },
+  {
+   "utt_id": "1995-1836-0003",
+   "path": "data/processed/owners/ls-1995/held_1995-1836-0003.wav",
+   "text": "SHE WAS NOT HERSELF A NOTABLY INTELLIGENT WOMAN SHE GREATLY ADMIRED INTELLIGENCE OR WHATEVER LOOKED TO HER LIKE INTELLIGENCE IN OTHERS",
+   "duration_s": 7.965
+  },
+  {
+   "utt_id": "1995-1837-0018",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0018.wav",
+   "text": "HERE LAY THE READING OF THE RIDDLE WITH INFINITE WORK AND PAIN SOME ONE HAD DUG A CANAL FROM THE LAGOON TO THE CREEK INTO WHICH THE FORMER HAD DRAINED BY A LONG AND CROOKED WAY THUS ALLOWING IT TO EMPTY DIRECTLY",
+   "duration_s": 12.825
+  },
+  {
+   "utt_id": "1995-1837-0028",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0028.wav",
+   "text": "THE CHAIR WAS EMPTY BUT HE KNEW",
+   "duration_s": 2.34
+  },
+  {
+   "utt_id": "1995-1836-0013",
+   "path": "data/processed/owners/ls-1995/held_1995-1836-0013.wav",
+   "text": "MARY TAYLOR HOWEVER RELATED THE TALE OF ZORA TO MISSUS GREY'S PRIVATE EAR LATER",
+   "duration_s": 5.3
+  },
+  {
+   "utt_id": "1995-1837-0015",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0015.wav",
+   "text": "THE SQUARES OF COTTON SHARP EDGED HEAVY WERE JUST ABOUT TO BURST TO BOLLS",
+   "duration_s": 4.485
+  },
+  {
+   "utt_id": "1995-1826-0020",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0020.wav",
+   "text": "MISS TAYLOR DID NOT KNOW MUCH ABOUT COTTON BUT AT LEAST ONE MORE REMARK SEEMED CALLED FOR",
+   "duration_s": 6.12
+  },
+  {
+   "utt_id": "1995-1826-0008",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0008.wav",
+   "text": "SOME OTHERS TOO BIG COTTON COUNTY",
+   "duration_s": 2.895
+  },
+  {
+   "utt_id": "1995-1837-0005",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0005.wav",
+   "text": "SHE WAS SO STRANGE AND HUMAN A CREATURE",
+   "duration_s": 2.635
+  },
+  {
+   "utt_id": "1995-1837-0003",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0003.wav",
+   "text": "THE REVELATION OF HIS LOVE LIGHTED AND BRIGHTENED SLOWLY TILL IT FLAMED LIKE A SUNRISE OVER HIM AND LEFT HIM IN BURNING WONDER",
+   "duration_s": 7.36
+  },
+  {
+   "utt_id": "1995-1826-0003",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0003.wav",
+   "text": "BETTER GO HE HAD COUNSELLED SENTENTIOUSLY",
+   "duration_s": 3.09
+  },
+  {
+   "utt_id": "1995-1837-0008",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0008.wav",
+   "text": "WHERE WAS THE USE OF IMAGINING",
+   "duration_s": 1.955
+  },
+  {
+   "utt_id": "1995-1837-0011",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0011.wav",
+   "text": "HE STARTED AT THE THOUGHT HE HURRIED FORTH SADLY",
+   "duration_s": 3.375
+  },
+  {
+   "utt_id": "1995-1836-0000",
+   "path": "data/processed/owners/ls-1995/held_1995-1836-0000.wav",
+   "text": "THE HON CHARLES SMITH MISS SARAH'S BROTHER WAS WALKING SWIFTLY UPTOWN FROM MISTER EASTERLY'S WALL STREET OFFICE AND HIS FACE WAS PALE",
+   "duration_s": 8.879
+  },
+  {
+   "utt_id": "1995-1826-0011",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0011.wav",
+   "text": "HERE SHE WAS TEACHING DIRTY CHILDREN AND THE SMELL OF CONFUSED ODORS AND BODILY PERSPIRATION WAS TO HER AT TIMES UNBEARABLE",
+   "duration_s": 8.94
+  },
+  {
+   "utt_id": "1995-1836-0014",
+   "path": "data/processed/owners/ls-1995/held_1995-1836-0014.wav",
+   "text": "FORTUNATELY SAID MISTER VANDERPOOL NORTHERNERS AND SOUTHERNERS ARE ARRIVING AT A BETTER MUTUAL UNDERSTANDING ON MOST OF THESE MATTERS",
+   "duration_s": 9.045
+  },
+  {
+   "utt_id": "1995-1837-0029",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0029.wav",
+   "text": "HE DARTED THROUGH THE TREES AND PAUSED A TALL MAN STRONGLY BUT SLIMLY MADE",
+   "duration_s": 5.58
+  },
+  {
+   "utt_id": "1995-1837-0000",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0000.wav",
+   "text": "HE KNEW THE SILVER FLEECE HIS AND ZORA'S MUST BE RUINED",
+   "duration_s": 3.865
+  },
+  {
+   "utt_id": "1995-1826-0009",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0009.wav",
+   "text": "YOU OUGHT TO KNOW JOHN IF I TEACH NEGROES I'LL SCARCELY SEE MUCH OF PEOPLE IN MY OWN CLASS",
+   "duration_s": 7.57
+  },
+  {
+   "utt_id": "1995-1836-0004",
+   "path": "data/processed/owners/ls-1995/held_1995-1836-0004.wav",
+   "text": "AS SHE AWAITED HER GUESTS SHE SURVEYED THE TABLE WITH BOTH SATISFACTION AND DISQUIETUDE FOR HER SOCIAL FUNCTIONS WERE FEW TONIGHT THERE WERE SHE CHECKED THEM OFF ON HER FINGERS SIR JAMES CREIGHTON THE RICH ENGLISH MANUFACTURER AND LADY CREIGHTON MISTER AND MISSUS VANDERPOOL MISTER HARRY CRESSWELL AND HIS SISTER JOHN TAYLOR AND HIS SISTER AND MISTER CHARLES SMITH WHOM THE EVENING PAPERS MENTIONED AS LIKELY TO BE UNITED STATES SENATOR FROM NEW JERSEY A SELECTION OF GUESTS THAT HAD BEEN DETERMINED UNKNOWN TO THE HOSTESS BY THE MEETING OF COTTON INTERESTS EARLIER IN THE DAY",
+   "duration_s": 33.91
+  },
+  {
+   "utt_id": "1995-1837-0004",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0004.wav",
+   "text": "HE PANTED TO KNOW IF SHE TOO KNEW OR KNEW AND CARED NOT OR CARED AND KNEW NOT",
+   "duration_s": 6.36
+  },
+  {
+   "utt_id": "1995-1837-0026",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0026.wav",
+   "text": "SHE HAD BEEN BORN WITHIN ITS BORDERS WITHIN ITS BORDERS SHE HAD LIVED AND GROWN AND WITHIN ITS BORDERS SHE HAD MET HER LOVE",
+   "duration_s": 8.095
+  },
+  {
+   "utt_id": "1995-1826-0015",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0015.wav",
+   "text": "SHE HAD ALMOST FORGOTTEN THAT IT WAS HERE WITHIN TOUCH AND SIGHT",
+   "duration_s": 3.55
+  },
+  {
+   "utt_id": "1995-1837-0023",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0023.wav",
+   "text": "THE NET AND WEB OF ENDLESS THINGS HAD BEEN CRAWLING AND CREEPING AROUND HER SHE HAD STRUGGLED IN DUMB SPEECHLESS TERROR AGAINST SOME MIGHTY GRASPING THAT STROVE FOR HER LIFE WITH GNARLED AND CREEPING FINGERS BUT NOW AT LAST WEAKLY SHE OPENED HER EYES AND QUESTIONED",
+   "duration_s": 16.965
+  },
+  {
+   "utt_id": "1995-1826-0004",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0004.wav",
+   "text": "MIGHT LEARN SOMETHING USEFUL DOWN THERE",
+   "duration_s": 3.035
+  },
+  {
+   "utt_id": "1995-1826-0002",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0002.wav",
+   "text": "JOHN TAYLOR WHO HAD SUPPORTED HER THROUGH COLLEGE WAS INTERESTED IN COTTON",
+   "duration_s": 4.605
+  },
+  {
+   "utt_id": "1995-1836-0006",
+   "path": "data/processed/owners/ls-1995/held_1995-1836-0006.wav",
+   "text": "SHE WAS THEREFORE MOST AGREEABLY SURPRISED TO HEAR MISTER CRESSWELL EXPRESS HIMSELF SO CORDIALLY AS APPROVING OF NEGRO EDUCATION",
+   "duration_s": 7.715
+  },
+  {
+   "utt_id": "1995-1836-0012",
+   "path": "data/processed/owners/ls-1995/held_1995-1836-0012.wav",
+   "text": "BUT WE'RE NOT ER EXACTLY WELCOMED",
+   "duration_s": 3.695
+  },
+  {
+   "utt_id": "1995-1826-0024",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0024.wav",
+   "text": "THE GOLDEN FLEECE IT'S THE SILVER FLEECE HE HARKENED",
+   "duration_s": 5.095
+  },
+  {
+   "utt_id": "1995-1826-0019",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0019.wav",
+   "text": "COTTON IS A WONDERFUL THING IS IT NOT BOYS SHE SAID RATHER PRIMLY",
+   "duration_s": 5.25
+  },
+  {
+   "utt_id": "1995-1826-0021",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0021.wav",
+   "text": "DON'T KNOW WELL OF ALL THINGS INWARDLY COMMENTED MISS TAYLOR LITERALLY BORN IN COTTON AND OH WELL AS MUCH AS TO ASK WHAT'S THE USE SHE TURNED AGAIN TO GO",
+   "duration_s": 11.41
+  },
+  {
+   "utt_id": "1995-1836-0007",
+   "path": "data/processed/owners/ls-1995/held_1995-1836-0007.wav",
+   "text": "BUT YOU BELIEVE IN SOME EDUCATION ASKED MARY TAYLOR",
+   "duration_s": 3.435
+  },
+  {
+   "utt_id": "1995-1837-0009",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0009.wav",
+   "text": "THE LAGOON HAD BEEN LEVEL WITH THE DYKES A WEEK AGO AND NOW",
+   "duration_s": 3.76
+  },
+  {
+   "utt_id": "1995-1837-0007",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0007.wav",
+   "text": "THEN OF A SUDDEN AT MIDDAY THE SUN SHOT OUT HOT AND STILL NO BREATH OF AIR STIRRED THE SKY WAS LIKE BLUE STEEL THE EARTH STEAMED",
+   "duration_s": 8.8
+  },
+  {
+   "utt_id": "1995-1837-0002",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0002.wav",
+   "text": "AH THE SWAMP THE CRUEL SWAMP",
+   "duration_s": 2.79
+  },
+  {
+   "utt_id": "1995-1837-0027",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0027.wav",
+   "text": "ON SHE HURRIED UNTIL SWEEPING DOWN TO THE LAGOON AND THE ISLAND LO THE COTTON LAY BEFORE HER",
+   "duration_s": 6.705
+  },
+  {
+   "utt_id": "1995-1826-0023",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0023.wav",
+   "text": "GOOBERS DON'T GROW ON THE TOPS OF VINES BUT UNDERGROUND ON THE ROOTS LIKE YAMS IS THAT SO",
+   "duration_s": 8.128
+  },
+  {
+   "utt_id": "1995-1826-0000",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0000.wav",
+   "text": "IN THE DEBATE BETWEEN THE SENIOR SOCIETIES HER DEFENCE OF THE FIFTEENTH AMENDMENT HAD BEEN NOT ONLY A NOTABLE BIT OF REASONING BUT DELIVERED WITH REAL ENTHUSIASM",
+   "duration_s": 9.485
+  },
+  {
+   "utt_id": "1995-1826-0010",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0010.wav",
+   "text": "AT ANY RATE I SAY GO",
+   "duration_s": 2.445
+  },
+  {
+   "utt_id": "1995-1826-0012",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0012.wav",
+   "text": "SHE WANTED A GLANCE OF THE NEW BOOKS AND PERIODICALS AND TALK OF GREAT PHILANTHROPIES AND REFORMS",
+   "duration_s": 6.18
+  },
+  {
+   "utt_id": "1995-1837-0021",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0021.wav",
+   "text": "THE HOPE AND DREAM OF HARVEST WAS UPON THE LAND",
+   "duration_s": 3.09
+  },
+  {
+   "utt_id": "1995-1826-0005",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0005.wav",
+   "text": "BUT JOHN THERE'S NO SOCIETY JUST ELEMENTARY WORK",
+   "duration_s": 5.125
+  },
+  {
+   "utt_id": "1995-1826-0026",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0026.wav",
+   "text": "NOW FOR ONE LITTLE HALF HOUR SHE HAD BEEN A WOMAN TALKING TO A BOY NO NOT EVEN THAT SHE HAD BEEN TALKING JUST TALKING THERE WERE NO PERSONS IN THE CONVERSATION JUST THINGS ONE THING COTTON",
+   "duration_s": 15.45
+  },
+  {
+   "utt_id": "1995-1837-0014",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0014.wav",
+   "text": "HE STOOD A MOMENT BEWILDERED THEN TURNED AND RUSHED UPON THE ISLAND A GREAT SHEET OF DAZZLING SUNLIGHT SWEPT THE PLACE AND BENEATH LAY A MIGHTY MASS OF OLIVE GREEN THICK TALL WET AND WILLOWY",
+   "duration_s": 12.46
+  },
+  {
+   "utt_id": "1995-1826-0017",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0017.wav",
+   "text": "THERE MIGHT BE A BIT OF POETRY HERE AND THERE BUT MOST OF THIS PLACE WAS SUCH DESPERATE PROSE",
+   "duration_s": 6.145
+  },
+  {
+   "utt_id": "1995-1826-0006",
+   "path": "data/processed/owners/ls-1995/held_1995-1826-0006.wav",
+   "text": "BEEN LOOKING UP TOOMS COUNTY",
+   "duration_s": 2.455
+  },
+  {
+   "utt_id": "1995-1837-0010",
+   "path": "data/processed/owners/ls-1995/held_1995-1837-0010.wav",
+   "text": "PERHAPS SHE TOO MIGHT BE THERE WAITING WEEPING",
+   "duration_s": 3.48
+  }
+ ]
+}

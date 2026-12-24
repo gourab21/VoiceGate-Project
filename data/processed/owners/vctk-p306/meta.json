@@ -1,0 +1,420 @@
+{
+ "owner_id": "vctk-p306",
+ "corpus": "vctk",
+ "speaker_id": "p306",
+ "split": "dev",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p306/enroll_gate.wav",
+   "text": "For the other parties, it is back to business as usual. Their message was simple. Please call Stella. I enjoy playing with both of them. Who do these people think they are? You cannot eat in the dining room. There is no point in pushing it. In the past few years, they have started to fight back. He is a law unto himself.",
+   "source_utts": [
+    "p306_232",
+    "p306_306",
+    "p306_001",
+    "p306_317",
+    "p306_169",
+    "p306_175",
+    "p306_115",
+    "p306_072",
+    "p306_308"
+   ],
+   "duration_s": 28.472
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p306/ref_3.wav",
+   "text": "Four policemen were wounded.",
+   "source_utts": [
+    "p306_168"
+   ],
+   "duration_s": 2.728
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p306/ref_10.wav",
+   "text": "A bit of match fitness is required. It's hard, but if we don't do it, nobody will. Maybe it helps us.",
+   "source_utts": [
+    "p306_186",
+    "p306_203",
+    "p306_328"
+   ],
+   "duration_s": 9.701
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p306/ref_30.wav",
+   "text": "It shows that we are a civilised society. In the old days, it was easy. This, he told the committee, was not forthcoming. But all forms of the illness are treatable. You either have him or you don't. Their findings are published in the journal, Injury Prevention. Blood samples have been taken. After all, he is the King of Scotland.",
+   "source_utts": [
+    "p306_177",
+    "p306_294",
+    "p306_062",
+    "p306_048",
+    "p306_108",
+    "p306_245",
+    "p306_034",
+    "p306_104"
+   ],
+   "duration_s": 29.853
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p306_166",
+   "path": "data/processed/owners/vctk-p306/held_p306_166.wav",
+   "text": "Running costs are not subsidised by public money.",
+   "duration_s": 4.264
+  },
+  {
+   "utt_id": "p306_346",
+   "path": "data/processed/owners/vctk-p306/held_p306_346.wav",
+   "text": "English is the language of pop music.",
+   "duration_s": 3.368
+  },
+  {
+   "utt_id": "p306_068",
+   "path": "data/processed/owners/vctk-p306/held_p306_068.wav",
+   "text": "How things have changed since then.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p306_171",
+   "path": "data/processed/owners/vctk-p306/held_p306_171.wav",
+   "text": "We want to help them through it.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p306_063",
+   "path": "data/processed/owners/vctk-p306/held_p306_063.wav",
+   "text": "Meanwhile, the weather was causing widespread disruption.",
+   "duration_s": 5.224
+  },
+  {
+   "utt_id": "p306_218",
+   "path": "data/processed/owners/vctk-p306/held_p306_218.wav",
+   "text": "Roy Keane is certainly the best.",
+   "duration_s": 3.08
+  },
+  {
+   "utt_id": "p306_347",
+   "path": "data/processed/owners/vctk-p306/held_p306_347.wav",
+   "text": "The Israeli government is destroying the peace process.",
+   "duration_s": 4.456
+  },
+  {
+   "utt_id": "p306_158",
+   "path": "data/processed/owners/vctk-p306/held_p306_158.wav",
+   "text": "Sussex Police refused to give any further details.",
+   "duration_s": 5.104
+  },
+  {
+   "utt_id": "p306_219",
+   "path": "data/processed/owners/vctk-p306/held_p306_219.wav",
+   "text": "I might get an injury very easily.",
+   "duration_s": 3.528
+  },
+  {
+   "utt_id": "p306_253",
+   "path": "data/processed/owners/vctk-p306/held_p306_253.wav",
+   "text": "A management agreement, however, was conceded.",
+   "duration_s": 4.776
+  },
+  {
+   "utt_id": "p306_022",
+   "path": "data/processed/owners/vctk-p306/held_p306_022.wav",
+   "text": "The actual primary rainbow observed is said to be the effect of super-imposition of a number of bows.",
+   "duration_s": 9.567
+  },
+  {
+   "utt_id": "p306_255",
+   "path": "data/processed/owners/vctk-p306/held_p306_255.wav",
+   "text": "The site has been fully recorded and surveyed.",
+   "duration_s": 4.04
+  },
+  {
+   "utt_id": "p306_259",
+   "path": "data/processed/owners/vctk-p306/held_p306_259.wav",
+   "text": "It's the stop-gap before extinction.",
+   "duration_s": 3.624
+  },
+  {
+   "utt_id": "p306_023",
+   "path": "data/processed/owners/vctk-p306/held_p306_023.wav",
+   "text": "If the red of the second bow falls upon the green of the first, the result is to give a bow with an abnormally wide yellow band, since red and green light when mixed form yellow.",
+   "duration_s": 14.152
+  },
+  {
+   "utt_id": "p306_080",
+   "path": "data/processed/owners/vctk-p306/held_p306_080.wav",
+   "text": "The table was compiled by the Daily Telegraph.",
+   "duration_s": 4.072
+  },
+  {
+   "utt_id": "p306_300",
+   "path": "data/processed/owners/vctk-p306/held_p306_300.wav",
+   "text": "We agreed to disagree.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p306_208",
+   "path": "data/processed/owners/vctk-p306/held_p306_208.wav",
+   "text": "We were on top and could have won.",
+   "duration_s": 3.048
+  },
+  {
+   "utt_id": "p306_329",
+   "path": "data/processed/owners/vctk-p306/held_p306_329.wav",
+   "text": "Three bystanders were killed.",
+   "duration_s": 2.7
+  },
+  {
+   "utt_id": "p306_008",
+   "path": "data/processed/owners/vctk-p306/held_p306_008.wav",
+   "text": "These take the shape of a long round arch, with its paths high above, and its two ends apparently beyond the horizon.",
+   "duration_s": 9.416
+  },
+  {
+   "utt_id": "p306_141",
+   "path": "data/processed/owners/vctk-p306/held_p306_141.wav",
+   "text": "That's because we work hard at it.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p306_202",
+   "path": "data/processed/owners/vctk-p306/held_p306_202.wav",
+   "text": "Well that's very New Labour, isn't it?",
+   "duration_s": 3.56
+  },
+  {
+   "utt_id": "p306_059",
+   "path": "data/processed/owners/vctk-p306/held_p306_059.wav",
+   "text": "He was taken ill in December last year.",
+   "duration_s": 3.464
+  },
+  {
+   "utt_id": "p306_107",
+   "path": "data/processed/owners/vctk-p306/held_p306_107.wav",
+   "text": "The culture is extremely widespread and vibrant.",
+   "duration_s": 4.648
+  },
+  {
+   "utt_id": "p306_213",
+   "path": "data/processed/owners/vctk-p306/held_p306_213.wav",
+   "text": "It is like being a qualifier again.",
+   "duration_s": 3.336
+  },
+  {
+   "utt_id": "p306_124",
+   "path": "data/processed/owners/vctk-p306/held_p306_124.wav",
+   "text": "I'm sure this game will be equally successful.",
+   "duration_s": 4.04
+  },
+  {
+   "utt_id": "p306_330",
+   "path": "data/processed/owners/vctk-p306/held_p306_330.wav",
+   "text": "We should savour this, because it's unlikely ever to happen again.",
+   "duration_s": 5.061
+  },
+  {
+   "utt_id": "p306_057",
+   "path": "data/processed/owners/vctk-p306/held_p306_057.wav",
+   "text": "England and Wales are likely to pull out.",
+   "duration_s": 3.304
+  },
+  {
+   "utt_id": "p306_325",
+   "path": "data/processed/owners/vctk-p306/held_p306_325.wav",
+   "text": "It's good to start with Judith.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p306_019",
+   "path": "data/processed/owners/vctk-p306/held_p306_019.wav",
+   "text": "Since then physicists have found that is not reflection, but refraction by the raindrops which causes the rainbows.",
+   "duration_s": 9.256
+  },
+  {
+   "utt_id": "p306_184",
+   "path": "data/processed/owners/vctk-p306/held_p306_184.wav",
+   "text": "We believe a third party was involved.",
+   "duration_s": 3.24
+  },
+  {
+   "utt_id": "p306_091",
+   "path": "data/processed/owners/vctk-p306/held_p306_091.wav",
+   "text": "He then had a swipe at Hearts.",
+   "duration_s": 3.368
+  },
+  {
+   "utt_id": "p306_058",
+   "path": "data/processed/owners/vctk-p306/held_p306_058.wav",
+   "text": "Mr Cook, a left-winger from Britain, would be ideally replaced.",
+   "duration_s": 6.664
+  },
+  {
+   "utt_id": "p306_026",
+   "path": "data/processed/owners/vctk-p306/held_p306_026.wav",
+   "text": "This is not a floating Las Vegas.",
+   "duration_s": 3.368
+  },
+  {
+   "utt_id": "p306_354",
+   "path": "data/processed/owners/vctk-p306/held_p306_354.wav",
+   "text": "You can leave him, knowing the job will be done.",
+   "duration_s": 3.624
+  },
+  {
+   "utt_id": "p306_216",
+   "path": "data/processed/owners/vctk-p306/held_p306_216.wav",
+   "text": "Jimmy returned to Aberdeen, but she remained with George.",
+   "duration_s": 4.872
+  },
+  {
+   "utt_id": "p306_044",
+   "path": "data/processed/owners/vctk-p306/held_p306_044.wav",
+   "text": "We like being the underdogs.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p306_267",
+   "path": "data/processed/owners/vctk-p306/held_p306_267.wav",
+   "text": "After day one back, he may be revising that opinion already.",
+   "duration_s": 5.8
+  },
+  {
+   "utt_id": "p306_027",
+   "path": "data/processed/owners/vctk-p306/held_p306_027.wav",
+   "text": "This is not an amnesty.",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p306_045",
+   "path": "data/processed/owners/vctk-p306/held_p306_045.wav",
+   "text": "They said construction work could begin within weeks.",
+   "duration_s": 3.976
+  },
+  {
+   "utt_id": "p306_199",
+   "path": "data/processed/owners/vctk-p306/held_p306_199.wav",
+   "text": "I like footballers who play well.",
+   "duration_s": 2.952
+  },
+  {
+   "utt_id": "p306_313",
+   "path": "data/processed/owners/vctk-p306/held_p306_313.wav",
+   "text": "Part of Johnny was found some days after.",
+   "duration_s": 3.752
+  },
+  {
+   "utt_id": "p306_197",
+   "path": "data/processed/owners/vctk-p306/held_p306_197.wav",
+   "text": "We have only nine months to go.",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p306_154",
+   "path": "data/processed/owners/vctk-p306/held_p306_154.wav",
+   "text": "Does that put pressure on us?",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p306_201",
+   "path": "data/processed/owners/vctk-p306/held_p306_201.wav",
+   "text": "The talking is going on, but the Iraqi people will survive.",
+   "duration_s": 5.288
+  },
+  {
+   "utt_id": "p306_237",
+   "path": "data/processed/owners/vctk-p306/held_p306_237.wav",
+   "text": "This is a huge boost for my confidence.",
+   "duration_s": 3.688
+  },
+  {
+   "utt_id": "p306_145",
+   "path": "data/processed/owners/vctk-p306/held_p306_145.wav",
+   "text": "Headteachers want their pupils to conform.",
+   "duration_s": 3.496
+  },
+  {
+   "utt_id": "p306_176",
+   "path": "data/processed/owners/vctk-p306/held_p306_176.wav",
+   "text": "It's very difficult to find a buyer.",
+   "duration_s": 3.08
+  },
+  {
+   "utt_id": "p306_282",
+   "path": "data/processed/owners/vctk-p306/held_p306_282.wav",
+   "text": "That was merely their initial problem.",
+   "duration_s": 3.208
+  },
+  {
+   "utt_id": "p306_089",
+   "path": "data/processed/owners/vctk-p306/held_p306_089.wav",
+   "text": "We defended well, but couldn't do much in attack.",
+   "duration_s": 4.616
+  },
+  {
+   "utt_id": "p306_196",
+   "path": "data/processed/owners/vctk-p306/held_p306_196.wav",
+   "text": "The FBI could become involved.",
+   "duration_s": 3.336
+  },
+  {
+   "utt_id": "p306_269",
+   "path": "data/processed/owners/vctk-p306/held_p306_269.wav",
+   "text": "THE best marriages are made in heaven.",
+   "duration_s": 3.272
+  },
+  {
+   "utt_id": "p306_053",
+   "path": "data/processed/owners/vctk-p306/held_p306_053.wav",
+   "text": "Retirement, who knows?",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p306_046",
+   "path": "data/processed/owners/vctk-p306/held_p306_046.wav",
+   "text": "We will continue to operate within the sport.",
+   "duration_s": 3.848
+  },
+  {
+   "utt_id": "p306_079",
+   "path": "data/processed/owners/vctk-p306/held_p306_079.wav",
+   "text": "Certainly, the Taliban regime is finished.",
+   "duration_s": 3.944
+  },
+  {
+   "utt_id": "p306_073",
+   "path": "data/processed/owners/vctk-p306/held_p306_073.wav",
+   "text": "The Prime Minister was very honest and sincere.",
+   "duration_s": 3.556
+  },
+  {
+   "utt_id": "p306_132",
+   "path": "data/processed/owners/vctk-p306/held_p306_132.wav",
+   "text": "I've always been desperate to play this part.",
+   "duration_s": 3.336
+  },
+  {
+   "utt_id": "p306_241",
+   "path": "data/processed/owners/vctk-p306/held_p306_241.wav",
+   "text": "The property is owned by Glasgow City Council.",
+   "duration_s": 4.2
+  },
+  {
+   "utt_id": "p306_074",
+   "path": "data/processed/owners/vctk-p306/held_p306_074.wav",
+   "text": "What are you supposed to do, just walk away?",
+   "duration_s": 3.464
+  },
+  {
+   "utt_id": "p306_005",
+   "path": "data/processed/owners/vctk-p306/held_p306_005.wav",
+   "text": "She can scoop these things into three red bags, and we will go meet her Wednesday at the train station.",
+   "duration_s": 7.784
+  },
+  {
+   "utt_id": "p306_337",
+   "path": "data/processed/owners/vctk-p306/held_p306_337.wav",
+   "text": "Instead they were openly attempting to be helpful.",
+   "duration_s": 4.424
+  }
+ ]
+}

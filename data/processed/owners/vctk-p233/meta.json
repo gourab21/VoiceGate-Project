@@ -1,0 +1,424 @@
+{
+ "owner_id": "vctk-p233",
+ "corpus": "vctk",
+ "speaker_id": "p233",
+ "split": "dev",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p233/enroll_gate.wav",
+   "text": "I had no intention of misleading anyone. Ask her to bring these things with her from the store. Her presence was almost everywhere. He may need it. Of course, we will need to strengthen the squad for Europe. It is not just about pay. Waiting times for these services are too long. Yesterday, he was busy in his office. They have a further report to make in March. The singer is expected to be in hospital for several days.",
+   "source_utts": [
+    "p233_101",
+    "p233_002",
+    "p233_254",
+    "p233_201",
+    "p233_161",
+    "p233_265",
+    "p233_178",
+    "p233_053",
+    "p233_092",
+    "p233_240"
+   ],
+   "duration_s": 29.718
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p233/ref_3.wav",
+   "text": "Mental health is a massive issue.",
+   "source_utts": [
+    "p233_228"
+   ],
+   "duration_s": 2.568
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p233/ref_10.wav",
+   "text": "It's great, because it takes a lot of pressure off the players. I always felt they played for me. It's not a new concept in jazz. I joined a group.",
+   "source_utts": [
+    "p233_278",
+    "p233_183",
+    "p233_118",
+    "p233_121"
+   ],
+   "duration_s": 10.0
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p233/ref_30.wav",
+   "text": "I had relied on him. His third goal was superb. I was so nervous. There is , according to legend, a boiling pot of gold at one end. I have got a wife to feed. Next season for every manager is a long time away. The Prime Minister has a huge regard for Mo. I am not interested in the money, it is the principle. The composer will conduct. It is clear that we must learn the lessons from this outbreak.",
+   "source_utts": [
+    "p233_217",
+    "p233_218",
+    "p233_160",
+    "p233_009",
+    "p233_173",
+    "p233_130",
+    "p233_225",
+    "p233_028",
+    "p233_341",
+    "p233_355"
+   ],
+   "duration_s": 29.809
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p233_042",
+   "path": "data/processed/owners/vctk-p233/held_p233_042.wav",
+   "text": "He was in his element.",
+   "duration_s": 1.707
+  },
+  {
+   "utt_id": "p233_195",
+   "path": "data/processed/owners/vctk-p233/held_p233_195.wav",
+   "text": "It's a joke.",
+   "duration_s": 1.472
+  },
+  {
+   "utt_id": "p233_103",
+   "path": "data/processed/owners/vctk-p233/held_p233_103.wav",
+   "text": "Police said the family was helping with the search.",
+   "duration_s": 3.017
+  },
+  {
+   "utt_id": "p233_157",
+   "path": "data/processed/owners/vctk-p233/held_p233_157.wav",
+   "text": "The home side didn't stand a chance.",
+   "duration_s": 2.636
+  },
+  {
+   "utt_id": "p233_374",
+   "path": "data/processed/owners/vctk-p233/held_p233_374.wav",
+   "text": "He's a nice guy.",
+   "duration_s": 1.676
+  },
+  {
+   "utt_id": "p233_242",
+   "path": "data/processed/owners/vctk-p233/held_p233_242.wav",
+   "text": "We were extremely poor.",
+   "duration_s": 2.244
+  },
+  {
+   "utt_id": "p233_350",
+   "path": "data/processed/owners/vctk-p233/held_p233_350.wav",
+   "text": "However, it was well worth the wait.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p233_263",
+   "path": "data/processed/owners/vctk-p233/held_p233_263.wav",
+   "text": "I've spent a lot of time on buses.",
+   "duration_s": 2.522
+  },
+  {
+   "utt_id": "p233_269",
+   "path": "data/processed/owners/vctk-p233/held_p233_269.wav",
+   "text": "They are never here.",
+   "duration_s": 1.832
+  },
+  {
+   "utt_id": "p233_329",
+   "path": "data/processed/owners/vctk-p233/held_p233_329.wav",
+   "text": "He told the court.",
+   "duration_s": 1.928
+  },
+  {
+   "utt_id": "p233_045",
+   "path": "data/processed/owners/vctk-p233/held_p233_045.wav",
+   "text": "All businesses continue to trade.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p233_132",
+   "path": "data/processed/owners/vctk-p233/held_p233_132.wav",
+   "text": "He's been the key to everything.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p233_215",
+   "path": "data/processed/owners/vctk-p233/held_p233_215.wav",
+   "text": "We need to handle it.",
+   "duration_s": 1.516
+  },
+  {
+   "utt_id": "p233_149",
+   "path": "data/processed/owners/vctk-p233/held_p233_149.wav",
+   "text": "She died at her home.",
+   "duration_s": 1.692
+  },
+  {
+   "utt_id": "p233_245",
+   "path": "data/processed/owners/vctk-p233/held_p233_245.wav",
+   "text": "I know I'm in a very special position.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p233_328",
+   "path": "data/processed/owners/vctk-p233/held_p233_328.wav",
+   "text": "Who was the mystery MP?",
+   "duration_s": 2.086
+  },
+  {
+   "utt_id": "p233_188",
+   "path": "data/processed/owners/vctk-p233/held_p233_188.wav",
+   "text": "There is no evidence of a Little Scotland emerging.",
+   "duration_s": 3.167
+  },
+  {
+   "utt_id": "p233_044",
+   "path": "data/processed/owners/vctk-p233/held_p233_044.wav",
+   "text": "At the moment, we do not know the extent of their injuries.",
+   "duration_s": 3.72
+  },
+  {
+   "utt_id": "p233_163",
+   "path": "data/processed/owners/vctk-p233/held_p233_163.wav",
+   "text": "It is not normal practice.",
+   "duration_s": 1.997
+  },
+  {
+   "utt_id": "p233_077",
+   "path": "data/processed/owners/vctk-p233/held_p233_077.wav",
+   "text": "Last night, the move was bitterly denounced by France Telecom.",
+   "duration_s": 3.725
+  },
+  {
+   "utt_id": "p233_040",
+   "path": "data/processed/owners/vctk-p233/held_p233_040.wav",
+   "text": "We are the party of the future.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p233_305",
+   "path": "data/processed/owners/vctk-p233/held_p233_305.wav",
+   "text": "They should be swept away.",
+   "duration_s": 2.026
+  },
+  {
+   "utt_id": "p233_112",
+   "path": "data/processed/owners/vctk-p233/held_p233_112.wav",
+   "text": "I thought it was a fantastic game.",
+   "duration_s": 2.521
+  },
+  {
+   "utt_id": "p233_224",
+   "path": "data/processed/owners/vctk-p233/held_p233_224.wav",
+   "text": "He said that healthy eating was high on the council agenda.",
+   "duration_s": 3.103
+  },
+  {
+   "utt_id": "p233_376",
+   "path": "data/processed/owners/vctk-p233/held_p233_376.wav",
+   "text": "Since then, he has played no active part in the company.",
+   "duration_s": 3.211
+  },
+  {
+   "utt_id": "p233_020",
+   "path": "data/processed/owners/vctk-p233/held_p233_020.wav",
+   "text": "Many complicated ideas about the rainbow have been formed.",
+   "duration_s": 4.021
+  },
+  {
+   "utt_id": "p233_060",
+   "path": "data/processed/owners/vctk-p233/held_p233_060.wav",
+   "text": "He looks as if he could be worth the risk.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p233_122",
+   "path": "data/processed/owners/vctk-p233/held_p233_122.wav",
+   "text": "They were described as being in a serious but stable condition yesterday.",
+   "duration_s": 3.886
+  },
+  {
+   "utt_id": "p233_062",
+   "path": "data/processed/owners/vctk-p233/held_p233_062.wav",
+   "text": "That is all in the past.",
+   "duration_s": 1.954
+  },
+  {
+   "utt_id": "p233_373",
+   "path": "data/processed/owners/vctk-p233/held_p233_373.wav",
+   "text": "It was a hit.",
+   "duration_s": 1.588
+  },
+  {
+   "utt_id": "p233_231",
+   "path": "data/processed/owners/vctk-p233/held_p233_231.wav",
+   "text": "The plan was yesterday endorsed by employers and unions.",
+   "duration_s": 3.854
+  },
+  {
+   "utt_id": "p233_057",
+   "path": "data/processed/owners/vctk-p233/held_p233_057.wav",
+   "text": "Still, he did not let himself down this week.",
+   "duration_s": 3.18
+  },
+  {
+   "utt_id": "p233_147",
+   "path": "data/processed/owners/vctk-p233/held_p233_147.wav",
+   "text": "We will continue to talk to find a solution for Scottish football.",
+   "duration_s": 3.644
+  },
+  {
+   "utt_id": "p233_302",
+   "path": "data/processed/owners/vctk-p233/held_p233_302.wav",
+   "text": "I thought it was my only chance.",
+   "duration_s": 2.516
+  },
+  {
+   "utt_id": "p233_168",
+   "path": "data/processed/owners/vctk-p233/held_p233_168.wav",
+   "text": "Alex has been a huge influence on the club.",
+   "duration_s": 3.048
+  },
+  {
+   "utt_id": "p233_264",
+   "path": "data/processed/owners/vctk-p233/held_p233_264.wav",
+   "text": "This court has made an order which has not been observed.",
+   "duration_s": 3.262
+  },
+  {
+   "utt_id": "p233_003",
+   "path": "data/processed/owners/vctk-p233/held_p233_003.wav",
+   "text": "Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+   "duration_s": 8.568
+  },
+  {
+   "utt_id": "p233_276",
+   "path": "data/processed/owners/vctk-p233/held_p233_276.wav",
+   "text": "It is the same in Sweden.",
+   "duration_s": 1.949
+  },
+  {
+   "utt_id": "p233_281",
+   "path": "data/processed/owners/vctk-p233/held_p233_281.wav",
+   "text": "Jim Wallace, justice minister, has refused to hold an inquiry.",
+   "duration_s": 4.185
+  },
+  {
+   "utt_id": "p233_073",
+   "path": "data/processed/owners/vctk-p233/held_p233_073.wav",
+   "text": "It starts with the script.",
+   "duration_s": 2.289
+  },
+  {
+   "utt_id": "p233_048",
+   "path": "data/processed/owners/vctk-p233/held_p233_048.wav",
+   "text": "It is all starting to come together.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p233_179",
+   "path": "data/processed/owners/vctk-p233/held_p233_179.wav",
+   "text": "And I was happy for the happiness of my brothers.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p233_091",
+   "path": "data/processed/owners/vctk-p233/held_p233_091.wav",
+   "text": "However, we will obviously keep the matter under review.",
+   "duration_s": 3.648
+  },
+  {
+   "utt_id": "p233_325",
+   "path": "data/processed/owners/vctk-p233/held_p233_325.wav",
+   "text": "Later in the day he was forced to explain his position.",
+   "duration_s": 3.656
+  },
+  {
+   "utt_id": "p233_023",
+   "path": "data/processed/owners/vctk-p233/held_p233_023.wav",
+   "text": "If the red of the second bow falls upon the green of the first, the result is to give a bow with an abnormally wide yellow band, since red and green light when mixed form yellow.",
+   "duration_s": 10.061
+  },
+  {
+   "utt_id": "p233_286",
+   "path": "data/processed/owners/vctk-p233/held_p233_286.wav",
+   "text": "It was not hard to feel some sympathy for Baxter yesterday.",
+   "duration_s": 3.544
+  },
+  {
+   "utt_id": "p233_333",
+   "path": "data/processed/owners/vctk-p233/held_p233_333.wav",
+   "text": "Gaelic provision continued to be good.",
+   "duration_s": 2.5
+  },
+  {
+   "utt_id": "p233_323",
+   "path": "data/processed/owners/vctk-p233/held_p233_323.wav",
+   "text": "On Thursday, Mr Blair will address the Institute of Public Policy Research.",
+   "duration_s": 4.852
+  },
+  {
+   "utt_id": "p233_158",
+   "path": "data/processed/owners/vctk-p233/held_p233_158.wav",
+   "text": "The petition was formally presented at Downing Street yesterday.",
+   "duration_s": 3.569
+  },
+  {
+   "utt_id": "p233_229",
+   "path": "data/processed/owners/vctk-p233/held_p233_229.wav",
+   "text": "You have to do your research.",
+   "duration_s": 2.197
+  },
+  {
+   "utt_id": "p233_274",
+   "path": "data/processed/owners/vctk-p233/held_p233_274.wav",
+   "text": "He is a young man with a new deal.",
+   "duration_s": 2.496
+  },
+  {
+   "utt_id": "p233_075",
+   "path": "data/processed/owners/vctk-p233/held_p233_075.wav",
+   "text": "The talks were announced yesterday by Brian Wilson, the foreign office minister.",
+   "duration_s": 4.84
+  },
+  {
+   "utt_id": "p233_054",
+   "path": "data/processed/owners/vctk-p233/held_p233_054.wav",
+   "text": "We are working on it.",
+   "duration_s": 1.569
+  },
+  {
+   "utt_id": "p233_320",
+   "path": "data/processed/owners/vctk-p233/held_p233_320.wav",
+   "text": "My view has now completely changed.",
+   "duration_s": 2.292
+  },
+  {
+   "utt_id": "p233_378",
+   "path": "data/processed/owners/vctk-p233/held_p233_378.wav",
+   "text": "The mood was defiant.",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p233_199",
+   "path": "data/processed/owners/vctk-p233/held_p233_199.wav",
+   "text": "However, this idea is never developed.",
+   "duration_s": 2.668
+  },
+  {
+   "utt_id": "p233_151",
+   "path": "data/processed/owners/vctk-p233/held_p233_151.wav",
+   "text": "That could mean the difference between life and death in action.",
+   "duration_s": 3.454
+  },
+  {
+   "utt_id": "p233_230",
+   "path": "data/processed/owners/vctk-p233/held_p233_230.wav",
+   "text": "We played them off the pitch.",
+   "duration_s": 2.034
+  },
+  {
+   "utt_id": "p233_005",
+   "path": "data/processed/owners/vctk-p233/held_p233_005.wav",
+   "text": "She can scoop these things into three red bags, and we will go meet her Wednesday at the train station.",
+   "duration_s": 6.683
+  },
+  {
+   "utt_id": "p233_292",
+   "path": "data/processed/owners/vctk-p233/held_p233_292.wav",
+   "text": "It was a virus.",
+   "duration_s": 1.576
+  }
+ ]
+}

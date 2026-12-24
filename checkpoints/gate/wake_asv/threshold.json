@@ -1,0 +1,14 @@
+{
+ "raw": {
+  "eer_percent": 0.22916666666666666,
+  "threshold": 0.3799547553062439
+ },
+ "snorm": {
+  "eer_percent": 0.25,
+  "threshold": 4.0907182693481445
+ },
+ "score_used": "snorm",
+ "n_target": 800,
+ "n_nontarget": 2400,
+ "dev_owners": 40
+}

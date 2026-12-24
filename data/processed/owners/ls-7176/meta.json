@@ -1,0 +1,412 @@
+{
+ "owner_id": "ls-7176",
+ "corpus": "librispeech",
+ "speaker_id": "7176",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-7176/enroll_gate.wav",
+   "text": "IN THE MODERN WELL CONSTRUCTED PLAY HE SIMPLY RINGS UP AN IMAGINARY CONFEDERATE AND TELLS HIM WHAT HE IS GOING TO DO COULD ANYTHING BE MORE NATURAL FRANKLY I CANNOT ALWAYS SAY HE IS A WELCOME FIGURE AT THE GARDEN PARTIES OF THE ELECT WHO ARE ALWAYS READY TO ENCOURAGE HIM BY ACCEPTING FREE SEATS FOR HIS PLAY ACTOR MANAGERS NOD TO HIM EDITORS ALLOW HIM TO CONTRIBUTE WITHOUT CHARGE TO A SYMPOSIUM ON THE PRICE OF GOLF BALLS THEN THE LEADER PARTED FROM THE LINE But at this point in the",
+   "source_utts": [
+    "7176-92135-0018",
+    "7176-92135-0004",
+    "7176-92135-0000",
+    "7176-88083-0027",
+    "7176-88083-0017"
+   ],
+   "duration_s": 29.635
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-7176/ref_3.wav",
+   "text": "THEN IS THE TIME TO INTRODUCE A MEAL ON THE STAGE",
+   "source_utts": [
+    "7176-92135-0037"
+   ],
+   "duration_s": 2.86
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-7176/ref_10.wav",
+   "text": "THE CAT GROWLED SOFTLY PICKED UP THE PRIZE IN HER JAWS AND TROTTED INTO THE BUSHES TO DEVOUR IT ALMOST INSTANTLY HE WAS FORCED TO THE TOP",
+   "source_utts": [
+    "7176-88083-0010",
+    "7176-88083-0015"
+   ],
+   "duration_s": 9.225
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-7176/ref_30.wav",
+   "text": "ALL ABOUT HIM WAS A TUMULT OF BRIGHT AND BROKEN COLOR SCATTERED IN BROAD SPLASHES LORD JOHN TAKING OUT GOLD CIGARETTE CASE FROM HIS LEFT HAND UPPER WAISTCOAT POCKET THE HAWK SAT UPON THE BRANCH AND WATCHED HIS QUARRY SWIMMING BENEATH THE SURFACE BUT SUPPOSE YOU SAID I'M FOND OF WRITING MY PEOPLE ALWAYS SAY MY LETTERS HOME ARE GOOD ENOUGH FOR PUNCH IN THE OLD BADLY MADE PLAY IT WAS FREQUENTLY NECESSARY FOR ONE OF THE CHARACTERS TO TAKE THE AUDIENCE INTO HIS CONFIDENCE",
+   "source_utts": [
+    "7176-88083-0000",
+    "7176-92135-0045",
+    "7176-88083-0014",
+    "7176-92135-0005",
+    "7176-92135-0017"
+   ],
+   "duration_s": 28.759
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "7176-88083-0023",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0023.wav",
+   "text": "HE HAD A LOT OF LINE OUT AND THE PLACE WAS NONE TOO FREE FOR A LONG CAST BUT HE WAS IMPATIENT TO DROP HIS FLIES AGAIN ON THE SPOT WHERE THE BIG FISH WAS FEEDING",
+   "duration_s": 9.645
+  },
+  {
+   "utt_id": "7176-92135-0040",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0040.wav",
+   "text": "HOSTESS REPLACES LUMP AND INCLINES EMPTY TEAPOT OVER TRAY FOR A MOMENT THEN HANDS HIM A CUP PAINTED BROWN INSIDE THUS DECEIVING THE GENTLEMAN WITH THE TELESCOPE IN THE UPPER CIRCLE",
+   "duration_s": 10.345
+  },
+  {
+   "utt_id": "7176-92135-0014",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0014.wav",
+   "text": "IF IT BE GRANTED FIRST THAT THE THOUGHTS OF A CERTAIN CHARACTER SHOULD BE KNOWN TO THE AUDIENCE AND SECONDLY THAT SOLILOQUY OR THE HABIT OF THINKING ALOUD IS IN OPPOSITION TO MODERN STAGE TECHNIQUE HOW SHALL A SOLILOQUY BE AVOIDED WITHOUT DAMAGE TO THE PLAY",
+   "duration_s": 16.02
+  },
+  {
+   "utt_id": "7176-92135-0043",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0043.wav",
+   "text": "TWO BITES ARE MADE AND THE BREAD IS CRUMBLED WITH AN AIR OF GREAT EAGERNESS INDEED ONE FEELS THAT IN REAL LIFE THE GUEST WOULD CLUTCH HOLD OF THE FOOTMAN AND SAY HALF A MO OLD CHAP I HAVEN'T NEARLY FINISHED BUT THE ACTOR IS BETTER SCHOOLED THAN THIS",
+   "duration_s": 13.28
+  },
+  {
+   "utt_id": "7176-92135-0031",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0031.wav",
+   "text": "AND THERE YOU ARE YOU WILL OF COURSE APPRECIATE THAT THE UNFINISHED SENTENCES NOT ONLY SAVE TIME BUT ALSO MAKE THE MANOEUVRING VERY MUCH MORE NATURAL",
+   "duration_s": 9.64
+  },
+  {
+   "utt_id": "7176-92135-0006",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0006.wav",
+   "text": "I'VE GOT A LITTLE IDEA FOR A PLAY ABOUT A MAN AND A WOMAN AND ANOTHER WOMAN AND BUT PERHAPS I'D BETTER KEEP THE PLOT A SECRET FOR THE MOMENT",
+   "duration_s": 7.795
+  },
+  {
+   "utt_id": "7176-88083-0013",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0013.wav",
+   "text": "LIKE HIS UNFORTUNATE LITTLE COUSIN THE TEAL HE TOO HAD FELT THE FEAR OF DEATH SMITTEN INTO HIS HEART AND WAS HEADING DESPERATELY FOR THE REFUGE OF SOME DARK OVERHANGING BANK DEEP FRINGED WITH WEEDS WHERE THE DREADFUL EYE OF THE HAWK SHOULD NOT DISCERN HIM",
+   "duration_s": 14.996
+  },
+  {
+   "utt_id": "7176-88083-0011",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0011.wav",
+   "text": "IN FACT HE HAD JUST FINISHED IT THE LAST OF THE TROUT'S TAIL HAD JUST VANISHED WITH A SPASM DOWN HIS STRAINED GULLET WHEN THE BAFFLED HAWK CAUGHT SIGHT OF HIM AND SWOOPED",
+   "duration_s": 10.06
+  },
+  {
+   "utt_id": "7176-92135-0001",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0001.wav",
+   "text": "IN SHORT HE BECOMES A PROMINENT FIGURE IN LONDON SOCIETY AND IF HE IS NOT CAREFUL SOMEBODY WILL SAY SO",
+   "duration_s": 7.56
+  },
+  {
+   "utt_id": "7176-92135-0020",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0020.wav",
+   "text": "DOUBLE NINE TWO THREE ELSINORE DOUBLE NINE YES HALLO IS THAT YOU HORATIO HAMLET SPEAKING",
+   "duration_s": 7.165
+  },
+  {
+   "utt_id": "7176-92135-0034",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0034.wav",
+   "text": "THE DUCHESS OF SOUTHBRIDGE TO LORD REGGIE OH REGGIE WHAT DID YOU SAY",
+   "duration_s": 4.465
+  },
+  {
+   "utt_id": "7176-92135-0007",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0007.wav",
+   "text": "ANYHOW IT'S JOLLY EXCITING AND I CAN DO THE DIALOGUE ALL RIGHT",
+   "duration_s": 3.275
+  },
+  {
+   "utt_id": "7176-92135-0016",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0016.wav",
+   "text": "THIS WOULD BE AN EASY WAY OF DOING IT BUT IT WOULD NOT BE THE BEST WAY FOR THE REASON THAT IT IS TOO EASY TO CALL ATTENTION TO ITSELF",
+   "duration_s": 7.545
+  },
+  {
+   "utt_id": "7176-88083-0025",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0025.wav",
+   "text": "AT THE SUDDEN SHARP STING OF IT THE GREAT BIRD TURNED HIS HEAD AND NOTICED FOR THE FIRST TIME THE FISHERMAN STANDING ON THE BANK",
+   "duration_s": 7.38
+  },
+  {
+   "utt_id": "7176-92135-0009",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0009.wav",
+   "text": "AND I SHOULD BEGIN WITH A SHORT HOMILY ON SOLILOQUY",
+   "duration_s": 4.38
+  },
+  {
+   "utt_id": "7176-88083-0003",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0003.wav",
+   "text": "BUT HERE HE WAS AT A TERRIBLE DISADVANTAGE AS COMPARED WITH THE OWLS HAWKS AND EAGLES HE HAD NO RENDING CLAWS",
+   "duration_s": 7.6
+  },
+  {
+   "utt_id": "7176-92135-0032",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0032.wav",
+   "text": "HOW YOU MAY BE WONDERING ARE YOU TO BEGIN YOUR MASTERPIECE",
+   "duration_s": 3.315
+  },
+  {
+   "utt_id": "7176-92135-0022",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0022.wav",
+   "text": "TO BE OR NOT TO BE THAT IS THE QUESTION WHETHER TIS NOBLER IN THE MIND TO SUFFER THE SLINGS AND ARROWS WHAT NO HAMLET SPEAKING",
+   "duration_s": 8.23
+  },
+  {
+   "utt_id": "7176-88083-0022",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0022.wav",
+   "text": "THE HAWK EMBITTERED BY THE LOSS OF HIS FIRST QUARRY HAD BECOME AS DOGGED IN PURSUIT AS A WEASEL NOT TO BE SHAKEN OFF OR EVADED OR DECEIVED",
+   "duration_s": 9.485
+  },
+  {
+   "utt_id": "7176-92135-0033",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0033.wav",
+   "text": "RELAPSES INTO SILENCE FOR THE REST OF THE EVENING",
+   "duration_s": 2.23
+  },
+  {
+   "utt_id": "7176-92135-0015",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0015.wav",
+   "text": "AND SO ON TILL YOU GET TO THE END WHEN OPHELIA MIGHT SAY AH YES OR SOMETHING NON COMMITTAL OF THAT SORT",
+   "duration_s": 6.755
+  },
+  {
+   "utt_id": "7176-88083-0005",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0005.wav",
+   "text": "ONCE FAIRLY A WING HOWEVER HE WHEELED AND MADE BACK HURRIEDLY FOR HIS PERCH",
+   "duration_s": 4.7
+  },
+  {
+   "utt_id": "7176-88083-0008",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0008.wav",
+   "text": "IN DESPAIR HE HURLED HIMSELF DOWNWARD TOO SOON",
+   "duration_s": 3.28
+  },
+  {
+   "utt_id": "7176-92135-0008",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0008.wav",
+   "text": "LEND ME YOUR EAR FOR TEN MINUTES AND YOU SHALL LEARN JUST WHAT STAGECRAFT IS",
+   "duration_s": 4.43
+  },
+  {
+   "utt_id": "7176-88083-0009",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0009.wav",
+   "text": "THE GREAT HAWK FOLLOWED HURRIEDLY TO RETRIEVE HIS PREY FROM THE GROUND",
+   "duration_s": 4.045
+  },
+  {
+   "utt_id": "7176-92135-0013",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0013.wav",
+   "text": "WE MODERNS HOWEVER SEE THE ABSURDITY OF IT",
+   "duration_s": 3.15
+  },
+  {
+   "utt_id": "7176-88083-0018",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0018.wav",
+   "text": "BUT THIS FREQUENTER OF THE HEIGHTS OF AIR FOR ALL HIS SAVAGE VALOR WAS TROUBLED AT THE LEAPING WAVES AND THE TOSSING FOAM OF THESE MAD RAPIDS HE DID NOT UNDERSTAND THEM",
+   "duration_s": 10.45
+  },
+  {
+   "utt_id": "7176-88083-0007",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0007.wav",
+   "text": "BUT SUCH WAS HIS KEENNESS THAT EVEN WHILE THE WIDE FLUKES OF HIS ENGORGED VICTIM WERE STILL STICKING OUT AT THE CORNERS OF HIS BEAK HIS FIERCE RED EYES WERE ONCE MORE PEERING DOWNWARD INTO THE TORRENT IN SEARCH OF FRESH PREY",
+   "duration_s": 14.3
+  },
+  {
+   "utt_id": "7176-92135-0024",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0024.wav",
+   "text": "TO BE OR NOT TO BE THAT IS THE QUESTION WHETHER TIS NOBLER",
+   "duration_s": 4.1
+  },
+  {
+   "utt_id": "7176-92135-0025",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0025.wav",
+   "text": "IT IS TO LET HAMLET IF THAT HAPPEN TO BE THE NAME OF YOUR CHARACTER ENTER WITH A SMALL DOG PET FALCON MONGOOSE TAME BEAR OR WHATEVER ANIMAL IS MOST IN KEEPING WITH THE PART AND CONFIDE IN THIS ANIMAL SUCH SORROWS HOPES OR SECRET HISTORY AS THE AUDIENCE HAS GOT TO KNOW",
+   "duration_s": 15.74
+  },
+  {
+   "utt_id": "7176-92135-0026",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0026.wav",
+   "text": "ENTER HAMLET WITH HIS FAVOURITE BOAR HOUND",
+   "duration_s": 2.95
+  },
+  {
+   "utt_id": "7176-92135-0029",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0029.wav",
+   "text": "I WANT TO GET AWAY FROM IT ALL SWOONS",
+   "duration_s": 2.985
+  },
+  {
+   "utt_id": "7176-88083-0001",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0001.wav",
+   "text": "THE MERGANSER HAD A CRESTED HEAD OF IRIDESCENT GREEN BLACK A BROAD COLLAR OF LUSTROUS WHITE BLACK BACK BLACK AND WHITE WINGS WHITE BELLY SIDES FINELY PENCILLED IN BLACK AND WHITE AND A BREAST OF RICH CHESTNUT RED STREAKED WITH BLACK",
+   "duration_s": 16.575
+  },
+  {
+   "utt_id": "7176-92135-0042",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0042.wav",
+   "text": "IN NOVELS THE HERO HAS OFTEN PUSHED HIS MEALS AWAY UNTASTED BUT NO STAGE HERO WOULD DO ANYTHING SO UNNATURAL AS THIS",
+   "duration_s": 7.27
+  },
+  {
+   "utt_id": "7176-92135-0044",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0044.wav",
+   "text": "BUT IT IS THE CIGARETTE WHICH CHIEFLY HAS BROUGHT THE MODERN DRAMA TO ITS PRESENT STATE OF PERFECTION",
+   "duration_s": 5.175
+  },
+  {
+   "utt_id": "7176-92135-0010",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0010.wav",
+   "text": "HAM TO BE OR NOT TO BE",
+   "duration_s": 2.16
+  },
+  {
+   "utt_id": "7176-92135-0023",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0023.wav",
+   "text": "YOU GAVE ME DOUBLE FIVE I WANT DOUBLE NINE HALLO IS THAT YOU HORATIO HAMLET SPEAKING",
+   "duration_s": 6.215
+  },
+  {
+   "utt_id": "7176-92135-0021",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0021.wav",
+   "text": "I SAY I'VE BEEN WONDERING ABOUT THIS BUSINESS",
+   "duration_s": 2.565
+  },
+  {
+   "utt_id": "7176-92135-0012",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0012.wav",
+   "text": "INDEED IRRESOLUTION BEING THE KEYNOTE OF HAMLET'S SOLILOQUY A CLEVER PLAYER COULD TO SOME EXTENT INDICATE THE WHOLE THIRTY LINES BY A SILENT WORKING OF THE JAW BUT AT THE SAME TIME IT WOULD BE IDLE TO DENY THAT HE WOULD MISS THE FINER SHADES OF THE DRAMATIST'S MEANING",
+   "duration_s": 16.4
+  },
+  {
+   "utt_id": "7176-92135-0041",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0041.wav",
+   "text": "RE ENTER BUTLER AND THREE FOOTMEN WHO REMOVE THE TEA THINGS HOSTESS TO GUEST",
+   "duration_s": 4.94
+  },
+  {
+   "utt_id": "7176-88083-0021",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0021.wav",
+   "text": "BUT AS BEFORE THE LEAPING WAVES OF THE RAPIDS WERE TOO MUCH FOR HIS PURSUER AND HE WAS ABLE TO FLAP HIS WAY ONWARD IN A CLOUD OF FOAM WHILE DOOM HUNG LOW ABOVE HIS HEAD YET HESITATED TO STRIKE",
+   "duration_s": 12.605
+  },
+  {
+   "utt_id": "7176-88083-0016",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0016.wav",
+   "text": "STRAIGHTWAY THE HAWK GLIDED FROM HIS PERCH AND DARTED AFTER HIM",
+   "duration_s": 3.92
+  },
+  {
+   "utt_id": "7176-88083-0002",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0002.wav",
+   "text": "HIS FEET WERE RED HIS LONG NARROW BEAK WITH ITS SAW TOOTHED EDGES AND SHARP HOOKED TIP WAS BRIGHT RED",
+   "duration_s": 7.51
+  },
+  {
+   "utt_id": "7176-92135-0035",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0035.wav",
+   "text": "THEN LORD TUPPENY WELL WHAT ABOUT AUCTION",
+   "duration_s": 3.38
+  },
+  {
+   "utt_id": "7176-88083-0006",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0006.wav",
+   "text": "IT MIGHT HAVE SEEMED THAT A TROUT OF THIS SIZE WAS A FAIRLY SUBSTANTIAL MEAL",
+   "duration_s": 4.295
+  },
+  {
+   "utt_id": "7176-88083-0026",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0026.wav",
+   "text": "THE DRAG UPON HIS BEAK AND THE LIGHT CHECK UPON HIS WINGS WERE INEXPLICABLE TO HIM AND APPALLING",
+   "duration_s": 5.53
+  },
+  {
+   "utt_id": "7176-88083-0020",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0020.wav",
+   "text": "WHERE THE WAVES FOR AN INSTANT SANK THEY CAME CLOSER BUT NOT QUITE WITHIN GRASPING REACH",
+   "duration_s": 5.415
+  },
+  {
+   "utt_id": "7176-92135-0036",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0036.wav",
+   "text": "THE CROWD DRIFTS OFF LEAVING THE HERO AND HEROINE ALONE IN THE MIDDLE OF THE STAGE AND THEN YOU CAN BEGIN",
+   "duration_s": 6.47
+  },
+  {
+   "utt_id": "7176-92135-0002",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0002.wav",
+   "text": "BUT EVEN THE UNSUCCESSFUL DRAMATIST HAS HIS MOMENTS",
+   "duration_s": 3.415
+  },
+  {
+   "utt_id": "7176-92135-0038",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0038.wav",
+   "text": "A STAGE MEAL IS POPULAR BECAUSE IT PROVES TO THE AUDIENCE THAT THE ACTORS EVEN WHEN CALLED CHARLES HAWTREY OR OWEN NARES ARE REAL PEOPLE JUST LIKE YOU AND ME",
+   "duration_s": 9.205
+  },
+  {
+   "utt_id": "7176-92135-0019",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0019.wav",
+   "text": "I WANT DOUBLE NINE HAL LO",
+   "duration_s": 2.405
+  },
+  {
+   "utt_id": "7176-88083-0004",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0004.wav",
+   "text": "BUT SUDDENLY STRAIGHT AND SWIFT AS A DIVING CORMORANT HE SHOT DOWN INTO THE TORRENT AND DISAPPEARED BENEATH THE SURFACE",
+   "duration_s": 7.456
+  },
+  {
+   "utt_id": "7176-92135-0039",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0039.wav",
+   "text": "TEA PLEASE MATTHEWS BUTLER IMPASSIVELY",
+   "duration_s": 3.125
+  },
+  {
+   "utt_id": "7176-92135-0003",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0003.wav",
+   "text": "YOUR PLAY MUST BE NOT MERELY A GOOD PLAY BUT A SUCCESSFUL ONE",
+   "duration_s": 3.955
+  },
+  {
+   "utt_id": "7176-92135-0030",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0030.wav",
+   "text": "ENTER LORD ARTHUR FLUFFINOSE",
+   "duration_s": 2.159
+  },
+  {
+   "utt_id": "7176-92135-0028",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0028.wav",
+   "text": "LARKSPUR BIT ME AGAIN THIS MORNING FOR THE THIRD TIME",
+   "duration_s": 3.345
+  },
+  {
+   "utt_id": "7176-92135-0011",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0011.wav",
+   "text": "NOW THE OBJECT OF THIS SOLILOQUY IS PLAIN",
+   "duration_s": 2.885
+  },
+  {
+   "utt_id": "7176-92135-0027",
+   "path": "data/processed/owners/ls-7176/held_7176-92135-0027.wav",
+   "text": "LADY LARKSPUR STARTS SUDDENLY AND TURNS TOWARDS HIM",
+   "duration_s": 2.835
+  },
+  {
+   "utt_id": "7176-88083-0012",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0012.wav",
+   "text": "THE HAWK ALIGHTED ON THE DEAD BRANCH AND SAT UPRIGHT MOTIONLESS AS IF SURPRISED",
+   "duration_s": 5.045
+  },
+  {
+   "utt_id": "7176-88083-0024",
+   "path": "data/processed/owners/ls-7176/held_7176-88083-0024.wav",
+   "text": "THE LAST DROP FLY AS LUCK WOULD HAVE IT CAUGHT JUST IN THE CORNER OF THE HAWK'S ANGRILY OPEN BEAK HOOKING ITSELF FIRMLY",
+   "duration_s": 8.195
+  }
+ ]
+}

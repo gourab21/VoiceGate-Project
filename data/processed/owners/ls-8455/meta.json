@@ -1,0 +1,390 @@
+{
+ "owner_id": "ls-8455",
+ "corpus": "librispeech",
+ "speaker_id": "8455",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-8455/enroll_gate.wav",
+   "text": "THE PECULIAR CIRCUMSTANCES OF THE COLONY ARE WITHIN YOUR EXCELLENCY'S KNOWLEDGE TO DAY I SHOUTED YOU HEAR WHAT SIR FERDINANDO BROWN HAS SAID REPLIED CAPTAIN BATTLEAX YOUR POWER IS SUFFICIENT I SAID I REMAINED THERE ALONE FOR MANY HOURS BUT I MUST ACKNOWLEDGE THAT BEFORE I LEFT THE CHAMBERS I HAD GRADUALLY BROUGHT MYSELF TO LOOK AT THE MATTER IN ANOTHER LIGHT THE LETTER RAN AS FOLLOWS QUITE SATISFIED SAID EVA",
+   "source_utts": [
+    "8455-210777-0056",
+    "8455-210777-0063",
+    "8455-210777-0042",
+    "8455-210777-0068",
+    "8455-210777-0000",
+    "8455-210777-0054",
+    "8455-210777-0007"
+   ],
+   "duration_s": 29.662
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-8455/ref_3.wav",
+   "text": "BUT I MEAN TO HAVE MY INNINGS BEFORE LONG",
+   "source_utts": [
+    "8455-210777-0021"
+   ],
+   "duration_s": 2.715
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-8455/ref_10.wav",
+   "text": "THIS SHE SAID WAS TRUE HOSPITALITY AND I AM NOT SURE THAT I DID NOT AGREE WITH HER YOU PROPOSE TO KIDNAP ME I SAID Jack had been",
+   "source_utts": [
+    "8455-210777-0018",
+    "8455-210777-0047",
+    "8455-210777-0013"
+   ],
+   "duration_s": 9.653
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-8455/ref_30.wav",
+   "text": "I DID NOT MEAN SAID CAPTAIN BATTLEAX TO TOUCH UPON PUBLIC SUBJECTS AT SUCH A MOMENT AS THIS I CAN AFFORD TO SMILE BECAUSE I AM ABSOLUTELY POWERLESS BEFORE YOU BUT I DO NOT THE LESS FEEL THAT IN A MATTER IN WHICH THE PROGRESS OF THE WORLD IS CONCERNED I OR RATHER WE HAVE BEEN PUT DOWN BY BRUTE FORCE LIEUTENANT CROSSTREES IS A VERY GALLANT OFFICER OR OF THE HABITS OF OUR PEOPLE IT IS QUITE IMPOSSIBLE",
+   "source_utts": [
+    "8455-210777-0011",
+    "8455-210777-0036",
+    "8455-210777-0049",
+    "8455-210777-0067"
+   ],
+   "duration_s": 29.823
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "8455-210777-0030",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0030.wav",
+   "text": "MISTER NEVERBEND BEGAN THE CAPTAIN AND I OBSERVED THAT UP TO THAT MOMENT HE HAD GENERALLY ADDRESSED ME AS PRESIDENT IT CANNOT BE DENIED THAT WE HAVE COME HERE ON AN UNPLEASANT MISSION",
+   "duration_s": 12.833
+  },
+  {
+   "utt_id": "8455-210777-0008",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0008.wav",
+   "text": "THE LADIES IN COMPLIANCE WITH THAT SOFTNESS OF HEART WHICH IS THEIR CHARACTERISTIC ARE ON ONE SIDE AND THE MEN BY WHOM THE WORLD HAS TO BE MANAGED ARE ON THE OTHER",
+   "duration_s": 11.688
+  },
+  {
+   "utt_id": "8455-210777-0059",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0059.wav",
+   "text": "BUT IT IS SURMISED THAT YOU WILL FIND DIFFICULTIES IN THE WAY OF YOUR ENTERING AT ONCE UPON YOUR GOVERNMENT",
+   "duration_s": 5.491
+  },
+  {
+   "utt_id": "8455-210777-0044",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0044.wav",
+   "text": "I WAS TO BE TAKEN AWAY AND CARRIED TO ENGLAND OR ELSEWHERE OR DROWNED UPON THE VOYAGE IT MATTERED NOT WHICH",
+   "duration_s": 7.094
+  },
+  {
+   "utt_id": "8455-210777-0065",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0065.wav",
+   "text": "I SHALL BE HAPPY TO TAKE CHARGE OF THEM SAID SIR FERDINANDO",
+   "duration_s": 3.915
+  },
+  {
+   "utt_id": "8455-210777-0028",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0028.wav",
+   "text": "JACK WOULD BECOME EVA'S HAPPY HUSBAND AND WOULD REMAIN AMIDST THE HURRIED DUTIES OF THE EAGER WORLD",
+   "duration_s": 7.659
+  },
+  {
+   "utt_id": "8455-210777-0069",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0069.wav",
+   "text": "IF YOU WILL GIVE US YOUR PROMISE TO MEET CAPTAIN BATTLEAX HERE AT THIS TIME TO MORROW WE WILL STRETCH A POINT AND DELAY THE DEPARTURE OF THE JOHN BRIGHT FOR TWENTY FOUR HOURS",
+   "duration_s": 8.915
+  },
+  {
+   "utt_id": "8455-210777-0009",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0009.wav",
+   "text": "NO DOUBT IN PROCESS OF TIME THE LADIES WILL FOLLOW",
+   "duration_s": 4.424
+  },
+  {
+   "utt_id": "8455-210777-0058",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0058.wav",
+   "text": "IT IS FOUNDED ON THE ACKNOWLEDGED WEAKNESS OF THOSE WHO SURVIVE THAT PERIOD OF LIFE AT WHICH MEN CEASE TO WORK",
+   "duration_s": 7.148
+  },
+  {
+   "utt_id": "8455-210777-0014",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0014.wav",
+   "text": "SIR KENNINGTON OVAL IS A VERY FINE PLAYER SAID MY WIFE",
+   "duration_s": 3.944
+  },
+  {
+   "utt_id": "8455-210777-0004",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0004.wav",
+   "text": "I HAVE COME TO YOUR SHORES MISTER PRESIDENT WITH THE PURPOSE OF SEEING HOW THINGS ARE PROGRESSING IN THIS DISTANT QUARTER OF THE WORLD",
+   "duration_s": 7.764
+  },
+  {
+   "utt_id": "8455-210777-0032",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0032.wav",
+   "text": "IT IS A DUTY SAID I",
+   "duration_s": 2.064
+  },
+  {
+   "utt_id": "8455-210777-0001",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0001.wav",
+   "text": "HAD EVA CRASWELLER NOT BEEN GOOD LOOKING HAD JACK BEEN STILL AT COLLEGE HAD SIR KENNINGTON OVAL REMAINED IN ENGLAND HAD MISTER BUNNIT AND THE BAR KEEPER NOT SUCCEEDED IN STOPPING MY CARRIAGE ON THE HILL SHOULD I HAVE SUCCEEDED IN ARRANGING FOR THE FINAL DEPARTURE OF MY OLD FRIEND",
+   "duration_s": 18.113
+  },
+  {
+   "utt_id": "8455-210777-0061",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0061.wav",
+   "text": "YOU WILL CARRY OUT WITH YOU ONE HUNDRED MEN OF THE NORTH NORTH WEST BIRMINGHAM REGIMENT WHICH WILL PROBABLY SUFFICE FOR YOUR OWN SECURITY AS IT IS THOUGHT THAT IF MISTER NEVERBEND BE WITHDRAWN THE PEOPLE WILL REVERT EASILY TO THEIR OLD HABITS OF OBEDIENCE",
+   "duration_s": 15.604
+  },
+  {
+   "utt_id": "8455-210777-0039",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0039.wav",
+   "text": "I CAN ASSURE YOU HE HAS NOT EVEN ALLOWED ME TO SEE THE TRIGGER SINCE I HAVE BEEN ON BOARD",
+   "duration_s": 5.578
+  },
+  {
+   "utt_id": "8455-210777-0052",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0052.wav",
+   "text": "YOU WILL ALLOW ME TO SUGGEST SAID HE THAT THAT IS A MATTER OF OPINION",
+   "duration_s": 4.864
+  },
+  {
+   "utt_id": "8455-210777-0045",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0045.wav",
+   "text": "THEN THE REPUBLIC OF BRITANNULA WAS TO BE DECLARED AS NON EXISTENT AND THE BRITISH FLAG WAS TO BE EXALTED AND A BRITISH GOVERNOR INSTALLED IN THE EXECUTIVE CHAMBERS",
+   "duration_s": 11.209
+  },
+  {
+   "utt_id": "8455-210777-0002",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0002.wav",
+   "text": "ON ARRIVING AT HOME AT MY OWN RESIDENCE I FOUND THAT OUR SALON WAS FILLED WITH A BRILLIANT COMPANY",
+   "duration_s": 6.164
+  },
+  {
+   "utt_id": "8455-210777-0053",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0053.wav",
+   "text": "WERE I TO COMPLY WITH YOUR ORDERS WITHOUT EXPRESSING MY OWN OPINION I SHOULD SEEM TO HAVE DONE SO WILLINGLY HEREAFTER",
+   "duration_s": 6.932
+  },
+  {
+   "utt_id": "8455-210777-0060",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0060.wav",
+   "text": "THE JOHN BRIGHT IS ARMED WITH A WEAPON OF GREAT POWER AGAINST WHICH IT IS IMPOSSIBLE THAT THE PEOPLE OF BRITANNULA SHOULD PREVAIL",
+   "duration_s": 7.075
+  },
+  {
+   "utt_id": "8455-210777-0035",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0035.wav",
+   "text": "THAT IS ALL QUITE TRUE MISTER NEVERBEND SAID SIR FERDINANDO BROWN",
+   "duration_s": 4.914
+  },
+  {
+   "utt_id": "8455-210777-0012",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0012.wav",
+   "text": "MISSUS NEVERBEND YOU MUST INDEED BE PROUD OF YOUR SON",
+   "duration_s": 3.513
+  },
+  {
+   "utt_id": "8455-210777-0025",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0025.wav",
+   "text": "WHAT COULD I DO NOW BUT JUST LAY MYSELF DOWN AND DIE",
+   "duration_s": 3.554
+  },
+  {
+   "utt_id": "8455-210777-0026",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0026.wav",
+   "text": "AND THE DEATH OF WHICH I DREAMT COULD NOT ALAS",
+   "duration_s": 3.0
+  },
+  {
+   "utt_id": "8455-210777-0006",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0006.wav",
+   "text": "WE ARE QUITE SATISFIED NOW CAPTAIN BATTLEAX SAID MY WIFE",
+   "duration_s": 4.444
+  },
+  {
+   "utt_id": "8455-210777-0040",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0040.wav",
+   "text": "THEN SAID SIR FERDINANDO THERE IS NOTHING FOR IT BUT THAT HE MUST TAKE YOU WITH HIM",
+   "duration_s": 6.119
+  },
+  {
+   "utt_id": "8455-210777-0070",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0070.wav",
+   "text": "AND THIS PLAN WAS ADOPTED TOO IN ORDER TO EXTRACT FROM ME A PROMISE THAT I WOULD DEPART IN PEACE",
+   "duration_s": 5.945
+  },
+  {
+   "utt_id": "8455-210777-0050",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0050.wav",
+   "text": "ONE OF US ALWAYS REMAINS ON BOARD WHILE THE OTHER IS ON SHORE",
+   "duration_s": 3.901
+  },
+  {
+   "utt_id": "8455-210777-0038",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0038.wav",
+   "text": "THEREFORE I FEEL MYSELF QUITE ABLE AS PRESIDENT OF THIS REPUBLIC TO RECEIVE YOU WITH A COURTESY DUE TO THE SERVANTS OF A FRIENDLY ALLY",
+   "duration_s": 9.832
+  },
+  {
+   "utt_id": "8455-210777-0037",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0037.wav",
+   "text": "YOU HAVE COME TO US THREATENING US WITH ABSOLUTE DESTRUCTION",
+   "duration_s": 4.723
+  },
+  {
+   "utt_id": "8455-210777-0064",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0064.wav",
+   "text": "AND I HAVE NO ONE READY TO WHOM I CAN GIVE UP THE ARCHIVES OF THE GOVERNMENT",
+   "duration_s": 3.835
+  },
+  {
+   "utt_id": "8455-210777-0066",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0066.wav",
+   "text": "THEY OF COURSE MUST ALL BE ALTERED",
+   "duration_s": 2.748
+  },
+  {
+   "utt_id": "8455-210777-0048",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0048.wav",
+   "text": "WHAT WOULD BECOME OF YOUR GUN WERE I TO KIDNAP YOU",
+   "duration_s": 3.43
+  },
+  {
+   "utt_id": "8455-210777-0019",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0019.wav",
+   "text": "THEN THERE WERE THREE OR FOUR LEADING MEN OF THE COMMUNITY WITH THEIR WIVES WHO WERE FOR THE MOST PART THE FATHERS AND MOTHERS OF THE YOUNG LADIES",
+   "duration_s": 8.04
+  },
+  {
+   "utt_id": "8455-210777-0043",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0043.wav",
+   "text": "BUT WHAT IS THE DELICATE MISSION I ASKED",
+   "duration_s": 3.037
+  },
+  {
+   "utt_id": "8455-210777-0034",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0034.wav",
+   "text": "NOT A DOUBT BUT HAD YOUR FORCE BEEN ONLY DOUBLE OR TREBLE OUR OWN I SHOULD HAVE FOUND IT MY DUTY TO STRUGGLE WITH YOU",
+   "duration_s": 7.592
+  },
+  {
+   "utt_id": "8455-210777-0017",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0017.wav",
+   "text": "MY WIFE ON THE SPUR OF THE MOMENT MANAGED TO GIVE THE GENTLEMEN A VERY GOOD DINNER",
+   "duration_s": 5.3
+  },
+  {
+   "utt_id": "8455-210777-0016",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0016.wav",
+   "text": "THIS I FELT WAS PAID TO ME AS BEING PRESIDENT OF THE REPUBLIC AND I ENDEAVOURED TO BEHAVE MYSELF WITH SUCH MINGLED HUMILITY AND DIGNITY AS MIGHT BEFIT THE OCCASION BUT I COULD NOT BUT FEEL THAT SOMETHING WAS WANTING TO THE SIMPLICITY OF MY ORDINARY LIFE",
+   "duration_s": 16.164
+  },
+  {
+   "utt_id": "8455-210777-0046",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0046.wav",
+   "text": "YOU MAY BE QUITE SURE IT'S THERE SAID CAPTAIN BATTLEAX AND THAT I CAN SO USE IT AS TO HALF OBLITERATE YOUR TOWN WITHIN TWO MINUTES OF MY RETURN ON BOARD",
+   "duration_s": 9.192
+  },
+  {
+   "utt_id": "8455-210777-0031",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0031.wav",
+   "text": "YOU HAVE RECEIVED US WITH ALL THAT COURTESY AND HOSPITALITY FOR WHICH YOUR CHARACTER IN ENGLAND STANDS SO HIGH",
+   "duration_s": 7.592
+  },
+  {
+   "utt_id": "8455-210777-0020",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0020.wav",
+   "text": "OH YES SAID JACK AND I'M NOWHERE",
+   "duration_s": 3.079
+  },
+  {
+   "utt_id": "8455-210777-0010",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0010.wav",
+   "text": "THEIR MASTERS SAID MISSUS NEVERBEND",
+   "duration_s": 2.992
+  },
+  {
+   "utt_id": "8455-210777-0023",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0023.wav",
+   "text": "WE SAT WITH THE OFFICERS SOME LITTLE TIME AFTER DINNER AND THEN WENT ASHORE",
+   "duration_s": 4.692
+  },
+  {
+   "utt_id": "8455-210777-0022",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0022.wav",
+   "text": "OF WHAT MISSUS NEVERBEND HAD GONE THROUGH IN PROVIDING BIRDS BEASTS AND FISHES NOT TO TALK OF TARTS AND JELLIES FOR THE DINNER OF THAT DAY NO ONE BUT MYSELF CAN HAVE ANY IDEA BUT IT MUST BE ADMITTED THAT SHE ACCOMPLISHED HER TASK WITH THOROUGH SUCCESS",
+   "duration_s": 16.2
+  },
+  {
+   "utt_id": "8455-210777-0055",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0055.wav",
+   "text": "SIR I HAVE IT IN COMMAND TO INFORM YOUR EXCELLENCY THAT YOU HAVE BEEN APPOINTED GOVERNOR OF THE CROWN COLONY WHICH IS CALLED BRITANNULA",
+   "duration_s": 9.555
+  },
+  {
+   "utt_id": "8455-210777-0005",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0005.wav",
+   "text": "WE HAVE OUR LITTLE STRUGGLES HERE AS ELSEWHERE AND ALL THINGS CANNOT BE DONE BY ROSE WATER",
+   "duration_s": 5.609
+  },
+  {
+   "utt_id": "8455-210777-0027",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0027.wav",
+   "text": "WHEN THIS CAPTAIN SHOULD HAVE TAKEN HIMSELF AND HIS VESSEL BACK TO ENGLAND I WOULD RETIRE TO A SMALL FARM WHICH I POSSESSED AT THE FARTHEST SIDE OF THE ISLAND AND THERE IN SECLUSION WOULD I END MY DAYS",
+   "duration_s": 12.517
+  },
+  {
+   "utt_id": "8455-210777-0015",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0015.wav",
+   "text": "I AND MY WIFE AND SON AND THE TWO CRASWELLERS AND THREE OR FOUR OTHERS AGREED TO DINE ON BOARD THE SHIP ON THE NEXT",
+   "duration_s": 8.507
+  },
+  {
+   "utt_id": "8455-210777-0029",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0029.wav",
+   "text": "THINKING OF ALL THIS I WENT TO SLEEP",
+   "duration_s": 2.945
+  },
+  {
+   "utt_id": "8455-210777-0062",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0062.wav",
+   "text": "WHEN DO YOU INTEND THAT THE JOHN BRIGHT SHALL START",
+   "duration_s": 3.006
+  },
+  {
+   "utt_id": "8455-210777-0051",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0051.wav",
+   "text": "WHAT WORLD WIDE INIQUITY SUCH A SPEECH AS THAT DISCLOSES SAID I STILL TURNING MYSELF TO THE CAPTAIN FOR THOUGH I WOULD HAVE CRUSHED THEM BOTH BY MY WORDS HAD IT BEEN POSSIBLE MY DISLIKE CENTRED ITSELF ON SIR FERDINANDO",
+   "duration_s": 13.96
+  },
+  {
+   "utt_id": "8455-210777-0024",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0024.wav",
+   "text": "HOW MUCH OF EVIL OF REAL ACCOMPLISHED EVIL HAD THERE NOT OCCURRED TO ME DURING THE LAST FEW DAYS",
+   "duration_s": 7.476
+  },
+  {
+   "utt_id": "8455-210777-0003",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0003.wav",
+   "text": "AS I SPOKE I MADE HIM A GRACIOUS BOW AND I THINK I SHOWED HIM BY MY MODE OF ADDRESS THAT I DID NOT BEAR ANY GRUDGE AS TO MY INDIVIDUAL SELF",
+   "duration_s": 10.6
+  },
+  {
+   "utt_id": "8455-210777-0033",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0033.wav",
+   "text": "BUT YOUR POWER IS SO SUPERIOR TO ANY THAT I CAN ADVANCE AS TO MAKE US HERE FEEL THAT THERE IS NO DISGRACE IN YIELDING TO IT",
+   "duration_s": 7.51
+  },
+  {
+   "utt_id": "8455-210777-0041",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0041.wav",
+   "text": "THERE CAME UPON ME A SUDDEN SHOCK WHEN I HEARD THESE WORDS WHICH EXCEEDED ANYTHING WHICH I HAD YET FELT",
+   "duration_s": 6.294
+  },
+  {
+   "utt_id": "8455-210777-0057",
+   "path": "data/processed/owners/ls-8455/held_8455-210777-0057.wav",
+   "text": "BUT IN THEIR SELECTION OF A CONSTITUTION THE BRITANNULISTS HAVE UNFORTUNATELY ALLOWED THEMSELVES BUT ONE DELIBERATIVE ASSEMBLY AND HENCE HAVE SPRUNG THEIR PRESENT DIFFICULTIES",
+   "duration_s": 10.766
+  }
+ ]
+}

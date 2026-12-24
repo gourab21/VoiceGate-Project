@@ -1,0 +1,414 @@
+{
+ "owner_id": "ls-3752",
+ "corpus": "librispeech",
+ "speaker_id": "3752",
+ "split": "dev",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-3752/enroll_gate.wav",
+   "text": "YOU HAVE NOT BEEN LONG IN THE COLONY MISTER MEEKIN I WAS QUARTERED WITH HIM AT SARAH ISLAND I'LL REPORT THIS TO THE GOVERNMENT I MUST HAVE A TEASPOONFUL HE SAID TO ALLAY THE CRAVING IT WAS AS THOUGH HE HAD REACHED THE CRISIS OF A DISEASE WHICH HAD BEEN FOR DAYS GATHERING FORCE SO THEY WENT ON TO THE VERANDAH AND LOOKED DOWN UPON THE LIGHTS OF THE PRISON AND LISTENED TO THE SEA LAPPING THE SHORE DAMN YOUR IMPERTINENCE SIR BURST OUT BURGESS",
+   "source_utts": [
+    "3752-4944-0003",
+    "3752-4944-0007",
+    "3752-4944-0058",
+    "3752-4944-0065",
+    "3752-4944-0064",
+    "3752-4944-0021",
+    "3752-4944-0049"
+   ],
+   "duration_s": 29.319
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-3752/ref_3.wav",
+   "text": "THEY SHALL NOT FLOG THAT BOY HE SAID",
+   "source_utts": [
+    "3752-4944-0057"
+   ],
+   "duration_s": 2.535
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-3752/ref_10.wav",
+   "text": "THE DEVIL HE IS I HEARD SOMETHING ABOUT IT TOO UNLESS IT'S A CANCER IN THE STOMACH I DON'T KNOW WHAT IT CAN BE CANCER IN THE STOMACH",
+   "source_utts": [
+    "3752-4944-0011",
+    "3752-4944-0039"
+   ],
+   "duration_s": 9.23
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-3752/ref_30.wav",
+   "text": "THE REVEREND MEEKIN EYED HIS CLERICAL BROTHER WITH HORROR THE REVEREND MEEKIN WAS NOT ACCUSTOMED TO CLERGYMEN WHO WORE BLACK NECKTIES SMOKED CLAY PIPES CHEWED TOBACCO AND DRANK NEAT BRANDY OUT OF TUMBLERS A PRISONER REFRACTORY YOUR REVERENCE SAID THE WATCHMAN WE CAN'T DO ANYTHING WITHOUT EVIDENCE COMPLAIN THAT LAST FELLOW YOU HAD OUGHT TO HAVE BEEN TIED UP HIMSELF I SHALL FIND MY PORTMANTEAU IN MY ROOM YOU SAID YES YES",
+   "source_utts": [
+    "3752-4944-0020",
+    "3752-4943-0005",
+    "3752-4944-0033",
+    "3752-4943-0028",
+    "3752-4944-0034"
+   ],
+   "duration_s": 29.595
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "3752-4943-0018",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0018.wav",
+   "text": "HAVE YOU EVER BEEN IN THAT THAT PLACE I WAS IN LAST NIGHT ASKED KIRKLAND",
+   "duration_s": 5.265
+  },
+  {
+   "utt_id": "3752-4943-0025",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0025.wav",
+   "text": "KIRKLAND JUMPED FOR THE JETTY MISSED HIS FOOTING AND FELL INTO THE ARMS OF THE CHAPLAIN",
+   "duration_s": 5.245
+  },
+  {
+   "utt_id": "3752-4944-0004",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0004.wav",
+   "text": "IF YOU PLEASE SAID MEEKIN GRAVELY",
+   "duration_s": 2.425
+  },
+  {
+   "utt_id": "3752-4944-0015",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0015.wav",
+   "text": "WELL NOW SAID MEEKIN WITH ASPERITY I DON'T AGREE WITH YOU",
+   "duration_s": 4.123
+  },
+  {
+   "utt_id": "3752-4944-0069",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0069.wav",
+   "text": "IN THE MIDST OF HIS ARGUMENTS HE FOUND HIMSELF AT THE CUPBOARD WITH THE BOTTLE AT HIS LIPS IN AN ATTITUDE THAT WAS AT ONCE LUDICROUS AND HORRIBLE",
+   "duration_s": 10.21
+  },
+  {
+   "utt_id": "3752-4944-0066",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0066.wav",
+   "text": "TWICE HE PAUSED ON THE WAY TO THE SITTING ROOM AND TWICE WAS HE DRIVEN ON BY A POWER STRONGER THAN HIS WILL",
+   "duration_s": 7.125
+  },
+  {
+   "utt_id": "3752-4943-0004",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0004.wav",
+   "text": "ABOUT DAWN THE NEXT MORNING MISTER NORTH WHO AMONGST OTHER VAGARIES NOT APPROVED OF BY HIS BISHOP HAD A HABIT OF PROWLING ABOUT THE PRISON AT UNOFFICIAL HOURS WAS ATTRACTED BY A DISPUTE AT THE DOOR OF THE DORMITORY",
+   "duration_s": 13.966
+  },
+  {
+   "utt_id": "3752-4944-0025",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0025.wav",
+   "text": "BUT MACKLEWAIN WAS TIRED AND WANTED TO GET HOME",
+   "duration_s": 3.735
+  },
+  {
+   "utt_id": "3752-4944-0042",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0042.wav",
+   "text": "GOOD NIGHT SIR I HOPE YOU WILL BE COMFORTABLE",
+   "duration_s": 3.198
+  },
+  {
+   "utt_id": "3752-4944-0048",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0048.wav",
+   "text": "I AM A MINISTER OF GOD SIR AND I FORBID YOU TO COMMIT THIS CRIME",
+   "duration_s": 4.83
+  },
+  {
+   "utt_id": "3752-4944-0052",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0052.wav",
+   "text": "NORTH KNEW WELL THAT HE WOULD NEVER DARE TO ATTEMPT ANY SUCH ACT OF VIOLENCE BUT THE INSULT STUNG HIM LIKE THE CUT OF A WHIP",
+   "duration_s": 7.924
+  },
+  {
+   "utt_id": "3752-4944-0012",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0012.wav",
+   "text": "YES ONE OUGHTN'T TO LEAVE THE COLONY WITHOUT SEEING IT SAYS BURGESS IT'S WORTH SEEING",
+   "duration_s": 5.545
+  },
+  {
+   "utt_id": "3752-4944-0009",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0009.wav",
+   "text": "I HAD THE PLEASURE OF MEETING HIM IN SOCIETY",
+   "duration_s": 2.61
+  },
+  {
+   "utt_id": "3752-4944-0047",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0047.wav",
+   "text": "THEN CAPTAIN BURGESS CRIED NORTH HIS PALE FACE FLUSHING I TELL YOU THE BOY'S BLOOD WILL BE ON YOUR HEAD",
+   "duration_s": 6.975
+  },
+  {
+   "utt_id": "3752-4944-0036",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0036.wav",
+   "text": "AN IMPULSIVE GENTLEMAN SAID MEEKIN TO MACKLEWAIN AS THE SOUND OF MISTER NORTH'S FOOTSTEPS DIED AWAY IN THE DISTANCE",
+   "duration_s": 6.85
+  },
+  {
+   "utt_id": "3752-4943-0006",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0006.wav",
+   "text": "WANTS TO COME OUT MISTER NORTH",
+   "duration_s": 2.655
+  },
+  {
+   "utt_id": "3752-4943-0017",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0017.wav",
+   "text": "IT'S HARD FOR SUCH YOUNG UNS",
+   "duration_s": 2.275
+  },
+  {
+   "utt_id": "3752-4944-0018",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0018.wav",
+   "text": "I SUPPOSE SEVERITY IS NECESSARY RETURNED MEEKIN THOUGH TO MY EARS A FLOGGING SOUNDS A LITTLE DISTASTEFUL",
+   "duration_s": 7.331
+  },
+  {
+   "utt_id": "3752-4944-0022",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0022.wav",
+   "text": "BY AND BY A SHORT FIGURE SMOKING A CHEROOT CAME UP OUT OF THE DARK AND PROVED TO BE DOCTOR MACKLEWAIN WHO HAD BEEN PREVENTED FROM ATTENDING THE DINNER BY REASON OF AN ACCIDENT TO A CONSTABLE AT NORFOLK BAY WHICH HAD CLAIMED HIS PROFESSIONAL ATTENTION",
+   "duration_s": 16.4
+  },
+  {
+   "utt_id": "3752-4943-0026",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0026.wav",
+   "text": "OH MISTER NORTH SAYS KIRKLAND WHY DID YOU STOP ME",
+   "duration_s": 4.05
+  },
+  {
+   "utt_id": "3752-4944-0038",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0038.wav",
+   "text": "HE HAS THE STRANGEST FITS AT TIMES",
+   "duration_s": 2.821
+  },
+  {
+   "utt_id": "3752-4944-0063",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0063.wav",
+   "text": "IT RELIEVED HIM FOR A WHILE",
+   "duration_s": 2.07
+  },
+  {
+   "utt_id": "3752-4944-0001",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0001.wav",
+   "text": "ABANDONED INDEED BY GOD AND MAN ALMOST",
+   "duration_s": 4.415
+  },
+  {
+   "utt_id": "3752-4944-0041",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0041.wav",
+   "text": "HOW DELIGHTFUL THE GRASS SMELLS",
+   "duration_s": 2.475
+  },
+  {
+   "utt_id": "3752-4944-0035",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0035.wav",
+   "text": "HE SLEEPS AT THE BACK AND NORTH HURRIED OFF",
+   "duration_s": 3.285
+  },
+  {
+   "utt_id": "3752-4944-0006",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0006.wav",
+   "text": "HAVE YOU MANY VISITORS CAPTAIN BURGESS VERY FEW",
+   "duration_s": 3.885
+  },
+  {
+   "utt_id": "3752-4943-0012",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0012.wav",
+   "text": "LET HIM OUT CRIED NORTH AGAIN STAMPING HIS FOOT",
+   "duration_s": 3.324
+  },
+  {
+   "utt_id": "3752-4944-0040",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0040.wav",
+   "text": "DOCTOR WE ALL HAVE OUR CROSSES HAVE WE NOT",
+   "duration_s": 2.785
+  },
+  {
+   "utt_id": "3752-4943-0020",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0020.wav",
+   "text": "IF YOU FALL WE MUST FALL OVER YOU AND THEN YOU'RE DONE FOR",
+   "duration_s": 4.875
+  },
+  {
+   "utt_id": "3752-4943-0014",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0014.wav",
+   "text": "YOU CAN GUESS WHAT THAT UNHAPPY BOY HAS SUFFERED",
+   "duration_s": 2.99
+  },
+  {
+   "utt_id": "3752-4943-0008",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0008.wav",
+   "text": "AND BEAT ON THE BARS WITH WHITE AND SWEATING HANDS",
+   "duration_s": 3.76
+  },
+  {
+   "utt_id": "3752-4943-0016",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0016.wav",
+   "text": "DO HIM GOOD CURSE HIM",
+   "duration_s": 2.485
+  },
+  {
+   "utt_id": "3752-4944-0056",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0056.wav",
+   "text": "THE GOVERNMENT MAY GO TO AND YOU TOO ROARED BURGESS GET OUT",
+   "duration_s": 4.53
+  },
+  {
+   "utt_id": "3752-4943-0011",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0011.wav",
+   "text": "OH YOU MINISTERS OF CHRIST WOLVES IN SHEEP'S CLOTHING YOU SHALL BE JUDGED FOR THIS",
+   "duration_s": 6.964
+  },
+  {
+   "utt_id": "3752-4943-0003",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0003.wav",
+   "text": "WHAT IS HE MORE THAN ANYBODY ELSE SAID THE WRETCHED MAN TO HIMSELF AS HE HUGGED HIS MISERY CLOSE",
+   "duration_s": 6.228
+  },
+  {
+   "utt_id": "3752-4943-0019",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0019.wav",
+   "text": "WHAT DOES HE CARE CARE",
+   "duration_s": 2.495
+  },
+  {
+   "utt_id": "3752-4944-0014",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0014.wav",
+   "text": "A GREAT RASCAL PUT IN NORTH",
+   "duration_s": 2.261
+  },
+  {
+   "utt_id": "3752-4943-0010",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0010.wav",
+   "text": "VERY SORRY YOUR REVERENCE BUT YOUR REVERENCE KNOWS THAT I DAREN'T DO SUCH A THING",
+   "duration_s": 5.08
+  },
+  {
+   "utt_id": "3752-4943-0007",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0007.wav",
+   "text": "KIRKLAND GHASTLY PALE BLEEDING WITH HIS WOOLLEN SHIRT TORN AND HIS BLUE EYES WIDE OPEN WITH TERROR WAS CLINGING TO THE BARS",
+   "duration_s": 10.0
+  },
+  {
+   "utt_id": "3752-4944-0026",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0026.wav",
+   "text": "OUR ROADS LIE TOGETHER DOCTOR",
+   "duration_s": 2.55
+  },
+  {
+   "utt_id": "3752-4943-0000",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0000.wav",
+   "text": "HE HAD BEEN A CLERK IN A BANKING HOUSE AND WAS TRANSPORTED FOR EMBEZZLEMENT THOUGH BY SOME GRAVE DOUBTS AS TO HIS GUILT WERE ENTERTAINED",
+   "duration_s": 8.788
+  },
+  {
+   "utt_id": "3752-4944-0002",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0002.wav",
+   "text": "IN THE VALLEY OF THE SHADOW OF DEATH HE IS WITH US",
+   "duration_s": 3.225
+  },
+  {
+   "utt_id": "3752-4943-0022",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0022.wav",
+   "text": "HOLD ON TO ME MISS NANCY SAID THE GIANT I'M BIG ENOUGH TO CARRY DOUBLE",
+   "duration_s": 5.195
+  },
+  {
+   "utt_id": "3752-4944-0067",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0067.wav",
+   "text": "HE SMELT THE NUTTY AROMA OF THE SPIRIT",
+   "duration_s": 2.695
+  },
+  {
+   "utt_id": "3752-4944-0053",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0053.wav",
+   "text": "SHOW MISTER NORTH OUT HE SAID AND GO DOWN TO THE BARRACKS AND TELL TROKE THAT KIRKLAND IS TO HAVE A HUNDRED LASHES TO MORROW",
+   "duration_s": 8.719
+  },
+  {
+   "utt_id": "3752-4944-0017",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0017.wav",
+   "text": "THERE'S NO FEAR OF HIM SAID BURGESS CHEERILY IF HE GROWS UPROARIOUS WE'LL SOON GIVE HIM A TOUCH OF THE CAT",
+   "duration_s": 7.045
+  },
+  {
+   "utt_id": "3752-4943-0021",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0021.wav",
+   "text": "HE HAD HARDLY UTTERED THE WORDS WHEN THE BOY FLUNG HIMSELF BENEATH THE LOG",
+   "duration_s": 4.515
+  },
+  {
+   "utt_id": "3752-4943-0009",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0009.wav",
+   "text": "I ORDER YOU SIR NORTH CRIED INDIGNANT",
+   "duration_s": 3.595
+  },
+  {
+   "utt_id": "3752-4944-0008",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0008.wav",
+   "text": "SO HE'S A FRIEND OF YOURS EH",
+   "duration_s": 1.94
+  },
+  {
+   "utt_id": "3752-4944-0016",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0016.wav",
+   "text": "HE SEEMS TO ME TO BE TRULY PENITENT FOR HIS OFFENCES A MISGUIDED BUT NOT A HYPOCRITICAL MAN IF MY KNOWLEDGE OF HUMAN NATURE GOES FOR ANYTHING I HOPE HE IS SAID NORTH",
+   "duration_s": 10.89
+  },
+  {
+   "utt_id": "3752-4944-0024",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0024.wav",
+   "text": "DELIGHTED TO SEE YOU MISTER MEEKIN",
+   "duration_s": 2.03
+  },
+  {
+   "utt_id": "3752-4944-0023",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0023.wav",
+   "text": "DEAD SAID DOCTOR MACKLEWAIN",
+   "duration_s": 2.456
+  },
+  {
+   "utt_id": "3752-4943-0001",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0001.wav",
+   "text": "WHEN THE MUSTER BELL RANG AND THE GANG BROKE UP RUFUS DAWES ON HIS SILENT WAY TO HIS SEPARATE CELL OBSERVED A NOTABLE CHANGE OF CUSTOM IN THE DISPOSITION OF THE NEW CONVICT",
+   "duration_s": 11.08
+  },
+  {
+   "utt_id": "3752-4944-0031",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0031.wav",
+   "text": "PERHAPS YOU'LL HAVE THE GOODNESS TO ALLOW ME TO BE THE BEST JUDGE OF THAT RETURNED MACKLEWAIN DRAWING UP HIS LITTLE BODY TO ITS LEAST INSIGNIFICANT STATURE",
+   "duration_s": 8.65
+  },
+  {
+   "utt_id": "3752-4944-0051",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0051.wav",
+   "text": "THIS OF COURSE WAS MERE BRAVADO ON THE PART OF THE COMMANDANT",
+   "duration_s": 3.535
+  },
+  {
+   "utt_id": "3752-4944-0010",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0010.wav",
+   "text": "HE IS JUST MARRIED YOU KNOW IS HE SAID BURGESS",
+   "duration_s": 3.6
+  },
+  {
+   "utt_id": "3752-4944-0054",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0054.wav",
+   "text": "I'LL SHOW YOU WHO'S MASTER HERE MY GOOD SIR",
+   "duration_s": 3.18
+  },
+  {
+   "utt_id": "3752-4944-0032",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0032.wav",
+   "text": "MISTER MEEKIN EXPRESSED SOME ALARM BUT DOCTOR MACKLEWAIN RE ASSURED HIM",
+   "duration_s": 4.74
+  },
+  {
+   "utt_id": "3752-4943-0015",
+   "path": "data/processed/owners/ls-3752/held_3752-4943-0015.wav",
+   "text": "IMPERTINENT YOUNG BEGGAR SAID BURGESS",
+   "duration_s": 2.96
+  },
+  {
+   "utt_id": "3752-4944-0062",
+   "path": "data/processed/owners/ls-3752/held_3752-4944-0062.wav",
+   "text": "HE MIXED A TEASPOONFUL OF THIS IN A PANNIKIN OF WATER AND DRANK IT",
+   "duration_s": 4.24
+  }
+ ]
+}

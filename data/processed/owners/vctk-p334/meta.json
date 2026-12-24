@@ -1,0 +1,426 @@
+{
+ "owner_id": "vctk-p334",
+ "corpus": "vctk",
+ "speaker_id": "p334",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p334/enroll_gate.wav",
+   "text": "Others have tried to explain the phenomenon physically. This is a thoroughly handsome and enjoyable production. They've not let anyone into the loop. The sun is worth a million dollars. He was not deterred. The move follows a review of the Singapore I find it puzzling and disturbing. It's good fun, and makes it so much more interesting. It does seem a mystery. Our offer will remain on the table. The Open champion is back.",
+   "source_utts": [
+    "p334_017",
+    "p334_419",
+    "p334_335",
+    "p334_396",
+    "p334_156",
+    "p334_365",
+    "p334_390",
+    "p334_235",
+    "p334_165",
+    "p334_143",
+    "p334_286"
+   ],
+   "duration_s": 28.931
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p334/ref_3.wav",
+   "text": "I couldn't see any reason not to die.",
+   "source_utts": [
+    "p334_255"
+   ],
+   "duration_s": 2.632
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p334/ref_10.wav",
+   "text": "I can't blame the fans. They would be wise to do just that. This must be really short of ideas. I'm getting back up there now.",
+   "source_utts": [
+    "p334_224",
+    "p334_260",
+    "p334_083",
+    "p334_253"
+   ],
+   "duration_s": 9.278
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p334/ref_30.wav",
+   "text": "I'd just like to play. Sightings were replaced by rumours. If they don't, they can expect their funding to be cut. We are on a four-year mission. He's a key player in Scotland. Instead, it is back to the drawing board. But that night they killed her housekeeper. We tend to come good at the end. There is bound to be a formal complaint. The balance isn't there at EMI. He told the conference.",
+   "source_utts": [
+    "p334_028",
+    "p334_304",
+    "p334_307",
+    "p334_275",
+    "p334_343",
+    "p334_277",
+    "p334_301",
+    "p334_119",
+    "p334_125",
+    "p334_258",
+    "p334_117"
+   ],
+   "duration_s": 28.592
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p334_153",
+   "path": "data/processed/owners/vctk-p334/held_p334_153.wav",
+   "text": "Europe is a hugely contentious issue.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p334_104",
+   "path": "data/processed/owners/vctk-p334/held_p334_104.wav",
+   "text": "We are not out of touch with politics.",
+   "duration_s": 2.363
+  },
+  {
+   "utt_id": "p334_186",
+   "path": "data/processed/owners/vctk-p334/held_p334_186.wav",
+   "text": "Thirteen people will be made redundant.",
+   "duration_s": 2.53
+  },
+  {
+   "utt_id": "p334_047",
+   "path": "data/processed/owners/vctk-p334/held_p334_047.wav",
+   "text": "And the funny thing is, they usually do.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p334_096",
+   "path": "data/processed/owners/vctk-p334/held_p334_096.wav",
+   "text": "It was a foolhardy decision.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p334_332",
+   "path": "data/processed/owners/vctk-p334/held_p334_332.wav",
+   "text": "Are you from the rugby?",
+   "duration_s": 1.702
+  },
+  {
+   "utt_id": "p334_172",
+   "path": "data/processed/owners/vctk-p334/held_p334_172.wav",
+   "text": "Three people were pronounced dead at the scene.",
+   "duration_s": 2.601
+  },
+  {
+   "utt_id": "p334_150",
+   "path": "data/processed/owners/vctk-p334/held_p334_150.wav",
+   "text": "Why is that?",
+   "duration_s": 1.64
+  },
+  {
+   "utt_id": "p334_291",
+   "path": "data/processed/owners/vctk-p334/held_p334_291.wav",
+   "text": "We haven't actually considered it down here.",
+   "duration_s": 2.486
+  },
+  {
+   "utt_id": "p334_244",
+   "path": "data/processed/owners/vctk-p334/held_p334_244.wav",
+   "text": "Basically, the classical tradition won out.",
+   "duration_s": 2.53
+  },
+  {
+   "utt_id": "p334_355",
+   "path": "data/processed/owners/vctk-p334/held_p334_355.wav",
+   "text": "We have always been, and remain confident of the securing of order.",
+   "duration_s": 4.104
+  },
+  {
+   "utt_id": "p334_185",
+   "path": "data/processed/owners/vctk-p334/held_p334_185.wav",
+   "text": "And what was that like, as an experience?",
+   "duration_s": 2.453
+  },
+  {
+   "utt_id": "p334_274",
+   "path": "data/processed/owners/vctk-p334/held_p334_274.wav",
+   "text": "You can't go back and change things.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p334_129",
+   "path": "data/processed/owners/vctk-p334/held_p334_129.wav",
+   "text": "We are taking advice on this.",
+   "duration_s": 2.005
+  },
+  {
+   "utt_id": "p334_242",
+   "path": "data/processed/owners/vctk-p334/held_p334_242.wav",
+   "text": "A venue was found.",
+   "duration_s": 1.386
+  },
+  {
+   "utt_id": "p334_107",
+   "path": "data/processed/owners/vctk-p334/held_p334_107.wav",
+   "text": "I didn't make those adjustments.",
+   "duration_s": 2.269
+  },
+  {
+   "utt_id": "p334_348",
+   "path": "data/processed/owners/vctk-p334/held_p334_348.wav",
+   "text": "I am content with the silver.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p334_422",
+   "path": "data/processed/owners/vctk-p334/held_p334_422.wav",
+   "text": "It's not realistic because it's early days.",
+   "duration_s": 2.694
+  },
+  {
+   "utt_id": "p334_416",
+   "path": "data/processed/owners/vctk-p334/held_p334_416.wav",
+   "text": "A great deal has been achieved.",
+   "duration_s": 2.265
+  },
+  {
+   "utt_id": "p334_005",
+   "path": "data/processed/owners/vctk-p334/held_p334_005.wav",
+   "text": "She can scoop these things into three red bags, and we will go meet her Wednesday at the train station.",
+   "duration_s": 5.736
+  },
+  {
+   "utt_id": "p334_218",
+   "path": "data/processed/owners/vctk-p334/held_p334_218.wav",
+   "text": "We are determined to establish the facts.",
+   "duration_s": 2.434
+  },
+  {
+   "utt_id": "p334_376",
+   "path": "data/processed/owners/vctk-p334/held_p334_376.wav",
+   "text": "I'm delighted for Simon.",
+   "duration_s": 2.058
+  },
+  {
+   "utt_id": "p334_327",
+   "path": "data/processed/owners/vctk-p334/held_p334_327.wav",
+   "text": "This is a dreadful day for Iona.",
+   "duration_s": 2.365
+  },
+  {
+   "utt_id": "p334_417",
+   "path": "data/processed/owners/vctk-p334/held_p334_417.wav",
+   "text": "Some things in life you have to accept.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p334_167",
+   "path": "data/processed/owners/vctk-p334/held_p334_167.wav",
+   "text": "He looked very sharp.",
+   "duration_s": 1.8
+  },
+  {
+   "utt_id": "p334_154",
+   "path": "data/processed/owners/vctk-p334/held_p334_154.wav",
+   "text": "It was a Budget for jobs for Scotland.",
+   "duration_s": 2.888
+  },
+  {
+   "utt_id": "p334_373",
+   "path": "data/processed/owners/vctk-p334/held_p334_373.wav",
+   "text": "Liberal Democrat leader makes the hash of it.",
+   "duration_s": 3.072
+  },
+  {
+   "utt_id": "p334_351",
+   "path": "data/processed/owners/vctk-p334/held_p334_351.wav",
+   "text": "We took the chances when they came.",
+   "duration_s": 2.604
+  },
+  {
+   "utt_id": "p334_228",
+   "path": "data/processed/owners/vctk-p334/held_p334_228.wav",
+   "text": "This tour is critical for New Zealand rugby.",
+   "duration_s": 3.236
+  },
+  {
+   "utt_id": "p334_347",
+   "path": "data/processed/owners/vctk-p334/held_p334_347.wav",
+   "text": "An appeal was made to the presiding officer.",
+   "duration_s": 3.016
+  },
+  {
+   "utt_id": "p334_293",
+   "path": "data/processed/owners/vctk-p334/held_p334_293.wav",
+   "text": "He was telling me to keep quiet.",
+   "duration_s": 2.221
+  },
+  {
+   "utt_id": "p334_002",
+   "path": "data/processed/owners/vctk-p334/held_p334_002.wav",
+   "text": "Ask her to bring these things with her from the store.",
+   "duration_s": 3.08
+  },
+  {
+   "utt_id": "p334_110",
+   "path": "data/processed/owners/vctk-p334/held_p334_110.wav",
+   "text": "Sounds like The Sixth Sense?",
+   "duration_s": 1.971
+  },
+  {
+   "utt_id": "p334_155",
+   "path": "data/processed/owners/vctk-p334/held_p334_155.wav",
+   "text": "And therein lies the whole problem.",
+   "duration_s": 2.385
+  },
+  {
+   "utt_id": "p334_171",
+   "path": "data/processed/owners/vctk-p334/held_p334_171.wav",
+   "text": "I see no need for change.",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p334_048",
+   "path": "data/processed/owners/vctk-p334/held_p334_048.wav",
+   "text": "Times have changed, but have they improved?",
+   "duration_s": 2.562
+  },
+  {
+   "utt_id": "p334_265",
+   "path": "data/processed/owners/vctk-p334/held_p334_265.wav",
+   "text": "It felt like my support system was leaving.",
+   "duration_s": 2.775
+  },
+  {
+   "utt_id": "p334_123",
+   "path": "data/processed/owners/vctk-p334/held_p334_123.wav",
+   "text": "For one veteran, the memories remain vivid.",
+   "duration_s": 2.83
+  },
+  {
+   "utt_id": "p334_233",
+   "path": "data/processed/owners/vctk-p334/held_p334_233.wav",
+   "text": "The hearing in Edinburgh continues.",
+   "duration_s": 2.403
+  },
+  {
+   "utt_id": "p334_080",
+   "path": "data/processed/owners/vctk-p334/held_p334_080.wav",
+   "text": "The feeling between the two men was mutual.",
+   "duration_s": 2.575
+  },
+  {
+   "utt_id": "p334_317",
+   "path": "data/processed/owners/vctk-p334/held_p334_317.wav",
+   "text": "It seems a little short to me.",
+   "duration_s": 1.995
+  },
+  {
+   "utt_id": "p334_401",
+   "path": "data/processed/owners/vctk-p334/held_p334_401.wav",
+   "text": "And they all had these other commitments.",
+   "duration_s": 2.754
+  },
+  {
+   "utt_id": "p334_403",
+   "path": "data/processed/owners/vctk-p334/held_p334_403.wav",
+   "text": "It was nerve-racking to watch.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p334_320",
+   "path": "data/processed/owners/vctk-p334/held_p334_320.wav",
+   "text": "His replacement was named yesterday, following inquiries by The Herald.",
+   "duration_s": 3.903
+  },
+  {
+   "utt_id": "p334_194",
+   "path": "data/processed/owners/vctk-p334/held_p334_194.wav",
+   "text": "This is a step backwards.",
+   "duration_s": 1.944
+  },
+  {
+   "utt_id": "p334_385",
+   "path": "data/processed/owners/vctk-p334/held_p334_385.wav",
+   "text": "It's to do with context.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p334_076",
+   "path": "data/processed/owners/vctk-p334/held_p334_076.wav",
+   "text": "I was inspired by two things.",
+   "duration_s": 2.252
+  },
+  {
+   "utt_id": "p334_084",
+   "path": "data/processed/owners/vctk-p334/held_p334_084.wav",
+   "text": "It was extremely cold.",
+   "duration_s": 1.846
+  },
+  {
+   "utt_id": "p334_182",
+   "path": "data/processed/owners/vctk-p334/held_p334_182.wav",
+   "text": "Lord Johnston will give a decision later.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p334_200",
+   "path": "data/processed/owners/vctk-p334/held_p334_200.wav",
+   "text": "We believe that the reason is poverty.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p334_103",
+   "path": "data/processed/owners/vctk-p334/held_p334_103.wav",
+   "text": "We should just say no.",
+   "duration_s": 1.805
+  },
+  {
+   "utt_id": "p334_206",
+   "path": "data/processed/owners/vctk-p334/held_p334_206.wav",
+   "text": "We'll have to work hard today.",
+   "duration_s": 1.634
+  },
+  {
+   "utt_id": "p334_203",
+   "path": "data/processed/owners/vctk-p334/held_p334_203.wav",
+   "text": "The children, were not thought to be so seriously hurt.",
+   "duration_s": 2.868
+  },
+  {
+   "utt_id": "p334_279",
+   "path": "data/processed/owners/vctk-p334/held_p334_279.wav",
+   "text": "Its national defence policy is defensive in nature.",
+   "duration_s": 3.199
+  },
+  {
+   "utt_id": "p334_105",
+   "path": "data/processed/owners/vctk-p334/held_p334_105.wav",
+   "text": "That was a gold medal for certain.",
+   "duration_s": 2.105
+  },
+  {
+   "utt_id": "p334_177",
+   "path": "data/processed/owners/vctk-p334/held_p334_177.wav",
+   "text": "The new system will be marketed this summer.",
+   "duration_s": 2.657
+  },
+  {
+   "utt_id": "p334_223",
+   "path": "data/processed/owners/vctk-p334/held_p334_223.wav",
+   "text": "If you don't enforce it, you bring it into disrepute.",
+   "duration_s": 2.849
+  },
+  {
+   "utt_id": "p334_329",
+   "path": "data/processed/owners/vctk-p334/held_p334_329.wav",
+   "text": "I will be standing.",
+   "duration_s": 1.538
+  },
+  {
+   "utt_id": "p334_305",
+   "path": "data/processed/owners/vctk-p334/held_p334_305.wav",
+   "text": "He is a Satan.",
+   "duration_s": 1.574
+  },
+  {
+   "utt_id": "p334_239",
+   "path": "data/processed/owners/vctk-p334/held_p334_239.wav",
+   "text": "This influence, to the audience, is like an arrow.",
+   "duration_s": 2.916
+  }
+ ]
+}

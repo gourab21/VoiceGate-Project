@@ -1,0 +1,428 @@
+{
+ "owner_id": "vctk-p360",
+ "corpus": "vctk",
+ "speaker_id": "p360",
+ "split": "dev",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p360/enroll_gate.wav",
+   "text": "For once he was wrong. Mr Docherty said the whole family was shocked. Those were the days. Their families are gone. I've been waiting a long time. I want to celebrate the World Cup. Some have accepted it as a miracle without physical explanation. The package is a changing one. It's something he has worked very hard on. This was great for our sport. The whole family was in shock. Is that it?",
+   "source_utts": [
+    "p360_034",
+    "p360_114",
+    "p360_279",
+    "p360_383",
+    "p360_310",
+    "p360_237",
+    "p360_013",
+    "p360_370",
+    "p360_362",
+    "p360_417",
+    "p360_375",
+    "p360_027"
+   ],
+   "duration_s": 29.778
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p360/ref_3.wav",
+   "text": "But the action is about to be restarted.",
+   "source_utts": [
+    "p360_167"
+   ],
+   "duration_s": 2.552
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p360/ref_10.wav",
+   "text": "We are not conducting the review. That was six years ago. We are really impressed. You just have to get on with it. To the Hebrews,",
+   "source_utts": [
+    "p360_223",
+    "p360_271",
+    "p360_181",
+    "p360_312",
+    "p360_014"
+   ],
+   "duration_s": 9.836
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p360/ref_30.wav",
+   "text": "Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob. I'm going to miss it. How did it all come about? It was one of those things. Next league matches, Dundee United Rangers. I had a train to catch. You will gain from that. There was no-one of the required standard. This has been carried out. I didn't do it. I'm really looking forward to that.",
+   "source_utts": [
+    "p360_003",
+    "p360_340",
+    "p360_345",
+    "p360_214",
+    "p360_047",
+    "p360_133",
+    "p360_258",
+    "p360_360",
+    "p360_151",
+    "p360_385",
+    "p360_202"
+   ],
+   "duration_s": 28.837
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p360_023",
+   "path": "data/processed/owners/vctk-p360/held_p360_023.wav",
+   "text": "If the red of the second bow falls upon the green of the first, the result is to give a bow with an abnormally wide yellow band, since red and green light when mixed form yellow.",
+   "duration_s": 11.148
+  },
+  {
+   "utt_id": "p360_152",
+   "path": "data/processed/owners/vctk-p360/held_p360_152.wav",
+   "text": "Our time is up.",
+   "duration_s": 1.608
+  },
+  {
+   "utt_id": "p360_224",
+   "path": "data/processed/owners/vctk-p360/held_p360_224.wav",
+   "text": "It just never comes together.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p360_423",
+   "path": "data/processed/owners/vctk-p360/held_p360_423.wav",
+   "text": "It's unfair on her.",
+   "duration_s": 1.486
+  },
+  {
+   "utt_id": "p360_163",
+   "path": "data/processed/owners/vctk-p360/held_p360_163.wav",
+   "text": "Little is known about them.",
+   "duration_s": 1.964
+  },
+  {
+   "utt_id": "p360_368",
+   "path": "data/processed/owners/vctk-p360/held_p360_368.wav",
+   "text": "Having done it, he was asked again.",
+   "duration_s": 2.464
+  },
+  {
+   "utt_id": "p360_174",
+   "path": "data/processed/owners/vctk-p360/held_p360_174.wav",
+   "text": "I was a silly bastard.",
+   "duration_s": 2.147
+  },
+  {
+   "utt_id": "p360_101",
+   "path": "data/processed/owners/vctk-p360/held_p360_101.wav",
+   "text": "It is not in the public interest.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p360_358",
+   "path": "data/processed/owners/vctk-p360/held_p360_358.wav",
+   "text": "That has to be allowed.",
+   "duration_s": 2.024
+  },
+  {
+   "utt_id": "p360_085",
+   "path": "data/processed/owners/vctk-p360/held_p360_085.wav",
+   "text": "He became enchanted with the process.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p360_205",
+   "path": "data/processed/owners/vctk-p360/held_p360_205.wav",
+   "text": "We didn't, and it worked for us.",
+   "duration_s": 2.63
+  },
+  {
+   "utt_id": "p360_052",
+   "path": "data/processed/owners/vctk-p360/held_p360_052.wav",
+   "text": "That's a concern to me.",
+   "duration_s": 2.0
+  },
+  {
+   "utt_id": "p360_141",
+   "path": "data/processed/owners/vctk-p360/held_p360_141.wav",
+   "text": "That was the theory.",
+   "duration_s": 1.928
+  },
+  {
+   "utt_id": "p360_107",
+   "path": "data/processed/owners/vctk-p360/held_p360_107.wav",
+   "text": "That would be even more disastrous.",
+   "duration_s": 2.464
+  },
+  {
+   "utt_id": "p360_112",
+   "path": "data/processed/owners/vctk-p360/held_p360_112.wav",
+   "text": "She was close to suicide at one stage.",
+   "duration_s": 2.833
+  },
+  {
+   "utt_id": "p360_051",
+   "path": "data/processed/owners/vctk-p360/held_p360_051.wav",
+   "text": "When he came to see me on Monday.",
+   "duration_s": 2.317
+  },
+  {
+   "utt_id": "p360_384",
+   "path": "data/processed/owners/vctk-p360/held_p360_384.wav",
+   "text": "IS Tony Blair on drugs?",
+   "duration_s": 2.039
+  },
+  {
+   "utt_id": "p360_382",
+   "path": "data/processed/owners/vctk-p360/held_p360_382.wav",
+   "text": "This country has many challenges.",
+   "duration_s": 2.314
+  },
+  {
+   "utt_id": "p360_102",
+   "path": "data/processed/owners/vctk-p360/held_p360_102.wav",
+   "text": "They had been forced to walk.",
+   "duration_s": 1.784
+  },
+  {
+   "utt_id": "p360_220",
+   "path": "data/processed/owners/vctk-p360/held_p360_220.wav",
+   "text": "I was pleased about that.",
+   "duration_s": 1.855
+  },
+  {
+   "utt_id": "p360_232",
+   "path": "data/processed/owners/vctk-p360/held_p360_232.wav",
+   "text": "We are being realistic about the challenges ahead.",
+   "duration_s": 2.697
+  },
+  {
+   "utt_id": "p360_242",
+   "path": "data/processed/owners/vctk-p360/held_p360_242.wav",
+   "text": "I'm very pleased with what we have achieved.",
+   "duration_s": 2.507
+  },
+  {
+   "utt_id": "p360_172",
+   "path": "data/processed/owners/vctk-p360/held_p360_172.wav",
+   "text": "The next game is today.",
+   "duration_s": 2.018
+  },
+  {
+   "utt_id": "p360_092",
+   "path": "data/processed/owners/vctk-p360/held_p360_092.wav",
+   "text": "It was looking bad.",
+   "duration_s": 1.721
+  },
+  {
+   "utt_id": "p360_039",
+   "path": "data/processed/owners/vctk-p360/held_p360_039.wav",
+   "text": "I'm so grateful for that.",
+   "duration_s": 2.004
+  },
+  {
+   "utt_id": "p360_208",
+   "path": "data/processed/owners/vctk-p360/held_p360_208.wav",
+   "text": "That remains the unanswered question.",
+   "duration_s": 2.468
+  },
+  {
+   "utt_id": "p360_404",
+   "path": "data/processed/owners/vctk-p360/held_p360_404.wav",
+   "text": "They had three children.",
+   "duration_s": 1.797
+  },
+  {
+   "utt_id": "p360_392",
+   "path": "data/processed/owners/vctk-p360/held_p360_392.wav",
+   "text": "It is a natural reaction.",
+   "duration_s": 2.082
+  },
+  {
+   "utt_id": "p360_195",
+   "path": "data/processed/owners/vctk-p360/held_p360_195.wav",
+   "text": "I'm not going to blame the band.",
+   "duration_s": 2.204
+  },
+  {
+   "utt_id": "p360_380",
+   "path": "data/processed/owners/vctk-p360/held_p360_380.wav",
+   "text": "What other retailer would do this?",
+   "duration_s": 2.17
+  },
+  {
+   "utt_id": "p360_190",
+   "path": "data/processed/owners/vctk-p360/held_p360_190.wav",
+   "text": "What could we do?",
+   "duration_s": 1.571
+  },
+  {
+   "utt_id": "p360_029",
+   "path": "data/processed/owners/vctk-p360/held_p360_029.wav",
+   "text": "You are not allowed to do that.",
+   "duration_s": 1.997
+  },
+  {
+   "utt_id": "p360_269",
+   "path": "data/processed/owners/vctk-p360/held_p360_269.wav",
+   "text": "The bottom line is that this must stop.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p360_119",
+   "path": "data/processed/owners/vctk-p360/held_p360_119.wav",
+   "text": "I have spoken to head office.",
+   "duration_s": 2.048
+  },
+  {
+   "utt_id": "p360_218",
+   "path": "data/processed/owners/vctk-p360/held_p360_218.wav",
+   "text": "That's a big reduction.",
+   "duration_s": 1.965
+  },
+  {
+   "utt_id": "p360_305",
+   "path": "data/processed/owners/vctk-p360/held_p360_305.wav",
+   "text": "I'm really proud of her.",
+   "duration_s": 1.721
+  },
+  {
+   "utt_id": "p360_121",
+   "path": "data/processed/owners/vctk-p360/held_p360_121.wav",
+   "text": "They will run a mile.",
+   "duration_s": 1.741
+  },
+  {
+   "utt_id": "p360_045",
+   "path": "data/processed/owners/vctk-p360/held_p360_045.wav",
+   "text": "This will take up to nine months.",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p360_025",
+   "path": "data/processed/owners/vctk-p360/held_p360_025.wav",
+   "text": "You can never take a win for granted.",
+   "duration_s": 2.634
+  },
+  {
+   "utt_id": "p360_238",
+   "path": "data/processed/owners/vctk-p360/held_p360_238.wav",
+   "text": "This is a historic occasion.",
+   "duration_s": 2.106
+  },
+  {
+   "utt_id": "p360_143",
+   "path": "data/processed/owners/vctk-p360/held_p360_143.wav",
+   "text": "Now we look forward to it.",
+   "duration_s": 2.024
+  },
+  {
+   "utt_id": "p360_050",
+   "path": "data/processed/owners/vctk-p360/held_p360_050.wav",
+   "text": "It is like a football team.",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p360_348",
+   "path": "data/processed/owners/vctk-p360/held_p360_348.wav",
+   "text": "Our position is extremely simple.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p360_284",
+   "path": "data/processed/owners/vctk-p360/held_p360_284.wav",
+   "text": "They tend to be female and retired.",
+   "duration_s": 2.484
+  },
+  {
+   "utt_id": "p360_191",
+   "path": "data/processed/owners/vctk-p360/held_p360_191.wav",
+   "text": "O Neill has delivered.",
+   "duration_s": 1.976
+  },
+  {
+   "utt_id": "p360_325",
+   "path": "data/processed/owners/vctk-p360/held_p360_325.wav",
+   "text": "For me, any manager is good.",
+   "duration_s": 2.553
+  },
+  {
+   "utt_id": "p360_028",
+   "path": "data/processed/owners/vctk-p360/held_p360_028.wav",
+   "text": "You have been warned.",
+   "duration_s": 1.928
+  },
+  {
+   "utt_id": "p360_341",
+   "path": "data/processed/owners/vctk-p360/held_p360_341.wav",
+   "text": "There will be no backing down.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p360_002",
+   "path": "data/processed/owners/vctk-p360/held_p360_002.wav",
+   "text": "Ask her to bring these things with her from the store.",
+   "duration_s": 3.102
+  },
+  {
+   "utt_id": "p360_247",
+   "path": "data/processed/owners/vctk-p360/held_p360_247.wav",
+   "text": "It's up to the defence team.",
+   "duration_s": 1.955
+  },
+  {
+   "utt_id": "p360_115",
+   "path": "data/processed/owners/vctk-p360/held_p360_115.wav",
+   "text": "It has no place in football.",
+   "duration_s": 2.1
+  },
+  {
+   "utt_id": "p360_145",
+   "path": "data/processed/owners/vctk-p360/held_p360_145.wav",
+   "text": "What's it going to be then?",
+   "duration_s": 2.056
+  },
+  {
+   "utt_id": "p360_079",
+   "path": "data/processed/owners/vctk-p360/held_p360_079.wav",
+   "text": "The voters rejected us.",
+   "duration_s": 2.198
+  },
+  {
+   "utt_id": "p360_396",
+   "path": "data/processed/owners/vctk-p360/held_p360_396.wav",
+   "text": "And what do we have?",
+   "duration_s": 1.559
+  },
+  {
+   "utt_id": "p360_021",
+   "path": "data/processed/owners/vctk-p360/held_p360_021.wav",
+   "text": "The difference in the rainbow depends considerably upon the size of the drops, and the width of the colored band increases as the size of the drops increases.",
+   "duration_s": 8.331
+  },
+  {
+   "utt_id": "p360_083",
+   "path": "data/processed/owners/vctk-p360/held_p360_083.wav",
+   "text": "You will be very welcome.",
+   "duration_s": 1.955
+  },
+  {
+   "utt_id": "p360_424",
+   "path": "data/processed/owners/vctk-p360/held_p360_424.wav",
+   "text": "As for Owen, class is permanent.",
+   "duration_s": 2.736
+  },
+  {
+   "utt_id": "p360_346",
+   "path": "data/processed/owners/vctk-p360/held_p360_346.wav",
+   "text": "We are working so hard.",
+   "duration_s": 1.93
+  },
+  {
+   "utt_id": "p360_147",
+   "path": "data/processed/owners/vctk-p360/held_p360_147.wav",
+   "text": "Our players are exhausted.",
+   "duration_s": 2.267
+  },
+  {
+   "utt_id": "p360_164",
+   "path": "data/processed/owners/vctk-p360/held_p360_164.wav",
+   "text": "It is a new company for Scotland.",
+   "duration_s": 2.532
+  }
+ ]
+}

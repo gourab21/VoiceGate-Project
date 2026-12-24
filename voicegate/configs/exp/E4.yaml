@@ -1,0 +1,33 @@
+experiment: E4
+split: test
+plan_run: E2_20261204-161542
+seed: 0
+variants:
+  - voicegate_-asv
+  - voicegate_-cm
+  - voicegate_-content
+  - voicegate_-latency
+  - voicegate_-rules
+  - voicegate_-trust_window
+  - voicegate@fusion=equal
+  - voicegate@fusion=product
+  - voicegate@fusion=gbt
+  - voicegate@t2far=0.001
+  - voicegate@t2far=0.003
+  - voicegate@t2far=0.03
+  - voicegate@t2far=0.1
+  - voicegate@t3far=0.01
+  - voicegate@t3far=0.0001
+trust:
+  specs:
+    - "voicegate@trust=0"
+    - "voicegate@trust=60"
+    - "voicegate@trust=300"
+    - "voicegate@trust=900"
+    - "voicegate@trust=300,trustfar=0.3"
+    - "voicegate@trust=300,trustfar=0.1"
+    - "voicegate@trust=900,trustfar=0.1"
+  gaps: [30, 120, 600, 1800]
+  reps: 20
+  mean_gap_s: 120
+  tasks: 5

@@ -1,0 +1,424 @@
+{
+ "owner_id": "vctk-p284",
+ "corpus": "vctk",
+ "speaker_id": "p284",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p284/enroll_gate.wav",
+   "text": "We try to keep it right. The actual primary rainbow observed is said to be the effect of super-imposition of a number of bows. It's a logical consequence of the Formula. We will be homeless. He will address the nation this evening. The Premier League has been a huge success. The report is due out next month. It is not either national standards or local control. Their time has gone. She had gone to the Catholic school. I've got no secret.",
+   "source_utts": [
+    "p284_395",
+    "p284_022",
+    "p284_160",
+    "p284_026",
+    "p284_282",
+    "p284_317",
+    "p284_220",
+    "p284_172",
+    "p284_369",
+    "p284_152",
+    "p284_345"
+   ],
+   "duration_s": 29.213
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p284/ref_3.wav",
+   "text": "The role was a knockout, but really difficult.",
+   "source_utts": [
+    "p284_227"
+   ],
+   "duration_s": 2.592
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p284/ref_10.wav",
+   "text": "It is a farce. Everyone is in favour of the need for welfare reform in general. Throughout the centuries people have explained the rainbow in various ways.",
+   "source_utts": [
+    "p284_185",
+    "p284_131",
+    "p284_012"
+   ],
+   "duration_s": 9.039
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p284/ref_30.wav",
+   "text": "It's hard to make these decisions at my age. It was magic. This time, for Rangers, it is certainly the latter. We were awful. I have tonight resigned as a member of the European Commission. However, the intensive care unit at the Southern General Hospital was full. He repeated his call for an inquiry into the police response. The pair are very much in love. By then, a massive legal battle is likely to have started. Among them are many criminals.",
+   "source_utts": [
+    "p284_138",
+    "p284_072",
+    "p284_280",
+    "p284_225",
+    "p284_297",
+    "p284_099",
+    "p284_401",
+    "p284_363",
+    "p284_403",
+    "p284_045"
+   ],
+   "duration_s": 29.789
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p284_259",
+   "path": "data/processed/owners/vctk-p284/held_p284_259.wav",
+   "text": "This court has made an order which has not been observed.",
+   "duration_s": 3.005
+  },
+  {
+   "utt_id": "p284_261",
+   "path": "data/processed/owners/vctk-p284/held_p284_261.wav",
+   "text": "This is a question of Islam.",
+   "duration_s": 2.162
+  },
+  {
+   "utt_id": "p284_327",
+   "path": "data/processed/owners/vctk-p284/held_p284_327.wav",
+   "text": "For the moment, our position remains the same.",
+   "duration_s": 2.689
+  },
+  {
+   "utt_id": "p284_412",
+   "path": "data/processed/owners/vctk-p284/held_p284_412.wav",
+   "text": "It might be.",
+   "duration_s": 1.258
+  },
+  {
+   "utt_id": "p284_388",
+   "path": "data/processed/owners/vctk-p284/held_p284_388.wav",
+   "text": "It's like a car crash.",
+   "duration_s": 1.629
+  },
+  {
+   "utt_id": "p284_292",
+   "path": "data/processed/owners/vctk-p284/held_p284_292.wav",
+   "text": "The songs are just so good.",
+   "duration_s": 1.945
+  },
+  {
+   "utt_id": "p284_392",
+   "path": "data/processed/owners/vctk-p284/held_p284_392.wav",
+   "text": "One day, he threw the baby against a wall.",
+   "duration_s": 2.669
+  },
+  {
+   "utt_id": "p284_346",
+   "path": "data/processed/owners/vctk-p284/held_p284_346.wav",
+   "text": "This is a big advantage.",
+   "duration_s": 1.898
+  },
+  {
+   "utt_id": "p284_191",
+   "path": "data/processed/owners/vctk-p284/held_p284_191.wav",
+   "text": "They are ready.",
+   "duration_s": 1.443
+  },
+  {
+   "utt_id": "p284_356",
+   "path": "data/processed/owners/vctk-p284/held_p284_356.wav",
+   "text": "Mrs Thatcher was in the right place, at the right time.",
+   "duration_s": 2.785
+  },
+  {
+   "utt_id": "p284_077",
+   "path": "data/processed/owners/vctk-p284/held_p284_077.wav",
+   "text": "Even the one she loved.",
+   "duration_s": 1.667
+  },
+  {
+   "utt_id": "p284_145",
+   "path": "data/processed/owners/vctk-p284/held_p284_145.wav",
+   "text": "So I got a blood test.",
+   "duration_s": 1.696
+  },
+  {
+   "utt_id": "p284_090",
+   "path": "data/processed/owners/vctk-p284/held_p284_090.wav",
+   "text": "This time, it will have opened up the field a little bit.",
+   "duration_s": 2.851
+  },
+  {
+   "utt_id": "p284_192",
+   "path": "data/processed/owners/vctk-p284/held_p284_192.wav",
+   "text": "I have a cold.",
+   "duration_s": 1.695
+  },
+  {
+   "utt_id": "p284_410",
+   "path": "data/processed/owners/vctk-p284/held_p284_410.wav",
+   "text": "You know the sort of thing.",
+   "duration_s": 1.688
+  },
+  {
+   "utt_id": "p284_151",
+   "path": "data/processed/owners/vctk-p284/held_p284_151.wav",
+   "text": "I was on a roll.",
+   "duration_s": 1.446
+  },
+  {
+   "utt_id": "p284_060",
+   "path": "data/processed/owners/vctk-p284/held_p284_060.wav",
+   "text": "Lancashire Police said they were not treating the death as suspicious.",
+   "duration_s": 3.373
+  },
+  {
+   "utt_id": "p284_204",
+   "path": "data/processed/owners/vctk-p284/held_p284_204.wav",
+   "text": "It is perfectly evident that the time for an inquiry will come.",
+   "duration_s": 3.897
+  },
+  {
+   "utt_id": "p284_377",
+   "path": "data/processed/owners/vctk-p284/held_p284_377.wav",
+   "text": "Clark is back on top form.",
+   "duration_s": 1.994
+  },
+  {
+   "utt_id": "p284_174",
+   "path": "data/processed/owners/vctk-p284/held_p284_174.wav",
+   "text": "I'm just going to hit the shot.",
+   "duration_s": 2.122
+  },
+  {
+   "utt_id": "p284_196",
+   "path": "data/processed/owners/vctk-p284/held_p284_196.wav",
+   "text": "There was no safety net.",
+   "duration_s": 2.133
+  },
+  {
+   "utt_id": "p284_034",
+   "path": "data/processed/owners/vctk-p284/held_p284_034.wav",
+   "text": "Mr Ferguson became a minister after seven years as a journalist.",
+   "duration_s": 3.819
+  },
+  {
+   "utt_id": "p284_105",
+   "path": "data/processed/owners/vctk-p284/held_p284_105.wav",
+   "text": "Oil embargo endorsed.",
+   "duration_s": 1.988
+  },
+  {
+   "utt_id": "p284_419",
+   "path": "data/processed/owners/vctk-p284/held_p284_419.wav",
+   "text": "Is there any prospect of this happening?",
+   "duration_s": 2.272
+  },
+  {
+   "utt_id": "p284_299",
+   "path": "data/processed/owners/vctk-p284/held_p284_299.wav",
+   "text": "I was the sheep.",
+   "duration_s": 1.328
+  },
+  {
+   "utt_id": "p284_324",
+   "path": "data/processed/owners/vctk-p284/held_p284_324.wav",
+   "text": "I would love it.",
+   "duration_s": 1.291
+  },
+  {
+   "utt_id": "p284_348",
+   "path": "data/processed/owners/vctk-p284/held_p284_348.wav",
+   "text": "A great deal has been achieved.",
+   "duration_s": 2.285
+  },
+  {
+   "utt_id": "p284_306",
+   "path": "data/processed/owners/vctk-p284/held_p284_306.wav",
+   "text": "I can live with it.",
+   "duration_s": 1.464
+  },
+  {
+   "utt_id": "p284_290",
+   "path": "data/processed/owners/vctk-p284/held_p284_290.wav",
+   "text": "Painful, but only because it's true.",
+   "duration_s": 2.403
+  },
+  {
+   "utt_id": "p284_222",
+   "path": "data/processed/owners/vctk-p284/held_p284_222.wav",
+   "text": "Jim Wallace, the justice minister, acknowledged that prisoner numbers were a concern.",
+   "duration_s": 5.293
+  },
+  {
+   "utt_id": "p284_135",
+   "path": "data/processed/owners/vctk-p284/held_p284_135.wav",
+   "text": "I don't know the full story.",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p284_132",
+   "path": "data/processed/owners/vctk-p284/held_p284_132.wav",
+   "text": "Nobody will know the feeling of the branches until October.",
+   "duration_s": 3.069
+  },
+  {
+   "utt_id": "p284_186",
+   "path": "data/processed/owners/vctk-p284/held_p284_186.wav",
+   "text": "Peace was won.",
+   "duration_s": 1.633
+  },
+  {
+   "utt_id": "p284_393",
+   "path": "data/processed/owners/vctk-p284/held_p284_393.wav",
+   "text": "On the contrary, it was actually very funny.",
+   "duration_s": 2.818
+  },
+  {
+   "utt_id": "p284_243",
+   "path": "data/processed/owners/vctk-p284/held_p284_243.wav",
+   "text": "I should think so, too.",
+   "duration_s": 1.915
+  },
+  {
+   "utt_id": "p284_093",
+   "path": "data/processed/owners/vctk-p284/held_p284_093.wav",
+   "text": "Then came the crunch.",
+   "duration_s": 1.878
+  },
+  {
+   "utt_id": "p284_334",
+   "path": "data/processed/owners/vctk-p284/held_p284_334.wav",
+   "text": "Relief was beyond belief.",
+   "duration_s": 2.368
+  },
+  {
+   "utt_id": "p284_362",
+   "path": "data/processed/owners/vctk-p284/held_p284_362.wav",
+   "text": "Yet he left a few days later.",
+   "duration_s": 2.244
+  },
+  {
+   "utt_id": "p284_404",
+   "path": "data/processed/owners/vctk-p284/held_p284_404.wav",
+   "text": "So, in a sense, it was a government subsidy.",
+   "duration_s": 3.02
+  },
+  {
+   "utt_id": "p284_354",
+   "path": "data/processed/owners/vctk-p284/held_p284_354.wav",
+   "text": "I HAVE a dream.",
+   "duration_s": 1.979
+  },
+  {
+   "utt_id": "p284_043",
+   "path": "data/processed/owners/vctk-p284/held_p284_043.wav",
+   "text": "We will push.",
+   "duration_s": 1.62
+  },
+  {
+   "utt_id": "p284_229",
+   "path": "data/processed/owners/vctk-p284/held_p284_229.wav",
+   "text": "There is no excuse.",
+   "duration_s": 1.558
+  },
+  {
+   "utt_id": "p284_029",
+   "path": "data/processed/owners/vctk-p284/held_p284_029.wav",
+   "text": "They have no history.",
+   "duration_s": 1.599
+  },
+  {
+   "utt_id": "p284_046",
+   "path": "data/processed/owners/vctk-p284/held_p284_046.wav",
+   "text": "It is marvellous.",
+   "duration_s": 1.273
+  },
+  {
+   "utt_id": "p284_380",
+   "path": "data/processed/owners/vctk-p284/held_p284_380.wav",
+   "text": "I'm not going to get upset by two comedy promoters.",
+   "duration_s": 3.104
+  },
+  {
+   "utt_id": "p284_102",
+   "path": "data/processed/owners/vctk-p284/held_p284_102.wav",
+   "text": "They make a selective perception process.",
+   "duration_s": 2.818
+  },
+  {
+   "utt_id": "p284_153",
+   "path": "data/processed/owners/vctk-p284/held_p284_153.wav",
+   "text": "We are on a four-year mission.",
+   "duration_s": 1.997
+  },
+  {
+   "utt_id": "p284_351",
+   "path": "data/processed/owners/vctk-p284/held_p284_351.wav",
+   "text": "This is a sector in overall deficit and urgent action is required.",
+   "duration_s": 4.498
+  },
+  {
+   "utt_id": "p284_249",
+   "path": "data/processed/owners/vctk-p284/held_p284_249.wav",
+   "text": "That was a bonus, but it was not the main objective.",
+   "duration_s": 3.17
+  },
+  {
+   "utt_id": "p284_411",
+   "path": "data/processed/owners/vctk-p284/held_p284_411.wav",
+   "text": "I knew the script.",
+   "duration_s": 1.312
+  },
+  {
+   "utt_id": "p284_133",
+   "path": "data/processed/owners/vctk-p284/held_p284_133.wav",
+   "text": "On Friday, the headteacher and deputy headteacher appeared at the door.",
+   "duration_s": 3.83
+  },
+  {
+   "utt_id": "p284_143",
+   "path": "data/processed/owners/vctk-p284/held_p284_143.wav",
+   "text": "It is not just about pay.",
+   "duration_s": 2.04
+  },
+  {
+   "utt_id": "p284_326",
+   "path": "data/processed/owners/vctk-p284/held_p284_326.wav",
+   "text": "The problems began a long time ago.",
+   "duration_s": 2.557
+  },
+  {
+   "utt_id": "p284_375",
+   "path": "data/processed/owners/vctk-p284/held_p284_375.wav",
+   "text": "They have not done so this season so far.",
+   "duration_s": 3.169
+  },
+  {
+   "utt_id": "p284_062",
+   "path": "data/processed/owners/vctk-p284/held_p284_062.wav",
+   "text": "It's that kind of place.",
+   "duration_s": 1.633
+  },
+  {
+   "utt_id": "p284_033",
+   "path": "data/processed/owners/vctk-p284/held_p284_033.wav",
+   "text": "This is the window.",
+   "duration_s": 1.397
+  },
+  {
+   "utt_id": "p284_361",
+   "path": "data/processed/owners/vctk-p284/held_p284_361.wav",
+   "text": "You must have a government and a good civil service.",
+   "duration_s": 2.645
+  },
+  {
+   "utt_id": "p284_358",
+   "path": "data/processed/owners/vctk-p284/held_p284_358.wav",
+   "text": "He met Mr Davies to establish the scale of the scandal.",
+   "duration_s": 3.257
+  },
+  {
+   "utt_id": "p284_223",
+   "path": "data/processed/owners/vctk-p284/held_p284_223.wav",
+   "text": "My wife and family are the support system.",
+   "duration_s": 2.641
+  },
+  {
+   "utt_id": "p284_370",
+   "path": "data/processed/owners/vctk-p284/held_p284_370.wav",
+   "text": "All the investment is possible through the public sector.",
+   "duration_s": 3.252
+  }
+ ]
+}

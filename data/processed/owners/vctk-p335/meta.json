@@ -1,0 +1,420 @@
+{
+ "owner_id": "vctk-p335",
+ "corpus": "vctk",
+ "speaker_id": "p335",
+ "split": "dev",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p335/enroll_gate.wav",
+   "text": "Again the parallel with football can be drawn. He had come of age. The dealer is on notice. The difference in the rainbow depends considerably upon the size of the drops, and the width of the colored band increases as the size of the drops increases. I am deeply sorry they did. We haven't seen from the Bank of Scotland. This is not presently the case.",
+   "source_utts": [
+    "p335_328",
+    "p335_185",
+    "p335_114",
+    "p335_021",
+    "p335_248",
+    "p335_141",
+    "p335_138"
+   ],
+   "duration_s": 28.578
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p335/ref_3.wav",
+   "text": "They will have to make changes.",
+   "source_utts": [
+    "p335_220"
+   ],
+   "duration_s": 2.536
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p335/ref_10.wav",
+   "text": "The proposal was rejected. If they have City backing, what is the influence? Please call Stella. We just want to",
+   "source_utts": [
+    "p335_091",
+    "p335_327",
+    "p335_001",
+    "p335_188"
+   ],
+   "duration_s": 9.895
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p335/ref_30.wav",
+   "text": "They are the heroes. It's just for me. It opens the door to the Champions League. But if they were there, they were keeping a low profile. Rangers deserved to beat us. I am in a very difficult position. There was some merit in that. There will be plenty to keep them occupied. I think, overall, they were the best team in the tournament.",
+   "source_utts": [
+    "p335_344",
+    "p335_077",
+    "p335_040",
+    "p335_229",
+    "p335_046",
+    "p335_415",
+    "p335_366",
+    "p335_109",
+    "p335_062"
+   ],
+   "duration_s": 28.871
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p335_164",
+   "path": "data/processed/owners/vctk-p335/held_p335_164.wav",
+   "text": "I'm very surprised and obviously delighted.",
+   "duration_s": 3.493
+  },
+  {
+   "utt_id": "p335_112",
+   "path": "data/processed/owners/vctk-p335/held_p335_112.wav",
+   "text": "I saw military vehicles in the distance.",
+   "duration_s": 3.567
+  },
+  {
+   "utt_id": "p335_162",
+   "path": "data/processed/owners/vctk-p335/held_p335_162.wav",
+   "text": "We've got the top three.",
+   "duration_s": 2.148
+  },
+  {
+   "utt_id": "p335_184",
+   "path": "data/processed/owners/vctk-p335/held_p335_184.wav",
+   "text": "We didn't think anything would happen.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p335_262",
+   "path": "data/processed/owners/vctk-p335/held_p335_262.wav",
+   "text": "Intensive care has been very busy.",
+   "duration_s": 3.424
+  },
+  {
+   "utt_id": "p335_412",
+   "path": "data/processed/owners/vctk-p335/held_p335_412.wav",
+   "text": "The game is now open.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p335_242",
+   "path": "data/processed/owners/vctk-p335/held_p335_242.wav",
+   "text": "You cannot allow it to go on.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p335_016",
+   "path": "data/processed/owners/vctk-p335/held_p335_016.wav",
+   "text": "The Norsemen considered the rainbow as a bridge over which the gods passed from earth to their home in the sky.",
+   "duration_s": 6.654
+  },
+  {
+   "utt_id": "p335_303",
+   "path": "data/processed/owners/vctk-p335/held_p335_303.wav",
+   "text": "This looks like it is anything but open.",
+   "duration_s": 3.88
+  },
+  {
+   "utt_id": "p335_365",
+   "path": "data/processed/owners/vctk-p335/held_p335_365.wav",
+   "text": "But let's not get carried away.",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p335_372",
+   "path": "data/processed/owners/vctk-p335/held_p335_372.wav",
+   "text": "At the moment, it is being treated as a tragic accident.",
+   "duration_s": 4.458
+  },
+  {
+   "utt_id": "p335_180",
+   "path": "data/processed/owners/vctk-p335/held_p335_180.wav",
+   "text": "What would be the timetable for withdrawal?",
+   "duration_s": 3.08
+  },
+  {
+   "utt_id": "p335_374",
+   "path": "data/processed/owners/vctk-p335/held_p335_374.wav",
+   "text": "Six other people were injured.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p335_012",
+   "path": "data/processed/owners/vctk-p335/held_p335_012.wav",
+   "text": "Throughout the centuries people have explained the rainbow in various ways.",
+   "duration_s": 4.776
+  },
+  {
+   "utt_id": "p335_301",
+   "path": "data/processed/owners/vctk-p335/held_p335_301.wav",
+   "text": "Clearly, she says, she would never resort to such devices.",
+   "duration_s": 5.173
+  },
+  {
+   "utt_id": "p335_032",
+   "path": "data/processed/owners/vctk-p335/held_p335_032.wav",
+   "text": "Well, what do you know?",
+   "duration_s": 2.487
+  },
+  {
+   "utt_id": "p335_218",
+   "path": "data/processed/owners/vctk-p335/held_p335_218.wav",
+   "text": "It is a court case.",
+   "duration_s": 2.1
+  },
+  {
+   "utt_id": "p335_393",
+   "path": "data/processed/owners/vctk-p335/held_p335_393.wav",
+   "text": "From then on, Scott has never looked back.",
+   "duration_s": 3.528
+  },
+  {
+   "utt_id": "p335_156",
+   "path": "data/processed/owners/vctk-p335/held_p335_156.wav",
+   "text": "Filtering through this material a composite finally emerges.",
+   "duration_s": 4.922
+  },
+  {
+   "utt_id": "p335_410",
+   "path": "data/processed/owners/vctk-p335/held_p335_410.wav",
+   "text": "Courtenay took over on tour.",
+   "duration_s": 3.718
+  },
+  {
+   "utt_id": "p335_134",
+   "path": "data/processed/owners/vctk-p335/held_p335_134.wav",
+   "text": "We are trying to clarify the issues.",
+   "duration_s": 2.845
+  },
+  {
+   "utt_id": "p335_263",
+   "path": "data/processed/owners/vctk-p335/held_p335_263.wav",
+   "text": "There was no let-up for the minnows.",
+   "duration_s": 2.834
+  },
+  {
+   "utt_id": "p335_313",
+   "path": "data/processed/owners/vctk-p335/held_p335_313.wav",
+   "text": "The issues are very intense.",
+   "duration_s": 2.555
+  },
+  {
+   "utt_id": "p335_320",
+   "path": "data/processed/owners/vctk-p335/held_p335_320.wav",
+   "text": "I couldn't really work outside Edinburgh.",
+   "duration_s": 3.131
+  },
+  {
+   "utt_id": "p335_214",
+   "path": "data/processed/owners/vctk-p335/held_p335_214.wav",
+   "text": "That is not an easy thing.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p335_335",
+   "path": "data/processed/owners/vctk-p335/held_p335_335.wav",
+   "text": "I don't have any more contact with Airdrie.",
+   "duration_s": 2.964
+  },
+  {
+   "utt_id": "p335_088",
+   "path": "data/processed/owners/vctk-p335/held_p335_088.wav",
+   "text": "I came up through the ranks.",
+   "duration_s": 2.264
+  },
+  {
+   "utt_id": "p335_345",
+   "path": "data/processed/owners/vctk-p335/held_p335_345.wav",
+   "text": "The songs are just so good.",
+   "duration_s": 2.821
+  },
+  {
+   "utt_id": "p335_139",
+   "path": "data/processed/owners/vctk-p335/held_p335_139.wav",
+   "text": "It was a moment of madness.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p335_389",
+   "path": "data/processed/owners/vctk-p335/held_p335_389.wav",
+   "text": "It's about my time as a guitarist.",
+   "duration_s": 2.434
+  },
+  {
+   "utt_id": "p335_079",
+   "path": "data/processed/owners/vctk-p335/held_p335_079.wav",
+   "text": "It plans to return to this field.",
+   "duration_s": 2.607
+  },
+  {
+   "utt_id": "p335_419",
+   "path": "data/processed/owners/vctk-p335/held_p335_419.wav",
+   "text": "He is not very big, either.",
+   "duration_s": 2.658
+  },
+  {
+   "utt_id": "p335_057",
+   "path": "data/processed/owners/vctk-p335/held_p335_057.wav",
+   "text": "They were later discharged from hospital.",
+   "duration_s": 2.984
+  },
+  {
+   "utt_id": "p335_416",
+   "path": "data/processed/owners/vctk-p335/held_p335_416.wav",
+   "text": "They will run in tandem with New Work.",
+   "duration_s": 3.304
+  },
+  {
+   "utt_id": "p335_144",
+   "path": "data/processed/owners/vctk-p335/held_p335_144.wav",
+   "text": "It's all too short term.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p335_192",
+   "path": "data/processed/owners/vctk-p335/held_p335_192.wav",
+   "text": "That wasn't for me.",
+   "duration_s": 2.082
+  },
+  {
+   "utt_id": "p335_341",
+   "path": "data/processed/owners/vctk-p335/held_p335_341.wav",
+   "text": "With us, we just want them to respond.",
+   "duration_s": 3.82
+  },
+  {
+   "utt_id": "p335_325",
+   "path": "data/processed/owners/vctk-p335/held_p335_325.wav",
+   "text": "Stock markets will be watching closely.",
+   "duration_s": 3.179
+  },
+  {
+   "utt_id": "p335_068",
+   "path": "data/processed/owners/vctk-p335/held_p335_068.wav",
+   "text": "I am delighted to hear this wonderful news.",
+   "duration_s": 3.127
+  },
+  {
+   "utt_id": "p335_247",
+   "path": "data/processed/owners/vctk-p335/held_p335_247.wav",
+   "text": "It needs to be sorted out by Easter.",
+   "duration_s": 3.144
+  },
+  {
+   "utt_id": "p335_346",
+   "path": "data/processed/owners/vctk-p335/held_p335_346.wav",
+   "text": "We have rebuilt and reformed.",
+   "duration_s": 2.53
+  },
+  {
+   "utt_id": "p335_332",
+   "path": "data/processed/owners/vctk-p335/held_p335_332.wav",
+   "text": "As long as it is possible, we will keep going.",
+   "duration_s": 3.745
+  },
+  {
+   "utt_id": "p335_312",
+   "path": "data/processed/owners/vctk-p335/held_p335_312.wav",
+   "text": "He wasn't ready to cope with the pressures.",
+   "duration_s": 3.169
+  },
+  {
+   "utt_id": "p335_215",
+   "path": "data/processed/owners/vctk-p335/held_p335_215.wav",
+   "text": "Asylum is an entirely different issue to race.",
+   "duration_s": 3.435
+  },
+  {
+   "utt_id": "p335_089",
+   "path": "data/processed/owners/vctk-p335/held_p335_089.wav",
+   "text": "We still don't know what's happened.",
+   "duration_s": 2.361
+  },
+  {
+   "utt_id": "p335_098",
+   "path": "data/processed/owners/vctk-p335/held_p335_098.wav",
+   "text": "Harrowing is easy, after all.",
+   "duration_s": 3.288
+  },
+  {
+   "utt_id": "p335_175",
+   "path": "data/processed/owners/vctk-p335/held_p335_175.wav",
+   "text": "Stewart will travel with some confidence.",
+   "duration_s": 2.906
+  },
+  {
+   "utt_id": "p335_116",
+   "path": "data/processed/owners/vctk-p335/held_p335_116.wav",
+   "text": "We kept going right to the final whistle.",
+   "duration_s": 2.831
+  },
+  {
+   "utt_id": "p335_015",
+   "path": "data/processed/owners/vctk-p335/held_p335_015.wav",
+   "text": "The Greeks used to imagine that it was a sign from the gods to foretell war or heavy rain.",
+   "duration_s": 6.472
+  },
+  {
+   "utt_id": "p335_210",
+   "path": "data/processed/owners/vctk-p335/held_p335_210.wav",
+   "text": "John Lennon is a very large industry.",
+   "duration_s": 3.019
+  },
+  {
+   "utt_id": "p335_008",
+   "path": "data/processed/owners/vctk-p335/held_p335_008.wav",
+   "text": "These take the shape of a long round arc, with its path high above, and its two ends apparently beyond the horizon.",
+   "duration_s": 9.224
+  },
+  {
+   "utt_id": "p335_219",
+   "path": "data/processed/owners/vctk-p335/held_p335_219.wav",
+   "text": "She was a delightful person.",
+   "duration_s": 2.398
+  },
+  {
+   "utt_id": "p335_166",
+   "path": "data/processed/owners/vctk-p335/held_p335_166.wav",
+   "text": "This will secure the future of our industry.",
+   "duration_s": 2.801
+  },
+  {
+   "utt_id": "p335_287",
+   "path": "data/processed/owners/vctk-p335/held_p335_287.wav",
+   "text": "Others were even less confident.",
+   "duration_s": 2.551
+  },
+  {
+   "utt_id": "p335_361",
+   "path": "data/processed/owners/vctk-p335/held_p335_361.wav",
+   "text": "It's being very carefully looked at.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p335_136",
+   "path": "data/processed/owners/vctk-p335/held_p335_136.wav",
+   "text": "Suddenly, directing was the thing he wanted to do.",
+   "duration_s": 4.178
+  },
+  {
+   "utt_id": "p335_181",
+   "path": "data/processed/owners/vctk-p335/held_p335_181.wav",
+   "text": "Our customers come first.",
+   "duration_s": 2.391
+  },
+  {
+   "utt_id": "p335_087",
+   "path": "data/processed/owners/vctk-p335/held_p335_087.wav",
+   "text": "Correction, knowing him, he might.",
+   "duration_s": 3.226
+  },
+  {
+   "utt_id": "p335_169",
+   "path": "data/processed/owners/vctk-p335/held_p335_169.wav",
+   "text": "Where is the structure?",
+   "duration_s": 1.969
+  },
+  {
+   "utt_id": "p335_265",
+   "path": "data/processed/owners/vctk-p335/held_p335_265.wav",
+   "text": "This is my home town.",
+   "duration_s": 2.181
+  }
+ ]
+}

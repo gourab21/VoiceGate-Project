@@ -1,0 +1,412 @@
+{
+ "owner_id": "ls-6295",
+ "corpus": "librispeech",
+ "speaker_id": "6295",
+ "split": "dev",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-6295/enroll_gate.wav",
+   "text": "BUT HE SAW NOTHING THAT MOVED THERE NO SIGNAL LIGHTS TWINKLED HER HEART SEEMED TO SWELL UP INTO HER THROAT AND IT WAS ALL SHE COULD DO TO KEEP FROM WEEPING THE PROGRESS OF PRESIDENT DAVIS TO THE NEW CAPITAL SET IN THE VERY FACE OF THE FOE WAS TO BE ONE HUGE TRIUMPH OF FAITH AND LOYALTY IF YOU'VE GOT PISTOLS JUST YOU THINK ONCE BEFORE YOU SHOOT SAID COLLINS BUT THE NEGOTIATIONS WERE SOON COMPLETED",
+   "source_utts": [
+    "6295-244435-0040",
+    "6295-64301-0015",
+    "6295-244435-0010",
+    "6295-244435-0037",
+    "6295-244435-0006"
+   ],
+   "duration_s": 29.866
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-6295/ref_3.wav",
+   "text": "THE NETTLE AND THE DOCK SAID JOSEPH",
+   "source_utts": [
+    "6295-64301-0008"
+   ],
+   "duration_s": 2.8
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-6295/ref_10.wav",
+   "text": "IT WAS ALMOST BURIED NOW IN FLOWERS AND FOLIAGE HIS VIOLIN WAS BROKEN BUT HIS BEING WAS MADE WHOLE",
+   "source_utts": [
+    "6295-244435-0026",
+    "6295-64301-0030"
+   ],
+   "duration_s": 8.945
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-6295/ref_30.wav",
+   "text": "FOUR MONTHS HAD MADE GREAT CHANGES HE BORE HIMSELF MORE LIKE A MAN HIS MANNER WAS MUCH MORE CONSIDERED AND GRAVE IT WAS THE AFTERNOON OF A HOLIDAY AND SHE HAD CLOSED EARLY THEY SAT DOWN AND LISTENED IN SILENCE HE LAID DOWN HIS VIOLIN AND SEATED HIMSELF WHERE MARY TOLD HIM IN HER FATHER'S ARM CHAIR BY THE FIRE CHAPTER SEVEN THE HOMECOMING",
+   "source_utts": [
+    "6295-244435-0022",
+    "6295-64301-0001",
+    "6295-64301-0014",
+    "6295-64301-0010",
+    "6295-244435-0000"
+   ],
+   "duration_s": 28.521
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "6295-244435-0002",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0002.wav",
+   "text": "BUT THE EMOTIONS OF HARRY AND HIS COMRADES WERE FOR THE MOMENT THOSE OF VICTORY ONLY",
+   "duration_s": 6.105
+  },
+  {
+   "utt_id": "6295-244435-0008",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0008.wav",
+   "text": "THE GREAT STATE OF VIRGINIA MOTHER OF PRESIDENTS WENT OUT OF THE UNION AT LAST AND NORTH CAROLINA TENNESSEE AND ARKANSAS FOLLOWED HER BUT MARYLAND KENTUCKY AND MISSOURI STILL HUNG IN THE BALANCE",
+   "duration_s": 13.388
+  },
+  {
+   "utt_id": "6295-64301-0007",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0007.wav",
+   "text": "JUST THEN HE WAS IN NO MOOD TO THINK OF THE SORROWS",
+   "duration_s": 4.319
+  },
+  {
+   "utt_id": "6295-64301-0020",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0020.wav",
+   "text": "NOR WAS THIS EXACTLY THE SHAPE THE THING TOOK TO THE CONSCIOUSNESS OF THE MUSICIAN",
+   "duration_s": 5.94
+  },
+  {
+   "utt_id": "6295-244435-0014",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0014.wav",
+   "text": "BEAUREGARD AT ONCE WROTE AN ORDER",
+   "duration_s": 2.02
+  },
+  {
+   "utt_id": "6295-244435-0031",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0031.wav",
+   "text": "THE AIR TOO WAS UNLIKE THAT OF SOUTH CAROLINA THERE WAS A SHARPER TANG TO IT",
+   "duration_s": 4.75
+  },
+  {
+   "utt_id": "6295-64301-0005",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0005.wav",
+   "text": "BLESSED AM I HERE NOW MY GOD AND BLESSED SHALL I BE THERE THEN",
+   "duration_s": 6.43
+  },
+  {
+   "utt_id": "6295-64301-0031",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0031.wav",
+   "text": "HIS TREASURE TAKEN TYPE OF HIS SELF AND A WOMAN GIVEN HIM INSTEAD",
+   "duration_s": 6.716
+  },
+  {
+   "utt_id": "6295-244435-0007",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0007.wav",
+   "text": "ALL THE AMENITIES WERE PRESERVED BETWEEN THE CAPTURED GARRISON AND THEIR CAPTORS",
+   "duration_s": 4.59
+  },
+  {
+   "utt_id": "6295-64301-0012",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0012.wav",
+   "text": "THE MUSIC WAS BROKEN AND JOSEPH LEFT ALONE WITH THE DUMB INSTRUMENTS",
+   "duration_s": 6.515
+  },
+  {
+   "utt_id": "6295-64301-0022",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0022.wav",
+   "text": "HAST THOU YET TO LEARN THAT THE LOVE OF THE HUMAN IS LOVE IS DIVINE IS BUT A LOWER FORM OF A PART OF THE LOVE OF GOD",
+   "duration_s": 10.644
+  },
+  {
+   "utt_id": "6295-64301-0003",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0003.wav",
+   "text": "HE PRESSED HIS VIOLIN CASE TO HIS HEART AS IF IT WERE A LIVING THING THAT COULD KNOW THAT HE LOVED IT",
+   "duration_s": 6.694
+  },
+  {
+   "utt_id": "6295-244435-0015",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0015.wav",
+   "text": "COLONEL KENTON WRITES WISELY",
+   "duration_s": 2.235
+  },
+  {
+   "utt_id": "6295-64301-0009",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0009.wav",
+   "text": "HE WAS IN A MOOD FOR MUSIC WAS HE NOT",
+   "duration_s": 3.005
+  },
+  {
+   "utt_id": "6295-64301-0019",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0019.wav",
+   "text": "IT CRIED ALOUD THAT ETERNITY WAS VERY LONG AND LIKE A GREAT PALACE WITHOUT A QUIET ROOM",
+   "duration_s": 9.865
+  },
+  {
+   "utt_id": "6295-244435-0004",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0004.wav",
+   "text": "THE SMOKE ITSELF WHICH HAD FORMED A VAST CLOUD OVER HARBOR FORTS AND CITY WAS NOW DRIFTING OUT TO SEA LEAVING ALL THINGS ETCHED SHARPLY IN THE DAZZLING SUNLIGHT OF A SOUTHERN SPRING DAY",
+   "duration_s": 12.315
+  },
+  {
+   "utt_id": "6295-244435-0029",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0029.wav",
+   "text": "HE FELT THE DIFFERENCE AS SOON AS HE REACHED THE HILLS OF HIS NATIVE STATE",
+   "duration_s": 3.71
+  },
+  {
+   "utt_id": "6295-244435-0021",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0021.wav",
+   "text": "IT WAS A DIFFERENT HARRY WHO STARTED HOME LATE IN APRIL",
+   "duration_s": 2.97
+  },
+  {
+   "utt_id": "6295-244435-0024",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0024.wav",
+   "text": "HE GAZED UPON A WORLD FULL OF RESPONSIBILITIES AND PERILS",
+   "duration_s": 4.195
+  },
+  {
+   "utt_id": "6295-64301-0011",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0011.wav",
+   "text": "LETTY FINDING HERSELF NOT QUITE EQUAL TO THE EMERGENCY CAME IN HER TURN TO CALL MARY SHE WENT AS QUIETLY AS IF SHE WERE LEAVING A TIRESOME VISITOR",
+   "duration_s": 10.08
+  },
+  {
+   "utt_id": "6295-64301-0017",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0017.wav",
+   "text": "LETTY TOO WAS OVERCOME MORE THAN EVER SHE HAD BEEN BY MUSIC",
+   "duration_s": 5.485
+  },
+  {
+   "utt_id": "6295-64301-0028",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0028.wav",
+   "text": "HOW IT HAPPENED HE NEVER COULD TELL BUT HE BROUGHT DOWN HIS VIOLIN WITH A CRASH AGAINST THE PIANO THEN SOMEHOW STUMBLED AND ALL BUT FELL",
+   "duration_s": 10.65
+  },
+  {
+   "utt_id": "6295-64301-0013",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0013.wav",
+   "text": "BUT IN HIS HANDS SOLITUDE AND A VIOLIN WERE SURE TO MARRY IN MUSIC",
+   "duration_s": 6.0
+  },
+  {
+   "utt_id": "6295-244435-0028",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0028.wav",
+   "text": "HE SOON LEFT CHARLESTON OUT OF SIGHT",
+   "duration_s": 2.516
+  },
+  {
+   "utt_id": "6295-64301-0002",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0002.wav",
+   "text": "WAS THERE EVER A HAPPIER MAN THAN JOSEPH THAT NIGHT AS HE STRODE ALONG THE FOOTPATH",
+   "duration_s": 6.504
+  },
+  {
+   "utt_id": "6295-64301-0029",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0029.wav",
+   "text": "IN THE ACT OF RECOVERING HIMSELF HE HEARD THE NECK OF HIS INSTRUMENT PART FROM THE BODY WITH A TEARING DISCORDANT CRY LIKE THE SOUND OF THE RUIN OF A LIVING WORLD",
+   "duration_s": 11.505
+  },
+  {
+   "utt_id": "6295-244435-0018",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0018.wav",
+   "text": "HE INTENDED TO LEAVE EARLY IN THE MORNING BUT FIRST HE SOUGHT HIS FRIENDS AND TOLD THEM GOOD BYE",
+   "duration_s": 5.325
+  },
+  {
+   "utt_id": "6295-64301-0021",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0021.wav",
+   "text": "I LOVE THEE I LOVE THEE CRIED THE VIOLIN AND THE WORSHIP WAS ENTREATY THAT KNEW NOT ITSELF",
+   "duration_s": 8.17
+  },
+  {
+   "utt_id": "6295-244435-0025",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0025.wav",
+   "text": "BUT HE LOOKED BACK AT CHARLESTON THE GAY THE VOLATILE AND THE BEAUTIFUL WITH REAL AFFECTION",
+   "duration_s": 5.99
+  },
+  {
+   "utt_id": "6295-244435-0038",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0038.wav",
+   "text": "HARRY THANKED HIM THREW HIS SADDLE BAGS ACROSS THE HORSE A POWERFUL BAY AND GIVING A FINAL WAVE OF HIS HAND TO THE SYMPATHETIC LIVERYMAN RODE AWAY",
+   "duration_s": 9.33
+  },
+  {
+   "utt_id": "6295-244435-0016",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0016.wav",
+   "text": "WE NEED KENTUCKY AND I UNDERSTAND THAT A VERY LITTLE MORE MAY BRING THE STATE TO US GO WITH YOUR FATHER I UNDERSTAND THAT YOU HAVE BEEN A BRAVE YOUNG SOLDIER HERE AND MAY YOU DO AS WELL UP THERE",
+   "duration_s": 11.51
+  },
+  {
+   "utt_id": "6295-244435-0019",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0019.wav",
+   "text": "HARRY GAVE HIS FAREWELLS WITH DEEP AND GENUINE REGRET",
+   "duration_s": 3.939
+  },
+  {
+   "utt_id": "6295-244435-0005",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0005.wav",
+   "text": "THAT WHITE FLAG AND THOSE BOATS GOING OUT MEAN THAT SUMTER IS OURS",
+   "duration_s": 4.4
+  },
+  {
+   "utt_id": "6295-244435-0034",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0034.wav",
+   "text": "THERE WERE NEVER BEFORE SUCH TIMES IN OLD KENTUCKY",
+   "duration_s": 3.42
+  },
+  {
+   "utt_id": "6295-64301-0027",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0027.wav",
+   "text": "HE STARTED TO CONSCIOUS CONFUSION ONLY NEITHER KNOWING WHERE HE WAS NOR WHAT HE DID",
+   "duration_s": 6.4
+  },
+  {
+   "utt_id": "6295-64301-0006",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0006.wav",
+   "text": "WHEN HE REACHED THE SUBURBS THE LIGHT OF HOMES WAS SHINING THROUGH CURTAINS OF ALL COLORS",
+   "duration_s": 6.44
+  },
+  {
+   "utt_id": "6295-64301-0024",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0024.wav",
+   "text": "HE THAT LOVETH NOT HIS BROTHER WHOM HE HATH SEEN HOW SHALL HE LOVE GOD WHOM HE HATH NOT SEEN",
+   "duration_s": 6.465
+  },
+  {
+   "utt_id": "6295-64301-0025",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0025.wav",
+   "text": "A SOB LIKE A BIRD NEW BORN BURST FROM MARY'S BOSOM",
+   "duration_s": 5.705
+  },
+  {
+   "utt_id": "6295-64301-0018",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0018.wav",
+   "text": "LET BUT A MOOD BE STRONG ENOUGH AND THE SOUL CLOTHING ITSELF IN THAT MOOD AS WITH A GARMENT CAN WALK ABROAD AND HAUNT THE WORLD",
+   "duration_s": 9.933
+  },
+  {
+   "utt_id": "6295-244435-0032",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0032.wav",
+   "text": "IT WHIPPED HIS BLOOD AS IT BLEW DOWN FROM THE SLOPES AND CRESTS",
+   "duration_s": 3.94
+  },
+  {
+   "utt_id": "6295-244435-0023",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0023.wav",
+   "text": "HE HAD SEEN GREAT THINGS AND HE HAD DONE HIS SHARE OF THEM",
+   "duration_s": 3.41
+  },
+  {
+   "utt_id": "6295-244435-0039",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0039.wav",
+   "text": "THIS WAS NOT THE FASHION OF A YEAR AGO WHEN THEY EXCHANGED A FRIENDLY WORD OR TWO BUT HARRY KNEW ITS CAUSE NOW NOBODY COULD TRUST ANYBODY ELSE",
+   "duration_s": 9.145
+  },
+  {
+   "utt_id": "6295-64301-0016",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0016.wav",
+   "text": "A LITTLE LONGER AND SHE WAS COMPELLED TO YIELD AND THE SILENT TEARS FLOWED FREELY",
+   "duration_s": 6.85
+  },
+  {
+   "utt_id": "6295-244435-0017",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0017.wav",
+   "text": "HARRY FEELING PRIDE BUT NOT SHOWING IT SALUTED AND LEFT THE ROOM GOING AT ONCE TO MADAME DELAUNAY'S WHERE HE HAD LEFT HIS BAGGAGE",
+   "duration_s": 8.55
+  },
+  {
+   "utt_id": "6295-244435-0003",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0003.wav",
+   "text": "BOATS PUT OUT BOTH FROM THE FORT AND THE SHORE",
+   "duration_s": 3.245
+  },
+  {
+   "utt_id": "6295-244435-0033",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0033.wav",
+   "text": "IT WAS AFTERNOON WHEN HE REACHED THE LITTLE STATION OF WINTON AND LEFT THE TRAIN A TALL STURDY BOY THE SUPERIOR OF MANY A MAN IN SIZE STRENGTH AND AGILITY",
+   "duration_s": 10.25
+  },
+  {
+   "utt_id": "6295-244435-0027",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0027.wav",
+   "text": "HE WAS GOING HOME AFTER VICTORY",
+   "duration_s": 2.42
+  },
+  {
+   "utt_id": "6295-64301-0004",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0004.wav",
+   "text": "EARTH WAS GONE AND HEAVEN WAS ALL",
+   "duration_s": 3.624
+  },
+  {
+   "utt_id": "6295-244435-0036",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0036.wav",
+   "text": "HE DID NOT SAY THE LAST AS A BOAST BUT MERELY AS AN ASSURANCE TO THE LIVERYMAN WHO HE SAW WAS ANXIOUS ON HIS ACCOUNT",
+   "duration_s": 7.215
+  },
+  {
+   "utt_id": "6295-244435-0020",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0020.wav",
+   "text": "WHETHER THEIR MANNER WAS GRAVE OR FRIVOLOUS HE KNEW THAT THESE WERE GOOD FRIENDS OF HIS AND HE SINCERELY HOPED THAT HE WOULD MEET THEM AGAIN",
+   "duration_s": 7.44
+  },
+  {
+   "utt_id": "6295-64301-0032",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0032.wav",
+   "text": "IT'S JUST LIKE HIM HE MURMURED",
+   "duration_s": 2.59
+  },
+  {
+   "utt_id": "6295-244435-0035",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0035.wav",
+   "text": "BILL SKELLY AN HIS GANG THEM MOUNTAINEERS ARE UP",
+   "duration_s": 3.119
+  },
+  {
+   "utt_id": "6295-244435-0009",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0009.wav",
+   "text": "LINCOLN HAD CALLED FOR VOLUNTEERS TO PUT DOWN A REBELLION BUT HARRY HEARD EVERYWHERE IN CHARLESTON THAT THE CONFEDERACY WAS NOW SECURE",
+   "duration_s": 8.265
+  },
+  {
+   "utt_id": "6295-244435-0013",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0013.wav",
+   "text": "AN EXTRAORDINARY WAVE OF EMOTION SWEPT OVER THE SOUTH CARRYING EVERYBODY WITH IT",
+   "duration_s": 6.71
+  },
+  {
+   "utt_id": "6295-244435-0012",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0012.wav",
+   "text": "EUROPE WHICH MUST HAVE ITS COTTON WOULD FAVOR THE SUCCESS OF THE SOUTH",
+   "duration_s": 4.58
+  },
+  {
+   "utt_id": "6295-244435-0030",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0030.wav",
+   "text": "PEOPLE WERE COOLER HERE AND THEY WERE MORE PRONE TO LOOK AT THE TWO SIDES OF A QUESTION",
+   "duration_s": 5.545
+  },
+  {
+   "utt_id": "6295-244435-0001",
+   "path": "data/processed/owners/ls-6295/held_6295-244435-0001.wav",
+   "text": "COLONEL LEONIDAS TALBOT REGARDED THE WHITE FLAG WITH FEELINGS IN WHICH TRIUMPH AND SADNESS WERE MINGLED STRANGELY",
+   "duration_s": 7.885
+  },
+  {
+   "utt_id": "6295-64301-0023",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0023.wav",
+   "text": "WHEN THOU LOVEST MAN OR WOMAN OR CHILD YEA OR EVEN DOG ARIGHT THEN WILT THOU NO LONGER NEED THAT I TELL THEE HOW GOD AND HIS CHRIST WOULD NOT BE CONTENT WITH EACH OTHER ALONE IN THE GLORIES EVEN OF THE ETERNAL ORIGINAL LOVE BECAUSE THEY COULD CREATE MORE LOVE",
+   "duration_s": 20.744
+  },
+  {
+   "utt_id": "6295-64301-0000",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0000.wav",
+   "text": "ONE WINTER EVENING AS SOON AS HIS WORK WAS OVER FOR THE DAY JOSEPH LOCKED THE DOOR OF HIS SMITHY WASHED HIMSELF WELL PUT ON CLEAN CLOTHES AND TAKING HIS VIOLIN SET OUT FOR TESTBRIDGE MARY WAS EXPECTING HIM TO TEA",
+   "duration_s": 17.512
+  },
+  {
+   "utt_id": "6295-64301-0026",
+   "path": "data/processed/owners/ls-6295/held_6295-64301-0026.wav",
+   "text": "THAT ENCHANTMENT HAD POSSESSED HIM USURPING AS IT WERE THE THRONE OF HIS LIFE AND DISPLACING IT WHEN IT CEASED HE WAS NOT HIS OWN MASTER",
+   "duration_s": 10.43
+  }
+ ]
+}

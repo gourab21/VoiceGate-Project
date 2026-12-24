@@ -1,0 +1,424 @@
+{
+ "owner_id": "vctk-p308",
+ "corpus": "vctk",
+ "speaker_id": "p308",
+ "split": "dev",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p308/enroll_gate.wav",
+   "text": "I had a sense of deja vu. No, it's actually in a block of flats. Whatever the final decision, one thing is certain. It ignores the future. And also, whatever he does, can he really win? There is only one caveat. Others have tried to explain the phenomenon physically. I never won a penny throughout my career. It separates the men from the boys. We actually haven't managed to meet demand.",
+   "source_utts": [
+    "p308_237",
+    "p308_184",
+    "p308_045",
+    "p308_119",
+    "p308_250",
+    "p308_124",
+    "p308_017",
+    "p308_084",
+    "p308_105",
+    "p308_074"
+   ],
+   "duration_s": 29.602
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p308/ref_3.wav",
+   "text": "It is time to come into the limelight.",
+   "source_utts": [
+    "p308_175"
+   ],
+   "duration_s": 2.568
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p308/ref_10.wav",
+   "text": "His is a success story by any standard. The problem in Norway is outside the National. How much of a cop out is that?",
+   "source_utts": [
+    "p308_291",
+    "p308_414",
+    "p308_140"
+   ],
+   "duration_s": 8.996
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p308/ref_30.wav",
+   "text": "However, the referee was not in the giving vein. I started on fire a couple of times. The days of empty promises are over. It means they actually control the programme. The boat was fully equipped with safety equipment. And we're not there yet. It's my favourite place to hang out. It was a total surprise. I haven't spoken to anyone about that, not even my wife. I am a wealthy person. Everything else is a",
+   "source_utts": [
+    "p308_165",
+    "p308_260",
+    "p308_055",
+    "p308_249",
+    "p308_094",
+    "p308_224",
+    "p308_159",
+    "p308_222",
+    "p308_416",
+    "p308_302",
+    "p308_348"
+   ],
+   "duration_s": 29.774
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p308_130",
+   "path": "data/processed/owners/vctk-p308/held_p308_130.wav",
+   "text": "THE headless man has finally developed a face.",
+   "duration_s": 3.368
+  },
+  {
+   "utt_id": "p308_038",
+   "path": "data/processed/owners/vctk-p308/held_p308_038.wav",
+   "text": "It's a delightful idea, but a distancing one.",
+   "duration_s": 3.208
+  },
+  {
+   "utt_id": "p308_183",
+   "path": "data/processed/owners/vctk-p308/held_p308_183.wav",
+   "text": "Smith has not let him down.",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p308_398",
+   "path": "data/processed/owners/vctk-p308/held_p308_398.wav",
+   "text": "It was nerve-racking to watch.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p308_276",
+   "path": "data/processed/owners/vctk-p308/held_p308_276.wav",
+   "text": "We've turned the corner.",
+   "duration_s": 1.992
+  },
+  {
+   "utt_id": "p308_108",
+   "path": "data/processed/owners/vctk-p308/held_p308_108.wav",
+   "text": "Two and a half million people have died.",
+   "duration_s": 2.664
+  },
+  {
+   "utt_id": "p308_331",
+   "path": "data/processed/owners/vctk-p308/held_p308_331.wav",
+   "text": "I'd go to bookshops.",
+   "duration_s": 1.992
+  },
+  {
+   "utt_id": "p308_082",
+   "path": "data/processed/owners/vctk-p308/held_p308_082.wav",
+   "text": "PR for Westminster is their holy grail.",
+   "duration_s": 3.176
+  },
+  {
+   "utt_id": "p308_246",
+   "path": "data/processed/owners/vctk-p308/held_p308_246.wav",
+   "text": "Thankfully, there were no reports of anything serious.",
+   "duration_s": 3.496
+  },
+  {
+   "utt_id": "p308_053",
+   "path": "data/processed/owners/vctk-p308/held_p308_053.wav",
+   "text": "We have to reinforce the pressure on Iraq.",
+   "duration_s": 3.016
+  },
+  {
+   "utt_id": "p308_113",
+   "path": "data/processed/owners/vctk-p308/held_p308_113.wav",
+   "text": "They said she had been visiting her son, who is unemployed.",
+   "duration_s": 3.336
+  },
+  {
+   "utt_id": "p308_266",
+   "path": "data/processed/owners/vctk-p308/held_p308_266.wav",
+   "text": "It is a time bomb.",
+   "duration_s": 1.771
+  },
+  {
+   "utt_id": "p308_296",
+   "path": "data/processed/owners/vctk-p308/held_p308_296.wav",
+   "text": "I've got a young family.",
+   "duration_s": 2.088
+  },
+  {
+   "utt_id": "p308_164",
+   "path": "data/processed/owners/vctk-p308/held_p308_164.wav",
+   "text": "But they will not be compelled to join.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p308_005",
+   "path": "data/processed/owners/vctk-p308/held_p308_005.wav",
+   "text": "She can scoop these things into three red bags, and we will go meet her Wednesday at the train station.",
+   "duration_s": 5.537
+  },
+  {
+   "utt_id": "p308_305",
+   "path": "data/processed/owners/vctk-p308/held_p308_305.wav",
+   "text": "Millions of British jobs depend on Europe.",
+   "duration_s": 3.016
+  },
+  {
+   "utt_id": "p308_031",
+   "path": "data/processed/owners/vctk-p308/held_p308_031.wav",
+   "text": "It has been blown out of all proportion.",
+   "duration_s": 2.952
+  },
+  {
+   "utt_id": "p308_141",
+   "path": "data/processed/owners/vctk-p308/held_p308_141.wav",
+   "text": "The whole region is in shock.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p308_273",
+   "path": "data/processed/owners/vctk-p308/held_p308_273.wav",
+   "text": "And that's good news for the magpies.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p308_014",
+   "path": "data/processed/owners/vctk-p308/held_p308_014.wav",
+   "text": "To the Hebrews it was a token that there would be no more universal floods.",
+   "duration_s": 4.456
+  },
+  {
+   "utt_id": "p308_325",
+   "path": "data/processed/owners/vctk-p308/held_p308_325.wav",
+   "text": "Strathclyde Police yesterday declined to comment on Ferris.",
+   "duration_s": 3.982
+  },
+  {
+   "utt_id": "p308_417",
+   "path": "data/processed/owners/vctk-p308/held_p308_417.wav",
+   "text": "Jock Brown is appointed as general manager.",
+   "duration_s": 3.192
+  },
+  {
+   "utt_id": "p308_101",
+   "path": "data/processed/owners/vctk-p308/held_p308_101.wav",
+   "text": "Because of this, he feels the hearing had been unfair.",
+   "duration_s": 3.336
+  },
+  {
+   "utt_id": "p308_361",
+   "path": "data/processed/owners/vctk-p308/held_p308_361.wav",
+   "text": "They have not let anyone into the loop.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p308_062",
+   "path": "data/processed/owners/vctk-p308/held_p308_062.wav",
+   "text": "He said it was the worst possible result.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p308_228",
+   "path": "data/processed/owners/vctk-p308/held_p308_228.wav",
+   "text": "But, by that time, of course, it is again.",
+   "duration_s": 2.655
+  },
+  {
+   "utt_id": "p308_127",
+   "path": "data/processed/owners/vctk-p308/held_p308_127.wav",
+   "text": "They prefer the short, intensive session.",
+   "duration_s": 2.765
+  },
+  {
+   "utt_id": "p308_413",
+   "path": "data/processed/owners/vctk-p308/held_p308_413.wav",
+   "text": "It is not an option, but a policy requirement.",
+   "duration_s": 3.208
+  },
+  {
+   "utt_id": "p308_048",
+   "path": "data/processed/owners/vctk-p308/held_p308_048.wav",
+   "text": "What's it got to do with art?",
+   "duration_s": 2.152
+  },
+  {
+   "utt_id": "p308_095",
+   "path": "data/processed/owners/vctk-p308/held_p308_095.wav",
+   "text": "There was an element of jealousy.",
+   "duration_s": 2.408
+  },
+  {
+   "utt_id": "p308_039",
+   "path": "data/processed/owners/vctk-p308/held_p308_039.wav",
+   "text": "All of us do.",
+   "duration_s": 1.768
+  },
+  {
+   "utt_id": "p308_358",
+   "path": "data/processed/owners/vctk-p308/held_p308_358.wav",
+   "text": "It could be done by experts and lawyers.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p308_123",
+   "path": "data/processed/owners/vctk-p308/held_p308_123.wav",
+   "text": "Do not go into government buildings.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p308_051",
+   "path": "data/processed/owners/vctk-p308/held_p308_051.wav",
+   "text": "There was nobody on the roof.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p308_384",
+   "path": "data/processed/owners/vctk-p308/held_p308_384.wav",
+   "text": "This gives a financial incentive to switch.",
+   "duration_s": 3.144
+  },
+  {
+   "utt_id": "p308_042",
+   "path": "data/processed/owners/vctk-p308/held_p308_042.wav",
+   "text": "We are looking for volunteers.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p308_172",
+   "path": "data/processed/owners/vctk-p308/held_p308_172.wav",
+   "text": "And now he tells us.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p308_196",
+   "path": "data/processed/owners/vctk-p308/held_p308_196.wav",
+   "text": "To which the only answer is, don't hold your breath.",
+   "duration_s": 3.208
+  },
+  {
+   "utt_id": "p308_058",
+   "path": "data/processed/owners/vctk-p308/held_p308_058.wav",
+   "text": "We must improve our relations with government.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p308_307",
+   "path": "data/processed/owners/vctk-p308/held_p308_307.wav",
+   "text": "The abuse of elderly people was appalling.",
+   "duration_s": 3.048
+  },
+  {
+   "utt_id": "p308_201",
+   "path": "data/processed/owners/vctk-p308/held_p308_201.wav",
+   "text": "It was a lot of hard work, but it wasn't difficult.",
+   "duration_s": 3.016
+  },
+  {
+   "utt_id": "p308_269",
+   "path": "data/processed/owners/vctk-p308/held_p308_269.wav",
+   "text": "Three years probation is just a joke.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p308_006",
+   "path": "data/processed/owners/vctk-p308/held_p308_006.wav",
+   "text": "When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.",
+   "duration_s": 4.808
+  },
+  {
+   "utt_id": "p308_238",
+   "path": "data/processed/owners/vctk-p308/held_p308_238.wav",
+   "text": "His silence on the issue is interesting.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p308_407",
+   "path": "data/processed/owners/vctk-p308/held_p308_407.wav",
+   "text": "No evidence that it was Osama bin Laden.",
+   "duration_s": 3.08
+  },
+  {
+   "utt_id": "p308_319",
+   "path": "data/processed/owners/vctk-p308/held_p308_319.wav",
+   "text": "I'm getting back up there now.",
+   "duration_s": 2.21
+  },
+  {
+   "utt_id": "p308_323",
+   "path": "data/processed/owners/vctk-p308/held_p308_323.wav",
+   "text": "I'm getting long in the tooth.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p308_092",
+   "path": "data/processed/owners/vctk-p308/held_p308_092.wav",
+   "text": "We don't say there wasn't a massacre.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p308_189",
+   "path": "data/processed/owners/vctk-p308/held_p308_189.wav",
+   "text": "People buy everything with cash.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p308_303",
+   "path": "data/processed/owners/vctk-p308/held_p308_303.wav",
+   "text": "My friends were very envious.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p308_129",
+   "path": "data/processed/owners/vctk-p308/held_p308_129.wav",
+   "text": "The New Deal will constantly be improved.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p308_103",
+   "path": "data/processed/owners/vctk-p308/held_p308_103.wav",
+   "text": "He is only now regaining his confidence.",
+   "duration_s": 2.952
+  },
+  {
+   "utt_id": "p308_213",
+   "path": "data/processed/owners/vctk-p308/held_p308_213.wav",
+   "text": "Officials say the city must achieve this.",
+   "duration_s": 2.952
+  },
+  {
+   "utt_id": "p308_220",
+   "path": "data/processed/owners/vctk-p308/held_p308_220.wav",
+   "text": "Appointed general secretary last September.",
+   "duration_s": 3.208
+  },
+  {
+   "utt_id": "p308_032",
+   "path": "data/processed/owners/vctk-p308/held_p308_032.wav",
+   "text": "He is not very big, either.",
+   "duration_s": 2.432
+  },
+  {
+   "utt_id": "p308_027",
+   "path": "data/processed/owners/vctk-p308/held_p308_027.wav",
+   "text": "Each one has its own system.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p308_176",
+   "path": "data/processed/owners/vctk-p308/held_p308_176.wav",
+   "text": "It should have a health warning - it is addictive.",
+   "duration_s": 3.08
+  },
+  {
+   "utt_id": "p308_263",
+   "path": "data/processed/owners/vctk-p308/held_p308_263.wav",
+   "text": "She said he showed no remorse.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p308_391",
+   "path": "data/processed/owners/vctk-p308/held_p308_391.wav",
+   "text": "Would you take them?",
+   "duration_s": 1.736
+  },
+  {
+   "utt_id": "p308_378",
+   "path": "data/processed/owners/vctk-p308/held_p308_378.wav",
+   "text": "They've got three-quarters of the way.",
+   "duration_s": 2.376
+  }
+ ]
+}

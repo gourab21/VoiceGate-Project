@@ -1,0 +1,421 @@
+{
+ "owner_id": "vctk-p376",
+ "corpus": "vctk",
+ "speaker_id": "p376",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p376/enroll_gate.wav",
+   "text": "It was nice to come back. There was no evidence against him. Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob. But there was a heavy price to pay. We want to replicate that success. If the red of the second bow falls upon the green of the first, the result is to give a bow with an abnormally wide yellow band, since red and green light when mixed form yellow. We have still got the fight in us.",
+   "source_utts": [
+    "p376_090",
+    "p376_342",
+    "p376_003",
+    "p376_329",
+    "p376_160",
+    "p376_023",
+    "p376_115"
+   ],
+   "duration_s": 29.47
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p376/ref_3.wav",
+   "text": "Health care workers and labourers followed.",
+   "source_utts": [
+    "p376_079"
+   ],
+   "duration_s": 2.883
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p376/ref_10.wav",
+   "text": "I am the leader. It was a tactical change. They would never let him go. It seems to be politics at work again.",
+   "source_utts": [
+    "p376_197",
+    "p376_349",
+    "p376_084",
+    "p376_330"
+   ],
+   "duration_s": 9.052
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p376/ref_30.wav",
+   "text": "Other people also tried. Promises were not kept. But he will do anything. We can play better than that. This is very disturbing news. The Norsemen considered the rainbow as a bridge over which the gods passed from the earth to their homes in the sky. We want to keep the pound. You can take it almost anywhere and practise. Nothing is going right at the moment. That decision was applauded by Williamson.",
+   "source_utts": [
+    "p376_053",
+    "p376_296",
+    "p376_243",
+    "p376_027",
+    "p376_196",
+    "p376_016",
+    "p376_147",
+    "p376_180",
+    "p376_103",
+    "p376_075"
+   ],
+   "duration_s": 28.781
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p376_259",
+   "path": "data/processed/owners/vctk-p376/held_p376_259.wav",
+   "text": "He died in September.",
+   "duration_s": 2.003
+  },
+  {
+   "utt_id": "p376_085",
+   "path": "data/processed/owners/vctk-p376/held_p376_085.wav",
+   "text": "It will not work a second time.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p376_125",
+   "path": "data/processed/owners/vctk-p376/held_p376_125.wav",
+   "text": "And we were very lucky.",
+   "duration_s": 2.056
+  },
+  {
+   "utt_id": "p376_242",
+   "path": "data/processed/owners/vctk-p376/held_p376_242.wav",
+   "text": "We played too deeply.",
+   "duration_s": 1.991
+  },
+  {
+   "utt_id": "p376_408",
+   "path": "data/processed/owners/vctk-p376/held_p376_408.wav",
+   "text": "Lambert will be playing against Belgium.",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p376_272",
+   "path": "data/processed/owners/vctk-p376/held_p376_272.wav",
+   "text": "I don't suppose it matters that much.",
+   "duration_s": 2.473
+  },
+  {
+   "utt_id": "p376_209",
+   "path": "data/processed/owners/vctk-p376/held_p376_209.wav",
+   "text": "It was a bonus for me really.",
+   "duration_s": 2.211
+  },
+  {
+   "utt_id": "p376_113",
+   "path": "data/processed/owners/vctk-p376/held_p376_113.wav",
+   "text": "Now is not the moment to leave.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p376_267",
+   "path": "data/processed/owners/vctk-p376/held_p376_267.wav",
+   "text": "I've just got to build on this now.",
+   "duration_s": 2.409
+  },
+  {
+   "utt_id": "p376_245",
+   "path": "data/processed/owners/vctk-p376/held_p376_245.wav",
+   "text": "There is a growing anger among the group.",
+   "duration_s": 2.589
+  },
+  {
+   "utt_id": "p376_314",
+   "path": "data/processed/owners/vctk-p376/held_p376_314.wav",
+   "text": "It is the icing on the cake.",
+   "duration_s": 2.214
+  },
+  {
+   "utt_id": "p376_149",
+   "path": "data/processed/owners/vctk-p376/held_p376_149.wav",
+   "text": "That never seemed likely.",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p376_271",
+   "path": "data/processed/owners/vctk-p376/held_p376_271.wav",
+   "text": "That is a personal matter.",
+   "duration_s": 1.953
+  },
+  {
+   "utt_id": "p376_285",
+   "path": "data/processed/owners/vctk-p376/held_p376_285.wav",
+   "text": "We are playing good football.",
+   "duration_s": 2.094
+  },
+  {
+   "utt_id": "p376_360",
+   "path": "data/processed/owners/vctk-p376/held_p376_360.wav",
+   "text": "Now they have to do something about it.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p376_294",
+   "path": "data/processed/owners/vctk-p376/held_p376_294.wav",
+   "text": "Some promoters made insulting offers.",
+   "duration_s": 2.756
+  },
+  {
+   "utt_id": "p376_299",
+   "path": "data/processed/owners/vctk-p376/held_p376_299.wav",
+   "text": "It's not in my nature.",
+   "duration_s": 1.624
+  },
+  {
+   "utt_id": "p376_088",
+   "path": "data/processed/owners/vctk-p376/held_p376_088.wav",
+   "text": "This is a historic agreement.",
+   "duration_s": 2.442
+  },
+  {
+   "utt_id": "p376_060",
+   "path": "data/processed/owners/vctk-p376/held_p376_060.wav",
+   "text": "And that is about it.",
+   "duration_s": 2.152
+  },
+  {
+   "utt_id": "p376_413",
+   "path": "data/processed/owners/vctk-p376/held_p376_413.wav",
+   "text": "That will be the office.",
+   "duration_s": 2.088
+  },
+  {
+   "utt_id": "p376_066",
+   "path": "data/processed/owners/vctk-p376/held_p376_066.wav",
+   "text": "It was a good win for us.",
+   "duration_s": 2.263
+  },
+  {
+   "utt_id": "p376_108",
+   "path": "data/processed/owners/vctk-p376/held_p376_108.wav",
+   "text": "They refused to fire on their own countrymen.",
+   "duration_s": 2.761
+  },
+  {
+   "utt_id": "p376_169",
+   "path": "data/processed/owners/vctk-p376/held_p376_169.wav",
+   "text": "So we talked about that for a bit.",
+   "duration_s": 2.327
+  },
+  {
+   "utt_id": "p376_183",
+   "path": "data/processed/owners/vctk-p376/held_p376_183.wav",
+   "text": "I can't see him reversing that.",
+   "duration_s": 2.183
+  },
+  {
+   "utt_id": "p376_157",
+   "path": "data/processed/owners/vctk-p376/held_p376_157.wav",
+   "text": "I am saddened to hear of the accident.",
+   "duration_s": 2.593
+  },
+  {
+   "utt_id": "p376_134",
+   "path": "data/processed/owners/vctk-p376/held_p376_134.wav",
+   "text": "Tony Blair said as little.",
+   "duration_s": 2.14
+  },
+  {
+   "utt_id": "p376_312",
+   "path": "data/processed/owners/vctk-p376/held_p376_312.wav",
+   "text": "I feel privileged to be here.",
+   "duration_s": 2.172
+  },
+  {
+   "utt_id": "p376_030",
+   "path": "data/processed/owners/vctk-p376/held_p376_030.wav",
+   "text": "I've got to be pleased with that.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p376_375",
+   "path": "data/processed/owners/vctk-p376/held_p376_375.wav",
+   "text": "The state is controlled by the left.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p376_201",
+   "path": "data/processed/owners/vctk-p376/held_p376_201.wav",
+   "text": "Police are appealing for witnesses to the accident.",
+   "duration_s": 3.336
+  },
+  {
+   "utt_id": "p376_335",
+   "path": "data/processed/owners/vctk-p376/held_p376_335.wav",
+   "text": "We believe we have a strong case.",
+   "duration_s": 2.314
+  },
+  {
+   "utt_id": "p376_005",
+   "path": "data/processed/owners/vctk-p376/held_p376_005.wav",
+   "text": "She can scoop these things into three red bags, and we will go meet her Wednesday at the train station.",
+   "duration_s": 5.962
+  },
+  {
+   "utt_id": "p376_266",
+   "path": "data/processed/owners/vctk-p376/held_p376_266.wav",
+   "text": "I'm just going to do my best.",
+   "duration_s": 2.225
+  },
+  {
+   "utt_id": "p376_306",
+   "path": "data/processed/owners/vctk-p376/held_p376_306.wav",
+   "text": "I have been doing it for years.",
+   "duration_s": 2.288
+  },
+  {
+   "utt_id": "p376_116",
+   "path": "data/processed/owners/vctk-p376/held_p376_116.wav",
+   "text": "It's not even finished.",
+   "duration_s": 2.108
+  },
+  {
+   "utt_id": "p376_411",
+   "path": "data/processed/owners/vctk-p376/held_p376_411.wav",
+   "text": "It was a surprising decision.",
+   "duration_s": 2.241
+  },
+  {
+   "utt_id": "p376_034",
+   "path": "data/processed/owners/vctk-p376/held_p376_034.wav",
+   "text": "There was no disruption to services.",
+   "duration_s": 2.677
+  },
+  {
+   "utt_id": "p376_176",
+   "path": "data/processed/owners/vctk-p376/held_p376_176.wav",
+   "text": "There was no basis for their arrest.",
+   "duration_s": 2.586
+  },
+  {
+   "utt_id": "p376_356",
+   "path": "data/processed/owners/vctk-p376/held_p376_356.wav",
+   "text": "It's one up to the Scots.",
+   "duration_s": 2.158
+  },
+  {
+   "utt_id": "p376_382",
+   "path": "data/processed/owners/vctk-p376/held_p376_382.wav",
+   "text": "They too refused to come out and talk.",
+   "duration_s": 2.557
+  },
+  {
+   "utt_id": "p376_028",
+   "path": "data/processed/owners/vctk-p376/held_p376_028.wav",
+   "text": "However, everyone should do it once in their life.",
+   "duration_s": 3.126
+  },
+  {
+   "utt_id": "p376_386",
+   "path": "data/processed/owners/vctk-p376/held_p376_386.wav",
+   "text": "They have given up.",
+   "duration_s": 1.639
+  },
+  {
+   "utt_id": "p376_379",
+   "path": "data/processed/owners/vctk-p376/held_p376_379.wav",
+   "text": "It is best value.",
+   "duration_s": 1.928
+  },
+  {
+   "utt_id": "p376_064",
+   "path": "data/processed/owners/vctk-p376/held_p376_064.wav",
+   "text": "For example they could be in school uniform.",
+   "duration_s": 2.862
+  },
+  {
+   "utt_id": "p376_153",
+   "path": "data/processed/owners/vctk-p376/held_p376_153.wav",
+   "text": "The car was perfect.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p376_231",
+   "path": "data/processed/owners/vctk-p376/held_p376_231.wav",
+   "text": "I think we did well.",
+   "duration_s": 1.78
+  },
+  {
+   "utt_id": "p376_265",
+   "path": "data/processed/owners/vctk-p376/held_p376_265.wav",
+   "text": "There is a precedent for the theory.",
+   "duration_s": 2.37
+  },
+  {
+   "utt_id": "p376_369",
+   "path": "data/processed/owners/vctk-p376/held_p376_369.wav",
+   "text": "We are looking forward to next season.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p376_017",
+   "path": "data/processed/owners/vctk-p376/held_p376_017.wav",
+   "text": "Others have tried to explain the phenomenon physically.",
+   "duration_s": 3.708
+  },
+  {
+   "utt_id": "p376_175",
+   "path": "data/processed/owners/vctk-p376/held_p376_175.wav",
+   "text": "That is no bad thing.",
+   "duration_s": 1.883
+  },
+  {
+   "utt_id": "p376_139",
+   "path": "data/processed/owners/vctk-p376/held_p376_139.wav",
+   "text": "He's had a lot of injury problems.",
+   "duration_s": 2.539
+  },
+  {
+   "utt_id": "p376_154",
+   "path": "data/processed/owners/vctk-p376/held_p376_154.wav",
+   "text": "It just came into my head that day.",
+   "duration_s": 2.564
+  },
+  {
+   "utt_id": "p376_317",
+   "path": "data/processed/owners/vctk-p376/held_p376_317.wav",
+   "text": "I spoke to him yesterday.",
+   "duration_s": 1.952
+  },
+  {
+   "utt_id": "p376_056",
+   "path": "data/processed/owners/vctk-p376/held_p376_056.wav",
+   "text": "There were no reports of casualties.",
+   "duration_s": 2.474
+  },
+  {
+   "utt_id": "p376_205",
+   "path": "data/processed/owners/vctk-p376/held_p376_205.wav",
+   "text": "I fell into it by accident.",
+   "duration_s": 2.245
+  },
+  {
+   "utt_id": "p376_274",
+   "path": "data/processed/owners/vctk-p376/held_p376_274.wav",
+   "text": "We will not get rid of them.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p376_357",
+   "path": "data/processed/owners/vctk-p376/held_p376_357.wav",
+   "text": "It could really have been a disaster.",
+   "duration_s": 2.444
+  },
+  {
+   "utt_id": "p376_037",
+   "path": "data/processed/owners/vctk-p376/held_p376_037.wav",
+   "text": "My neighbours are horrified.",
+   "duration_s": 2.316
+  },
+  {
+   "utt_id": "p376_372",
+   "path": "data/processed/owners/vctk-p376/held_p376_372.wav",
+   "text": "We would expect it to disappear in time.",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p376_236",
+   "path": "data/processed/owners/vctk-p376/held_p376_236.wav",
+   "text": "He was a legend.",
+   "duration_s": 1.792
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "owner_id": "ls-2961",
+ "corpus": "librispeech",
+ "speaker_id": "2961",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-2961/enroll_gate.wav",
+   "text": "PLATO HAD NOT THE COMMAND OF HIS MATERIALS WHICH WOULD HAVE ENABLED HIM TO PRODUCE A PERFECT WORK OF ART THE STYLE AND PLAN OF THE TIMAEUS DIFFER GREATLY FROM THAT OF ANY OTHER OF THE PLATONIC DIALOGUES THE IDEAS ALSO REMAIN BUT THEY HAVE BECOME TYPES IN NATURE FORMS OF MEN ANIMALS BIRDS FISHES THE MOST FAMOUS OF THEM ALL WAS THE OVERTHROW OF THE ISLAND OF ATLANTIS",
+   "source_utts": [
+    "2961-960-0022",
+    "2961-960-0015",
+    "2961-960-0014",
+    "2961-961-0018"
+   ],
+   "duration_s": 29.434
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-2961/ref_3.wav",
+   "text": "there is a want of flow and",
+   "source_utts": [
+    "2961-960-0021"
+   ],
+   "duration_s": 2.92
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-2961/ref_10.wav",
+   "text": "THERE IS NO DANGER OF THE MODERN COMMENTATORS ON THE TIMAEUS FALLING INTO THE ABSURDITIES OF THE NEO PLATONISTS i will briefly",
+   "source_utts": [
+    "2961-960-0004",
+    "2961-961-0016"
+   ],
+   "duration_s": 9.474
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-2961/ref_30.wav",
+   "text": "SOLON MARVELLED AND DESIRED TO BE INFORMED OF THE PARTICULARS BUT PLATO HAS NOT THE SAME MASTERY OVER HIS INSTRUMENT WHICH HE EXHIBITS IN THE PHAEDRUS OR SYMPOSIUM AND HENCE WE FIND THE SAME SORT OF CLUMSINESS IN THE TIMAEUS OF PLATO WHICH CHARACTERIZES THE PHILOSOPHICAL POEM OF LUCRETIUS AND WHAT WAS THE SUBJECT OF THE POEM SAID THE PERSON WHO MADE THE REMARK but he has not as yet",
+   "source_utts": [
+    "2961-961-0013",
+    "2961-960-0016",
+    "2961-960-0020",
+    "2961-961-0006",
+    "2961-960-0010"
+   ],
+   "duration_s": 29.328
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "2961-960-0001",
+   "path": "data/processed/owners/ls-2961/held_2961-960-0001.wav",
+   "text": "THE INFLUENCE WITH THE TIMAEUS HAS EXERCISED UPON POSTERITY IS DUE PARTLY TO A MISUNDERSTANDING",
+   "duration_s": 8.174
+  },
+  {
+   "utt_id": "2961-961-0017",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0017.wav",
+   "text": "OBSERVE AGAIN WHAT CARE THE LAW TOOK IN THE PURSUIT OF WISDOM SEARCHING OUT THE DEEP THINGS OF THE WORLD AND APPLYING THEM TO THE USE OF MAN",
+   "duration_s": 9.654
+  },
+  {
+   "utt_id": "2961-960-0003",
+   "path": "data/processed/owners/ls-2961/held_2961-960-0003.wav",
+   "text": "THEY WERE ABSORBED IN HIS THEOLOGY AND WERE UNDER THE DOMINION OF HIS NAME WHILE THAT WHICH WAS TRULY GREAT AND TRULY CHARACTERISTIC IN HIM HIS EFFORT TO REALIZE AND CONNECT ABSTRACTIONS WAS NOT UNDERSTOOD BY THEM AT ALL",
+   "duration_s": 17.239
+  },
+  {
+   "utt_id": "2961-961-0000",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0000.wav",
+   "text": "SOCRATES BEGINS THE TIMAEUS WITH A SUMMARY OF THE REPUBLIC",
+   "duration_s": 4.429
+  },
+  {
+   "utt_id": "2961-960-0008",
+   "path": "data/processed/owners/ls-2961/held_2961-960-0008.wav",
+   "text": "WE DO NOT KNOW HOW PLATO WOULD HAVE ARRANGED HIS OWN DIALOGUES OR WHETHER THE THOUGHT OF ARRANGING ANY OF THEM BESIDES THE TWO TRILOGIES WHICH HE HAS EXPRESSLY CONNECTED WAS EVER PRESENT TO HIS MIND",
+   "duration_s": 15.379
+  },
+  {
+   "utt_id": "2961-960-0018",
+   "path": "data/processed/owners/ls-2961/held_2961-960-0018.wav",
+   "text": "BUT IN THE REST OF THE WORK THE POWER OF LANGUAGE SEEMS TO FAIL HIM AND THE DRAMATIC FORM IS WHOLLY GIVEN UP",
+   "duration_s": 8.38
+  },
+  {
+   "utt_id": "2961-960-0009",
+   "path": "data/processed/owners/ls-2961/held_2961-960-0009.wav",
+   "text": "THE DIALOGUE IS PRIMARILY CONCERNED WITH THE ANIMAL CREATION INCLUDING UNDER THIS TERM THE HEAVENLY BODIES AND WITH MAN ONLY AS ONE AMONG THE ANIMALS",
+   "duration_s": 11.72
+  },
+  {
+   "utt_id": "2961-961-0009",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0009.wav",
+   "text": "TELL US SAID THE OTHER THE WHOLE STORY AND WHERE SOLON HEARD THE STORY",
+   "duration_s": 5.705
+  },
+  {
+   "utt_id": "2961-961-0010",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0010.wav",
+   "text": "BUT IN EGYPT THE TRADITIONS OF OUR OWN AND OTHER LANDS ARE BY US REGISTERED FOR EVER IN OUR TEMPLES",
+   "duration_s": 7.786
+  },
+  {
+   "utt_id": "2961-960-0002",
+   "path": "data/processed/owners/ls-2961/held_2961-960-0002.wav",
+   "text": "IN THE SUPPOSED DEPTHS OF THIS DIALOGUE THE NEO PLATONISTS FOUND HIDDEN MEANINGS AND CONNECTIONS WITH THE JEWISH AND CHRISTIAN SCRIPTURES AND OUT OF THEM THEY ELICITED DOCTRINES QUITE AT VARIANCE WITH THE SPIRIT OF PLATO",
+   "duration_s": 15.306
+  },
+  {
+   "utt_id": "2961-961-0007",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0007.wav",
+   "text": "THE SUBJECT WAS A VERY NOBLE ONE HE DESCRIBED THE MOST FAMOUS ACTION IN WHICH THE ATHENIAN PEOPLE WERE EVER ENGAGED",
+   "duration_s": 8.505
+  },
+  {
+   "utt_id": "2961-960-0013",
+   "path": "data/processed/owners/ls-2961/held_2961-960-0013.wav",
+   "text": "IT IS PROBABLE THAT THE RELATION OF THE IDEAS TO GOD OR OF GOD TO THE WORLD WAS DIFFERENTLY CONCEIVED BY HIM AT DIFFERENT TIMES OF HIS LIFE",
+   "duration_s": 10.563
+  },
+  {
+   "utt_id": "2961-961-0014",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0014.wav",
+   "text": "NINE THOUSAND YEARS HAVE ELAPSED SINCE SHE FOUNDED YOURS AND EIGHT THOUSAND SINCE SHE FOUNDED OURS AS OUR ANNALS RECORD",
+   "duration_s": 9.553
+  },
+  {
+   "utt_id": "2961-960-0017",
+   "path": "data/processed/owners/ls-2961/held_2961-960-0017.wav",
+   "text": "NOTHING CAN EXCEED THE BEAUTY OR ART OF THE INTRODUCTION IN WHICH HE IS USING WORDS AFTER HIS ACCUSTOMED MANNER",
+   "duration_s": 7.794
+  },
+  {
+   "utt_id": "2961-961-0011",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0011.wav",
+   "text": "THE GENEALOGIES WHICH YOU HAVE RECITED TO US OUT OF YOUR OWN ANNALS SOLON ARE A MERE CHILDREN'S STORY",
+   "duration_s": 7.771
+  },
+  {
+   "utt_id": "2961-960-0012",
+   "path": "data/processed/owners/ls-2961/held_2961-960-0012.wav",
+   "text": "MANY IF NOT ALL THE ELEMENTS OF THE PRE SOCRATIC PHILOSOPHY ARE INCLUDED IN THE TIMAEUS",
+   "duration_s": 6.878
+  },
+  {
+   "utt_id": "2961-961-0003",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0003.wav",
+   "text": "I WILL IF TIMAEUS APPROVES I APPROVE",
+   "duration_s": 4.654
+  },
+  {
+   "utt_id": "2961-961-0002",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0002.wav",
+   "text": "AND THEREFORE TO YOU I TURN TIMAEUS CITIZEN OF LOCRIS WHO ARE AT ONCE A PHILOSOPHER AND A STATESMAN AND TO YOU CRITIAS WHOM ALL ATHENIANS KNOW TO BE SIMILARLY ACCOMPLISHED AND TO HERMOCRATES WHO IS ALSO FITTED BY NATURE AND EDUCATION TO SHARE IN OUR DISCOURSE",
+   "duration_s": 19.912
+  },
+  {
+   "utt_id": "2961-960-0005",
+   "path": "data/processed/owners/ls-2961/held_2961-960-0005.wav",
+   "text": "IN THE PRESENT DAY WE ARE WELL AWARE THAT AN ANCIENT PHILOSOPHER IS TO BE INTERPRETED FROM HIMSELF AND BY THE CONTEMPORARY HISTORY OF THOUGHT",
+   "duration_s": 10.355
+  },
+  {
+   "utt_id": "2961-960-0006",
+   "path": "data/processed/owners/ls-2961/held_2961-960-0006.wav",
+   "text": "THE FANCIES OF THE NEO PLATONISTS ARE ONLY INTERESTING TO US BECAUSE THEY EXHIBIT A PHASE OF THE HUMAN MIND WHICH PREVAILED WIDELY IN THE FIRST CENTURIES OF THE CHRISTIAN ERA AND IS NOT WHOLLY EXTINCT IN OUR OWN DAY",
+   "duration_s": 15.713
+  },
+  {
+   "utt_id": "2961-961-0008",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0008.wav",
+   "text": "BUT THE MEMORY OF THEIR EXPLOITS HAS PASSED AWAY OWING TO THE LAPSE OF TIME AND THE EXTINCTION OF THE ACTORS",
+   "duration_s": 7.155
+  },
+  {
+   "utt_id": "2961-961-0012",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0012.wav",
+   "text": "FOR IN THE TIMES BEFORE THE GREAT FLOOD ATHENS WAS THE GREATEST AND BEST OF CITIES AND DID THE NOBLEST DEEDS AND HAD THE BEST CONSTITUTION OF ANY UNDER THE FACE OF HEAVEN",
+   "duration_s": 12.907
+  },
+  {
+   "utt_id": "2961-960-0019",
+   "path": "data/processed/owners/ls-2961/held_2961-960-0019.wav",
+   "text": "HE COULD WRITE IN ONE STYLE BUT NOT IN ANOTHER AND THE GREEK LANGUAGE HAD NOT AS YET BEEN FASHIONED BY ANY POET OR PHILOSOPHER TO DESCRIBE PHYSICAL PHENOMENA",
+   "duration_s": 12.054
+  },
+  {
+   "utt_id": "2961-961-0001",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0001.wav",
+   "text": "AND NOW HE DESIRES TO SEE THE IDEAL STATE SET IN MOTION HE WOULD LIKE TO KNOW HOW SHE BEHAVED IN SOME GREAT STRUGGLE",
+   "duration_s": 9.141
+  },
+  {
+   "utt_id": "2961-961-0005",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0005.wav",
+   "text": "SOME POEMS OF SOLON WERE RECITED BY THE BOYS",
+   "duration_s": 3.667
+  },
+  {
+   "utt_id": "2961-961-0015",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0015.wav",
+   "text": "MANY LAWS EXIST AMONG US WHICH ARE THE COUNTERPART OF YOURS AS THEY WERE IN THE OLDEN TIME",
+   "duration_s": 6.771
+  },
+  {
+   "utt_id": "2961-960-0000",
+   "path": "data/processed/owners/ls-2961/held_2961-960-0000.wav",
+   "text": "HE PASSES ABRUPTLY FROM PERSONS TO IDEAS AND NUMBERS AND FROM IDEAS AND NUMBERS TO PERSONS FROM THE HEAVENS TO MAN FROM ASTRONOMY TO PHYSIOLOGY HE CONFUSES OR RATHER DOES NOT DISTINGUISH SUBJECT AND OBJECT FIRST AND FINAL CAUSES AND IS DREAMING OF GEOMETRICAL FIGURES LOST IN A FLUX OF SENSE",
+   "duration_s": 27.072
+  },
+  {
+   "utt_id": "2961-961-0020",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0020.wav",
+   "text": "THIS IS THE EXPLANATION OF THE SHALLOWS WHICH ARE FOUND IN THAT PART OF THE ATLANTIC OCEAN",
+   "duration_s": 6.049
+  },
+  {
+   "utt_id": "2961-961-0021",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0021.wav",
+   "text": "BUT I WOULD NOT SPEAK AT THE TIME BECAUSE I WANTED TO REFRESH MY MEMORY",
+   "duration_s": 4.832
+  },
+  {
+   "utt_id": "2961-960-0007",
+   "path": "data/processed/owners/ls-2961/held_2961-960-0007.wav",
+   "text": "BUT THEY HAVE NOTHING TO DO WITH THE INTERPRETATION OF PLATO AND IN SPIRIT THEY ARE OPPOSED TO HIM",
+   "duration_s": 7.532
+  },
+  {
+   "utt_id": "2961-960-0011",
+   "path": "data/processed/owners/ls-2961/held_2961-960-0011.wav",
+   "text": "WITH HERACLEITUS HE ACKNOWLEDGES THE PERPETUAL FLUX LIKE ANAXAGORAS HE ASSERTS THE PREDOMINANCE OF MIND ALTHOUGH ADMITTING AN ELEMENT OF NECESSITY WHICH REASON IS INCAPABLE OF SUBDUING LIKE THE PYTHAGOREANS HE SUPPOSES THE MYSTERY OF THE WORLD TO BE CONTAINED IN NUMBER",
+   "duration_s": 20.799
+  },
+  {
+   "utt_id": "2961-961-0019",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0019.wav",
+   "text": "FOR AT THE PERIL OF HER OWN EXISTENCE AND WHEN THE OTHER HELLENES HAD DESERTED HER SHE REPELLED THE INVADER AND OF HER OWN ACCORD GAVE LIBERTY TO ALL THE NATIONS WITHIN THE PILLARS",
+   "duration_s": 12.255
+  },
+  {
+   "utt_id": "2961-961-0004",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0004.wav",
+   "text": "LISTEN THEN SOCRATES TO A TALE OF SOLON'S WHO BEING THE FRIEND OF DROPIDAS MY GREAT GRANDFATHER TOLD IT TO MY GRANDFATHER CRITIAS AND HE TOLD ME",
+   "duration_s": 11.404
+  },
+  {
+   "utt_id": "2961-961-0022",
+   "path": "data/processed/owners/ls-2961/held_2961-961-0022.wav",
+   "text": "THEN NOW LET ME EXPLAIN TO YOU THE ORDER OF OUR ENTERTAINMENT FIRST TIMAEUS WHO IS A NATURAL PHILOSOPHER WILL SPEAK OF THE ORIGIN OF THE WORLD GOING DOWN TO THE CREATION OF MAN AND THEN I SHALL RECEIVE THE MEN WHOM HE HAS CREATED AND SOME OF WHOM WILL HAVE BEEN EDUCATED BY YOU AND INTRODUCE THEM TO YOU AS THE LOST ATHENIAN CITIZENS OF WHOM THE EGYPTIAN RECORD SPOKE",
+   "duration_s": 25.877
+  }
+ ]
+}

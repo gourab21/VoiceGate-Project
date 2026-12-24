@@ -1,0 +1,4 @@
+gate: voicegate
+description: risk tiers + passive check + challenge + fusion + trust window (frozen checkpoints/fusion/main)
+fusion_dir: checkpoints/fusion/main
+use_trust_window: true

@@ -1,0 +1,426 @@
+{
+ "owner_id": "vctk-p302",
+ "corpus": "vctk",
+ "speaker_id": "p302",
+ "split": "dev",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p302/enroll_gate.wav",
+   "text": "There is no date on this document. They prefer the short, intensive session. When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. I really don't understand what is happening. My game is in pretty good shape. Ms McNeill was killed on impact. They have two children. Why should we even be asked to share? Scottish fishermen comended the decision. It is a very special city. but they will not be compelled to join.",
+   "source_utts": [
+    "p302_171",
+    "p302_127",
+    "p302_006",
+    "p302_299",
+    "p302_034",
+    "p302_060",
+    "p302_186",
+    "p302_207",
+    "p302_193",
+    "p302_030",
+    "p302_164"
+   ],
+   "duration_s": 29.89
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p302/ref_3.wav",
+   "text": "From our point of view, the player is free to leave.",
+   "source_utts": [
+    "p302_029"
+   ],
+   "duration_s": 2.888
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p302/ref_10.wav",
+   "text": "He now lives in Edinburgh with his wife, Caroline. We are determined to establish the facts. A young Briton had a lucky escape. You'll get on like a",
+   "source_utts": [
+    "p302_075",
+    "p302_306",
+    "p302_066",
+    "p302_107"
+   ],
+   "duration_s": 9.808
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p302/ref_30.wav",
+   "text": "He is only now regaining his confidence. The boat was fully equipped with safety equipment. The move is considered a major breakthrough. I cannot believe she has been admonished. Happily we found it in the library. The snipers are also out. Among them was Gary Robertson from Dundee. It is simple, really. This must be kept in total perspective. I had a sense of deja vu. The list is too long for this piece.",
+   "source_utts": [
+    "p302_103",
+    "p302_094",
+    "p302_115",
+    "p302_078",
+    "p302_049",
+    "p302_304",
+    "p302_292",
+    "p302_077",
+    "p302_198",
+    "p302_237",
+    "p302_308"
+   ],
+   "duration_s": 29.748
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p302_011",
+   "path": "data/processed/owners/vctk-p302/held_p302_011.wav",
+   "text": "When a man looks for something beyond his reach, his friends say he's looking for the pot of gold at the end of the rainbow.",
+   "duration_s": 5.533
+  },
+  {
+   "utt_id": "p302_100",
+   "path": "data/processed/owners/vctk-p302/held_p302_100.wav",
+   "text": "We have no idea what caused the derailment.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p302_305",
+   "path": "data/processed/owners/vctk-p302/held_p302_305.wav",
+   "text": "Millions of British jobs depend on Europe.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p302_097",
+   "path": "data/processed/owners/vctk-p302/held_p302_097.wav",
+   "text": "Edinburgh, in fact, was not included in the survey.",
+   "duration_s": 2.952
+  },
+  {
+   "utt_id": "p302_228",
+   "path": "data/processed/owners/vctk-p302/held_p302_228.wav",
+   "text": "But, by that time, of course, it is again.",
+   "duration_s": 3.56
+  },
+  {
+   "utt_id": "p302_137",
+   "path": "data/processed/owners/vctk-p302/held_p302_137.wav",
+   "text": "We are very concerned about controller fatigue.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p302_062",
+   "path": "data/processed/owners/vctk-p302/held_p302_062.wav",
+   "text": "He said it was the worst possible result.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p302_218",
+   "path": "data/processed/owners/vctk-p302/held_p302_218.wav",
+   "text": "They could go no further forward.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p302_181",
+   "path": "data/processed/owners/vctk-p302/held_p302_181.wav",
+   "text": "Again, this was genuine loyalty being recognised.",
+   "duration_s": 3.208
+  },
+  {
+   "utt_id": "p302_246",
+   "path": "data/processed/owners/vctk-p302/held_p302_246.wav",
+   "text": "Thankfully, there were no reports of anything serious.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p302_108",
+   "path": "data/processed/owners/vctk-p302/held_p302_108.wav",
+   "text": "Two and a half million people have died.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p302_217",
+   "path": "data/processed/owners/vctk-p302/held_p302_217.wav",
+   "text": "It used to bother me sometimes, but it doesn't any more.",
+   "duration_s": 3.144
+  },
+  {
+   "utt_id": "p302_031",
+   "path": "data/processed/owners/vctk-p302/held_p302_031.wav",
+   "text": "It has been blown out of all proportion.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p302_121",
+   "path": "data/processed/owners/vctk-p302/held_p302_121.wav",
+   "text": "The trial is set for February.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p302_016",
+   "path": "data/processed/owners/vctk-p302/held_p302_016.wav",
+   "text": "The Norsemen considered the rainbow as a bridge over which the gods passed from earth to their home in the sky.",
+   "duration_s": 5.09
+  },
+  {
+   "utt_id": "p302_275",
+   "path": "data/processed/owners/vctk-p302/held_p302_275.wav",
+   "text": "That got me out of jail.",
+   "duration_s": 1.896
+  },
+  {
+   "utt_id": "p302_224",
+   "path": "data/processed/owners/vctk-p302/held_p302_224.wav",
+   "text": "And we're not there yet.",
+   "duration_s": 1.832
+  },
+  {
+   "utt_id": "p302_074",
+   "path": "data/processed/owners/vctk-p302/held_p302_074.wav",
+   "text": "We actually haven't managed to meet demand.",
+   "duration_s": 2.649
+  },
+  {
+   "utt_id": "p302_003",
+   "path": "data/processed/owners/vctk-p302/held_p302_003.wav",
+   "text": "Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+   "duration_s": 5.682
+  },
+  {
+   "utt_id": "p302_143",
+   "path": "data/processed/owners/vctk-p302/held_p302_143.wav",
+   "text": "Lord Levy said he'd started his life with nothing.",
+   "duration_s": 2.844
+  },
+  {
+   "utt_id": "p302_311",
+   "path": "data/processed/owners/vctk-p302/held_p302_311.wav",
+   "text": "It plans to return to this field.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p302_134",
+   "path": "data/processed/owners/vctk-p302/held_p302_134.wav",
+   "text": "It has been in place since last July.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p302_047",
+   "path": "data/processed/owners/vctk-p302/held_p302_047.wav",
+   "text": "They don't take you to mass graves.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p302_033",
+   "path": "data/processed/owners/vctk-p302/held_p302_033.wav",
+   "text": "I've taken to the hills.",
+   "duration_s": 2.152
+  },
+  {
+   "utt_id": "p302_159",
+   "path": "data/processed/owners/vctk-p302/held_p302_159.wav",
+   "text": "It's my favourite place to hang out.",
+   "duration_s": 2.056
+  },
+  {
+   "utt_id": "p302_257",
+   "path": "data/processed/owners/vctk-p302/held_p302_257.wav",
+   "text": "It didn't take long.",
+   "duration_s": 1.928
+  },
+  {
+   "utt_id": "p302_295",
+   "path": "data/processed/owners/vctk-p302/held_p302_295.wav",
+   "text": "We work on the same level.",
+   "duration_s": 1.992
+  },
+  {
+   "utt_id": "p302_168",
+   "path": "data/processed/owners/vctk-p302/held_p302_168.wav",
+   "text": "After his birthday, Scott was very upset.",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p302_012",
+   "path": "data/processed/owners/vctk-p302/held_p302_012.wav",
+   "text": "Throughout the centuries people have explained the rainbow in various ways.",
+   "duration_s": 3.49
+  },
+  {
+   "utt_id": "p302_018",
+   "path": "data/processed/owners/vctk-p302/held_p302_018.wav",
+   "text": "Aristotle thought that the rainbow was caused by reflection of the sun's rays by the rain.",
+   "duration_s": 4.456
+  },
+  {
+   "utt_id": "p302_174",
+   "path": "data/processed/owners/vctk-p302/held_p302_174.wav",
+   "text": "They did, too, but it didn't matter by then.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p302_212",
+   "path": "data/processed/owners/vctk-p302/held_p302_212.wav",
+   "text": "River City is a showcase for Scottish talent.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p302_172",
+   "path": "data/processed/owners/vctk-p302/held_p302_172.wav",
+   "text": "And now he tells us.",
+   "duration_s": 1.96
+  },
+  {
+   "utt_id": "p302_182",
+   "path": "data/processed/owners/vctk-p302/held_p302_182.wav",
+   "text": "By social devices, the two groups are coming together.",
+   "duration_s": 3.112
+  },
+  {
+   "utt_id": "p302_266",
+   "path": "data/processed/owners/vctk-p302/held_p302_266.wav",
+   "text": "It is a time bomb.",
+   "duration_s": 1.832
+  },
+  {
+   "utt_id": "p302_262",
+   "path": "data/processed/owners/vctk-p302/held_p302_262.wav",
+   "text": "It's not one for the purists.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p302_051",
+   "path": "data/processed/owners/vctk-p302/held_p302_051.wav",
+   "text": "There was nobody on the roof.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p302_105",
+   "path": "data/processed/owners/vctk-p302/held_p302_105.wav",
+   "text": "It separates the men from the boys.",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p302_209",
+   "path": "data/processed/owners/vctk-p302/held_p302_209.wav",
+   "text": "There is a great potential on this river.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p302_180",
+   "path": "data/processed/owners/vctk-p302/held_p302_180.wav",
+   "text": "I foolishly had done nothing about it.",
+   "duration_s": 2.408
+  },
+  {
+   "utt_id": "p302_032",
+   "path": "data/processed/owners/vctk-p302/held_p302_032.wav",
+   "text": "He's not very big, either.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p302_175",
+   "path": "data/processed/owners/vctk-p302/held_p302_175.wav",
+   "text": "It is time to come into the limelight.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p302_307",
+   "path": "data/processed/owners/vctk-p302/held_p302_307.wav",
+   "text": "The abuse of elderly people was appalling.",
+   "duration_s": 2.616
+  },
+  {
+   "utt_id": "p302_104",
+   "path": "data/processed/owners/vctk-p302/held_p302_104.wav",
+   "text": "Early warnings could help, but it's a scary thought.",
+   "duration_s": 3.016
+  },
+  {
+   "utt_id": "p302_040",
+   "path": "data/processed/owners/vctk-p302/held_p302_040.wav",
+   "text": "On fuel, the Chancellor has a number of options.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p302_063",
+   "path": "data/processed/owners/vctk-p302/held_p302_063.wav",
+   "text": "The quality of life is difficult for them.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p302_258",
+   "path": "data/processed/owners/vctk-p302/held_p302_258.wav",
+   "text": "This meeting is the path to salvation.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p302_316",
+   "path": "data/processed/owners/vctk-p302/held_p302_316.wav",
+   "text": "Is that Titanic?",
+   "duration_s": 1.832
+  },
+  {
+   "utt_id": "p302_276",
+   "path": "data/processed/owners/vctk-p302/held_p302_276.wav",
+   "text": "We have turned the corner.",
+   "duration_s": 1.896
+  },
+  {
+   "utt_id": "p302_282",
+   "path": "data/processed/owners/vctk-p302/held_p302_282.wav",
+   "text": "I see no need for change.",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p302_093",
+   "path": "data/processed/owners/vctk-p302/held_p302_093.wav",
+   "text": "That was a hard game to play in, very tough.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p302_221",
+   "path": "data/processed/owners/vctk-p302/held_p302_221.wav",
+   "text": "They make it look very easy.",
+   "duration_s": 2.216
+  },
+  {
+   "utt_id": "p302_114",
+   "path": "data/processed/owners/vctk-p302/held_p302_114.wav",
+   "text": "It is time for a more honest approach.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p302_089",
+   "path": "data/processed/owners/vctk-p302/held_p302_089.wav",
+   "text": "It's a flourishing and beautiful city.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p302_035",
+   "path": "data/processed/owners/vctk-p302/held_p302_035.wav",
+   "text": "How come it is so often unnoticed?",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p302_238",
+   "path": "data/processed/owners/vctk-p302/held_p302_238.wav",
+   "text": "His silence on the issue is interesting.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p302_109",
+   "path": "data/processed/owners/vctk-p302/held_p302_109.wav",
+   "text": "Or so it would appear.",
+   "duration_s": 1.896
+  },
+  {
+   "utt_id": "p302_241",
+   "path": "data/processed/owners/vctk-p302/held_p302_241.wav",
+   "text": "There was no safety net.",
+   "duration_s": 1.992
+  },
+  {
+   "utt_id": "p302_245",
+   "path": "data/processed/owners/vctk-p302/held_p302_245.wav",
+   "text": "Mr Miller is married with three children.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p302_296",
+   "path": "data/processed/owners/vctk-p302/held_p302_296.wav",
+   "text": "I've got a young family.",
+   "duration_s": 1.96
+  }
+ ]
+}

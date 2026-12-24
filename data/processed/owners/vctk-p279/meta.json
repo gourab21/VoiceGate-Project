@@ -1,0 +1,428 @@
+{
+ "owner_id": "vctk-p279",
+ "corpus": "vctk",
+ "speaker_id": "p279",
+ "split": "dev",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p279/enroll_gate.wav",
+   "text": "The scene is about this? Well, the big day has arrived. You can spend money on housing. They also recovered a picture of Osama bin Laden. He did a good job. What would be the point? Saddam is not the only example of evil in our world. She said she could not believe that they had run away. I have a cold. I am delighted for Simon. Until you hit the big games. Alex Smith has been a massive influence on my career as well. It will come all right.",
+   "source_utts": [
+    "p279_245",
+    "p279_361",
+    "p279_124",
+    "p279_323",
+    "p279_330",
+    "p279_402",
+    "p279_356",
+    "p279_291",
+    "p279_200",
+    "p279_216",
+    "p279_097",
+    "p279_306",
+    "p279_044"
+   ],
+   "duration_s": 28.984
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p279/ref_3.wav",
+   "text": "Some of the characters will not be played by humans.",
+   "source_utts": [
+    "p279_130"
+   ],
+   "duration_s": 2.747
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p279/ref_10.wav",
+   "text": "However, BBC Scotland was not interested in his work. Life is good. My neighbours are horrified. The composer will conduct.",
+   "source_utts": [
+    "p279_390",
+    "p279_059",
+    "p279_228",
+    "p279_336"
+   ],
+   "duration_s": 8.864
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p279/ref_30.wav",
+   "text": "There was a tremendous amount of anger and frustration in that music. He wrote the letter two days before he died. A search and rescue mission was mounted within minutes. Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob. It is urgent. They're appalled by that. That could mean the difference between life and death in action. That would be unlawful. Does this mean. He's a nice guy. I did not name it.",
+   "source_utts": [
+    "p279_139",
+    "p279_292",
+    "p279_274",
+    "p279_003",
+    "p279_048",
+    "p279_070",
+    "p279_145",
+    "p279_105",
+    "p279_118",
+    "p279_222",
+    "p279_311"
+   ],
+   "duration_s": 29.616
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p279_387",
+   "path": "data/processed/owners/vctk-p279/held_p279_387.wav",
+   "text": "It will probably take me just days to spend it.",
+   "duration_s": 2.542
+  },
+  {
+   "utt_id": "p279_013",
+   "path": "data/processed/owners/vctk-p279/held_p279_013.wav",
+   "text": "Some have accepted it as a miracle without physical explanation.",
+   "duration_s": 3.623
+  },
+  {
+   "utt_id": "p279_195",
+   "path": "data/processed/owners/vctk-p279/held_p279_195.wav",
+   "text": "Neither side would reveal the details of the offer.",
+   "duration_s": 2.692
+  },
+  {
+   "utt_id": "p279_088",
+   "path": "data/processed/owners/vctk-p279/held_p279_088.wav",
+   "text": "The shareholders will vote to wind up the company on Friday morning.",
+   "duration_s": 4.072
+  },
+  {
+   "utt_id": "p279_093",
+   "path": "data/processed/owners/vctk-p279/held_p279_093.wav",
+   "text": "Downing Street will make the second appointment in the Scotland Office today.",
+   "duration_s": 3.752
+  },
+  {
+   "utt_id": "p279_316",
+   "path": "data/processed/owners/vctk-p279/held_p279_316.wav",
+   "text": "Craig is a major concern for us.",
+   "duration_s": 2.373
+  },
+  {
+   "utt_id": "p279_369",
+   "path": "data/processed/owners/vctk-p279/held_p279_369.wav",
+   "text": "He has the edge.",
+   "duration_s": 1.322
+  },
+  {
+   "utt_id": "p279_012",
+   "path": "data/processed/owners/vctk-p279/held_p279_012.wav",
+   "text": "Throughout the centuries people have explained the rainbow in various ways.",
+   "duration_s": 3.56
+  },
+  {
+   "utt_id": "p279_247",
+   "path": "data/processed/owners/vctk-p279/held_p279_247.wav",
+   "text": "We will need to study the report before any decision is taken.",
+   "duration_s": 3.162
+  },
+  {
+   "utt_id": "p279_364",
+   "path": "data/processed/owners/vctk-p279/held_p279_364.wav",
+   "text": "Breaking new ground is also very rewarding.",
+   "duration_s": 3.24
+  },
+  {
+   "utt_id": "p279_114",
+   "path": "data/processed/owners/vctk-p279/held_p279_114.wav",
+   "text": "This is a step backwards.",
+   "duration_s": 2.005
+  },
+  {
+   "utt_id": "p279_178",
+   "path": "data/processed/owners/vctk-p279/held_p279_178.wav",
+   "text": "The hotel was now for sale.",
+   "duration_s": 2.234
+  },
+  {
+   "utt_id": "p279_331",
+   "path": "data/processed/owners/vctk-p279/held_p279_331.wav",
+   "text": "I'm so pleased the show has won a prize.",
+   "duration_s": 2.206
+  },
+  {
+   "utt_id": "p279_334",
+   "path": "data/processed/owners/vctk-p279/held_p279_334.wav",
+   "text": "That is the very reason why it was so vital.",
+   "duration_s": 2.695
+  },
+  {
+   "utt_id": "p279_032",
+   "path": "data/processed/owners/vctk-p279/held_p279_032.wav",
+   "text": "People love to see this stuff.",
+   "duration_s": 2.143
+  },
+  {
+   "utt_id": "p279_303",
+   "path": "data/processed/owners/vctk-p279/held_p279_303.wav",
+   "text": "They are wrong.",
+   "duration_s": 1.148
+  },
+  {
+   "utt_id": "p279_038",
+   "path": "data/processed/owners/vctk-p279/held_p279_038.wav",
+   "text": "Clark was desperate to return to the House of Commons.",
+   "duration_s": 2.734
+  },
+  {
+   "utt_id": "p279_212",
+   "path": "data/processed/owners/vctk-p279/held_p279_212.wav",
+   "text": "The aim is to have the reports online by this autumn.",
+   "duration_s": 3.26
+  },
+  {
+   "utt_id": "p279_055",
+   "path": "data/processed/owners/vctk-p279/held_p279_055.wav",
+   "text": "The whole of southern Africa is in the grip of Aids.",
+   "duration_s": 3.049
+  },
+  {
+   "utt_id": "p279_183",
+   "path": "data/processed/owners/vctk-p279/held_p279_183.wav",
+   "text": "Government will intervene.",
+   "duration_s": 2.045
+  },
+  {
+   "utt_id": "p279_234",
+   "path": "data/processed/owners/vctk-p279/held_p279_234.wav",
+   "text": "Police later said the scheme would end in November.",
+   "duration_s": 2.651
+  },
+  {
+   "utt_id": "p279_135",
+   "path": "data/processed/owners/vctk-p279/held_p279_135.wav",
+   "text": "The trial is funded solely by Edinburgh City Council.",
+   "duration_s": 3.048
+  },
+  {
+   "utt_id": "p279_024",
+   "path": "data/processed/owners/vctk-p279/held_p279_024.wav",
+   "text": "This is a very common type of bow, one showing mainly red and yellow, with little or no green or blue.",
+   "duration_s": 5.304
+  },
+  {
+   "utt_id": "p279_137",
+   "path": "data/processed/owners/vctk-p279/held_p279_137.wav",
+   "text": "You've got to be vigilant.",
+   "duration_s": 1.599
+  },
+  {
+   "utt_id": "p279_057",
+   "path": "data/processed/owners/vctk-p279/held_p279_057.wav",
+   "text": "Rebuilding public transport was never going to happen overnight.",
+   "duration_s": 3.56
+  },
+  {
+   "utt_id": "p279_294",
+   "path": "data/processed/owners/vctk-p279/held_p279_294.wav",
+   "text": "These figures are truly awful.",
+   "duration_s": 2.145
+  },
+  {
+   "utt_id": "p279_025",
+   "path": "data/processed/owners/vctk-p279/held_p279_025.wav",
+   "text": "It's a relief that a decision has finally been made.",
+   "duration_s": 2.905
+  },
+  {
+   "utt_id": "p279_317",
+   "path": "data/processed/owners/vctk-p279/held_p279_317.wav",
+   "text": "My body is clearly capable.",
+   "duration_s": 2.336
+  },
+  {
+   "utt_id": "p279_267",
+   "path": "data/processed/owners/vctk-p279/held_p279_267.wav",
+   "text": "I am totally horrified by the sentence.",
+   "duration_s": 2.561
+  },
+  {
+   "utt_id": "p279_332",
+   "path": "data/processed/owners/vctk-p279/held_p279_332.wav",
+   "text": "It is so unfair.",
+   "duration_s": 1.509
+  },
+  {
+   "utt_id": "p279_175",
+   "path": "data/processed/owners/vctk-p279/held_p279_175.wav",
+   "text": "But the petrol station does not get the benefit.",
+   "duration_s": 2.507
+  },
+  {
+   "utt_id": "p279_232",
+   "path": "data/processed/owners/vctk-p279/held_p279_232.wav",
+   "text": "Jim Leighton will play in the Scottish Cup final.",
+   "duration_s": 2.527
+  },
+  {
+   "utt_id": "p279_122",
+   "path": "data/processed/owners/vctk-p279/held_p279_122.wav",
+   "text": "Yesterday, he had a chilling warning for the game in Scotland.",
+   "duration_s": 3.139
+  },
+  {
+   "utt_id": "p279_225",
+   "path": "data/processed/owners/vctk-p279/held_p279_225.wav",
+   "text": "I am immensely sad.",
+   "duration_s": 1.687
+  },
+  {
+   "utt_id": "p279_273",
+   "path": "data/processed/owners/vctk-p279/held_p279_273.wav",
+   "text": "Things can change.",
+   "duration_s": 1.524
+  },
+  {
+   "utt_id": "p279_076",
+   "path": "data/processed/owners/vctk-p279/held_p279_076.wav",
+   "text": "The end result is precisely the same.",
+   "duration_s": 2.461
+  },
+  {
+   "utt_id": "p279_146",
+   "path": "data/processed/owners/vctk-p279/held_p279_146.wav",
+   "text": "It is like a football team.",
+   "duration_s": 1.71
+  },
+  {
+   "utt_id": "p279_107",
+   "path": "data/processed/owners/vctk-p279/held_p279_107.wav",
+   "text": "Before the game we went for a pint.",
+   "duration_s": 2.442
+  },
+  {
+   "utt_id": "p279_071",
+   "path": "data/processed/owners/vctk-p279/held_p279_071.wav",
+   "text": "George Robertson described the plan as an outrageous and disgraceful decision.",
+   "duration_s": 3.935
+  },
+  {
+   "utt_id": "p279_224",
+   "path": "data/processed/owners/vctk-p279/held_p279_224.wav",
+   "text": "A career as a doctor is on hold.",
+   "duration_s": 2.122
+  },
+  {
+   "utt_id": "p279_384",
+   "path": "data/processed/owners/vctk-p279/held_p279_384.wav",
+   "text": "I can lead by example.",
+   "duration_s": 1.748
+  },
+  {
+   "utt_id": "p279_060",
+   "path": "data/processed/owners/vctk-p279/held_p279_060.wav",
+   "text": "We've got a lot of respect for the Lions.",
+   "duration_s": 2.356
+  },
+  {
+   "utt_id": "p279_150",
+   "path": "data/processed/owners/vctk-p279/held_p279_150.wav",
+   "text": "In each case they were a goal down.",
+   "duration_s": 2.14
+  },
+  {
+   "utt_id": "p279_321",
+   "path": "data/processed/owners/vctk-p279/held_p279_321.wav",
+   "text": "But no such amendment has been brought before the Scottish Parliament.",
+   "duration_s": 3.085
+  },
+  {
+   "utt_id": "p279_377",
+   "path": "data/processed/owners/vctk-p279/held_p279_377.wav",
+   "text": "We have to reduce the number of plastic bags.",
+   "duration_s": 2.252
+  },
+  {
+   "utt_id": "p279_087",
+   "path": "data/processed/owners/vctk-p279/held_p279_087.wav",
+   "text": "This is the way things should be handled.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p279_160",
+   "path": "data/processed/owners/vctk-p279/held_p279_160.wav",
+   "text": "But we have not heard a thing from Diego.",
+   "duration_s": 2.509
+  },
+  {
+   "utt_id": "p279_392",
+   "path": "data/processed/owners/vctk-p279/held_p279_392.wav",
+   "text": "I never won a penny throughout my career.",
+   "duration_s": 2.36
+  },
+  {
+   "utt_id": "p279_006",
+   "path": "data/processed/owners/vctk-p279/held_p279_006.wav",
+   "text": "When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.",
+   "duration_s": 4.137
+  },
+  {
+   "utt_id": "p279_188",
+   "path": "data/processed/owners/vctk-p279/held_p279_188.wav",
+   "text": "Does this matter?",
+   "duration_s": 1.357
+  },
+  {
+   "utt_id": "p279_206",
+   "path": "data/processed/owners/vctk-p279/held_p279_206.wav",
+   "text": "I, in the meantime, had been far from chilling.",
+   "duration_s": 3.375
+  },
+  {
+   "utt_id": "p279_319",
+   "path": "data/processed/owners/vctk-p279/held_p279_319.wav",
+   "text": "The airport was even different.",
+   "duration_s": 1.921
+  },
+  {
+   "utt_id": "p279_215",
+   "path": "data/processed/owners/vctk-p279/held_p279_215.wav",
+   "text": "Twaddle is a case in point.",
+   "duration_s": 2.216
+  },
+  {
+   "utt_id": "p279_297",
+   "path": "data/processed/owners/vctk-p279/held_p279_297.wav",
+   "text": "Right up until a week ago we thought they were very keen.",
+   "duration_s": 2.983
+  },
+  {
+   "utt_id": "p279_405",
+   "path": "data/processed/owners/vctk-p279/held_p279_405.wav",
+   "text": "The visual arts committee took this decision in December.",
+   "duration_s": 3.373
+  },
+  {
+   "utt_id": "p279_014",
+   "path": "data/processed/owners/vctk-p279/held_p279_014.wav",
+   "text": "To the Hebrews it was a token that there would be no more universal floods.",
+   "duration_s": 3.796
+  },
+  {
+   "utt_id": "p279_104",
+   "path": "data/processed/owners/vctk-p279/held_p279_104.wav",
+   "text": "I see no need for change.",
+   "duration_s": 1.958
+  },
+  {
+   "utt_id": "p279_075",
+   "path": "data/processed/owners/vctk-p279/held_p279_075.wav",
+   "text": "It is like a river running by my home.",
+   "duration_s": 2.416
+  },
+  {
+   "utt_id": "p279_051",
+   "path": "data/processed/owners/vctk-p279/held_p279_051.wav",
+   "text": "Failure to comply with the order is likely to result in prison.",
+   "duration_s": 3.592
+  },
+  {
+   "utt_id": "p279_017",
+   "path": "data/processed/owners/vctk-p279/held_p279_017.wav",
+   "text": "Others have tried to explain the phenomenon physically.",
+   "duration_s": 2.61
+  }
+ ]
+}

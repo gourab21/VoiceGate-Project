@@ -1,0 +1,58 @@
+{
+ "gpu": "NVIDIA RTX A6000",
+ "ecapa_embed": {
+  "median_s": 0.007299434000742622,
+  "p95_s": 0.008270408460521139,
+  "n": 30,
+  "vram_gb": 0.089760256
+ },
+ "cm_xlsr_aasist_phrase": {
+  "median_s": 0.032296159988618456,
+  "p95_s": 0.032669536040339155,
+  "n": 30,
+  "vram_gb": 1.264244736
+ },
+ "cm_xlsr_aasist_10s_clip": {
+  "median_s": 0.06238494999706745,
+  "p95_s": 0.06341182135220151,
+  "n": 30
+ },
+ "asr_3s_phrase": {
+  "median_s": 0.30661592549586203,
+  "p95_s": 0.31312179830856623,
+  "n": 30,
+  "vram_gb": 0.0
+ },
+ "kokoro_challenge_prompt": {
+  "median_s": 0.06817432650132105,
+  "p95_s": 0.06990521404804895,
+  "n": 30,
+  "vram_gb": 0.334339072
+ },
+ "llm_planning_round": {
+  "median_s": 0.26550581099581905,
+  "p95_s": 0.2701439842960099,
+  "n": 15
+ },
+ "vllm_server_memory_note": "/usr/libexec/gnome-remote-desktop-daemon, 266 MiB\nVLLM::EngineCore, 24240 MiB\npython, 3280 MiB",
+ "fusion_decision_cpu": {
+  "median_s": 1.5223005902953446e-05,
+  "p95_s": 1.5822255227249117e-05,
+  "n": 2000
+ },
+ "added_time_per_tier_s": {
+  "T2": {
+   "mean": 7.027818987266749,
+   "p95": 13.906286652241942
+  },
+  "T3": {
+   "mean": 11.336622889014231,
+   "p95": 21.115836238424606
+  },
+  "all": {
+   "mean": 6.121480625426994,
+   "p95": 18.32044529446332
+  }
+ },
+ "audio_example_s": 2.2749375
+}

@@ -1,0 +1,423 @@
+{
+ "owner_id": "vctk-p274",
+ "corpus": "vctk",
+ "speaker_id": "p274",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p274/enroll_gate.wav",
+   "text": "Such an attack is bizarre. That will bring about a dramatic improvement. The interim dividend has been passed. The Festival is prepared to help. It opens the door to the Champions League. Now that business is banned. You have got to get people from all sorts of different directions. Is there a waiting list? The boat was fully equipped with safety equipment. What do we do?",
+   "source_utts": [
+    "p274_427",
+    "p274_091",
+    "p274_188",
+    "p274_437",
+    "p274_289",
+    "p274_459",
+    "p274_169",
+    "p274_322",
+    "p274_440",
+    "p274_070"
+   ],
+   "duration_s": 29.898
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p274/ref_3.wav",
+   "text": "It's not covered by the insurance.",
+   "source_utts": [
+    "p274_062"
+   ],
+   "duration_s": 2.685
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p274/ref_10.wav",
+   "text": "Not that Scotland can claim the moral high ground. It is the only company of its kind in the UK. Is our children learning?",
+   "source_utts": [
+    "p274_424",
+    "p274_079",
+    "p274_254"
+   ],
+   "duration_s": 9.731
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p274/ref_30.wav",
+   "text": "Scrutiny by the European Parliament is limited. Tourism is a vital industry for Scotland. Glasgow University declined to comment. Why do you want to come to Edinburgh? It has only been rumours. Clark is back on top form. We played them off the pitch. There is a handful of rewarding paintings. William Hague delighted his party. He will go a long way.",
+   "source_utts": [
+    "p274_379",
+    "p274_270",
+    "p274_390",
+    "p274_066",
+    "p274_400",
+    "p274_402",
+    "p274_227",
+    "p274_339",
+    "p274_226",
+    "p274_262"
+   ],
+   "duration_s": 29.249
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p274_263",
+   "path": "data/processed/owners/vctk-p274/held_p274_263.wav",
+   "text": "We have no information on Iraq.",
+   "duration_s": 2.735
+  },
+  {
+   "utt_id": "p274_136",
+   "path": "data/processed/owners/vctk-p274/held_p274_136.wav",
+   "text": "This would indicate a surge in inflation was unlikely.",
+   "duration_s": 3.798
+  },
+  {
+   "utt_id": "p274_307",
+   "path": "data/processed/owners/vctk-p274/held_p274_307.wav",
+   "text": "They have shown a great desire and attitude.",
+   "duration_s": 3.624
+  },
+  {
+   "utt_id": "p274_220",
+   "path": "data/processed/owners/vctk-p274/held_p274_220.wav",
+   "text": "The Prime Minister has a huge regard for Mo.",
+   "duration_s": 3.075
+  },
+  {
+   "utt_id": "p274_121",
+   "path": "data/processed/owners/vctk-p274/held_p274_121.wav",
+   "text": "That is far too high.",
+   "duration_s": 2.145
+  },
+  {
+   "utt_id": "p274_464",
+   "path": "data/processed/owners/vctk-p274/held_p274_464.wav",
+   "text": "Then came the farewell to Europe.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p274_077",
+   "path": "data/processed/owners/vctk-p274/held_p274_077.wav",
+   "text": "There may be reasons for it.",
+   "duration_s": 2.515
+  },
+  {
+   "utt_id": "p274_200",
+   "path": "data/processed/owners/vctk-p274/held_p274_200.wav",
+   "text": "It comes from reflection or thinking.",
+   "duration_s": 2.984
+  },
+  {
+   "utt_id": "p274_040",
+   "path": "data/processed/owners/vctk-p274/held_p274_040.wav",
+   "text": "Well, he is an artist.",
+   "duration_s": 2.271
+  },
+  {
+   "utt_id": "p274_033",
+   "path": "data/processed/owners/vctk-p274/held_p274_033.wav",
+   "text": "You must always attempt to raise the bar.",
+   "duration_s": 3.15
+  },
+  {
+   "utt_id": "p274_407",
+   "path": "data/processed/owners/vctk-p274/held_p274_407.wav",
+   "text": "Nobody will be forced to work.",
+   "duration_s": 2.879
+  },
+  {
+   "utt_id": "p274_068",
+   "path": "data/processed/owners/vctk-p274/held_p274_068.wav",
+   "text": "So is that it, then?",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p274_034",
+   "path": "data/processed/owners/vctk-p274/held_p274_034.wav",
+   "text": "Several investments have already been made.",
+   "duration_s": 3.16
+  },
+  {
+   "utt_id": "p274_277",
+   "path": "data/processed/owners/vctk-p274/held_p274_277.wav",
+   "text": "On the contrary they stand to gain.",
+   "duration_s": 2.694
+  },
+  {
+   "utt_id": "p274_185",
+   "path": "data/processed/owners/vctk-p274/held_p274_185.wav",
+   "text": "Women were mostly notable by their absence.",
+   "duration_s": 3.297
+  },
+  {
+   "utt_id": "p274_166",
+   "path": "data/processed/owners/vctk-p274/held_p274_166.wav",
+   "text": "They had been forced to walk.",
+   "duration_s": 2.366
+  },
+  {
+   "utt_id": "p274_466",
+   "path": "data/processed/owners/vctk-p274/held_p274_466.wav",
+   "text": "Phil Mickelson did that last year.",
+   "duration_s": 2.645
+  },
+  {
+   "utt_id": "p274_212",
+   "path": "data/processed/owners/vctk-p274/held_p274_212.wav",
+   "text": "Today we must not repeat that mistake.",
+   "duration_s": 2.78
+  },
+  {
+   "utt_id": "p274_002",
+   "path": "data/processed/owners/vctk-p274/held_p274_002.wav",
+   "text": "Ask her to bring these things with her from the store.",
+   "duration_s": 3.651
+  },
+  {
+   "utt_id": "p274_375",
+   "path": "data/processed/owners/vctk-p274/held_p274_375.wav",
+   "text": "From our point of view, the player is free to leave.",
+   "duration_s": 3.457
+  },
+  {
+   "utt_id": "p274_304",
+   "path": "data/processed/owners/vctk-p274/held_p274_304.wav",
+   "text": "There's nothing I can say.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p274_173",
+   "path": "data/processed/owners/vctk-p274/held_p274_173.wav",
+   "text": "I'm just going to hit the shot.",
+   "duration_s": 2.527
+  },
+  {
+   "utt_id": "p274_064",
+   "path": "data/processed/owners/vctk-p274/held_p274_064.wav",
+   "text": "There could be a way back.",
+   "duration_s": 2.187
+  },
+  {
+   "utt_id": "p274_211",
+   "path": "data/processed/owners/vctk-p274/held_p274_211.wav",
+   "text": "They have known the hard times.",
+   "duration_s": 2.144
+  },
+  {
+   "utt_id": "p274_387",
+   "path": "data/processed/owners/vctk-p274/held_p274_387.wav",
+   "text": "Everything is now in place for Manchester.",
+   "duration_s": 3.153
+  },
+  {
+   "utt_id": "p274_111",
+   "path": "data/processed/owners/vctk-p274/held_p274_111.wav",
+   "text": "You can spend money on housing.",
+   "duration_s": 2.719
+  },
+  {
+   "utt_id": "p274_049",
+   "path": "data/processed/owners/vctk-p274/held_p274_049.wav",
+   "text": "We are certainly talking about many millions.",
+   "duration_s": 3.204
+  },
+  {
+   "utt_id": "p274_377",
+   "path": "data/processed/owners/vctk-p274/held_p274_377.wav",
+   "text": "Those people must be accountable.",
+   "duration_s": 2.755
+  },
+  {
+   "utt_id": "p274_303",
+   "path": "data/processed/owners/vctk-p274/held_p274_303.wav",
+   "text": "The partnership was set up during the summer.",
+   "duration_s": 3.272
+  },
+  {
+   "utt_id": "p274_386",
+   "path": "data/processed/owners/vctk-p274/held_p274_386.wav",
+   "text": "The pair are very much in love.",
+   "duration_s": 2.37
+  },
+  {
+   "utt_id": "p274_306",
+   "path": "data/processed/owners/vctk-p274/held_p274_306.wav",
+   "text": "We will deliver at director level.",
+   "duration_s": 2.583
+  },
+  {
+   "utt_id": "p274_099",
+   "path": "data/processed/owners/vctk-p274/held_p274_099.wav",
+   "text": "But his speech was delivered by a senior civil servant.",
+   "duration_s": 4.232
+  },
+  {
+   "utt_id": "p274_461",
+   "path": "data/processed/owners/vctk-p274/held_p274_461.wav",
+   "text": "The boys are mentally focused.",
+   "duration_s": 2.432
+  },
+  {
+   "utt_id": "p274_224",
+   "path": "data/processed/owners/vctk-p274/held_p274_224.wav",
+   "text": "We have not given up hope.",
+   "duration_s": 2.357
+  },
+  {
+   "utt_id": "p274_373",
+   "path": "data/processed/owners/vctk-p274/held_p274_373.wav",
+   "text": "After the match, do you?",
+   "duration_s": 2.049
+  },
+  {
+   "utt_id": "p274_371",
+   "path": "data/processed/owners/vctk-p274/held_p274_371.wav",
+   "text": "How do you take them away?",
+   "duration_s": 2.084
+  },
+  {
+   "utt_id": "p274_252",
+   "path": "data/processed/owners/vctk-p274/held_p274_252.wav",
+   "text": "Did it work?",
+   "duration_s": 1.736
+  },
+  {
+   "utt_id": "p274_048",
+   "path": "data/processed/owners/vctk-p274/held_p274_048.wav",
+   "text": "Subsidy income will not be affected.",
+   "duration_s": 2.79
+  },
+  {
+   "utt_id": "p274_357",
+   "path": "data/processed/owners/vctk-p274/held_p274_357.wav",
+   "text": "This might seem like an outrageous assertion.",
+   "duration_s": 3.17
+  },
+  {
+   "utt_id": "p274_176",
+   "path": "data/processed/owners/vctk-p274/held_p274_176.wav",
+   "text": "Says the Duke of York.",
+   "duration_s": 1.824
+  },
+  {
+   "utt_id": "p274_369",
+   "path": "data/processed/owners/vctk-p274/held_p274_369.wav",
+   "text": "I got a yellow card.",
+   "duration_s": 2.102
+  },
+  {
+   "utt_id": "p274_338",
+   "path": "data/processed/owners/vctk-p274/held_p274_338.wav",
+   "text": "It is a court case.",
+   "duration_s": 2.069
+  },
+  {
+   "utt_id": "p274_431",
+   "path": "data/processed/owners/vctk-p274/held_p274_431.wav",
+   "text": "A police spokeswoman said last night that the case was closed.",
+   "duration_s": 4.484
+  },
+  {
+   "utt_id": "p274_057",
+   "path": "data/processed/owners/vctk-p274/held_p274_057.wav",
+   "text": "He's not getting into any games.",
+   "duration_s": 2.67
+  },
+  {
+   "utt_id": "p274_429",
+   "path": "data/processed/owners/vctk-p274/held_p274_429.wav",
+   "text": "I never had a childhood.",
+   "duration_s": 2.257
+  },
+  {
+   "utt_id": "p274_278",
+   "path": "data/processed/owners/vctk-p274/held_p274_278.wav",
+   "text": "Quality was high in all sections.",
+   "duration_s": 2.998
+  },
+  {
+   "utt_id": "p274_120",
+   "path": "data/processed/owners/vctk-p274/held_p274_120.wav",
+   "text": "There is no evidence that these people are helpful.",
+   "duration_s": 3.722
+  },
+  {
+   "utt_id": "p274_189",
+   "path": "data/processed/owners/vctk-p274/held_p274_189.wav",
+   "text": "But there's an upturn in the sector.",
+   "duration_s": 2.287
+  },
+  {
+   "utt_id": "p274_351",
+   "path": "data/processed/owners/vctk-p274/held_p274_351.wav",
+   "text": "He declined to comment on possible disposals.",
+   "duration_s": 3.603
+  },
+  {
+   "utt_id": "p274_134",
+   "path": "data/processed/owners/vctk-p274/held_p274_134.wav",
+   "text": "This is a major championship.",
+   "duration_s": 2.485
+  },
+  {
+   "utt_id": "p274_146",
+   "path": "data/processed/owners/vctk-p274/held_p274_146.wav",
+   "text": "The whole industry is a shambles.",
+   "duration_s": 2.679
+  },
+  {
+   "utt_id": "p274_443",
+   "path": "data/processed/owners/vctk-p274/held_p274_443.wav",
+   "text": "Last week against Nelson, we allowed them several opportunities.",
+   "duration_s": 4.798
+  },
+  {
+   "utt_id": "p274_353",
+   "path": "data/processed/owners/vctk-p274/held_p274_353.wav",
+   "text": "Either team will be hard.",
+   "duration_s": 2.192
+  },
+  {
+   "utt_id": "p274_462",
+   "path": "data/processed/owners/vctk-p274/held_p274_462.wav",
+   "text": "Driving has been the key.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p274_325",
+   "path": "data/processed/owners/vctk-p274/held_p274_325.wav",
+   "text": "Had this been common practice?",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p274_153",
+   "path": "data/processed/owners/vctk-p274/held_p274_153.wav",
+   "text": "And sooner than we may think.",
+   "duration_s": 2.22
+  },
+  {
+   "utt_id": "p274_275",
+   "path": "data/processed/owners/vctk-p274/held_p274_275.wav",
+   "text": "He is quite well organised.",
+   "duration_s": 2.434
+  },
+  {
+   "utt_id": "p274_354",
+   "path": "data/processed/owners/vctk-p274/held_p274_354.wav",
+   "text": "The pain is still acute.",
+   "duration_s": 2.27
+  },
+  {
+   "utt_id": "p274_129",
+   "path": "data/processed/owners/vctk-p274/held_p274_129.wav",
+   "text": "how do you get it back?",
+   "duration_s": 2.216
+  },
+  {
+   "utt_id": "p274_027",
+   "path": "data/processed/owners/vctk-p274/held_p274_027.wav",
+   "text": "Drugs are a serious problem.",
+   "duration_s": 2.304
+  }
+ ]
+}

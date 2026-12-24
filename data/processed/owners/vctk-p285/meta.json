@@ -1,0 +1,425 @@
+{
+ "owner_id": "vctk-p285",
+ "corpus": "vctk",
+ "speaker_id": "p285",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p285/enroll_gate.wav",
+   "text": "We lost our composure towards the interval, he said. I have tonight resigned as a member of the European Commission. I HAVE a dream. That group reported just before Christmas. Who can predict? We have to create a climate of trust, which is not easy. I was at the British Olympic Medical Centre, on Friday. Locally, too, the MP is under fire. Well, he should know. That is a trend which will be encouraged. There's the mix.",
+   "source_utts": [
+    "p285_242",
+    "p285_291",
+    "p285_346",
+    "p285_141",
+    "p285_289",
+    "p285_363",
+    "p285_243",
+    "p285_335",
+    "p285_157",
+    "p285_318",
+    "p285_249"
+   ],
+   "duration_s": 28.691
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p285/ref_3.wav",
+   "text": "It will now relate to all public bodies in Scotland.",
+   "source_utts": [
+    "p285_255"
+   ],
+   "duration_s": 2.775
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p285/ref_10.wav",
+   "text": "However, the players should have a voice in these matters. Councillors are expected to take a decision within the next few weeks. Sure, it's funny.",
+   "source_utts": [
+    "p285_373",
+    "p285_159",
+    "p285_042"
+   ],
+   "duration_s": 9.108
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p285/ref_30.wav",
+   "text": "However, the figures were disputed by the Scottish Prison Service. A spokeswoman for Edinburgh City Council confirmed its support for the company. The role was a knockout, but really difficult. Now, suddenly, we have this new landscape. My wife and family are the support system. He scored a touchdown. Is a drug dealer? He was also married with two children. I wish I had put on a brighter tie. Yesterday, he continued to keep a low profile. He knows a lot.",
+   "source_utts": [
+    "p285_174",
+    "p285_350",
+    "p285_231",
+    "p285_247",
+    "p285_227",
+    "p285_326",
+    "p285_044",
+    "p285_264",
+    "p285_090",
+    "p285_085",
+    "p285_205"
+   ],
+   "duration_s": 29.767
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p285_311",
+   "path": "data/processed/owners/vctk-p285/held_p285_311.wav",
+   "text": "Hartley should know.",
+   "duration_s": 1.538
+  },
+  {
+   "utt_id": "p285_389",
+   "path": "data/processed/owners/vctk-p285/held_p285_389.wav",
+   "text": "Well, it did last time, he was reminded.",
+   "duration_s": 3.119
+  },
+  {
+   "utt_id": "p285_110",
+   "path": "data/processed/owners/vctk-p285/held_p285_110.wav",
+   "text": "It was the eighties.",
+   "duration_s": 1.624
+  },
+  {
+   "utt_id": "p285_057",
+   "path": "data/processed/owners/vctk-p285/held_p285_057.wav",
+   "text": "Scotland had great assets.",
+   "duration_s": 1.922
+  },
+  {
+   "utt_id": "p285_191",
+   "path": "data/processed/owners/vctk-p285/held_p285_191.wav",
+   "text": "Treasury spokesman Malcolm Bruce is also considered a potential contender.",
+   "duration_s": 4.194
+  },
+  {
+   "utt_id": "p285_178",
+   "path": "data/processed/owners/vctk-p285/held_p285_178.wav",
+   "text": "The conference is a chance for members to contribute to the debate.",
+   "duration_s": 3.577
+  },
+  {
+   "utt_id": "p285_207",
+   "path": "data/processed/owners/vctk-p285/held_p285_207.wav",
+   "text": "It's not before time.",
+   "duration_s": 1.748
+  },
+  {
+   "utt_id": "p285_368",
+   "path": "data/processed/owners/vctk-p285/held_p285_368.wav",
+   "text": "So there, we won.",
+   "duration_s": 2.056
+  },
+  {
+   "utt_id": "p285_294",
+   "path": "data/processed/owners/vctk-p285/held_p285_294.wav",
+   "text": "I was brought up in a mining background.",
+   "duration_s": 2.475
+  },
+  {
+   "utt_id": "p285_244",
+   "path": "data/processed/owners/vctk-p285/held_p285_244.wav",
+   "text": "I WAS certainly wrong with my prediction of the result.",
+   "duration_s": 2.78
+  },
+  {
+   "utt_id": "p285_165",
+   "path": "data/processed/owners/vctk-p285/held_p285_165.wav",
+   "text": "Tell it like it was?",
+   "duration_s": 1.476
+  },
+  {
+   "utt_id": "p285_097",
+   "path": "data/processed/owners/vctk-p285/held_p285_097.wav",
+   "text": "They tried to deny it.",
+   "duration_s": 1.718
+  },
+  {
+   "utt_id": "p285_020",
+   "path": "data/processed/owners/vctk-p285/held_p285_020.wav",
+   "text": "Many complicated ideas about the rainbow have been formed.",
+   "duration_s": 3.167
+  },
+  {
+   "utt_id": "p285_190",
+   "path": "data/processed/owners/vctk-p285/held_p285_190.wav",
+   "text": "Suddenly, the rugby world had changed.",
+   "duration_s": 2.499
+  },
+  {
+   "utt_id": "p285_019",
+   "path": "data/processed/owners/vctk-p285/held_p285_019.wav",
+   "text": "Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows.",
+   "duration_s": 6.326
+  },
+  {
+   "utt_id": "p285_203",
+   "path": "data/processed/owners/vctk-p285/held_p285_203.wav",
+   "text": "I don't want to use it.",
+   "duration_s": 1.708
+  },
+  {
+   "utt_id": "p285_082",
+   "path": "data/processed/owners/vctk-p285/held_p285_082.wav",
+   "text": "They lived for their children.",
+   "duration_s": 1.614
+  },
+  {
+   "utt_id": "p285_162",
+   "path": "data/processed/owners/vctk-p285/held_p285_162.wav",
+   "text": "The First Minister is scheduled to be elected by the Parliament tomorrow.",
+   "duration_s": 3.524
+  },
+  {
+   "utt_id": "p285_245",
+   "path": "data/processed/owners/vctk-p285/held_p285_245.wav",
+   "text": "In short, the Scottish excess is not difficult to justify.",
+   "duration_s": 3.688
+  },
+  {
+   "utt_id": "p285_343",
+   "path": "data/processed/owners/vctk-p285/held_p285_343.wav",
+   "text": "I got a yellow card.",
+   "duration_s": 1.472
+  },
+  {
+   "utt_id": "p285_253",
+   "path": "data/processed/owners/vctk-p285/held_p285_253.wav",
+   "text": "For the Scottish judges, the affair is very delicate and unique.",
+   "duration_s": 3.47
+  },
+  {
+   "utt_id": "p285_384",
+   "path": "data/processed/owners/vctk-p285/held_p285_384.wav",
+   "text": "It's just outrageous.",
+   "duration_s": 1.645
+  },
+  {
+   "utt_id": "p285_299",
+   "path": "data/processed/owners/vctk-p285/held_p285_299.wav",
+   "text": "They are wrong.",
+   "duration_s": 1.132
+  },
+  {
+   "utt_id": "p285_145",
+   "path": "data/processed/owners/vctk-p285/held_p285_145.wav",
+   "text": "The woman is a star who has grown to love the limelight.",
+   "duration_s": 3.03
+  },
+  {
+   "utt_id": "p285_113",
+   "path": "data/processed/owners/vctk-p285/held_p285_113.wav",
+   "text": "Tony Blair's spokesman insisted the decision came from Dublin.",
+   "duration_s": 3.371
+  },
+  {
+   "utt_id": "p285_149",
+   "path": "data/processed/owners/vctk-p285/held_p285_149.wav",
+   "text": "She had gone to the Catholic school.",
+   "duration_s": 2.111
+  },
+  {
+   "utt_id": "p285_275",
+   "path": "data/processed/owners/vctk-p285/held_p285_275.wav",
+   "text": "The election is total confusion and chaos.",
+   "duration_s": 2.794
+  },
+  {
+   "utt_id": "p285_081",
+   "path": "data/processed/owners/vctk-p285/held_p285_081.wav",
+   "text": "It is a blow.",
+   "duration_s": 1.279
+  },
+  {
+   "utt_id": "p285_351",
+   "path": "data/processed/owners/vctk-p285/held_p285_351.wav",
+   "text": "The Scottish Parliament should set an example for Westminster to follow.",
+   "duration_s": 3.661
+  },
+  {
+   "utt_id": "p285_067",
+   "path": "data/processed/owners/vctk-p285/held_p285_067.wav",
+   "text": "I had my suspicions.",
+   "duration_s": 1.953
+  },
+  {
+   "utt_id": "p285_284",
+   "path": "data/processed/owners/vctk-p285/held_p285_284.wav",
+   "text": "It was good.",
+   "duration_s": 1.28
+  },
+  {
+   "utt_id": "p285_147",
+   "path": "data/processed/owners/vctk-p285/held_p285_147.wav",
+   "text": "Crucially, though, United were still alive.",
+   "duration_s": 2.484
+  },
+  {
+   "utt_id": "p285_235",
+   "path": "data/processed/owners/vctk-p285/held_p285_235.wav",
+   "text": "It's quite nice.",
+   "duration_s": 1.347
+  },
+  {
+   "utt_id": "p285_161",
+   "path": "data/processed/owners/vctk-p285/held_p285_161.wav",
+   "text": "As, indeed, they would be.",
+   "duration_s": 2.048
+  },
+  {
+   "utt_id": "p285_051",
+   "path": "data/processed/owners/vctk-p285/held_p285_051.wav",
+   "text": "I love the Dome.",
+   "duration_s": 1.453
+  },
+  {
+   "utt_id": "p285_172",
+   "path": "data/processed/owners/vctk-p285/held_p285_172.wav",
+   "text": "One season, they might do well.",
+   "duration_s": 1.976
+  },
+  {
+   "utt_id": "p285_109",
+   "path": "data/processed/owners/vctk-p285/held_p285_109.wav",
+   "text": "He leaves a wife, a son and a daughter.",
+   "duration_s": 2.517
+  },
+  {
+   "utt_id": "p285_137",
+   "path": "data/processed/owners/vctk-p285/held_p285_137.wav",
+   "text": "We will continue to talk to find a solution for Scottish football.",
+   "duration_s": 3.383
+  },
+  {
+   "utt_id": "p285_130",
+   "path": "data/processed/owners/vctk-p285/held_p285_130.wav",
+   "text": "Police could not say if the two incidents were connected.",
+   "duration_s": 2.852
+  },
+  {
+   "utt_id": "p285_164",
+   "path": "data/processed/owners/vctk-p285/held_p285_164.wav",
+   "text": "They are not advertised.",
+   "duration_s": 1.59
+  },
+  {
+   "utt_id": "p285_344",
+   "path": "data/processed/owners/vctk-p285/held_p285_344.wav",
+   "text": "From our point of view, the player is free to leave.",
+   "duration_s": 2.873
+  },
+  {
+   "utt_id": "p285_144",
+   "path": "data/processed/owners/vctk-p285/held_p285_144.wav",
+   "text": "The amount of energy in a tornado is enormous.",
+   "duration_s": 2.708
+  },
+  {
+   "utt_id": "p285_175",
+   "path": "data/processed/owners/vctk-p285/held_p285_175.wav",
+   "text": "It is not either national standards or local control.",
+   "duration_s": 3.201
+  },
+  {
+   "utt_id": "p285_336",
+   "path": "data/processed/owners/vctk-p285/held_p285_336.wav",
+   "text": "I've got no secret.",
+   "duration_s": 1.698
+  },
+  {
+   "utt_id": "p285_361",
+   "path": "data/processed/owners/vctk-p285/held_p285_361.wav",
+   "text": "All the investment is possible through the public sector.",
+   "duration_s": 3.051
+  },
+  {
+   "utt_id": "p285_107",
+   "path": "data/processed/owners/vctk-p285/held_p285_107.wav",
+   "text": "I was fighting for my life, I thought.",
+   "duration_s": 2.264
+  },
+  {
+   "utt_id": "p285_328",
+   "path": "data/processed/owners/vctk-p285/held_p285_328.wav",
+   "text": "The outcome is not in doubt.",
+   "duration_s": 1.795
+  },
+  {
+   "utt_id": "p285_281",
+   "path": "data/processed/owners/vctk-p285/held_p285_281.wav",
+   "text": "He will address the nation this evening.",
+   "duration_s": 2.158
+  },
+  {
+   "utt_id": "p285_116",
+   "path": "data/processed/owners/vctk-p285/held_p285_116.wav",
+   "text": "Who would be a referee?",
+   "duration_s": 1.836
+  },
+  {
+   "utt_id": "p285_170",
+   "path": "data/processed/owners/vctk-p285/held_p285_170.wav",
+   "text": "He was a crazy man.",
+   "duration_s": 1.56
+  },
+  {
+   "utt_id": "p285_056",
+   "path": "data/processed/owners/vctk-p285/held_p285_056.wav",
+   "text": "The rate of growth in road traffic is already beginning to slow.",
+   "duration_s": 3.265
+  },
+  {
+   "utt_id": "p285_134",
+   "path": "data/processed/owners/vctk-p285/held_p285_134.wav",
+   "text": "If people are genuine, then the problem is not Osama bin Laden.",
+   "duration_s": 3.577
+  },
+  {
+   "utt_id": "p285_021",
+   "path": "data/processed/owners/vctk-p285/held_p285_021.wav",
+   "text": "The difference in the rainbow depends considerably upon the size of the drops, and the width of the colored band increases as the size of the drops increases.",
+   "duration_s": 7.47
+  },
+  {
+   "utt_id": "p285_030",
+   "path": "data/processed/owners/vctk-p285/held_p285_030.wav",
+   "text": "They were described as being in a serious but stable condition yesterday.",
+   "duration_s": 4.328
+  },
+  {
+   "utt_id": "p285_089",
+   "path": "data/processed/owners/vctk-p285/held_p285_089.wav",
+   "text": "Certainly, the Taliban regime is finished.",
+   "duration_s": 2.787
+  },
+  {
+   "utt_id": "p285_066",
+   "path": "data/processed/owners/vctk-p285/held_p285_066.wav",
+   "text": "The death rates are still as high.",
+   "duration_s": 2.408
+  },
+  {
+   "utt_id": "p285_228",
+   "path": "data/processed/owners/vctk-p285/held_p285_228.wav",
+   "text": "Her condition was yesterday described as critical, but stable.",
+   "duration_s": 3.695
+  },
+  {
+   "utt_id": "p285_015",
+   "path": "data/processed/owners/vctk-p285/held_p285_015.wav",
+   "text": "The Greeks used to imagine that it was a sign from the gods to foretell war or heavy rain.",
+   "duration_s": 5.39
+  },
+  {
+   "utt_id": "p285_060",
+   "path": "data/processed/owners/vctk-p285/held_p285_060.wav",
+   "text": "There was a tremendous amount of anger and frustration in that music.",
+   "duration_s": 3.296
+  },
+  {
+   "utt_id": "p285_073",
+   "path": "data/processed/owners/vctk-p285/held_p285_073.wav",
+   "text": "What has changed?",
+   "duration_s": 1.583
+  }
+ ]
+}

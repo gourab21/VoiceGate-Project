@@ -1,0 +1,30 @@
+{
+  "asr": {
+    "file": "data/raw/librispeech/LibriSpeech/dev-clean/1272/128104/1272-128104-0003.flac",
+    "reference": "HE HAS GRAVE DOUBTS WHETHER SIR FREDERICK LEIGHTON'S WORK IS REALLY GREEK AFTER ALL AND CAN DISCOVER IN IT BUT LITTLE OF ROCKY ITHACA",
+    "hypothesis": "He has grave doubts whether Sir Frederick Layton's work is really Greek after all and can discover in it But little of Rocky Ithaca"
+  },
+  "ecapa": {
+    "same_speaker": 0.8573459386825562,
+    "different_speaker": 0.0024777930229902267
+  },
+  "wavlm_sv": {
+    "same_speaker": 0.9784459471702576,
+    "different_speaker": 0.4610030949115753
+  },
+  "kokoro": {
+    "file": "results/smoke/kokoro_challenge.wav",
+    "asr_of_sample": "To confirm this payment, please repeat, the Blue River runs past the old mill."
+  },
+  "aasist_pre": {
+    "bonafide_librispeech": 3.599735975265503,
+    "kokoro_tts": 3.3343541622161865
+  },
+  "xlsr": {
+    "hidden_shape": [
+      1,
+      494,
+      1024
+    ]
+  }
+}

@@ -1,0 +1,197 @@
+{
+ "rows": [
+  {
+   "median": 0.6,
+   "sigma": 0.35,
+   "t2": {
+    "genuine_accept": 0.9485714285714286,
+    "attack_accept": 0.006666666666666667
+   },
+   "t3": {
+    "genuine_accept": 0.819047619047619,
+    "attack_accept": 0.0006010928961748634
+   }
+  },
+  {
+   "median": 0.8,
+   "sigma": 0.35,
+   "t2": {
+    "genuine_accept": 0.9014285714285715,
+    "attack_accept": 0.006885245901639345
+   },
+   "t3": {
+    "genuine_accept": 0.7152380952380952,
+    "attack_accept": 0.0004371584699453552
+   }
+  },
+  {
+   "median": 1.0,
+   "sigma": 0.35,
+   "t2": {
+    "genuine_accept": 0.8435714285714285,
+    "attack_accept": 0.0073224043715847
+   },
+   "t3": {
+    "genuine_accept": 0.6678571428571428,
+    "attack_accept": 0.0008743169398907104
+   }
+  },
+  {
+   "median": 1.25,
+   "sigma": 0.35,
+   "t2": {
+    "genuine_accept": 0.7766666666666666,
+    "attack_accept": 0.008633879781420765
+   },
+   "t3": {
+    "genuine_accept": 0.5454761904761904,
+    "attack_accept": 0.000819672131147541
+   }
+  },
+  {
+   "median": 1.5,
+   "sigma": 0.35,
+   "t2": {
+    "genuine_accept": 0.705952380952381,
+    "attack_accept": 0.00907103825136612
+   },
+   "t3": {
+    "genuine_accept": 0.27,
+    "attack_accept": 0.0003825136612021858
+   }
+  },
+  {
+   "median": 2.0,
+   "sigma": 0.35,
+   "t2": {
+    "genuine_accept": 0.4869047619047619,
+    "attack_accept": 0.006666666666666667
+   },
+   "t3": {
+    "genuine_accept": 0.07166666666666667,
+    "attack_accept": 0.0003278688524590164
+   }
+  },
+  {
+   "median": 2.5,
+   "sigma": 0.35,
+   "t2": {
+    "genuine_accept": 0.33904761904761904,
+    "attack_accept": 0.006612021857923497
+   },
+   "t3": {
+    "genuine_accept": 0.040952380952380955,
+    "attack_accept": 0.0002185792349726776
+   }
+  },
+  {
+   "median": 3.0,
+   "sigma": 0.35,
+   "t2": {
+    "genuine_accept": 0.2211904761904762,
+    "attack_accept": 0.004644808743169399
+   },
+   "t3": {
+    "genuine_accept": 0.05238095238095238,
+    "attack_accept": 0.0007650273224043716
+   }
+  },
+  {
+   "median": 0.6,
+   "sigma": 0.6,
+   "t2": {
+    "genuine_accept": 0.9035714285714286,
+    "attack_accept": 0.007377049180327869
+   },
+   "t3": {
+    "genuine_accept": 0.7788095238095238,
+    "attack_accept": 0.0006010928961748634
+   }
+  },
+  {
+   "median": 0.8,
+   "sigma": 0.6,
+   "t2": {
+    "genuine_accept": 0.8347619047619048,
+    "attack_accept": 0.006830601092896175
+   },
+   "t3": {
+    "genuine_accept": 0.685,
+    "attack_accept": 0.0007650273224043716
+   }
+  },
+  {
+   "median": 1.0,
+   "sigma": 0.6,
+   "t2": {
+    "genuine_accept": 0.7728571428571429,
+    "attack_accept": 0.008032786885245901
+   },
+   "t3": {
+    "genuine_accept": 0.5745238095238095,
+    "attack_accept": 0.0008743169398907104
+   }
+  },
+  {
+   "median": 1.25,
+   "sigma": 0.6,
+   "t2": {
+    "genuine_accept": 0.7033333333333334,
+    "attack_accept": 0.008415300546448087
+   },
+   "t3": {
+    "genuine_accept": 0.4114285714285714,
+    "attack_accept": 0.000546448087431694
+   }
+  },
+  {
+   "median": 1.5,
+   "sigma": 0.6,
+   "t2": {
+    "genuine_accept": 0.6245238095238095,
+    "attack_accept": 0.007868852459016393
+   },
+   "t3": {
+    "genuine_accept": 0.2773809523809524,
+    "attack_accept": 0.0004371584699453552
+   }
+  },
+  {
+   "median": 2.0,
+   "sigma": 0.6,
+   "t2": {
+    "genuine_accept": 0.47214285714285714,
+    "attack_accept": 0.00633879781420765
+   },
+   "t3": {
+    "genuine_accept": 0.16404761904761905,
+    "attack_accept": 0.0004371584699453552
+   }
+  },
+  {
+   "median": 2.5,
+   "sigma": 0.6,
+   "t2": {
+    "genuine_accept": 0.32166666666666666,
+    "attack_accept": 0.004808743169398907
+   },
+   "t3": {
+    "genuine_accept": 0.06857142857142857,
+    "attack_accept": 0.000273224043715847
+   }
+  },
+  {
+   "median": 3.0,
+   "sigma": 0.6,
+   "t2": {
+    "genuine_accept": 0.21214285714285713,
+    "attack_accept": 0.004918032786885246
+   },
+   "t3": {
+    "genuine_accept": 0.03738095238095238,
+    "attack_accept": 0.000273224043715847
+   }
+  }
+ ],
+ "note": "attacker latency = E3 offline model; genuine lognormal varied"
+}

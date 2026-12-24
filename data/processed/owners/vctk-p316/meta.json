@@ -1,0 +1,425 @@
+{
+ "owner_id": "vctk-p316",
+ "corpus": "vctk",
+ "speaker_id": "p316",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p316/enroll_gate.wav",
+   "text": "It doesn't have to be in Inverness. It is the wealthiest in Europe. It changed my life. Of course it is still possible. It has certainly paid off for him. Naturally, she said yes. I have never been overly ambitious. Look at a computer. The film was great. Today the Kremlin would be contacted in seconds. They exist in name alone. Why do it?",
+   "source_utts": [
+    "p316_047",
+    "p316_333",
+    "p316_390",
+    "p316_183",
+    "p316_072",
+    "p316_031",
+    "p316_413",
+    "p316_222",
+    "p316_315",
+    "p316_355",
+    "p316_143",
+    "p316_253"
+   ],
+   "duration_s": 29.822
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p316/ref_3.wav",
+   "text": "That, in a way, is the point.",
+   "source_utts": [
+    "p316_185"
+   ],
+   "duration_s": 2.824
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p316/ref_10.wav",
+   "text": "Nobody is pushing out to the right. I am not retiring. We've made a couple of albums. How do you find the youngsters?",
+   "source_utts": [
+    "p316_202",
+    "p316_144",
+    "p316_219",
+    "p316_401"
+   ],
+   "duration_s": 9.664
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p316/ref_30.wav",
+   "text": "Since then physicists have found that it is not reflection, but the refraction by the raindrops which causes the rainbows. Either way, it doesn't bother me. What did they think of her voice? Have we tried everything? It is time for concerted national action. I was the sheep. They must not succeed. Weaknesses there are, however. It certainly sounded it at times.",
+   "source_utts": [
+    "p316_019",
+    "p316_162",
+    "p316_322",
+    "p316_027",
+    "p316_356",
+    "p316_398",
+    "p316_172",
+    "p316_084",
+    "p316_166"
+   ],
+   "duration_s": 28.52
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p316_150",
+   "path": "data/processed/owners/vctk-p316/held_p316_150.wav",
+   "text": "Because if it matters to them, it matters to me.",
+   "duration_s": 3.336
+  },
+  {
+   "utt_id": "p316_132",
+   "path": "data/processed/owners/vctk-p316/held_p316_132.wav",
+   "text": "Now, however, things are different.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p316_208",
+   "path": "data/processed/owners/vctk-p316/held_p316_208.wav",
+   "text": "My husband was fighting for his life.",
+   "duration_s": 2.478
+  },
+  {
+   "utt_id": "p316_068",
+   "path": "data/processed/owners/vctk-p316/held_p316_068.wav",
+   "text": "This is far too high.",
+   "duration_s": 2.088
+  },
+  {
+   "utt_id": "p316_189",
+   "path": "data/processed/owners/vctk-p316/held_p316_189.wav",
+   "text": "Police are treating the incident as attempted murder.",
+   "duration_s": 3.464
+  },
+  {
+   "utt_id": "p316_107",
+   "path": "data/processed/owners/vctk-p316/held_p316_107.wav",
+   "text": "It will have to ratify the deal.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p316_006",
+   "path": "data/processed/owners/vctk-p316/held_p316_006.wav",
+   "text": "When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.",
+   "duration_s": 6.056
+  },
+  {
+   "utt_id": "p316_395",
+   "path": "data/processed/owners/vctk-p316/held_p316_395.wav",
+   "text": "That is not too bad.",
+   "duration_s": 1.992
+  },
+  {
+   "utt_id": "p316_049",
+   "path": "data/processed/owners/vctk-p316/held_p316_049.wav",
+   "text": "So, why does he do it?",
+   "duration_s": 2.024
+  },
+  {
+   "utt_id": "p316_153",
+   "path": "data/processed/owners/vctk-p316/held_p316_153.wav",
+   "text": "We were not consulted regarding this appointment.",
+   "duration_s": 3.112
+  },
+  {
+   "utt_id": "p316_070",
+   "path": "data/processed/owners/vctk-p316/held_p316_070.wav",
+   "text": "IS Tony Blair on drugs?",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p316_221",
+   "path": "data/processed/owners/vctk-p316/held_p316_221.wav",
+   "text": "My attitude is exactly the same as before.",
+   "duration_s": 3.368
+  },
+  {
+   "utt_id": "p316_005",
+   "path": "data/processed/owners/vctk-p316/held_p316_005.wav",
+   "text": "She can scoop these things into three red bags, and we will go meet her Wednesday at the train station.",
+   "duration_s": 7.483
+  },
+  {
+   "utt_id": "p316_304",
+   "path": "data/processed/owners/vctk-p316/held_p316_304.wav",
+   "text": "I didn't feel good.",
+   "duration_s": 1.802
+  },
+  {
+   "utt_id": "p316_007",
+   "path": "data/processed/owners/vctk-p316/held_p316_007.wav",
+   "text": "The rainbow is a division of white light into many beautiful colors.",
+   "duration_s": 4.52
+  },
+  {
+   "utt_id": "p316_215",
+   "path": "data/processed/owners/vctk-p316/held_p316_215.wav",
+   "text": "They will do their own thing.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p316_103",
+   "path": "data/processed/owners/vctk-p316/held_p316_103.wav",
+   "text": "We had to push to get a goal.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p316_309",
+   "path": "data/processed/owners/vctk-p316/held_p316_309.wav",
+   "text": "Well, they were the unlucky ones.",
+   "duration_s": 2.682
+  },
+  {
+   "utt_id": "p316_171",
+   "path": "data/processed/owners/vctk-p316/held_p316_171.wav",
+   "text": "We were hopeful that it would be successful.",
+   "duration_s": 2.952
+  },
+  {
+   "utt_id": "p316_178",
+   "path": "data/processed/owners/vctk-p316/held_p316_178.wav",
+   "text": "She hopes to study in Britain one day.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p316_154",
+   "path": "data/processed/owners/vctk-p316/held_p316_154.wav",
+   "text": "You look at that.",
+   "duration_s": 1.768
+  },
+  {
+   "utt_id": "p316_169",
+   "path": "data/processed/owners/vctk-p316/held_p316_169.wav",
+   "text": "Consumers will also benefit.",
+   "duration_s": 2.455
+  },
+  {
+   "utt_id": "p316_384",
+   "path": "data/processed/owners/vctk-p316/held_p316_384.wav",
+   "text": "Maloney is an engaging talent.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p316_296",
+   "path": "data/processed/owners/vctk-p316/held_p316_296.wav",
+   "text": "It didn't matter who was in their way.",
+   "duration_s": 2.586
+  },
+  {
+   "utt_id": "p316_011",
+   "path": "data/processed/owners/vctk-p316/held_p316_011.wav",
+   "text": "When a man looks for something beyond his reach, his friends say he is looking for the pot of gold at the end of the rainbow.",
+   "duration_s": 7.591
+  },
+  {
+   "utt_id": "p316_292",
+   "path": "data/processed/owners/vctk-p316/held_p316_292.wav",
+   "text": "We deserved the three points.",
+   "duration_s": 2.128
+  },
+  {
+   "utt_id": "p316_323",
+   "path": "data/processed/owners/vctk-p316/held_p316_323.wav",
+   "text": "Is that not uncanny?",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p316_207",
+   "path": "data/processed/owners/vctk-p316/held_p316_207.wav",
+   "text": "Both men were uninjured.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p316_034",
+   "path": "data/processed/owners/vctk-p316/held_p316_034.wav",
+   "text": "There will always be problems on the way.",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p316_407",
+   "path": "data/processed/owners/vctk-p316/held_p316_407.wav",
+   "text": "The whole matter is somewhat in the air.",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p316_082",
+   "path": "data/processed/owners/vctk-p316/held_p316_082.wav",
+   "text": "Most of them have already gone home.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p316_165",
+   "path": "data/processed/owners/vctk-p316/held_p316_165.wav",
+   "text": "It's got to be in the head.",
+   "duration_s": 2.228
+  },
+  {
+   "utt_id": "p316_314",
+   "path": "data/processed/owners/vctk-p316/held_p316_314.wav",
+   "text": "We told them in July.",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p316_180",
+   "path": "data/processed/owners/vctk-p316/held_p316_180.wav",
+   "text": "We played better after the break.",
+   "duration_s": 2.461
+  },
+  {
+   "utt_id": "p316_305",
+   "path": "data/processed/owners/vctk-p316/held_p316_305.wav",
+   "text": "It is believed that he had been stabbed.",
+   "duration_s": 2.325
+  },
+  {
+   "utt_id": "p316_343",
+   "path": "data/processed/owners/vctk-p316/held_p316_343.wav",
+   "text": "I was shocked and outraged.",
+   "duration_s": 2.556
+  },
+  {
+   "utt_id": "p316_290",
+   "path": "data/processed/owners/vctk-p316/held_p316_290.wav",
+   "text": "Clearly, the stakes are high.",
+   "duration_s": 2.193
+  },
+  {
+   "utt_id": "p316_003",
+   "path": "data/processed/owners/vctk-p316/held_p316_003.wav",
+   "text": "Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+   "duration_s": 7.432
+  },
+  {
+   "utt_id": "p316_308",
+   "path": "data/processed/owners/vctk-p316/held_p316_308.wav",
+   "text": "We have got to attack.",
+   "duration_s": 1.954
+  },
+  {
+   "utt_id": "p316_125",
+   "path": "data/processed/owners/vctk-p316/held_p316_125.wav",
+   "text": "And now the pressure is off.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p316_167",
+   "path": "data/processed/owners/vctk-p316/held_p316_167.wav",
+   "text": "It will be too hot.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p316_372",
+   "path": "data/processed/owners/vctk-p316/held_p316_372.wav",
+   "text": "It was our time maybe.",
+   "duration_s": 1.805
+  },
+  {
+   "utt_id": "p316_265",
+   "path": "data/processed/owners/vctk-p316/held_p316_265.wav",
+   "text": "Another issue will be policing.",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p316_251",
+   "path": "data/processed/owners/vctk-p316/held_p316_251.wav",
+   "text": "What a difference a game can make.",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p316_405",
+   "path": "data/processed/owners/vctk-p316/held_p316_405.wav",
+   "text": "I am glad that justice has been done.",
+   "duration_s": 2.85
+  },
+  {
+   "utt_id": "p316_046",
+   "path": "data/processed/owners/vctk-p316/held_p316_046.wav",
+   "text": "They were taken to prove a point.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p316_111",
+   "path": "data/processed/owners/vctk-p316/held_p316_111.wav",
+   "text": "Until you hit the big games.",
+   "duration_s": 2.134
+  },
+  {
+   "utt_id": "p316_280",
+   "path": "data/processed/owners/vctk-p316/held_p316_280.wav",
+   "text": "So, how did this happen?",
+   "duration_s": 2.088
+  },
+  {
+   "utt_id": "p316_063",
+   "path": "data/processed/owners/vctk-p316/held_p316_063.wav",
+   "text": "He said it was for sale.",
+   "duration_s": 2.024
+  },
+  {
+   "utt_id": "p316_351",
+   "path": "data/processed/owners/vctk-p316/held_p316_351.wav",
+   "text": "There is a review outgoing at the moment.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p316_423",
+   "path": "data/processed/owners/vctk-p316/held_p316_423.wav",
+   "text": "That is a matter for Mr Graham.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p316_133",
+   "path": "data/processed/owners/vctk-p316/held_p316_133.wav",
+   "text": "It was not a beautiful game, was it?",
+   "duration_s": 2.53
+  },
+  {
+   "utt_id": "p316_301",
+   "path": "data/processed/owners/vctk-p316/held_p316_301.wav",
+   "text": "She had denied the charge.",
+   "duration_s": 2.004
+  },
+  {
+   "utt_id": "p316_211",
+   "path": "data/processed/owners/vctk-p316/held_p316_211.wav",
+   "text": "We have a budget in March.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p316_025",
+   "path": "data/processed/owners/vctk-p316/held_p316_025.wav",
+   "text": "We have to pull together, or we will hang apart.",
+   "duration_s": 3.122
+  },
+  {
+   "utt_id": "p316_239",
+   "path": "data/processed/owners/vctk-p316/held_p316_239.wav",
+   "text": "The following year, they asked him again.",
+   "duration_s": 2.753
+  },
+  {
+   "utt_id": "p316_364",
+   "path": "data/processed/owners/vctk-p316/held_p316_364.wav",
+   "text": "Fishermen are still in a state of confusion.",
+   "duration_s": 3.054
+  },
+  {
+   "utt_id": "p316_187",
+   "path": "data/processed/owners/vctk-p316/held_p316_187.wav",
+   "text": "It is not about the money, it is about everything.",
+   "duration_s": 3.496
+  },
+  {
+   "utt_id": "p316_086",
+   "path": "data/processed/owners/vctk-p316/held_p316_086.wav",
+   "text": "Can you imagine a world without design?",
+   "duration_s": 2.626
+  },
+  {
+   "utt_id": "p316_043",
+   "path": "data/processed/owners/vctk-p316/held_p316_043.wav",
+   "text": "We accept the challenge.",
+   "duration_s": 2.12
+  }
+ ]
+}

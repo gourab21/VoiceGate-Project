@@ -1,0 +1,6 @@
+experiment: E1
+sets: ["asvspoof5:dev", "asvspoof5:eval"]
+batch: 64
+seeds: [0, 1, 2]
+limit: 0            # 0 = full sets
+# in_the_wild and VG-Clone are added when those sets exist

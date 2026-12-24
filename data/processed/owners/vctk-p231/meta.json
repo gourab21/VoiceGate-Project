@@ -1,0 +1,429 @@
+{
+ "owner_id": "vctk-p231",
+ "corpus": "vctk",
+ "speaker_id": "p231",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p231/enroll_gate.wav",
+   "text": "It was a bank holiday, after all. Finally came the moment of truth. There is some light in the tunnel. I became a widow overnight. The pair are very much in love. But we finished the show. The Hibs manager is no fool. So is that it, then? The Greeks used to imagine that it was a sign from the gods to foretell war or heavy rain. Does it matter? Who was she? It is a common problem. Dennis was not so sure. We're on our way.",
+   "source_utts": [
+    "p231_405",
+    "p231_345",
+    "p231_416",
+    "p231_035",
+    "p231_379",
+    "p231_372",
+    "p231_177",
+    "p231_061",
+    "p231_015",
+    "p231_384",
+    "p231_205",
+    "p231_133",
+    "p231_471",
+    "p231_316"
+   ],
+   "duration_s": 29.895
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p231/ref_3.wav",
+   "text": "The Prime Minister has a huge regard for Mo.",
+   "source_utts": [
+    "p231_221"
+   ],
+   "duration_s": 2.595
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p231/ref_10.wav",
+   "text": "The result is called a patent. I've had the time of my life. It sounded like a bomb. You know the sort of thing. A win is a win.",
+   "source_utts": [
+    "p231_371",
+    "p231_268",
+    "p231_445",
+    "p231_189",
+    "p231_047"
+   ],
+   "duration_s": 9.996
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p231/ref_30.wav",
+   "text": "Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob. I remain a buyer of the shares. I couldn't really work outside Edinburgh. The Premier League has been a huge success. Crucially, though, United were still alive. But one was not enough. Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. You're a gambling man. I was just so determined. Disruption will be kept to a minimum.",
+   "source_utts": [
+    "p231_003",
+    "p231_415",
+    "p231_299",
+    "p231_031",
+    "p231_225",
+    "p231_179",
+    "p231_019",
+    "p231_134",
+    "p231_303",
+    "p231_308"
+   ],
+   "duration_s": 29.401
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p231_436",
+   "path": "data/processed/owners/vctk-p231/held_p231_436.wav",
+   "text": "There will be no excuses on Wednesday.",
+   "duration_s": 2.372
+  },
+  {
+   "utt_id": "p231_289",
+   "path": "data/processed/owners/vctk-p231/held_p231_289.wav",
+   "text": "She has fallen in love with Scotland, however.",
+   "duration_s": 2.367
+  },
+  {
+   "utt_id": "p231_414",
+   "path": "data/processed/owners/vctk-p231/held_p231_414.wav",
+   "text": "They are looking for profit.",
+   "duration_s": 1.601
+  },
+  {
+   "utt_id": "p231_474",
+   "path": "data/processed/owners/vctk-p231/held_p231_474.wav",
+   "text": "The casting of her husband was an accident.",
+   "duration_s": 2.342
+  },
+  {
+   "utt_id": "p231_040",
+   "path": "data/processed/owners/vctk-p231/held_p231_040.wav",
+   "text": "Last year, I was pretty bad.",
+   "duration_s": 1.888
+  },
+  {
+   "utt_id": "p231_284",
+   "path": "data/processed/owners/vctk-p231/held_p231_284.wav",
+   "text": "Blair also had a penalty.",
+   "duration_s": 1.964
+  },
+  {
+   "utt_id": "p231_152",
+   "path": "data/processed/owners/vctk-p231/held_p231_152.wav",
+   "text": "The point is raised again that evening at the Assembly Rooms.",
+   "duration_s": 2.942
+  },
+  {
+   "utt_id": "p231_465",
+   "path": "data/processed/owners/vctk-p231/held_p231_465.wav",
+   "text": "She has now been registered as disabled.",
+   "duration_s": 2.518
+  },
+  {
+   "utt_id": "p231_126",
+   "path": "data/processed/owners/vctk-p231/held_p231_126.wav",
+   "text": "It is too pretty, it is too small.",
+   "duration_s": 2.188
+  },
+  {
+   "utt_id": "p231_064",
+   "path": "data/processed/owners/vctk-p231/held_p231_064.wav",
+   "text": "It was a lovely experience.",
+   "duration_s": 1.643
+  },
+  {
+   "utt_id": "p231_256",
+   "path": "data/processed/owners/vctk-p231/held_p231_256.wav",
+   "text": "A thousand years ago the church was a powerful force in Europe.",
+   "duration_s": 3.351
+  },
+  {
+   "utt_id": "p231_020",
+   "path": "data/processed/owners/vctk-p231/held_p231_020.wav",
+   "text": "Many complicated ideas about the rainbow have been formed.",
+   "duration_s": 3.23
+  },
+  {
+   "utt_id": "p231_070",
+   "path": "data/processed/owners/vctk-p231/held_p231_070.wav",
+   "text": "This is an exciting new venture.",
+   "duration_s": 2.244
+  },
+  {
+   "utt_id": "p231_143",
+   "path": "data/processed/owners/vctk-p231/held_p231_143.wav",
+   "text": "Anyone can do the sums.",
+   "duration_s": 1.976
+  },
+  {
+   "utt_id": "p231_259",
+   "path": "data/processed/owners/vctk-p231/held_p231_259.wav",
+   "text": "It was the climax of the thing.",
+   "duration_s": 2.155
+  },
+  {
+   "utt_id": "p231_243",
+   "path": "data/processed/owners/vctk-p231/held_p231_243.wav",
+   "text": "Nato was not a love affair.",
+   "duration_s": 1.984
+  },
+  {
+   "utt_id": "p231_088",
+   "path": "data/processed/owners/vctk-p231/held_p231_088.wav",
+   "text": "He's been hit by it.",
+   "duration_s": 1.751
+  },
+  {
+   "utt_id": "p231_115",
+   "path": "data/processed/owners/vctk-p231/held_p231_115.wav",
+   "text": "January is a bad time of year.",
+   "duration_s": 2.069
+  },
+  {
+   "utt_id": "p231_408",
+   "path": "data/processed/owners/vctk-p231/held_p231_408.wav",
+   "text": "I should think so, too.",
+   "duration_s": 1.891
+  },
+  {
+   "utt_id": "p231_010",
+   "path": "data/processed/owners/vctk-p231/held_p231_010.wav",
+   "text": "People look, but no one ever finds it.",
+   "duration_s": 2.347
+  },
+  {
+   "utt_id": "p231_432",
+   "path": "data/processed/owners/vctk-p231/held_p231_432.wav",
+   "text": "I never had a childhood.",
+   "duration_s": 2.088
+  },
+  {
+   "utt_id": "p231_293",
+   "path": "data/processed/owners/vctk-p231/held_p231_293.wav",
+   "text": "This could be a mistake.",
+   "duration_s": 1.896
+  },
+  {
+   "utt_id": "p231_155",
+   "path": "data/processed/owners/vctk-p231/held_p231_155.wav",
+   "text": "The strong pound also took its toll.",
+   "duration_s": 2.397
+  },
+  {
+   "utt_id": "p231_286",
+   "path": "data/processed/owners/vctk-p231/held_p231_286.wav",
+   "text": "Frankly, we should all have such problems.",
+   "duration_s": 2.101
+  },
+  {
+   "utt_id": "p231_207",
+   "path": "data/processed/owners/vctk-p231/held_p231_207.wav",
+   "text": "You've caught a serial killer.",
+   "duration_s": 2.065
+  },
+  {
+   "utt_id": "p231_426",
+   "path": "data/processed/owners/vctk-p231/held_p231_426.wav",
+   "text": "My aim is a top six finish.",
+   "duration_s": 2.022
+  },
+  {
+   "utt_id": "p231_005",
+   "path": "data/processed/owners/vctk-p231/held_p231_005.wav",
+   "text": "She can scoop these things into three red bags, and we will go meet her Wednesday at the train station.",
+   "duration_s": 4.809
+  },
+  {
+   "utt_id": "p231_091",
+   "path": "data/processed/owners/vctk-p231/held_p231_091.wav",
+   "text": "But I know the course.",
+   "duration_s": 1.832
+  },
+  {
+   "utt_id": "p231_011",
+   "path": "data/processed/owners/vctk-p231/held_p231_011.wav",
+   "text": "When a man looks for something beyond his reach, his friends say he is looking for the pot of gold at the end of the rainbow.",
+   "duration_s": 5.699
+  },
+  {
+   "utt_id": "p231_380",
+   "path": "data/processed/owners/vctk-p231/held_p231_380.wav",
+   "text": "We will win the argument.",
+   "duration_s": 1.881
+  },
+  {
+   "utt_id": "p231_412",
+   "path": "data/processed/owners/vctk-p231/held_p231_412.wav",
+   "text": "I will always remember the horrible images.",
+   "duration_s": 2.178
+  },
+  {
+   "utt_id": "p231_050",
+   "path": "data/processed/owners/vctk-p231/held_p231_050.wav",
+   "text": "It is a symbolic concert.",
+   "duration_s": 1.552
+  },
+  {
+   "utt_id": "p231_138",
+   "path": "data/processed/owners/vctk-p231/held_p231_138.wav",
+   "text": "In this case, the farmer had actually given permission.",
+   "duration_s": 2.923
+  },
+  {
+   "utt_id": "p231_428",
+   "path": "data/processed/owners/vctk-p231/held_p231_428.wav",
+   "text": "Pupils were allowed home at lunchtime.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p231_265",
+   "path": "data/processed/owners/vctk-p231/held_p231_265.wav",
+   "text": "Do I think about them often?",
+   "duration_s": 2.089
+  },
+  {
+   "utt_id": "p231_393",
+   "path": "data/processed/owners/vctk-p231/held_p231_393.wav",
+   "text": "But we are very near.",
+   "duration_s": 1.59
+  },
+  {
+   "utt_id": "p231_396",
+   "path": "data/processed/owners/vctk-p231/held_p231_396.wav",
+   "text": "He put some colour into Scottish history.",
+   "duration_s": 2.533
+  },
+  {
+   "utt_id": "p231_028",
+   "path": "data/processed/owners/vctk-p231/held_p231_028.wav",
+   "text": "There was a rush of water.",
+   "duration_s": 1.804
+  },
+  {
+   "utt_id": "p231_464",
+   "path": "data/processed/owners/vctk-p231/held_p231_464.wav",
+   "text": "Driving has been the key.",
+   "duration_s": 1.781
+  },
+  {
+   "utt_id": "p231_013",
+   "path": "data/processed/owners/vctk-p231/held_p231_013.wav",
+   "text": "Some have accepted it as a miracle without physical explanation.",
+   "duration_s": 3.227
+  },
+  {
+   "utt_id": "p231_041",
+   "path": "data/processed/owners/vctk-p231/held_p231_041.wav",
+   "text": "Iain Duncan Smith is a decent man.",
+   "duration_s": 2.328
+  },
+  {
+   "utt_id": "p231_154",
+   "path": "data/processed/owners/vctk-p231/held_p231_154.wav",
+   "text": "A new school will be built.",
+   "duration_s": 2.019
+  },
+  {
+   "utt_id": "p231_037",
+   "path": "data/processed/owners/vctk-p231/held_p231_037.wav",
+   "text": "You must always attempt to raise the bar.",
+   "duration_s": 2.231
+  },
+  {
+   "utt_id": "p231_208",
+   "path": "data/processed/owners/vctk-p231/held_p231_208.wav",
+   "text": "I won't make an official complaint.",
+   "duration_s": 2.229
+  },
+  {
+   "utt_id": "p231_411",
+   "path": "data/processed/owners/vctk-p231/held_p231_411.wav",
+   "text": "After the match, do you?",
+   "duration_s": 1.695
+  },
+  {
+   "utt_id": "p231_135",
+   "path": "data/processed/owners/vctk-p231/held_p231_135.wav",
+   "text": "We must recognise that this outfit is unique.",
+   "duration_s": 2.574
+  },
+  {
+   "utt_id": "p231_442",
+   "path": "data/processed/owners/vctk-p231/held_p231_442.wav",
+   "text": "The people are the hero.",
+   "duration_s": 1.652
+  },
+  {
+   "utt_id": "p231_236",
+   "path": "data/processed/owners/vctk-p231/held_p231_236.wav",
+   "text": "Sadly, it sounds as if it is.",
+   "duration_s": 2.114
+  },
+  {
+   "utt_id": "p231_394",
+   "path": "data/processed/owners/vctk-p231/held_p231_394.wav",
+   "text": "That's as good as it gets.",
+   "duration_s": 1.889
+  },
+  {
+   "utt_id": "p231_099",
+   "path": "data/processed/owners/vctk-p231/held_p231_099.wav",
+   "text": "Two of the team became ill.",
+   "duration_s": 2.101
+  },
+  {
+   "utt_id": "p231_357",
+   "path": "data/processed/owners/vctk-p231/held_p231_357.wav",
+   "text": "Look at the Liberal Democrats.",
+   "duration_s": 1.922
+  },
+  {
+   "utt_id": "p231_331",
+   "path": "data/processed/owners/vctk-p231/held_p231_331.wav",
+   "text": "To beat the European champion is quite nice.",
+   "duration_s": 2.531
+  },
+  {
+   "utt_id": "p231_213",
+   "path": "data/processed/owners/vctk-p231/held_p231_213.wav",
+   "text": "We have an election in eight days.",
+   "duration_s": 2.2
+  },
+  {
+   "utt_id": "p231_107",
+   "path": "data/processed/owners/vctk-p231/held_p231_107.wav",
+   "text": "And does it?",
+   "duration_s": 1.486
+  },
+  {
+   "utt_id": "p231_388",
+   "path": "data/processed/owners/vctk-p231/held_p231_388.wav",
+   "text": "Instead, he was informed to join the line of creditors.",
+   "duration_s": 3.412
+  },
+  {
+   "utt_id": "p231_294",
+   "path": "data/processed/owners/vctk-p231/held_p231_294.wav",
+   "text": "Once again, they would be wrong.",
+   "duration_s": 2.273
+  },
+  {
+   "utt_id": "p231_421",
+   "path": "data/processed/owners/vctk-p231/held_p231_421.wav",
+   "text": "There is a solution, she believes.",
+   "duration_s": 2.137
+  },
+  {
+   "utt_id": "p231_363",
+   "path": "data/processed/owners/vctk-p231/held_p231_363.wav",
+   "text": "We live on an island.",
+   "duration_s": 1.674
+  },
+  {
+   "utt_id": "p231_378",
+   "path": "data/processed/owners/vctk-p231/held_p231_378.wav",
+   "text": "to have products for their needs.",
+   "duration_s": 1.772
+  },
+  {
+   "utt_id": "p231_078",
+   "path": "data/processed/owners/vctk-p231/held_p231_078.wav",
+   "text": "After five weeks the vehicle will be sold at auction.",
+   "duration_s": 2.908
+  }
+ ]
+}

@@ -1,0 +1,426 @@
+{
+ "owner_id": "vctk-p258",
+ "corpus": "vctk",
+ "speaker_id": "p258",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p258/enroll_gate.wav",
+   "text": "They will run a mile. The confidence is low, but it is a difficult thing to understand. Almost the day after the election, the battle lines were drawn. We have not given up hope. The move has provoked a mixed response. Brown is an interesting man, but he is not desperate. That's the day job. It's so awful. My Dad is a hero. If that's the case, he will struggle. Buckingham Palace said the appointment was a matter for the prince. They were fantastic.",
+   "source_utts": [
+    "p258_178",
+    "p258_304",
+    "p258_176",
+    "p258_051",
+    "p258_129",
+    "p258_271",
+    "p258_050",
+    "p258_282",
+    "p258_148",
+    "p258_172",
+    "p258_127",
+    "p258_315"
+   ],
+   "duration_s": 29.746
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p258/ref_3.wav",
+   "text": "There is no other solution to congestion in Edinburgh.",
+   "source_utts": [
+    "p258_316"
+   ],
+   "duration_s": 2.832
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p258/ref_10.wav",
+   "text": "We talk about Mr Michael Johnson, and he is awesome. He plans to call for an aid package from Mr Macdonald. We need to chat. I've been there.",
+   "source_utts": [
+    "p258_186",
+    "p258_103",
+    "p258_042",
+    "p258_177"
+   ],
+   "duration_s": 9.921
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p258/ref_30.wav",
+   "text": "Certainly, the Taliban regime is finished. I lost my head. People come into the Borders for the beauty of the background. It is not too late to get on board. They receive a high profile in the media. When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. A report is the first step in a criminal case in India. A Grampian Police spokesman said. His death was a tragic accident. I saw some good things.",
+   "source_utts": [
+    "p258_285",
+    "p258_162",
+    "p258_027",
+    "p258_163",
+    "p258_180",
+    "p258_006",
+    "p258_352",
+    "p258_212",
+    "p258_219",
+    "p258_353"
+   ],
+   "duration_s": 28.757
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p258_296",
+   "path": "data/processed/owners/vctk-p258/held_p258_296.wav",
+   "text": "The move was welcomed by the Roman Catholic Church in Scotland.",
+   "duration_s": 3.453
+  },
+  {
+   "utt_id": "p258_243",
+   "path": "data/processed/owners/vctk-p258/held_p258_243.wav",
+   "text": "It is linked to the row over proposed changes at Scottish Ballet.",
+   "duration_s": 4.197
+  },
+  {
+   "utt_id": "p258_091",
+   "path": "data/processed/owners/vctk-p258/held_p258_091.wav",
+   "text": "Children should be given the same amount of rights as adults.",
+   "duration_s": 3.126
+  },
+  {
+   "utt_id": "p258_099",
+   "path": "data/processed/owners/vctk-p258/held_p258_099.wav",
+   "text": "Now, though, he believes that the new formation has helped his form.",
+   "duration_s": 3.833
+  },
+  {
+   "utt_id": "p258_407",
+   "path": "data/processed/owners/vctk-p258/held_p258_407.wav",
+   "text": "We have not yet received a letter from the Irish.",
+   "duration_s": 2.72
+  },
+  {
+   "utt_id": "p258_038",
+   "path": "data/processed/owners/vctk-p258/held_p258_038.wav",
+   "text": "I was scared.",
+   "duration_s": 1.346
+  },
+  {
+   "utt_id": "p258_200",
+   "path": "data/processed/owners/vctk-p258/held_p258_200.wav",
+   "text": "A deadline is still essential.",
+   "duration_s": 2.054
+  },
+  {
+   "utt_id": "p258_348",
+   "path": "data/processed/owners/vctk-p258/held_p258_348.wav",
+   "text": "His contract was then not renewed.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p258_184",
+   "path": "data/processed/owners/vctk-p258/held_p258_184.wav",
+   "text": "We want to help them through it.",
+   "duration_s": 1.983
+  },
+  {
+   "utt_id": "p258_059",
+   "path": "data/processed/owners/vctk-p258/held_p258_059.wav",
+   "text": "We welcome the decision of Mr Byers.",
+   "duration_s": 2.526
+  },
+  {
+   "utt_id": "p258_192",
+   "path": "data/processed/owners/vctk-p258/held_p258_192.wav",
+   "text": "It's a commission, and it's for work, a year's work.",
+   "duration_s": 3.318
+  },
+  {
+   "utt_id": "p258_313",
+   "path": "data/processed/owners/vctk-p258/held_p258_313.wav",
+   "text": "We want to play at the worlds.",
+   "duration_s": 2.062
+  },
+  {
+   "utt_id": "p258_007",
+   "path": "data/processed/owners/vctk-p258/held_p258_007.wav",
+   "text": "The rainbow is a division of white light into many beautiful colors.",
+   "duration_s": 4.03
+  },
+  {
+   "utt_id": "p258_121",
+   "path": "data/processed/owners/vctk-p258/held_p258_121.wav",
+   "text": "I could see his desire for the job in his eyes.",
+   "duration_s": 2.83
+  },
+  {
+   "utt_id": "p258_307",
+   "path": "data/processed/owners/vctk-p258/held_p258_307.wav",
+   "text": "In performance, that quality can prove to be a challenge.",
+   "duration_s": 3.514
+  },
+  {
+   "utt_id": "p258_173",
+   "path": "data/processed/owners/vctk-p258/held_p258_173.wav",
+   "text": "It should be easy.",
+   "duration_s": 1.399
+  },
+  {
+   "utt_id": "p258_003",
+   "path": "data/processed/owners/vctk-p258/held_p258_003.wav",
+   "text": "Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+   "duration_s": 6.582
+  },
+  {
+   "utt_id": "p258_364",
+   "path": "data/processed/owners/vctk-p258/held_p258_364.wav",
+   "text": "It was fit for royalty.",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p258_331",
+   "path": "data/processed/owners/vctk-p258/held_p258_331.wav",
+   "text": "I am so upset.",
+   "duration_s": 1.644
+  },
+  {
+   "utt_id": "p258_320",
+   "path": "data/processed/owners/vctk-p258/held_p258_320.wav",
+   "text": "My body is clearly capable.",
+   "duration_s": 2.121
+  },
+  {
+   "utt_id": "p258_321",
+   "path": "data/processed/owners/vctk-p258/held_p258_321.wav",
+   "text": "Referees are easy targets.",
+   "duration_s": 2.253
+  },
+  {
+   "utt_id": "p258_160",
+   "path": "data/processed/owners/vctk-p258/held_p258_160.wav",
+   "text": "We try to keep it right.",
+   "duration_s": 1.866
+  },
+  {
+   "utt_id": "p258_298",
+   "path": "data/processed/owners/vctk-p258/held_p258_298.wav",
+   "text": "The home was now under new management.",
+   "duration_s": 2.391
+  },
+  {
+   "utt_id": "p258_272",
+   "path": "data/processed/owners/vctk-p258/held_p258_272.wav",
+   "text": "Our dispute is with the company, not the travelling public.",
+   "duration_s": 3.428
+  },
+  {
+   "utt_id": "p258_190",
+   "path": "data/processed/owners/vctk-p258/held_p258_190.wav",
+   "text": "I grew up listening to these people.",
+   "duration_s": 2.201
+  },
+  {
+   "utt_id": "p258_343",
+   "path": "data/processed/owners/vctk-p258/held_p258_343.wav",
+   "text": "There's no place to hide.",
+   "duration_s": 1.913
+  },
+  {
+   "utt_id": "p258_181",
+   "path": "data/processed/owners/vctk-p258/held_p258_181.wav",
+   "text": "We did everything by the book.",
+   "duration_s": 2.06
+  },
+  {
+   "utt_id": "p258_068",
+   "path": "data/processed/owners/vctk-p258/held_p258_068.wav",
+   "text": "The girls are so lucky to be alive.",
+   "duration_s": 2.241
+  },
+  {
+   "utt_id": "p258_166",
+   "path": "data/processed/owners/vctk-p258/held_p258_166.wav",
+   "text": "They thought they had found a home.",
+   "duration_s": 1.975
+  },
+  {
+   "utt_id": "p258_201",
+   "path": "data/processed/owners/vctk-p258/held_p258_201.wav",
+   "text": "We see the rapid reaction force as the way ahead.",
+   "duration_s": 2.933
+  },
+  {
+   "utt_id": "p258_102",
+   "path": "data/processed/owners/vctk-p258/held_p258_102.wav",
+   "text": "She has been shot.",
+   "duration_s": 1.675
+  },
+  {
+   "utt_id": "p258_135",
+   "path": "data/processed/owners/vctk-p258/held_p258_135.wav",
+   "text": "I am totally devoted to this job.",
+   "duration_s": 2.274
+  },
+  {
+   "utt_id": "p258_139",
+   "path": "data/processed/owners/vctk-p258/held_p258_139.wav",
+   "text": "Is that Titanic?",
+   "duration_s": 1.463
+  },
+  {
+   "utt_id": "p258_308",
+   "path": "data/processed/owners/vctk-p258/held_p258_308.wav",
+   "text": "Alex Smith has been a massive influence on my career as well.",
+   "duration_s": 3.709
+  },
+  {
+   "utt_id": "p258_344",
+   "path": "data/processed/owners/vctk-p258/held_p258_344.wav",
+   "text": "Tiger is the exception.",
+   "duration_s": 1.632
+  },
+  {
+   "utt_id": "p258_394",
+   "path": "data/processed/owners/vctk-p258/held_p258_394.wav",
+   "text": "This year I understood.",
+   "duration_s": 1.899
+  },
+  {
+   "utt_id": "p258_094",
+   "path": "data/processed/owners/vctk-p258/held_p258_094.wav",
+   "text": "But it was a pleasure.",
+   "duration_s": 1.391
+  },
+  {
+   "utt_id": "p258_246",
+   "path": "data/processed/owners/vctk-p258/held_p258_246.wav",
+   "text": "It is a policy which has the full support of the minister.",
+   "duration_s": 3.202
+  },
+  {
+   "utt_id": "p258_149",
+   "path": "data/processed/owners/vctk-p258/held_p258_149.wav",
+   "text": "The weather affected the other two games in Fife.",
+   "duration_s": 2.78
+  },
+  {
+   "utt_id": "p258_113",
+   "path": "data/processed/owners/vctk-p258/held_p258_113.wav",
+   "text": "I joined a group.",
+   "duration_s": 1.514
+  },
+  {
+   "utt_id": "p258_048",
+   "path": "data/processed/owners/vctk-p258/held_p258_048.wav",
+   "text": "I got a great response from the players, as I had expected.",
+   "duration_s": 3.451
+  },
+  {
+   "utt_id": "p258_384",
+   "path": "data/processed/owners/vctk-p258/held_p258_384.wav",
+   "text": "It is obvious that we are engaged in a war.",
+   "duration_s": 2.774
+  },
+  {
+   "utt_id": "p258_274",
+   "path": "data/processed/owners/vctk-p258/held_p258_274.wav",
+   "text": "It is the same in Sweden.",
+   "duration_s": 1.953
+  },
+  {
+   "utt_id": "p258_134",
+   "path": "data/processed/owners/vctk-p258/held_p258_134.wav",
+   "text": "My conscience is not clear.",
+   "duration_s": 2.026
+  },
+  {
+   "utt_id": "p258_309",
+   "path": "data/processed/owners/vctk-p258/held_p258_309.wav",
+   "text": "It wasn't just the character and energy of the playing.",
+   "duration_s": 3.304
+  },
+  {
+   "utt_id": "p258_167",
+   "path": "data/processed/owners/vctk-p258/held_p258_167.wav",
+   "text": "I always felt they played for me.",
+   "duration_s": 2.193
+  },
+  {
+   "utt_id": "p258_266",
+   "path": "data/processed/owners/vctk-p258/held_p258_266.wav",
+   "text": "It's all change on the music scene in Manchester.",
+   "duration_s": 2.901
+  },
+  {
+   "utt_id": "p258_335",
+   "path": "data/processed/owners/vctk-p258/held_p258_335.wav",
+   "text": "There was no option.",
+   "duration_s": 1.609
+  },
+  {
+   "utt_id": "p258_363",
+   "path": "data/processed/owners/vctk-p258/held_p258_363.wav",
+   "text": "That would help.",
+   "duration_s": 1.472
+  },
+  {
+   "utt_id": "p258_199",
+   "path": "data/processed/owners/vctk-p258/held_p258_199.wav",
+   "text": "But she might be.",
+   "duration_s": 1.421
+  },
+  {
+   "utt_id": "p258_081",
+   "path": "data/processed/owners/vctk-p258/held_p258_081.wav",
+   "text": "Every time I play I do not understand their reaction.",
+   "duration_s": 3.421
+  },
+  {
+   "utt_id": "p258_130",
+   "path": "data/processed/owners/vctk-p258/held_p258_130.wav",
+   "text": "The role was perfect for Russell.",
+   "duration_s": 1.952
+  },
+  {
+   "utt_id": "p258_295",
+   "path": "data/processed/owners/vctk-p258/held_p258_295.wav",
+   "text": "A new school will be built.",
+   "duration_s": 1.987
+  },
+  {
+   "utt_id": "p258_010",
+   "path": "data/processed/owners/vctk-p258/held_p258_010.wav",
+   "text": "People look, but no one ever finds it.",
+   "duration_s": 2.566
+  },
+  {
+   "utt_id": "p258_182",
+   "path": "data/processed/owners/vctk-p258/held_p258_182.wav",
+   "text": "The judges will give a ruling next Wednesday.",
+   "duration_s": 2.544
+  },
+  {
+   "utt_id": "p258_080",
+   "path": "data/processed/owners/vctk-p258/held_p258_080.wav",
+   "text": "We have other options.",
+   "duration_s": 2.056
+  },
+  {
+   "utt_id": "p258_237",
+   "path": "data/processed/owners/vctk-p258/held_p258_237.wav",
+   "text": "It's quite nice.",
+   "duration_s": 1.347
+  },
+  {
+   "utt_id": "p258_330",
+   "path": "data/processed/owners/vctk-p258/held_p258_330.wav",
+   "text": "Off with their heads.",
+   "duration_s": 1.526
+  },
+  {
+   "utt_id": "p258_196",
+   "path": "data/processed/owners/vctk-p258/held_p258_196.wav",
+   "text": "Is that success?",
+   "duration_s": 1.514
+  },
+  {
+   "utt_id": "p258_185",
+   "path": "data/processed/owners/vctk-p258/held_p258_185.wav",
+   "text": "It is a terrible loss.",
+   "duration_s": 1.813
+  }
+ ]
+}

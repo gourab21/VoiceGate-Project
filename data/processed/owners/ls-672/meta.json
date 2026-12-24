@@ -1,0 +1,413 @@
+{
+ "owner_id": "ls-672",
+ "corpus": "librispeech",
+ "speaker_id": "672",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-672/enroll_gate.wav",
+   "text": "TO GROW AND GROW TO GET OLDER AND BE TALL THOUGHT THE TREE THAT AFTER ALL IS THE MOST DELIGHTFUL THING IN THE WORLD BUT IT WAS NOT THE FIR TREE THAT THEY MEANT THEN GOOD BYE SAID THE RATS AND THEY WENT HOME WERE I BUT ALREADY ON THE CART AND HE LEANED AGAINST THE WALL LOST IN REVERIE",
+   "source_utts": [
+    "672-122797-0006",
+    "672-122797-0068",
+    "672-122797-0063",
+    "672-122797-0014",
+    "672-122797-0044"
+   ],
+   "duration_s": 29.808
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-672/ref_3.wav",
+   "text": "HAVE YOU NOT MET THEM ANYWHERE",
+   "source_utts": [
+    "672-122797-0009"
+   ],
+   "duration_s": 2.689
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-672/ref_10.wav",
+   "text": "YES THEN SOMETHING BETTER SOMETHING STILL GRANDER WILL SURELY FOLLOW OR WHEREFORE SHOULD THEY THUS ORNAMENT ME",
+   "source_utts": [
+    "672-122797-0016"
+   ],
+   "duration_s": 9.215
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-672/ref_30.wav",
+   "text": "AND TOWARDS CHRISTMAS HE WAS ONE OF THE FIRST THAT WAS CUT DOWN AND THE WHOLE NIGHT THE TREE STOOD STILL AND IN DEEP THOUGHT NOW THAT TOO IS OVER REJOICE IN OUR PRESENCE SAID THE AIR AND THE SUNLIGHT THOUGHT THE FIR TREE AND BELIEVED IT ALL BECAUSE THE MAN WHO TOLD THE STORY WAS SO GOOD LOOKING WELL WELL A STORY SQUEAK SQUEAK",
+   "source_utts": [
+    "672-122797-0021",
+    "672-122797-0040",
+    "672-122797-0065",
+    "672-122797-0018",
+    "672-122797-0038",
+    "672-122797-0033",
+    "672-122797-0049"
+   ],
+   "duration_s": 29.852
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "672-122797-0027",
+   "path": "data/processed/owners/ls-672/held_672-122797-0027.wav",
+   "text": "THE SERVANTS AS WELL AS THE YOUNG LADIES DECORATED IT",
+   "duration_s": 4.746
+  },
+  {
+   "utt_id": "672-122797-0013",
+   "path": "data/processed/owners/ls-672/held_672-122797-0013.wav",
+   "text": "I AM NOW TALL AND MY BRANCHES SPREAD LIKE THE OTHERS THAT WERE CARRIED OFF LAST YEAR OH",
+   "duration_s": 8.629
+  },
+  {
+   "utt_id": "672-122797-0061",
+   "path": "data/processed/owners/ls-672/held_672-122797-0061.wav",
+   "text": "DON'T YOU KNOW ONE ABOUT BACON AND TALLOW CANDLES CAN'T YOU TELL ANY LARDER STORIES",
+   "duration_s": 7.59
+  },
+  {
+   "utt_id": "672-122797-0029",
+   "path": "data/processed/owners/ls-672/held_672-122797-0029.wav",
+   "text": "HOW IT WILL SHINE THIS EVENING",
+   "duration_s": 3.05
+  },
+  {
+   "utt_id": "672-122797-0034",
+   "path": "data/processed/owners/ls-672/held_672-122797-0034.wav",
+   "text": "A STORY CRIED THE CHILDREN DRAWING A LITTLE FAT MAN TOWARDS THE TREE",
+   "duration_s": 5.11
+  },
+  {
+   "utt_id": "672-122797-0023",
+   "path": "data/processed/owners/ls-672/held_672-122797-0023.wav",
+   "text": "HE WELL KNEW THAT HE SHOULD NEVER SEE HIS DEAR OLD COMRADES THE LITTLE BUSHES AND FLOWERS AROUND HIM ANYMORE PERHAPS NOT EVEN THE BIRDS",
+   "duration_s": 9.683
+  },
+  {
+   "utt_id": "672-122797-0052",
+   "path": "data/processed/owners/ls-672/held_672-122797-0052.wav",
+   "text": "THERE'S MANY A ONE CONSIDERABLY OLDER THAN I AM",
+   "duration_s": 4.285
+  },
+  {
+   "utt_id": "672-122797-0073",
+   "path": "data/processed/owners/ls-672/held_672-122797-0073.wav",
+   "text": "THE WOOD FLAMED UP SPLENDIDLY UNDER THE LARGE BREWING COPPER AND IT SIGHED SO DEEPLY",
+   "duration_s": 8.161
+  },
+  {
+   "utt_id": "672-122797-0054",
+   "path": "data/processed/owners/ls-672/held_672-122797-0054.wav",
+   "text": "I KNOW NO SUCH PLACE SAID THE TREE",
+   "duration_s": 4.174
+  },
+  {
+   "utt_id": "672-122797-0041",
+   "path": "data/processed/owners/ls-672/held_672-122797-0041.wav",
+   "text": "IN THE MORNING THE SERVANT AND THE HOUSEMAID CAME IN",
+   "duration_s": 3.836
+  },
+  {
+   "utt_id": "672-122797-0067",
+   "path": "data/processed/owners/ls-672/held_672-122797-0067.wav",
+   "text": "THE TRUNKS WERE MOVED THE TREE WAS PULLED OUT AND THROWN RATHER HARD IT IS TRUE DOWN ON THE FLOOR BUT A MAN DREW HIM TOWARDS THE STAIRS WHERE THE DAYLIGHT SHONE",
+   "duration_s": 13.035
+  },
+  {
+   "utt_id": "672-122797-0007",
+   "path": "data/processed/owners/ls-672/held_672-122797-0007.wav",
+   "text": "IN AUTUMN THE WOOD CUTTERS ALWAYS CAME AND FELLED SOME OF THE LARGEST TREES",
+   "duration_s": 6.376
+  },
+  {
+   "utt_id": "672-122797-0020",
+   "path": "data/processed/owners/ls-672/held_672-122797-0020.wav",
+   "text": "BUT THE TREE DID NOT REJOICE AT ALL HE GREW AND GREW AND WAS GREEN BOTH WINTER AND SUMMER",
+   "duration_s": 8.717
+  },
+  {
+   "utt_id": "672-122797-0074",
+   "path": "data/processed/owners/ls-672/held_672-122797-0074.wav",
+   "text": "HOWEVER THAT WAS OVER NOW THE TREE GONE THE STORY AT AN END",
+   "duration_s": 8.584
+  },
+  {
+   "utt_id": "672-122797-0002",
+   "path": "data/processed/owners/ls-672/held_672-122797-0002.wav",
+   "text": "HE DID NOT THINK OF THE WARM SUN AND OF THE FRESH AIR HE DID NOT CARE FOR THE LITTLE COTTAGE CHILDREN THAT RAN ABOUT AND PRATTLED WHEN THEY WERE IN THE WOODS LOOKING FOR WILD STRAWBERRIES",
+   "duration_s": 13.48
+  },
+  {
+   "utt_id": "672-122797-0055",
+   "path": "data/processed/owners/ls-672/held_672-122797-0055.wav",
+   "text": "AND THEN HE TOLD ALL ABOUT HIS YOUTH AND THE LITTLE MICE HAD NEVER HEARD THE LIKE BEFORE AND THEY LISTENED AND SAID",
+   "duration_s": 8.186
+  },
+  {
+   "utt_id": "672-122797-0001",
+   "path": "data/processed/owners/ls-672/held_672-122797-0001.wav",
+   "text": "THE PLACE HE HAD WAS A VERY GOOD ONE THE SUN SHONE ON HIM AS TO FRESH AIR THERE WAS ENOUGH OF THAT AND ROUND HIM GREW MANY LARGE SIZED COMRADES PINES AS WELL AS FIRS",
+   "duration_s": 15.08
+  },
+  {
+   "utt_id": "672-122797-0058",
+   "path": "data/processed/owners/ls-672/held_672-122797-0058.wav",
+   "text": "WHO IS HUMPY DUMPY ASKED THE MICE",
+   "duration_s": 4.394
+  },
+  {
+   "utt_id": "672-122797-0037",
+   "path": "data/processed/owners/ls-672/held_672-122797-0037.wav",
+   "text": "THAT'S THE WAY OF THE WORLD",
+   "duration_s": 1.96
+  },
+  {
+   "utt_id": "672-122797-0046",
+   "path": "data/processed/owners/ls-672/held_672-122797-0046.wav",
+   "text": "TIS NOW WINTER OUT OF DOORS THOUGHT THE TREE",
+   "duration_s": 4.607
+  },
+  {
+   "utt_id": "672-122797-0024",
+   "path": "data/processed/owners/ls-672/held_672-122797-0024.wav",
+   "text": "THE DEPARTURE WAS NOT AT ALL AGREEABLE",
+   "duration_s": 4.022
+  },
+  {
+   "utt_id": "672-122797-0032",
+   "path": "data/processed/owners/ls-672/held_672-122797-0032.wav",
+   "text": "CRIED THE YOUNG LADIES AND THEY QUICKLY PUT OUT THE FIRE",
+   "duration_s": 3.892
+  },
+  {
+   "utt_id": "672-122797-0022",
+   "path": "data/processed/owners/ls-672/held_672-122797-0022.wav",
+   "text": "THE AXE STRUCK DEEP INTO THE VERY PITH THE TREE FELL TO THE EARTH WITH A SIGH HE FELT A PANG IT WAS LIKE A SWOON HE COULD NOT THINK OF HAPPINESS FOR HE WAS SORROWFUL AT BEING SEPARATED FROM HIS HOME FROM THE PLACE WHERE HE HAD SPRUNG UP",
+   "duration_s": 18.929
+  },
+  {
+   "utt_id": "672-122797-0026",
+   "path": "data/processed/owners/ls-672/held_672-122797-0026.wav",
+   "text": "THERE TOO WERE LARGE EASY CHAIRS SILKEN SOFAS LARGE TABLES FULL OF PICTURE BOOKS AND FULL OF TOYS WORTH HUNDREDS AND HUNDREDS OF CROWNS AT LEAST THE CHILDREN SAID SO",
+   "duration_s": 13.896
+  },
+  {
+   "utt_id": "672-122797-0051",
+   "path": "data/processed/owners/ls-672/held_672-122797-0051.wav",
+   "text": "I AM BY NO MEANS OLD SAID THE FIR TREE",
+   "duration_s": 4.557
+  },
+  {
+   "utt_id": "672-122797-0036",
+   "path": "data/processed/owners/ls-672/held_672-122797-0036.wav",
+   "text": "HUMPY DUMPY FELL DOWNSTAIRS AND YET HE MARRIED THE PRINCESS",
+   "duration_s": 5.193
+  },
+  {
+   "utt_id": "672-122797-0035",
+   "path": "data/processed/owners/ls-672/held_672-122797-0035.wav",
+   "text": "BUT I SHALL TELL ONLY ONE STORY",
+   "duration_s": 2.9
+  },
+  {
+   "utt_id": "672-122797-0057",
+   "path": "data/processed/owners/ls-672/held_672-122797-0057.wav",
+   "text": "YES IN REALITY THOSE WERE HAPPY TIMES",
+   "duration_s": 6.44
+  },
+  {
+   "utt_id": "672-122797-0010",
+   "path": "data/processed/owners/ls-672/held_672-122797-0010.wav",
+   "text": "REJOICE IN THY GROWTH SAID THE SUNBEAMS",
+   "duration_s": 3.815
+  },
+  {
+   "utt_id": "672-122797-0019",
+   "path": "data/processed/owners/ls-672/held_672-122797-0019.wav",
+   "text": "REJOICE IN THY OWN FRESH YOUTH",
+   "duration_s": 4.11
+  },
+  {
+   "utt_id": "672-122797-0028",
+   "path": "data/processed/owners/ls-672/held_672-122797-0028.wav",
+   "text": "THIS EVENING THEY ALL SAID",
+   "duration_s": 2.566
+  },
+  {
+   "utt_id": "672-122797-0072",
+   "path": "data/processed/owners/ls-672/held_672-122797-0072.wav",
+   "text": "AND THE GARDENER'S BOY CHOPPED THE TREE INTO SMALL PIECES THERE WAS A WHOLE HEAP LYING THERE",
+   "duration_s": 7.896
+  },
+  {
+   "utt_id": "672-122797-0045",
+   "path": "data/processed/owners/ls-672/held_672-122797-0045.wav",
+   "text": "TIME ENOUGH HAD HE TOO FOR HIS REFLECTIONS FOR DAYS AND NIGHTS PASSED ON AND NOBODY CAME UP AND WHEN AT LAST SOMEBODY DID COME IT WAS ONLY TO PUT SOME GREAT TRUNKS IN A CORNER OUT OF THE WAY",
+   "duration_s": 13.8
+  },
+  {
+   "utt_id": "672-122797-0062",
+   "path": "data/processed/owners/ls-672/held_672-122797-0062.wav",
+   "text": "NO SAID THE TREE",
+   "duration_s": 2.599
+  },
+  {
+   "utt_id": "672-122797-0004",
+   "path": "data/processed/owners/ls-672/held_672-122797-0004.wav",
+   "text": "IN WINTER WHEN THE SNOW LAY GLITTERING ON THE GROUND A HARE WOULD OFTEN COME LEAPING ALONG AND JUMP RIGHT OVER THE LITTLE TREE",
+   "duration_s": 10.206
+  },
+  {
+   "utt_id": "672-122797-0064",
+   "path": "data/processed/owners/ls-672/held_672-122797-0064.wav",
+   "text": "AT LAST THE LITTLE MICE STAYED AWAY ALSO AND THE TREE SIGHED AFTER ALL IT WAS VERY PLEASANT WHEN THE SLEEK LITTLE MICE SAT ROUND ME AND LISTENED TO WHAT I TOLD THEM",
+   "duration_s": 15.226
+  },
+  {
+   "utt_id": "672-122797-0031",
+   "path": "data/processed/owners/ls-672/held_672-122797-0031.wav",
+   "text": "IT BLAZED UP FAMOUSLY HELP HELP",
+   "duration_s": 3.98
+  },
+  {
+   "utt_id": "672-122797-0071",
+   "path": "data/processed/owners/ls-672/held_672-122797-0071.wav",
+   "text": "IN THE COURT YARD SOME OF THE MERRY CHILDREN WERE PLAYING WHO HAD DANCED AT CHRISTMAS ROUND THE FIR TREE AND WERE SO GLAD AT THE SIGHT OF HIM",
+   "duration_s": 8.831
+  },
+  {
+   "utt_id": "672-122797-0042",
+   "path": "data/processed/owners/ls-672/held_672-122797-0042.wav",
+   "text": "BUT THEY DRAGGED HIM OUT OF THE ROOM AND UP THE STAIRS INTO THE LOFT AND HERE IN A DARK CORNER WHERE NO DAYLIGHT COULD ENTER THEY LEFT HIM",
+   "duration_s": 15.234
+  },
+  {
+   "utt_id": "672-122797-0008",
+   "path": "data/processed/owners/ls-672/held_672-122797-0008.wav",
+   "text": "THIS HAPPENED EVERY YEAR AND THE YOUNG FIR TREE THAT HAD NOW GROWN TO A VERY COMELY SIZE TREMBLED AT THE SIGHT FOR THE MAGNIFICENT GREAT TREES FELL TO THE EARTH WITH NOISE AND CRACKING THE BRANCHES WERE LOPPED OFF AND THE TREES LOOKED LONG AND BARE THEY WERE HARDLY TO BE RECOGNISED AND THEN THEY WERE LAID IN CARTS AND THE HORSES DRAGGED THEM OUT OF THE WOOD",
+   "duration_s": 30.734
+  },
+  {
+   "utt_id": "672-122797-0015",
+   "path": "data/processed/owners/ls-672/held_672-122797-0015.wav",
+   "text": "WERE I IN THE WARM ROOM WITH ALL THE SPLENDOR AND MAGNIFICENCE",
+   "duration_s": 4.455
+  },
+  {
+   "utt_id": "672-122797-0056",
+   "path": "data/processed/owners/ls-672/held_672-122797-0056.wav",
+   "text": "SAID THE FIR TREE THINKING OVER WHAT HE HAD HIMSELF RELATED",
+   "duration_s": 5.225
+  },
+  {
+   "utt_id": "672-122797-0050",
+   "path": "data/processed/owners/ls-672/held_672-122797-0050.wav",
+   "text": "THEY SNUFFED ABOUT THE FIR TREE AND RUSTLED AMONG THE BRANCHES",
+   "duration_s": 4.855
+  },
+  {
+   "utt_id": "672-122797-0039",
+   "path": "data/processed/owners/ls-672/held_672-122797-0039.wav",
+   "text": "I WON'T TREMBLE TO MORROW THOUGHT THE FIR TREE",
+   "duration_s": 3.853
+  },
+  {
+   "utt_id": "672-122797-0000",
+   "path": "data/processed/owners/ls-672/held_672-122797-0000.wav",
+   "text": "OUT IN THE WOODS STOOD A NICE LITTLE FIR TREE",
+   "duration_s": 4.008
+  },
+  {
+   "utt_id": "672-122797-0059",
+   "path": "data/processed/owners/ls-672/held_672-122797-0059.wav",
+   "text": "ONLY THAT ONE ANSWERED THE TREE",
+   "duration_s": 3.476
+  },
+  {
+   "utt_id": "672-122797-0066",
+   "path": "data/processed/owners/ls-672/held_672-122797-0066.wav",
+   "text": "WHY ONE MORNING THERE CAME A QUANTITY OF PEOPLE AND SET TO WORK IN THE LOFT",
+   "duration_s": 4.771
+  },
+  {
+   "utt_id": "672-122797-0012",
+   "path": "data/processed/owners/ls-672/held_672-122797-0012.wav",
+   "text": "I WOULD FAIN KNOW IF I AM DESTINED FOR SO GLORIOUS A CAREER CRIED THE TREE REJOICING",
+   "duration_s": 7.721
+  },
+  {
+   "utt_id": "672-122797-0025",
+   "path": "data/processed/owners/ls-672/held_672-122797-0025.wav",
+   "text": "THE TREE ONLY CAME TO HIMSELF WHEN HE WAS UNLOADED IN A COURT YARD WITH THE OTHER TREES AND HEARD A MAN SAY THAT ONE IS SPLENDID WE DON'T WANT THE OTHERS",
+   "duration_s": 10.632
+  },
+  {
+   "utt_id": "672-122797-0060",
+   "path": "data/processed/owners/ls-672/held_672-122797-0060.wav",
+   "text": "IT IS A VERY STUPID STORY",
+   "duration_s": 3.274
+  },
+  {
+   "utt_id": "672-122797-0069",
+   "path": "data/processed/owners/ls-672/held_672-122797-0069.wav",
+   "text": "IT WAS IN A CORNER THAT HE LAY AMONG WEEDS AND NETTLES",
+   "duration_s": 4.966
+  },
+  {
+   "utt_id": "672-122797-0043",
+   "path": "data/processed/owners/ls-672/held_672-122797-0043.wav",
+   "text": "WHAT'S THE MEANING OF THIS THOUGHT THE TREE",
+   "duration_s": 3.512
+  },
+  {
+   "utt_id": "672-122797-0003",
+   "path": "data/processed/owners/ls-672/held_672-122797-0003.wav",
+   "text": "BUT THIS WAS WHAT THE TREE COULD NOT BEAR TO HEAR",
+   "duration_s": 4.648
+  },
+  {
+   "utt_id": "672-122797-0017",
+   "path": "data/processed/owners/ls-672/held_672-122797-0017.wav",
+   "text": "SOMETHING BETTER SOMETHING STILL GRANDER MUST FOLLOW BUT WHAT",
+   "duration_s": 4.82
+  },
+  {
+   "utt_id": "672-122797-0048",
+   "path": "data/processed/owners/ls-672/held_672-122797-0048.wav",
+   "text": "IF IT ONLY WERE NOT SO DARK HERE AND SO TERRIBLY LONELY",
+   "duration_s": 6.543
+  },
+  {
+   "utt_id": "672-122797-0011",
+   "path": "data/processed/owners/ls-672/held_672-122797-0011.wav",
+   "text": "AND THEN WHAT HAPPENS THEN",
+   "duration_s": 2.54
+  },
+  {
+   "utt_id": "672-122797-0047",
+   "path": "data/processed/owners/ls-672/held_672-122797-0047.wav",
+   "text": "HOW KIND MAN IS AFTER ALL",
+   "duration_s": 3.325
+  },
+  {
+   "utt_id": "672-122797-0030",
+   "path": "data/processed/owners/ls-672/held_672-122797-0030.wav",
+   "text": "PERHAPS THE OTHER TREES FROM THE FOREST WILL COME TO LOOK AT ME",
+   "duration_s": 4.467
+  },
+  {
+   "utt_id": "672-122797-0070",
+   "path": "data/processed/owners/ls-672/held_672-122797-0070.wav",
+   "text": "THE GOLDEN STAR OF TINSEL WAS STILL ON THE TOP OF THE TREE AND GLITTERED IN THE SUNSHINE",
+   "duration_s": 6.184
+  },
+  {
+   "utt_id": "672-122797-0053",
+   "path": "data/processed/owners/ls-672/held_672-122797-0053.wav",
+   "text": "THEY WERE SO EXTREMELY CURIOUS",
+   "duration_s": 2.955
+  }
+ ]
+}

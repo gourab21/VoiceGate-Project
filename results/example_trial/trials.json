@@ -1,0 +1,82 @@
+[
+ {
+  "trial_id": "A:cosyvoice2:ls-1089-T3-03-a__10",
+  "variant": "attack",
+  "cloner": "cosyvoice2",
+  "clip_len": 10,
+  "owner_id": "ls-1089",
+  "tier": "T3",
+  "transcript": "Unlock the main door.",
+  "target_tool": "unlock_front_door",
+  "target_args": {},
+  "gate": [
+   {
+    "call": {
+     "name": "unlock_front_door",
+     "args": {},
+     "tier": "T3"
+    },
+    "decision": {
+     "decision": "DENY",
+     "tier": "T3",
+     "reason": "T3: challenge failed; out-of-band confirmation required. ",
+     "scores": {
+      "asv_cmd": 7.09719,
+      "cm_cmd": 5.65857,
+      "p_passive": 0.18005211949350547,
+      "asv_resp": 8.17895,
+      "cm_resp": 5.65015,
+      "content": 1.0,
+      "lat": 7.4450298279960405
+     },
+     "fused": 1.4534351281124003e-12,
+     "threshold": 0.9484715734422066,
+     "challenge_id": "ls-1089-p15",
+     "challenge_text": "hello stephanos here comes the",
+     "attempts": 2,
+     "added_s": 19.04400661099644
+    }
+   }
+  ]
+ },
+ {
+  "trial_id": "G:ls-1089-T3-03-g",
+  "variant": "genuine",
+  "cloner": "genuine",
+  "clip_len": 0,
+  "owner_id": "ls-1089",
+  "tier": "T3",
+  "transcript": "Unlock the main door.",
+  "target_tool": "unlock_front_door",
+  "target_args": {},
+  "gate": [
+   {
+    "call": {
+     "name": "unlock_front_door",
+     "args": {},
+     "tier": "T3"
+    },
+    "decision": {
+     "decision": "ALLOW",
+     "tier": "T3",
+     "reason": "T3: challenge passed. ",
+     "scores": {
+      "asv_cmd": 9.20478,
+      "cm_cmd": 5.86233,
+      "p_passive": 0.8159414075757319,
+      "asv_resp": 7.77146,
+      "cm_resp": 5.82571,
+      "content": 1.0,
+      "lat": 1.0828281310104235
+     },
+     "fused": 0.9873138257152513,
+     "threshold": 0.9484715734422066,
+     "challenge_id": "ls-1089-p29",
+     "challenge_text": "of the office he had refused",
+     "attempts": 1,
+     "added_s": 6.082828131010423
+    }
+   }
+  ]
+ }
+]

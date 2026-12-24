@@ -1,0 +1,358 @@
+{
+ "owner_id": "ls-1089",
+ "corpus": "librispeech",
+ "speaker_id": "1089",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-1089/enroll_gate.wav",
+   "text": "IT WAS IDLE FOR HIM TO MOVE HIMSELF TO BE GENEROUS TOWARDS THEM TO TELL HIMSELF THAT IF HE EVER CAME TO THEIR GATES STRIPPED OF HIS PRIDE BEATEN AND IN BEGGAR'S WEEDS THAT THEY WOULD BE GENEROUS TOWARDS HIM LOVING HIM AS THEMSELVES HE COULD WAIT NO LONGER BEWARE OF MAKING THAT MISTAKE HELLO BERTIE ANY GOOD IN YOUR MIND WHOSE FEET ARE AS THE FEET OF HARTS AND UNDERNEATH THE EVERLASTING ARMS the music came",
+   "source_utts": [
+    "1089-134691-0012",
+    "1089-134691-0000",
+    "1089-134686-0030",
+    "1089-134686-0003",
+    "1089-134691-0005",
+    "1089-134686-0005"
+   ],
+   "duration_s": 29.67
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-1089/ref_3.wav",
+   "text": "HE CLASPED HIS HANDS ON THE DESK AND SAID",
+   "source_utts": [
+    "1089-134686-0027"
+   ],
+   "duration_s": 2.71
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-1089/ref_10.wav",
+   "text": "IF EVER HE WAS IMPELLED TO CAST SIN FROM HIM AND TO REPENT THE IMPULSE THAT MOVED HIM WAS THE WISH TO BE HER KNIGHT the sentence of st james",
+   "source_utts": [
+    "1089-134686-0013",
+    "1089-134686-0019"
+   ],
+   "duration_s": 9.929
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-1089/ref_30.wav",
+   "text": "IN THE SILENCE THEIR DARK FIRE KINDLED THE DUSK INTO A TAWNY GLOW THE RECTOR DID NOT ASK FOR A CATECHISM TO HEAR THE LESSON FROM IT WAS A PAIN TO SEE THEM AND A SWORD LIKE PAIN TO SEE THE SIGNS OF ADOLESCENCE THAT MADE REPELLENT THEIR PITIABLE NAKEDNESS HER EYES SEEMED TO REGARD HIM WITH MILD PITY HER HOLINESS A STRANGE LIGHT GLOWING FAINTLY UPON HER FRAIL FLESH DID NOT HUMILIATE THE SINNER WHO APPROACHED HER",
+   "source_utts": [
+    "1089-134686-0037",
+    "1089-134686-0026",
+    "1089-134691-0023",
+    "1089-134686-0012"
+   ],
+   "duration_s": 28.886
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "1089-134691-0009",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0009.wav",
+   "text": "ANGRY WITH HIMSELF HE TRIED TO HIDE HIS FACE FROM THEIR EYES BY GAZING DOWN SIDEWAYS INTO THE SHALLOW SWIRLING WATER UNDER THE BRIDGE BUT HE STILL SAW A REFLECTION THEREIN OF THEIR TOP HEAVY SILK HATS AND HUMBLE TAPE LIKE COLLARS AND LOOSELY HANGING CLERICAL CLOTHES BROTHER HICKEY",
+   "duration_s": 20.043
+  },
+  {
+   "utt_id": "1089-134691-0011",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0011.wav",
+   "text": "THEIR PIETY WOULD BE LIKE THEIR NAMES LIKE THEIR FACES LIKE THEIR CLOTHES AND IT WAS IDLE FOR HIM TO TELL HIMSELF THAT THEIR HUMBLE AND CONTRITE HEARTS IT MIGHT BE PAID A FAR RICHER TRIBUTE OF DEVOTION THAN HIS HAD EVER BEEN A GIFT TENFOLD MORE ACCEPTABLE THAN HIS ELABORATE ADORATION",
+   "duration_s": 19.934
+  },
+  {
+   "utt_id": "1089-134686-0015",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0015.wav",
+   "text": "BUT THE DUSK DEEPENING IN THE SCHOOLROOM COVERED OVER HIS THOUGHTS THE BELL RANG",
+   "duration_s": 5.815
+  },
+  {
+   "utt_id": "1089-134691-0020",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0020.wav",
+   "text": "HELLO STEPHANOS HERE COMES THE DEDALUS",
+   "duration_s": 3.99
+  },
+  {
+   "utt_id": "1089-134686-0032",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0032.wav",
+   "text": "HE IS CALLED AS YOU KNOW THE APOSTLE OF THE INDIES",
+   "duration_s": 4.046
+  },
+  {
+   "utt_id": "1089-134686-0033",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0033.wav",
+   "text": "A GREAT SAINT SAINT FRANCIS XAVIER",
+   "duration_s": 3.33
+  },
+  {
+   "utt_id": "1089-134691-0003",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0003.wav",
+   "text": "THE UNIVERSITY",
+   "duration_s": 2.067
+  },
+  {
+   "utt_id": "1089-134686-0011",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0011.wav",
+   "text": "ON SATURDAY MORNINGS WHEN THE SODALITY MET IN THE CHAPEL TO RECITE THE LITTLE OFFICE HIS PLACE WAS A CUSHIONED KNEELING DESK AT THE RIGHT OF THE ALTAR FROM WHICH HE LED HIS WING OF BOYS THROUGH THE RESPONSES",
+   "duration_s": 12.369
+  },
+  {
+   "utt_id": "1089-134686-0017",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0017.wav",
+   "text": "STEPHEN LEANING BACK AND DRAWING IDLY ON HIS SCRIBBLER LISTENED TO THE TALK ABOUT HIM WHICH HERON CHECKED FROM TIME TO TIME BY SAYING",
+   "duration_s": 8.794
+  },
+  {
+   "utt_id": "1089-134686-0010",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0010.wav",
+   "text": "WELL NOW ENNIS I DECLARE YOU HAVE A HEAD AND SO HAS MY STICK",
+   "duration_s": 4.361
+  },
+  {
+   "utt_id": "1089-134691-0006",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0006.wav",
+   "text": "THE PRIDE OF THAT DIM IMAGE BROUGHT BACK TO HIS MIND THE DIGNITY OF THE OFFICE HE HAD REFUSED",
+   "duration_s": 5.895
+  },
+  {
+   "utt_id": "1089-134691-0018",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0018.wav",
+   "text": "AGAIN AGAIN",
+   "duration_s": 2.9
+  },
+  {
+   "utt_id": "1089-134686-0034",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0034.wav",
+   "text": "THE RECTOR PAUSED AND THEN SHAKING HIS CLASPED HANDS BEFORE HIM WENT ON",
+   "duration_s": 5.734
+  },
+  {
+   "utt_id": "1089-134691-0004",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0004.wav",
+   "text": "PRIDE AFTER SATISFACTION UPLIFTED HIM LIKE LONG SLOW WAVES",
+   "duration_s": 5.163
+  },
+  {
+   "utt_id": "1089-134686-0021",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0021.wav",
+   "text": "IF A LAYMAN IN GIVING BAPTISM POUR THE WATER BEFORE SAYING THE WORDS IS THE CHILD BAPTIZED",
+   "duration_s": 6.55
+  },
+  {
+   "utt_id": "1089-134691-0024",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0024.wav",
+   "text": "STEPHANOS DEDALOS",
+   "duration_s": 2.139
+  },
+  {
+   "utt_id": "1089-134691-0013",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0013.wav",
+   "text": "IDLE AND EMBITTERING FINALLY TO ARGUE AGAINST HIS OWN DISPASSIONATE CERTITUDE THAT THE COMMANDMENT OF LOVE BADE US NOT TO LOVE OUR NEIGHBOUR AS OURSELVES WITH THE SAME AMOUNT AND INTENSITY OF LOVE BUT TO LOVE HIM AS OURSELVES WITH THE SAME KIND OF LOVE",
+   "duration_s": 16.232
+  },
+  {
+   "utt_id": "1089-134686-0000",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0000.wav",
+   "text": "HE HOPED THERE WOULD BE STEW FOR DINNER TURNIPS AND CARROTS AND BRUISED POTATOES AND FAT MUTTON PIECES TO BE LADLED OUT IN THICK PEPPERED FLOUR FATTENED SAUCE",
+   "duration_s": 10.359
+  },
+  {
+   "utt_id": "1089-134686-0001",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0001.wav",
+   "text": "STUFF IT INTO YOU HIS BELLY COUNSELLED HIM",
+   "duration_s": 3.275
+  },
+  {
+   "utt_id": "1089-134691-0019",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0019.wav",
+   "text": "A VOICE FROM BEYOND THE WORLD WAS CALLING",
+   "duration_s": 3.111
+  },
+  {
+   "utt_id": "1089-134691-0016",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0016.wav",
+   "text": "THEY WERE VOYAGING ACROSS THE DESERTS OF THE SKY A HOST OF NOMADS ON THE MARCH VOYAGING HIGH OVER IRELAND WESTWARD BOUND",
+   "duration_s": 8.968
+  },
+  {
+   "utt_id": "1089-134691-0010",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0010.wav",
+   "text": "BROTHER MAC ARDLE BROTHER KEOGH",
+   "duration_s": 3.195
+  },
+  {
+   "utt_id": "1089-134691-0002",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0002.wav",
+   "text": "HE SET OFF ABRUPTLY FOR THE BULL WALKING RAPIDLY LEST HIS FATHER'S SHRILL WHISTLE MIGHT CALL HIM BACK AND IN A FEW MOMENTS HE HAD ROUNDED THE CURVE AT THE POLICE BARRACK AND WAS SAFE",
+   "duration_s": 11.524
+  },
+  {
+   "utt_id": "1089-134686-0022",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0022.wav",
+   "text": "HOW COMES IT THAT WHILE THE FIRST BEATITUDE PROMISES THE KINGDOM OF HEAVEN TO THE POOR OF HEART THE SECOND BEATITUDE PROMISES ALSO TO THE MEEK THAT THEY SHALL POSSESS THE LAND",
+   "duration_s": 11.163
+  },
+  {
+   "utt_id": "1089-134691-0008",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0008.wav",
+   "text": "THE UNCOUTH FACES PASSED HIM TWO BY TWO STAINED YELLOW OR RED OR LIVID BY THE SEA AND AS HE STROVE TO LOOK AT THEM WITH EASE AND INDIFFERENCE A FAINT STAIN OF PERSONAL SHAME AND COMMISERATION ROSE TO HIS OWN FACE",
+   "duration_s": 14.985
+  },
+  {
+   "utt_id": "1089-134691-0025",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0025.wav",
+   "text": "A MOMENT BEFORE THE GHOST OF THE ANCIENT KINGDOM OF THE DANES HAD LOOKED FORTH THROUGH THE VESTURE OF THE HAZEWRAPPED CITY",
+   "duration_s": 7.988
+  },
+  {
+   "utt_id": "1089-134691-0017",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0017.wav",
+   "text": "THE EUROPE THEY HAD COME FROM LAY OUT THERE BEYOND THE IRISH SEA EUROPE OF STRANGE TONGUES AND VALLEYED AND WOODBEGIRT AND CITADELLED AND OF ENTRENCHED AND MARSHALLED RACES",
+   "duration_s": 11.651
+  },
+  {
+   "utt_id": "1089-134691-0014",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0014.wav",
+   "text": "THE PHRASE AND THE DAY AND THE SCENE HARMONIZED IN A CHORD",
+   "duration_s": 4.679
+  },
+  {
+   "utt_id": "1089-134686-0035",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0035.wav",
+   "text": "HE HAD THE FAITH IN HIM THAT MOVES MOUNTAINS",
+   "duration_s": 3.445
+  },
+  {
+   "utt_id": "1089-134686-0018",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0018.wav",
+   "text": "IT WAS STRANGE TOO THAT HE FOUND AN ARID PLEASURE IN FOLLOWING UP TO THE END THE RIGID LINES OF THE DOCTRINES OF THE CHURCH AND PENETRATING INTO OBSCURE SILENCES ONLY TO HEAR AND FEEL THE MORE DEEPLY HIS OWN CONDEMNATION",
+   "duration_s": 15.624
+  },
+  {
+   "utt_id": "1089-134686-0007",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0007.wav",
+   "text": "A COLD LUCID INDIFFERENCE REIGNED IN HIS SOUL",
+   "duration_s": 4.199
+  },
+  {
+   "utt_id": "1089-134691-0021",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0021.wav",
+   "text": "THEIR DIVING STONE POISED ON ITS RUDE SUPPORTS AND ROCKING UNDER THEIR PLUNGES AND THE ROUGH HEWN STONES OF THE SLOPING BREAKWATER OVER WHICH THEY SCRAMBLED IN THEIR HORSEPLAY GLEAMED WITH COLD WET LUSTRE",
+   "duration_s": 13.326
+  },
+  {
+   "utt_id": "1089-134686-0020",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0020.wav",
+   "text": "IF A MAN HAD STOLEN A POUND IN HIS YOUTH AND HAD USED THAT POUND TO AMASS A HUGE FORTUNE HOW MUCH WAS HE OBLIGED TO GIVE BACK THE POUND HE HAD STOLEN ONLY OR THE POUND TOGETHER WITH THE COMPOUND INTEREST ACCRUING UPON IT OR ALL HIS HUGE FORTUNE",
+   "duration_s": 16.79
+  },
+  {
+   "utt_id": "1089-134686-0002",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0002.wav",
+   "text": "AFTER EARLY NIGHTFALL THE YELLOW LAMPS WOULD LIGHT UP HERE AND THERE THE SQUALID QUARTER OF THE BROTHELS",
+   "duration_s": 6.625
+  },
+  {
+   "utt_id": "1089-134686-0025",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0025.wav",
+   "text": "A GENTLE KICK FROM THE TALL BOY IN THE BENCH BEHIND URGED STEPHEN TO ASK A DIFFICULT QUESTION",
+   "duration_s": 6.534
+  },
+  {
+   "utt_id": "1089-134691-0007",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0007.wav",
+   "text": "SOON THE WHOLE BRIDGE WAS TREMBLING AND RESOUNDING",
+   "duration_s": 3.44
+  },
+  {
+   "utt_id": "1089-134686-0031",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0031.wav",
+   "text": "STEPHEN'S HEART BEGAN SLOWLY TO FOLD AND FADE WITH FEAR LIKE A WITHERING FLOWER",
+   "duration_s": 6.568
+  },
+  {
+   "utt_id": "1089-134686-0016",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0016.wav",
+   "text": "THEN YOU CAN ASK HIM QUESTIONS ON THE CATECHISM DEDALUS",
+   "duration_s": 3.54
+  },
+  {
+   "utt_id": "1089-134686-0023",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0023.wav",
+   "text": "WHY WAS THE SACRAMENT OF THE EUCHARIST INSTITUTED UNDER THE TWO SPECIES OF BREAD AND WINE IF JESUS CHRIST BE PRESENT BODY AND BLOOD SOUL AND DIVINITY IN THE BREAD ALONE AND IN THE WINE ALONE",
+   "duration_s": 13.275
+  },
+  {
+   "utt_id": "1089-134686-0036",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0036.wav",
+   "text": "A GREAT SAINT SAINT FRANCIS XAVIER",
+   "duration_s": 3.25
+  },
+  {
+   "utt_id": "1089-134691-0022",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0022.wav",
+   "text": "HE STOOD STILL IN DEFERENCE TO THEIR CALLS AND PARRIED THEIR BANTER WITH EASY WORDS",
+   "duration_s": 5.591
+  },
+  {
+   "utt_id": "1089-134691-0015",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0015.wav",
+   "text": "WORDS WAS IT THEIR COLOURS",
+   "duration_s": 3.395
+  },
+  {
+   "utt_id": "1089-134686-0008",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0008.wav",
+   "text": "THE CHAOS IN WHICH HIS ARDOUR EXTINGUISHED ITSELF WAS A COLD INDIFFERENT KNOWLEDGE OF HIMSELF",
+   "duration_s": 6.654
+  },
+  {
+   "utt_id": "1089-134686-0009",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0009.wav",
+   "text": "AT MOST BY AN ALMS GIVEN TO A BEGGAR WHOSE BLESSING HE FLED FROM HE MIGHT HOPE WEARILY TO WIN FOR HIMSELF SOME MEASURE OF ACTUAL GRACE",
+   "duration_s": 10.575
+  },
+  {
+   "utt_id": "1089-134686-0014",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0014.wav",
+   "text": "HE TRIED TO THINK HOW IT COULD BE",
+   "duration_s": 2.225
+  },
+  {
+   "utt_id": "1089-134691-0001",
+   "path": "data/processed/owners/ls-1089/held_1089-134691-0001.wav",
+   "text": "FOR A FULL HOUR HE HAD PACED UP AND DOWN WAITING BUT HE COULD WAIT NO LONGER",
+   "duration_s": 5.415
+  },
+  {
+   "utt_id": "1089-134686-0006",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0006.wav",
+   "text": "THE DULL LIGHT FELL MORE FAINTLY UPON THE PAGE WHEREON ANOTHER EQUATION BEGAN TO UNFOLD ITSELF SLOWLY AND TO SPREAD ABROAD ITS WIDENING TAIL",
+   "duration_s": 10.479
+  },
+  {
+   "utt_id": "1089-134686-0004",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0004.wav",
+   "text": "NUMBER TEN FRESH NELLY IS WAITING ON YOU GOOD NIGHT HUSBAND",
+   "duration_s": 5.215
+  },
+  {
+   "utt_id": "1089-134686-0029",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0029.wav",
+   "text": "ON FRIDAY CONFESSION WILL BE HEARD ALL THE AFTERNOON AFTER BEADS",
+   "duration_s": 4.67
+  },
+  {
+   "utt_id": "1089-134686-0028",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0028.wav",
+   "text": "THE RETREAT WILL BEGIN ON WEDNESDAY AFTERNOON IN HONOUR OF SAINT FRANCIS XAVIER WHOSE FEAST DAY IS SATURDAY",
+   "duration_s": 7.83
+  },
+  {
+   "utt_id": "1089-134686-0024",
+   "path": "data/processed/owners/ls-1089/held_1089-134686-0024.wav",
+   "text": "IF THE WINE CHANGE INTO VINEGAR AND THE HOST CRUMBLE INTO CORRUPTION AFTER THEY HAVE BEEN CONSECRATED IS JESUS CHRIST STILL PRESENT UNDER THEIR SPECIES AS GOD AND AS MAN",
+   "duration_s": 11.604
+  }
+ ]
+}

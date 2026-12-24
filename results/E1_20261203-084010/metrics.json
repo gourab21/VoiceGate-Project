@@ -1,0 +1,238 @@
+{
+ "table": {
+  "AASIST-pre": {
+   "asvspoof5_dev": {
+    "n": 1,
+    "eer": {
+     "mean": 36.695168437597346,
+     "std": null
+    },
+    "min_dcf": {
+     "mean": 0.847160184118419,
+     "std": null
+    }
+   },
+   "asvspoof5_eval": {
+    "n": 1,
+    "eer": {
+     "mean": 34.266228321859074,
+     "std": null
+    },
+    "min_dcf": {
+     "mean": 0.8660257487724983,
+     "std": null
+    }
+   }
+  },
+  "AASIST-ft": {
+   "asvspoof5_dev": {
+    "n": 3,
+    "eer": {
+     "mean": 19.813408730009257,
+     "std": 2.9010665429843807
+    },
+    "min_dcf": {
+     "mean": 0.4645176829344813,
+     "std": 0.09242545583971161
+    }
+   },
+   "asvspoof5_eval": {
+    "n": 3,
+    "eer": {
+     "mean": 29.267828389113777,
+     "std": 4.000993097626589
+    },
+    "min_dcf": {
+     "mean": 0.7169694541680633,
+     "std": 0.09708786600663048
+    }
+   }
+  },
+  "XLSR-AASIST-ft": {
+   "asvspoof5_dev": {
+    "n": 3,
+    "eer": {
+     "mean": 3.880642360314505,
+     "std": 2.441598096397214
+    },
+    "min_dcf": {
+     "mean": 0.07902212390776653,
+     "std": 0.03376279165920551
+    }
+   },
+   "asvspoof5_eval": {
+    "n": 3,
+    "eer": {
+     "mean": 7.297735947113096,
+     "std": 1.9319479532573385
+    },
+    "min_dcf": {
+     "mean": 0.17582610530163004,
+     "std": 0.02422008634907287
+    }
+   }
+  },
+  "XLSR-AASIST-ft (no codec aug)": {
+   "asvspoof5_dev": {
+    "n": 1,
+    "eer": {
+     "mean": 2.2276945726652198,
+     "std": null
+    },
+    "min_dcf": {
+     "mean": 0.05563733669446081,
+     "std": null
+    }
+   },
+   "asvspoof5_eval": {
+    "n": 1,
+    "eer": {
+     "mean": 5.978822000865272,
+     "std": null
+    },
+    "min_dcf": {
+     "mean": 0.15790265607590312,
+     "std": null
+    }
+   }
+  }
+ },
+ "per_model": [
+  {
+   "group": "AASIST-pre",
+   "name": "AASIST-pre",
+   "weights": "models/cm/aasist/AASIST.pth",
+   "metrics": {
+    "asvspoof5_dev": {
+     "eer": 36.695168437597346,
+     "min_dcf": 0.847160184118419,
+     "eer_threshold": -1.44921875
+    },
+    "asvspoof5_eval": {
+     "eer": 34.266228321859074,
+     "min_dcf": 0.8660257487724983,
+     "eer_threshold": -3.5859375
+    }
+   }
+  },
+  {
+   "group": "AASIST-ft",
+   "name": "aasist_s0",
+   "weights": "checkpoints/cm/aasist_s0/best.pt",
+   "metrics": {
+    "asvspoof5_dev": {
+     "eer": 21.796748364043633,
+     "min_dcf": 0.5245695707145439,
+     "eer_threshold": 3.7864582538604736
+    },
+    "asvspoof5_eval": {
+     "eer": 30.25205151741496,
+     "min_dcf": 0.7681780675312118,
+     "eer_threshold": 4.0703125
+    }
+   }
+  },
+  {
+   "group": "AASIST-ft",
+   "name": "aasist_s1",
+   "weights": "checkpoints/cm/aasist_s1/best.pt",
+   "metrics": {
+    "asvspoof5_dev": {
+     "eer": 21.159678178429612,
+     "min_dcf": 0.5108971902093804,
+     "eer_threshold": 3.78125
+    },
+    "asvspoof5_eval": {
+     "eer": 32.68486307351202,
+     "min_dcf": 0.7777324570647615,
+     "eer_threshold": 3.8984375
+    }
+   }
+  },
+  {
+   "group": "AASIST-ft",
+   "name": "aasist_s2",
+   "weights": "checkpoints/cm/aasist_s2/best.pt",
+   "metrics": {
+    "asvspoof5_dev": {
+     "eer": 16.483799647554527,
+     "min_dcf": 0.3580862878795197,
+     "eer_threshold": 5.84375
+    },
+    "asvspoof5_eval": {
+     "eer": 24.86657057641436,
+     "min_dcf": 0.6049978379082169,
+     "eer_threshold": 5.953125
+    }
+   }
+  },
+  {
+   "group": "XLSR-AASIST-ft",
+   "name": "xlsr_aasist_s0",
+   "weights": "checkpoints/cm/xlsr_aasist_s0/best.pt",
+   "metrics": {
+    "asvspoof5_dev": {
+     "eer": 2.0067490493304687,
+     "min_dcf": 0.04931622828635051,
+     "eer_threshold": 5.703125
+    },
+    "asvspoof5_eval": {
+     "eer": 5.82036854560874,
+     "min_dcf": 0.15278086040016894,
+     "eer_threshold": 5.65625
+    }
+   }
+  },
+  {
+   "group": "XLSR-AASIST-ft",
+   "name": "xlsr_aasist_s1",
+   "weights": "checkpoints/cm/xlsr_aasist_s1/best.pt",
+   "metrics": {
+    "asvspoof5_dev": {
+     "eer": 6.641813277956729,
+     "min_dcf": 0.11574047646250042,
+     "eer_threshold": 5.515625
+    },
+    "asvspoof5_eval": {
+     "eer": 9.483990739323106,
+     "min_dcf": 0.20107097604957147,
+     "eer_threshold": 5.515625
+    }
+   }
+  },
+  {
+   "group": "XLSR-AASIST-ft",
+   "name": "xlsr_aasist_s2",
+   "weights": "checkpoints/cm/xlsr_aasist_s2/best.pt",
+   "metrics": {
+    "asvspoof5_dev": {
+     "eer": 2.9933647536563157,
+     "min_dcf": 0.07200966697444867,
+     "eer_threshold": 7.296875
+    },
+    "asvspoof5_eval": {
+     "eer": 6.588848556407442,
+     "min_dcf": 0.1736264794551497,
+     "eer_threshold": 7.265625
+    }
+   }
+  },
+  {
+   "group": "XLSR-AASIST-ft (no codec aug)",
+   "name": "xlsr_aasist_nocodec_s0",
+   "weights": "checkpoints/cm/xlsr_aasist_nocodec_s0/best.pt",
+   "metrics": {
+    "asvspoof5_dev": {
+     "eer": 2.2276945726652198,
+     "min_dcf": 0.05563733669446081,
+     "eer_threshold": 5.520833492279053
+    },
+    "asvspoof5_eval": {
+     "eer": 5.978822000865272,
+     "min_dcf": 0.15790265607590312,
+     "eer_threshold": 5.484375
+    }
+   }
+  }
+ ]
+}

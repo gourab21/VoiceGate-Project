@@ -1,0 +1,53 @@
+{
+ "llm_main": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "apache-2.0",
+  "path": "models/llm/qwen3-30b-a3b-awq",
+  "present": true,
+  "repo": "stelterlab/Qwen3-30B-A3B-Instruct-2507-AWQ",
+  "revision": "d1a5d0d183a72483152c37ebdb88d4a015a3c8ea",
+  "size_bytes": 16714389421
+ },
+ "asr": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "mit",
+  "path": "models/asr/faster-whisper-large-v3-turbo",
+  "present": true,
+  "repo": "deepdml/faster-whisper-large-v3-turbo-ct2",
+  "revision": "4df90f75321148c3a29a9e2351b7ddf8f5b115a8",
+  "size_bytes": 1621669956
+ },
+ "ecapa": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "apache-2.0",
+  "path": "models/asv/ecapa",
+  "present": true,
+  "repo": "speechbrain/spkrec-ecapa-voxceleb",
+  "revision": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
+  "size_bytes": 89133738
+ },
+ "wavlm_sv": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "mit (verify: no licence field on HF)",
+  "path": "models/asv/wavlm-sv",
+  "present": true,
+  "repo": "microsoft/wavlm-base-plus-sv",
+  "revision": "feb593a6c23c1cc3d9510425c29b0a14d2b07b1e",
+  "size_bytes": 404611134
+ },
+ "heldout": {
+  "repo": "ResembleAI/chatterbox",
+  "revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+  "licence": "MIT",
+  "path": "models/tts/heldout",
+  "present": true,
+  "removed": false,
+  "date": "2026-12-10",
+  "allow_patterns": null,
+  "size_bytes": null
+ }
+}

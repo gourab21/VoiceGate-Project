@@ -1,0 +1,426 @@
+{
+ "owner_id": "vctk-p333",
+ "corpus": "vctk",
+ "speaker_id": "p333",
+ "split": "dev",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p333/enroll_gate.wav",
+   "text": "Safety was also an issue. However, it's good to turn the page. They hold on for many years. It can't just be a cynical marketing exercise. Which means it matters. I've invented a village in East Lothian. Our idea is to make it entirely Irish. Peter, of course, refuses to conform. They certainly do not socialise. This process of attrition is expected to continue. This must be kept in total perspective.",
+   "source_utts": [
+    "p333_104",
+    "p333_142",
+    "p333_405",
+    "p333_422",
+    "p333_400",
+    "p333_217",
+    "p333_134",
+    "p333_048",
+    "p333_306",
+    "p333_220",
+    "p333_379"
+   ],
+   "duration_s": 29.539
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p333/ref_3.wav",
+   "text": "However, consumers may take a different view.",
+   "source_utts": [
+    "p333_299"
+   ],
+   "duration_s": 2.816
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p333/ref_10.wav",
+   "text": "By social devices, the two groups are coming together. They must be kept on the ground. Maybe he will act again. I haven't won the world title.",
+   "source_utts": [
+    "p333_353",
+    "p333_211",
+    "p333_103",
+    "p333_324"
+   ],
+   "duration_s": 9.867
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p333/ref_30.wav",
+   "text": "This is important for two reasons. However, the appeal judges rejected the argument. It separates the men from the boys. The days of empty promises are over. We have nothing to say about that. I don't know why you say goodbye. I would welcome a proper, public discussion on this issue. Arguably, they have already done it. Before the games it was pretty open. Have we not had the rainy season already? We still don't know.",
+   "source_utts": [
+    "p333_373",
+    "p333_251",
+    "p333_216",
+    "p333_114",
+    "p333_041",
+    "p333_423",
+    "p333_317",
+    "p333_281",
+    "p333_206",
+    "p333_389",
+    "p333_212"
+   ],
+   "duration_s": 29.871
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p333_150",
+   "path": "data/processed/owners/vctk-p333/held_p333_150.wav",
+   "text": "The Scots are great.",
+   "duration_s": 1.879
+  },
+  {
+   "utt_id": "p333_248",
+   "path": "data/processed/owners/vctk-p333/held_p333_248.wav",
+   "text": "It is a weakness, and not the only one.",
+   "duration_s": 2.606
+  },
+  {
+   "utt_id": "p333_224",
+   "path": "data/processed/owners/vctk-p333/held_p333_224.wav",
+   "text": "It could not be too high.",
+   "duration_s": 1.824
+  },
+  {
+   "utt_id": "p333_124",
+   "path": "data/processed/owners/vctk-p333/held_p333_124.wav",
+   "text": "He said it was the worst possible result.",
+   "duration_s": 2.541
+  },
+  {
+   "utt_id": "p333_367",
+   "path": "data/processed/owners/vctk-p333/held_p333_367.wav",
+   "text": "There was a great support all round the route.",
+   "duration_s": 2.542
+  },
+  {
+   "utt_id": "p333_417",
+   "path": "data/processed/owners/vctk-p333/held_p333_417.wav",
+   "text": "The Government, however, insists the company is not for sale.",
+   "duration_s": 3.414
+  },
+  {
+   "utt_id": "p333_033",
+   "path": "data/processed/owners/vctk-p333/held_p333_033.wav",
+   "text": "So now this series has had its day.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p333_398",
+   "path": "data/processed/owners/vctk-p333/held_p333_398.wav",
+   "text": "Anyway, she is playing a lesbian.",
+   "duration_s": 2.359
+  },
+  {
+   "utt_id": "p333_363",
+   "path": "data/processed/owners/vctk-p333/held_p333_363.wav",
+   "text": "With Pierre, you can never be sure.",
+   "duration_s": 2.477
+  },
+  {
+   "utt_id": "p333_199",
+   "path": "data/processed/owners/vctk-p333/held_p333_199.wav",
+   "text": "That certainly brought me back down to earth.",
+   "duration_s": 2.945
+  },
+  {
+   "utt_id": "p333_250",
+   "path": "data/processed/owners/vctk-p333/held_p333_250.wav",
+   "text": "There are two games to go after that.",
+   "duration_s": 2.382
+  },
+  {
+   "utt_id": "p333_046",
+   "path": "data/processed/owners/vctk-p333/held_p333_046.wav",
+   "text": "It does make a big difference.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p333_302",
+   "path": "data/processed/owners/vctk-p333/held_p333_302.wav",
+   "text": "A review of the decision is being sought.",
+   "duration_s": 2.733
+  },
+  {
+   "utt_id": "p333_368",
+   "path": "data/processed/owners/vctk-p333/held_p333_368.wav",
+   "text": "They should feel ashamed.",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p333_225",
+   "path": "data/processed/owners/vctk-p333/held_p333_225.wav",
+   "text": "How many cases have there been?",
+   "duration_s": 2.222
+  },
+  {
+   "utt_id": "p333_131",
+   "path": "data/processed/owners/vctk-p333/held_p333_131.wav",
+   "text": "I have been coming here for nine years.",
+   "duration_s": 2.305
+  },
+  {
+   "utt_id": "p333_027",
+   "path": "data/processed/owners/vctk-p333/held_p333_027.wav",
+   "text": "But who shot the president?",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p333_002",
+   "path": "data/processed/owners/vctk-p333/held_p333_002.wav",
+   "text": "Ask her to bring these things with her from the store.",
+   "duration_s": 3.4
+  },
+  {
+   "utt_id": "p333_049",
+   "path": "data/processed/owners/vctk-p333/held_p333_049.wav",
+   "text": "You can't give in to the vandals.",
+   "duration_s": 2.39
+  },
+  {
+   "utt_id": "p333_261",
+   "path": "data/processed/owners/vctk-p333/held_p333_261.wav",
+   "text": "The New Deal will constantly be improved.",
+   "duration_s": 2.837
+  },
+  {
+   "utt_id": "p333_291",
+   "path": "data/processed/owners/vctk-p333/held_p333_291.wav",
+   "text": "It is just too long since the war.",
+   "duration_s": 2.429
+  },
+  {
+   "utt_id": "p333_277",
+   "path": "data/processed/owners/vctk-p333/held_p333_277.wav",
+   "text": "Lord Levy said he started life with nothing.",
+   "duration_s": 3.116
+  },
+  {
+   "utt_id": "p333_386",
+   "path": "data/processed/owners/vctk-p333/held_p333_386.wav",
+   "text": "But there's no eye contact.",
+   "duration_s": 2.325
+  },
+  {
+   "utt_id": "p333_326",
+   "path": "data/processed/owners/vctk-p333/held_p333_326.wav",
+   "text": "It's fantastic to have finally won.",
+   "duration_s": 2.303
+  },
+  {
+   "utt_id": "p333_377",
+   "path": "data/processed/owners/vctk-p333/held_p333_377.wav",
+   "text": "It's been like that for ages, according to the guys.",
+   "duration_s": 3.232
+  },
+  {
+   "utt_id": "p333_410",
+   "path": "data/processed/owners/vctk-p333/held_p333_410.wav",
+   "text": "Officials say the city must achieve this.",
+   "duration_s": 2.71
+  },
+  {
+   "utt_id": "p333_010",
+   "path": "data/processed/owners/vctk-p333/held_p333_010.wav",
+   "text": "People look, but no one ever finds it.",
+   "duration_s": 2.487
+  },
+  {
+   "utt_id": "p333_409",
+   "path": "data/processed/owners/vctk-p333/held_p333_409.wav",
+   "text": "Home is in the Scottish Borders.",
+   "duration_s": 2.262
+  },
+  {
+   "utt_id": "p333_175",
+   "path": "data/processed/owners/vctk-p333/held_p333_175.wav",
+   "text": "He just carried on filming.",
+   "duration_s": 2.079
+  },
+  {
+   "utt_id": "p333_240",
+   "path": "data/processed/owners/vctk-p333/held_p333_240.wav",
+   "text": "We are all equal.",
+   "duration_s": 1.782
+  },
+  {
+   "utt_id": "p333_376",
+   "path": "data/processed/owners/vctk-p333/held_p333_376.wav",
+   "text": "You will not feel a thing.",
+   "duration_s": 1.912
+  },
+  {
+   "utt_id": "p333_346",
+   "path": "data/processed/owners/vctk-p333/held_p333_346.wav",
+   "text": "Tartan Day is not a Scottish event.",
+   "duration_s": 2.466
+  },
+  {
+   "utt_id": "p333_054",
+   "path": "data/processed/owners/vctk-p333/held_p333_054.wav",
+   "text": "My parents are exhausted.",
+   "duration_s": 2.115
+  },
+  {
+   "utt_id": "p333_005",
+   "path": "data/processed/owners/vctk-p333/held_p333_005.wav",
+   "text": "She can scoop these things into three red bags, and we will go meet her Wednesday at the train station.",
+   "duration_s": 5.704
+  },
+  {
+   "utt_id": "p333_108",
+   "path": "data/processed/owners/vctk-p333/held_p333_108.wav",
+   "text": "Clark is back on top form.",
+   "duration_s": 2.128
+  },
+  {
+   "utt_id": "p333_380",
+   "path": "data/processed/owners/vctk-p333/held_p333_380.wav",
+   "text": "All of the names are familiar to me.",
+   "duration_s": 2.532
+  },
+  {
+   "utt_id": "p333_231",
+   "path": "data/processed/owners/vctk-p333/held_p333_231.wav",
+   "text": "It's because they can't understand the language.",
+   "duration_s": 3.04
+  },
+  {
+   "utt_id": "p333_174",
+   "path": "data/processed/owners/vctk-p333/held_p333_174.wav",
+   "text": "It was large enough to fit the wall.",
+   "duration_s": 2.42
+  },
+  {
+   "utt_id": "p333_092",
+   "path": "data/processed/owners/vctk-p333/held_p333_092.wav",
+   "text": "John Prescott is John Prescott, as the prime minister would say.",
+   "duration_s": 3.819
+  },
+  {
+   "utt_id": "p333_146",
+   "path": "data/processed/owners/vctk-p333/held_p333_146.wav",
+   "text": "There is no sign of anyone being hurt.",
+   "duration_s": 2.651
+  },
+  {
+   "utt_id": "p333_284",
+   "path": "data/processed/owners/vctk-p333/held_p333_284.wav",
+   "text": "There is something in this.",
+   "duration_s": 1.973
+  },
+  {
+   "utt_id": "p333_269",
+   "path": "data/processed/owners/vctk-p333/held_p333_269.wav",
+   "text": "It was very frightened and dirty.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p333_336",
+   "path": "data/processed/owners/vctk-p333/held_p333_336.wav",
+   "text": "It should have a health warning - it is addictive.",
+   "duration_s": 2.902
+  },
+  {
+   "utt_id": "p333_387",
+   "path": "data/processed/owners/vctk-p333/held_p333_387.wav",
+   "text": "There was no energy behind it.",
+   "duration_s": 2.071
+  },
+  {
+   "utt_id": "p333_412",
+   "path": "data/processed/owners/vctk-p333/held_p333_412.wav",
+   "text": "I have not come in to take over.",
+   "duration_s": 2.371
+  },
+  {
+   "utt_id": "p333_308",
+   "path": "data/processed/owners/vctk-p333/held_p333_308.wav",
+   "text": "I think that could work to our advantage.",
+   "duration_s": 3.086
+  },
+  {
+   "utt_id": "p333_234",
+   "path": "data/processed/owners/vctk-p333/held_p333_234.wav",
+   "text": "Nobody can change it overnight, but you can make a start.",
+   "duration_s": 3.542
+  },
+  {
+   "utt_id": "p333_283",
+   "path": "data/processed/owners/vctk-p333/held_p333_283.wav",
+   "text": "It doesn't appear to be anything too serious.",
+   "duration_s": 2.986
+  },
+  {
+   "utt_id": "p333_419",
+   "path": "data/processed/owners/vctk-p333/held_p333_419.wav",
+   "text": "They were in good humour, too.",
+   "duration_s": 2.243
+  },
+  {
+   "utt_id": "p333_208",
+   "path": "data/processed/owners/vctk-p333/held_p333_208.wav",
+   "text": "He is only now regaining his confidence.",
+   "duration_s": 2.699
+  },
+  {
+   "utt_id": "p333_068",
+   "path": "data/processed/owners/vctk-p333/held_p333_068.wav",
+   "text": "John was a very nice man.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p333_349",
+   "path": "data/processed/owners/vctk-p333/held_p333_349.wav",
+   "text": "But, at the same time, they made you think about life.",
+   "duration_s": 3.05
+  },
+  {
+   "utt_id": "p333_294",
+   "path": "data/processed/owners/vctk-p333/held_p333_294.wav",
+   "text": "Insurance will be covered by the receiving galleries.",
+   "duration_s": 3.181
+  },
+  {
+   "utt_id": "p333_424",
+   "path": "data/processed/owners/vctk-p333/held_p333_424.wav",
+   "text": "Appointed general secretary last September.",
+   "duration_s": 3.24
+  },
+  {
+   "utt_id": "p333_375",
+   "path": "data/processed/owners/vctk-p333/held_p333_375.wav",
+   "text": "Public confidence was undermined by that terrible tragedy.",
+   "duration_s": 3.702
+  },
+  {
+   "utt_id": "p333_322",
+   "path": "data/processed/owners/vctk-p333/held_p333_322.wav",
+   "text": "This is my music.",
+   "duration_s": 1.803
+  },
+  {
+   "utt_id": "p333_392",
+   "path": "data/processed/owners/vctk-p333/held_p333_392.wav",
+   "text": "It is not a wish list.",
+   "duration_s": 1.954
+  },
+  {
+   "utt_id": "p333_198",
+   "path": "data/processed/owners/vctk-p333/held_p333_198.wav",
+   "text": "Edinburgh, in fact, was not included in the survey.",
+   "duration_s": 2.967
+  },
+  {
+   "utt_id": "p333_313",
+   "path": "data/processed/owners/vctk-p333/held_p333_313.wav",
+   "text": "I'm not blaming audiences.",
+   "duration_s": 2.326
+  },
+  {
+   "utt_id": "p333_031",
+   "path": "data/processed/owners/vctk-p333/held_p333_031.wav",
+   "text": "Some will be deployed on submarines.",
+   "duration_s": 2.947
+  }
+ ]
+}

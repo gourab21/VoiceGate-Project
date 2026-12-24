@@ -1,0 +1,412 @@
+{
+ "owner_id": "ls-2035",
+ "corpus": "librispeech",
+ "speaker_id": "2035",
+ "split": "dev",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-2035/enroll_gate.wav",
+   "text": "SHE WAS FOUR YEARS OLDER THAN I TO BE SURE AND HAD SEEN MORE OF THE WORLD BUT I WAS A BOY AND SHE WAS A GIRL AND I RESENTED HER PROTECTING MANNER I WHIRLED ROUND AND THERE ON ONE OF THOSE DRY GRAVEL BEDS WAS THE BIGGEST SNAKE I HAD EVER SEEN YES HOW MANY GRADUALLY RELIEF CAME TO ALL OF US IT SEEMED TO ME THAT HE DESPISED HIM FOR BEING SO SIMPLE AND DOCILE A BLACK DROVE CAME UP OVER THE HILL BEHIND THE WEDDING PARTY",
+   "source_utts": [
+    "2035-147960-0000",
+    "2035-147960-0005",
+    "2035-147961-0027",
+    "2035-147961-0015",
+    "2035-147961-0008",
+    "2035-147961-0020"
+   ],
+   "duration_s": 29.807
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-2035/ref_3.wav",
+   "text": "THEY WERE WITHIN A FEW MILES OF THEIR VILLAGE NOW",
+   "source_utts": [
+    "2035-147961-0026"
+   ],
+   "duration_s": 2.799
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-2035/ref_10.wav",
+   "text": "THE LITTLE HOUSE ON THE HILLSIDE WAS SO MUCH THE COLOR OF THE NIGHT THAT WE COULD NOT SEE IT AS WE CAME UP THE DRAW THERE ARE ONLY THREE SLEDGES LEFT HE WHISPERED",
+   "source_utts": [
+    "2035-147961-0004",
+    "2035-147961-0024"
+   ],
+   "duration_s": 9.773
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-2035/ref_30.wav",
+   "text": "THEY MADE ME THINK OF DEFEATED ARMIES RETREATING OR OF GHOSTS WHO WERE TRYING DESPERATELY TO GET IN FOR SHELTER AND THEN WENT MOANING ON PETER COULD GIVE NO VERY CLEAR ACCOUNT OF HIS TRANSACTIONS WITH CUTTER SAINT MOLING SURVIVED HIM THREE YEARS AND SAINT ADAMNAN SO INTIMATELY CONNECTED WITH HIS REIGN TEN YEARS SHE ASKED PETER TO WAIT A MOMENT AND WHEN SHE CAME BACK FROM THE KITCHEN SHE BROUGHT A BAG OF SANDWICHES AND DOUGHNUTS FOR US",
+   "source_utts": [
+    "2035-147961-0005",
+    "2035-147961-0001",
+    "2035-152373-0017",
+    "2035-147961-0002"
+   ],
+   "duration_s": 28.811
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "2035-147961-0040",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0040.wav",
+   "text": "THIS CABIN WAS HIS HERMITAGE UNTIL THE WINTER SNOWS PENNED HIM IN HIS CAVE",
+   "duration_s": 4.94
+  },
+  {
+   "utt_id": "2035-147961-0036",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0036.wav",
+   "text": "DURING THE AUCTION HE WENT ABOUT WITH HIS HEAD DOWN AND NEVER LIFTED HIS EYES",
+   "duration_s": 4.48
+  },
+  {
+   "utt_id": "2035-147960-0001",
+   "path": "data/processed/owners/ls-2035/held_2035-147960-0001.wav",
+   "text": "THIS CHANGE CAME ABOUT FROM AN ADVENTURE WE HAD TOGETHER",
+   "duration_s": 3.925
+  },
+  {
+   "utt_id": "2035-147961-0013",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0013.wav",
+   "text": "ANTONIA'S FATHER UNCOVERED ONE OF HIS LONG BONY LEGS AND RUBBED IT RHYTHMICALLY",
+   "duration_s": 4.968
+  },
+  {
+   "utt_id": "2035-147961-0037",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0037.wav",
+   "text": "EVERY ONE SAID PETER KISSED THE COW BEFORE SHE WAS LED AWAY BY HER NEW OWNER",
+   "duration_s": 4.791
+  },
+  {
+   "utt_id": "2035-147960-0004",
+   "path": "data/processed/owners/ls-2035/held_2035-147960-0004.wav",
+   "text": "IT WAS ON ONE OF THESE GRAVEL BEDS THAT I MET MY ADVENTURE",
+   "duration_s": 4.126
+  },
+  {
+   "utt_id": "2035-147961-0032",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0032.wav",
+   "text": "THE FIRST THING EITHER OF THEM NOTICED WAS A NEW SOUND THAT BROKE INTO THE CLEAR AIR LOUDER THAN THEY HAD EVER HEARD IT BEFORE THE BELL OF THE MONASTERY OF THEIR OWN VILLAGE RINGING FOR EARLY PRAYERS",
+   "duration_s": 13.784
+  },
+  {
+   "utt_id": "2035-147961-0023",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0023.wav",
+   "text": "THE ROAD WAS CLEAR AND WHITE AND THE GROOM'S THREE BLACKS WENT LIKE THE WIND",
+   "duration_s": 4.31
+  },
+  {
+   "utt_id": "2035-152373-0007",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0007.wav",
+   "text": "THE ONLY CONFLICTS THAT OCCURRED ON IRISH SOIL WITH A PICTISH OR AN ANGLO SAXON FORCE IF WE EXCEPT THOSE WHO FORMED A CONTINGENT OF CONGAL'S ARMY AT MOIRA OCCURRED IN THE TIME OF THE HOSPITABLE FINNACTA",
+   "duration_s": 12.864
+  },
+  {
+   "utt_id": "2035-147960-0015",
+   "path": "data/processed/owners/ls-2035/held_2035-147960-0015.wav",
+   "text": "OTTO WINKED AT ME",
+   "duration_s": 1.42
+  },
+  {
+   "utt_id": "2035-147961-0022",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0022.wav",
+   "text": "THE SHRIEKS THAT FOLLOWED MADE EVERYBODY SOBER",
+   "duration_s": 3.403
+  },
+  {
+   "utt_id": "2035-147961-0014",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0014.wav",
+   "text": "FROM OUR BENCH WE COULD SEE WHAT A HOLLOW CASE HIS BODY WAS",
+   "duration_s": 3.92
+  },
+  {
+   "utt_id": "2035-152373-0003",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0003.wav",
+   "text": "THE POETS OF SUCCEEDING AGES HAVE DWELT MUCH IN DETAIL ON THE OCCURRENCES OF THIS MEMORABLE DAY",
+   "duration_s": 6.339
+  },
+  {
+   "utt_id": "2035-147961-0038",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0038.wav",
+   "text": "THE LOSS OF HIS TWO FRIENDS HAD A DEPRESSING EFFECT UPON OLD MISTER SHIMERDA",
+   "duration_s": 4.639
+  },
+  {
+   "utt_id": "2035-147961-0031",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0031.wav",
+   "text": "PETER CROUCHING IN THE FRONT SEAT SAW NOTHING",
+   "duration_s": 3.54
+  },
+  {
+   "utt_id": "2035-147961-0034",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0034.wav",
+   "text": "WHEREVER THEY WENT THE STORY FOLLOWED THEM",
+   "duration_s": 2.761
+  },
+  {
+   "utt_id": "2035-147961-0028",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0028.wav",
+   "text": "TWENTY THIRTY ENOUGH",
+   "duration_s": 2.705
+  },
+  {
+   "utt_id": "2035-152373-0009",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0009.wav",
+   "text": "THE SAXONS OF KENT AND THE SOUTHERN KINGDOMS GENERALLY WERE CONVERTED BY MISSIONARIES FROM FRANCE OR ROME OR NATIVE PREACHERS OF THE FIRST OR SECOND CHRISTIAN GENERATION THOSE OF NORTHUMBRIA RECOGNISE AS THEIR APOSTLES SAINT AIDAN AND SAINT CUTHBERT TWO FATHERS FROM IONA",
+   "duration_s": 17.244
+  },
+  {
+   "utt_id": "2035-147961-0039",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0039.wav",
+   "text": "WHEN HE WAS OUT HUNTING HE USED TO GO INTO THE EMPTY LOG HOUSE AND SIT THERE BROODING",
+   "duration_s": 5.35
+  },
+  {
+   "utt_id": "2035-152373-0006",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0006.wav",
+   "text": "LASTLY THE ROYAL BROTHERS FELL THEMSELVES VICTIMS TO THE EPIDEMIC WHICH SO SADLY SIGNALIZES THEIR REIGN",
+   "duration_s": 7.624
+  },
+  {
+   "utt_id": "2035-147960-0008",
+   "path": "data/processed/owners/ls-2035/held_2035-147960-0008.wav",
+   "text": "A FAINT FETID SMELL CAME FROM HIM AND A THREAD OF GREEN LIQUID OOZED FROM HIS CRUSHED HEAD",
+   "duration_s": 6.21
+  },
+  {
+   "utt_id": "2035-152373-0014",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0014.wav",
+   "text": "SO SLOW AND PATIENT IS THE PROCESS BY WHICH CHRISTIANITY INFUSES ITSELF INTO THE SOCIAL LIFE OF A CONVERTED PEOPLE",
+   "duration_s": 7.274
+  },
+  {
+   "utt_id": "2035-152373-0008",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0008.wav",
+   "text": "AS LEADING TO THE MENTION OF OTHER INTERESTING EVENTS WE MUST SET THIS INROAD CLEARLY BEFORE THE READER",
+   "duration_s": 6.653
+  },
+  {
+   "utt_id": "2035-152373-0010",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0010.wav",
+   "text": "THE KINGDOM OF NORTHUMBRIA AS THE NAME IMPLIES EMBRACED NEARLY ALL THE COUNTRY FROM THE HUMBER TO THE PICTISH BORDER",
+   "duration_s": 7.556
+  },
+  {
+   "utt_id": "2035-147961-0030",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0030.wav",
+   "text": "PAVEL KNOCKED HIM OVER THE SIDE OF THE SLEDGE AND THREW THE GIRL AFTER HIM",
+   "duration_s": 3.85
+  },
+  {
+   "utt_id": "2035-147961-0011",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0011.wav",
+   "text": "QUICKLY IT WAS COVERED WITH BRIGHT RED SPOTS I THOUGHT I HAD NEVER SEEN ANY BLOOD SO BRIGHT",
+   "duration_s": 5.72
+  },
+  {
+   "utt_id": "2035-147961-0012",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0012.wav",
+   "text": "HE LAY PATIENTLY FIGHTING FOR BREATH LIKE A CHILD WITH CROUP",
+   "duration_s": 4.025
+  },
+  {
+   "utt_id": "2035-147961-0017",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0017.wav",
+   "text": "MISTER SHIMERDA WENT WITH HIM",
+   "duration_s": 2.01
+  },
+  {
+   "utt_id": "2035-147960-0016",
+   "path": "data/processed/owners/ls-2035/held_2035-147960-0016.wav",
+   "text": "A SNAKE OF HIS SIZE IN FIGHTING TRIM WOULD BE MORE THAN ANY BOY COULD HANDLE",
+   "duration_s": 4.851
+  },
+  {
+   "utt_id": "2035-147961-0016",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0016.wav",
+   "text": "WITHOUT A WORD PETER GOT UP AND LIT HIS LANTERN",
+   "duration_s": 3.253
+  },
+  {
+   "utt_id": "2035-152373-0015",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0015.wav",
+   "text": "HERE THE HOLY PRELATE OF FERNS MET HIM AND RELATED A VISION IN WHICH HE HAD BEEN INSTRUCTED TO DEMAND THE ABOLITION OF THE IMPOST",
+   "duration_s": 8.434
+  },
+  {
+   "utt_id": "2035-152373-0013",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0013.wav",
+   "text": "WHILE THE LIBERATED EXILES REJOICED ON THE PLAIN OF MEATH THE TENT OF THE ABBOT OF IONA WAS PITCHED ON THE RATH OF TARA A FACT WHICH WOULD SEEM TO INDICATE THAT ALREADY IN LITTLE MORE THAN A CENTURY SINCE THE INTERDICT HAD FALLEN ON IT THE EDIFICES WHICH MADE SO FINE A SHOW IN THE DAYS OF PATRICK WERE RUINED AND UNINHABITABLE",
+   "duration_s": 20.394
+  },
+  {
+   "utt_id": "2035-147961-0029",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0029.wav",
+   "text": "NOW HIS MIDDLE HORSE WAS BEING ALMOST DRAGGED BY THE OTHER TWO",
+   "duration_s": 3.654
+  },
+  {
+   "utt_id": "2035-152373-0001",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0001.wav",
+   "text": "THE ANCESTORS OF THE PRESENT PRETENDER CONGAL SURNAMED THE SQUINT EYED HAD TWICE RECEIVED AND CHERISHED THE LICENTIOUS BARDS WHEN UNDER THE BAN OF TARA AND HIS POPULARITY WITH THAT STILL POWERFUL ORDER WAS ONE PROP OF HIS AMBITION",
+   "duration_s": 16.594
+  },
+  {
+   "utt_id": "2035-152373-0004",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0004.wav",
+   "text": "LIKE THE TWO KINGS OF SPARTA THEY REIGNED JOINTLY DIVIDING BETWEEN THEM THE LABOURS AND CARES OF STATE",
+   "duration_s": 7.24
+  },
+  {
+   "utt_id": "2035-147960-0010",
+   "path": "data/processed/owners/ls-2035/held_2035-147960-0010.wav",
+   "text": "I EXPLAINED TO ANTONIA HOW THIS MEANT THAT HE WAS TWENTY FOUR YEARS OLD THAT HE MUST HAVE BEEN THERE WHEN WHITE MEN FIRST CAME LEFT ON FROM BUFFALO AND INDIAN TIMES",
+   "duration_s": 9.585
+  },
+  {
+   "utt_id": "2035-147961-0033",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0033.wav",
+   "text": "THEY WERE RUN OUT OF THEIR VILLAGE",
+   "duration_s": 1.945
+  },
+  {
+   "utt_id": "2035-147960-0006",
+   "path": "data/processed/owners/ls-2035/held_2035-147960-0006.wav",
+   "text": "I KNOW I AM JUST AWFUL JIM I WAS SO SCARED",
+   "duration_s": 3.239
+  },
+  {
+   "utt_id": "2035-147960-0014",
+   "path": "data/processed/owners/ls-2035/held_2035-147960-0014.wav",
+   "text": "HE COULD STAND RIGHT UP AND TALK TO YOU HE COULD DID HE FIGHT HARD",
+   "duration_s": 4.465
+  },
+  {
+   "utt_id": "2035-147961-0018",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0018.wav",
+   "text": "AFTER THE CEREMONY AT THE CHURCH THE PARTY WENT TO A DINNER GIVEN BY THE PARENTS OF THE BRIDE",
+   "duration_s": 5.546
+  },
+  {
+   "utt_id": "2035-147961-0003",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0003.wav",
+   "text": "WE LAY STILL AND DID NOT TALK",
+   "duration_s": 2.683
+  },
+  {
+   "utt_id": "2035-147960-0013",
+   "path": "data/processed/owners/ls-2035/held_2035-147960-0013.wav",
+   "text": "OTTO FUCHS WAS THE FIRST ONE WE MET",
+   "duration_s": 2.663
+  },
+  {
+   "utt_id": "2035-147961-0007",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0007.wav",
+   "text": "THE SHARP SMELL OF SPIRITS WENT THROUGH THE ROOM",
+   "duration_s": 3.1
+  },
+  {
+   "utt_id": "2035-147961-0025",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0025.wav",
+   "text": "AND THE WOLVES PAVEL ASKED ENOUGH ENOUGH FOR ALL OF US",
+   "duration_s": 5.448
+  },
+  {
+   "utt_id": "2035-147961-0009",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0009.wav",
+   "text": "THE SICK MAN RAGED AND SHOOK HIS FIST",
+   "duration_s": 2.799
+  },
+  {
+   "utt_id": "2035-147960-0007",
+   "path": "data/processed/owners/ls-2035/held_2035-147960-0007.wav",
+   "text": "I NEVER KNOW YOU WAS SO BRAVE JIM SHE WENT ON COMFORTINGLY",
+   "duration_s": 4.556
+  },
+  {
+   "utt_id": "2035-147960-0003",
+   "path": "data/processed/owners/ls-2035/held_2035-147960-0003.wav",
+   "text": "THERE HAD BEEN ANOTHER BLACK FROST THE NIGHT BEFORE AND THE AIR WAS CLEAR AND HEADY AS WINE",
+   "duration_s": 5.796
+  },
+  {
+   "utt_id": "2035-147960-0011",
+   "path": "data/processed/owners/ls-2035/held_2035-147960-0011.wav",
+   "text": "WE DECIDED THAT ANTONIA SHOULD RIDE DUDE HOME AND I WOULD WALK",
+   "duration_s": 4.336
+  },
+  {
+   "utt_id": "2035-152373-0012",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0012.wav",
+   "text": "NOW EVERY MISSIONARY THAT EVER WENT OUT FROM IONA HAD TAUGHT THAT TO REDUCE CHRISTIANS TO SLAVERY WAS WHOLLY INCONSISTENT WITH A BELIEF IN THE DOCTRINES OF THE GOSPEL",
+   "duration_s": 10.186
+  },
+  {
+   "utt_id": "2035-147961-0006",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0006.wav",
+   "text": "I COULD NOT TAKE MY EYES OFF THE MAN IN THE BED",
+   "duration_s": 2.719
+  },
+  {
+   "utt_id": "2035-152373-0002",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0002.wav",
+   "text": "IT IS PRETTY CLEAR ALSO THAT THE LAST RALLY OF DRUIDISM AGAINST CHRISTIANITY TOOK PLACE BEHIND HIS BANNER ON THE PLAIN OF MOIRA",
+   "duration_s": 9.264
+  },
+  {
+   "utt_id": "2035-152373-0000",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0000.wav",
+   "text": "THROUGHOUT THIS CENTURY THE POWER OF THE CHURCH WAS CONSTANTLY ON THE INCREASE AND IS VISIBLE IN MANY IMPORTANT CHANGES",
+   "duration_s": 7.799
+  },
+  {
+   "utt_id": "2035-147960-0002",
+   "path": "data/processed/owners/ls-2035/held_2035-147960-0002.wav",
+   "text": "ONE DAY WHEN I RODE OVER TO THE SHIMERDAS I FOUND ANTONIA STARTING OFF ON FOOT FOR RUSSIAN PETER'S HOUSE TO BORROW A SPADE AMBROSCH NEEDED",
+   "duration_s": 8.764
+  },
+  {
+   "utt_id": "2035-147961-0035",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0035.wav",
+   "text": "THEY WORKED IN CHICAGO DES MOINES FORT WAYNE BUT THEY WERE ALWAYS UNFORTUNATE",
+   "duration_s": 5.445
+  },
+  {
+   "utt_id": "2035-147961-0021",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0021.wav",
+   "text": "SOMETHING HAPPENED TO THE HINDMOST SLEDGE THE DRIVER LOST CONTROL HE WAS PROBABLY VERY DRUNK THE HORSES LEFT THE ROAD THE SLEDGE WAS CAUGHT IN A CLUMP OF TREES AND OVERTURNED",
+   "duration_s": 10.819
+  },
+  {
+   "utt_id": "2035-152373-0005",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0005.wav",
+   "text": "IT WAS THE SEASON WHEN THE ANCIENT SUN GOD HAD BEEN ACCUSTOMED TO RECEIVE HIS ANNUAL OBLATIONS AND WE CAN WELL BELIEVE THAT THOSE WHOSE HEARTS STILL TREMBLED AT THE NAME OF BEL MUST HAVE CONNECTED THE ECLIPSE AND THE PLAGUE WITH THE REVOLUTION IN THE NATIONAL WORSHIP AND THE OVERTHROW OF THE ANCIENT GODS ON THAT PLAIN OF PROSTRATION WHERE THEY HAD SO LONG RECEIVED THE HOMAGE OF AN ENTIRE PEOPLE",
+   "duration_s": 23.986
+  },
+  {
+   "utt_id": "2035-152373-0016",
+   "path": "data/processed/owners/ls-2035/held_2035-152373-0016.wav",
+   "text": "THE TRIBUTE WAS AT THIS PERIOD ENORMOUS FIFTEEN THOUSAND HEAD OF CATTLE ANNUALLY",
+   "duration_s": 6.578
+  },
+  {
+   "utt_id": "2035-147960-0012",
+   "path": "data/processed/owners/ls-2035/held_2035-147960-0012.wav",
+   "text": "I FOLLOWED WITH THE SPADE OVER MY SHOULDER DRAGGING MY SNAKE",
+   "duration_s": 4.211
+  },
+  {
+   "utt_id": "2035-147961-0010",
+   "path": "data/processed/owners/ls-2035/held_2035-147961-0010.wav",
+   "text": "HE SEEMED TO BE CURSING PEOPLE WHO HAD WRONGED HIM",
+   "duration_s": 2.91
+  },
+  {
+   "utt_id": "2035-147960-0009",
+   "path": "data/processed/owners/ls-2035/held_2035-147960-0009.wav",
+   "text": "LOOK TONY THAT'S HIS POISON I SAID",
+   "duration_s": 3.456
+  }
+ ]
+}

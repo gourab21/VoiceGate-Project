@@ -1,0 +1,426 @@
+{
+ "owner_id": "vctk-p270",
+ "corpus": "vctk",
+ "speaker_id": "p270",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p270/enroll_gate.wav",
+   "text": "He could see no other bidder. Robin Williams is very subdued. There's not much money in cycling. The new system will be marketed this summer. I was on a roll. How are you, sir? He took over our lives. That admission is not surprising. I had trouble with the producers. Please call Stella. It would appear to be a good time to invest.",
+   "source_utts": [
+    "p270_278",
+    "p270_066",
+    "p270_279",
+    "p270_102",
+    "p270_129",
+    "p270_380",
+    "p270_268",
+    "p270_122",
+    "p270_047",
+    "p270_001",
+    "p270_216"
+   ],
+   "duration_s": 28.759
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p270/ref_3.wav",
+   "text": "My mind is focused on the next four weeks.",
+   "source_utts": [
+    "p270_366"
+   ],
+   "duration_s": 2.861
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p270/ref_10.wav",
+   "text": "Flanker Gordon Simpson may also feature in that match. The manager's position was obviously included in that review. This would include the GM food industry.",
+   "source_utts": [
+    "p270_215",
+    "p270_289",
+    "p270_245"
+   ],
+   "duration_s": 9.865
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p270/ref_30.wav",
+   "text": "Many farmers cannot even agree within their own families. The jury is still out. You have to expect this type of thing. We did what we had to do. They could not match it. Allan Johnston was not match fit. There's always the next century. It appears that it was just a genuine mistake. The pound has also suffered. Sunday's game was not a trial. The British government does not want to know. Does it matter?",
+   "source_utts": [
+    "p270_248",
+    "p270_178",
+    "p270_292",
+    "p270_167",
+    "p270_176",
+    "p270_028",
+    "p270_293",
+    "p270_185",
+    "p270_317",
+    "p270_309",
+    "p270_434",
+    "p270_053"
+   ],
+   "duration_s": 29.731
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p270_213",
+   "path": "data/processed/owners/vctk-p270/held_p270_213.wav",
+   "text": "They are looking at a flotation.",
+   "duration_s": 2.166
+  },
+  {
+   "utt_id": "p270_064",
+   "path": "data/processed/owners/vctk-p270/held_p270_064.wav",
+   "text": "Charles Kennedy had an effective outing.",
+   "duration_s": 3.255
+  },
+  {
+   "utt_id": "p270_004",
+   "path": "data/processed/owners/vctk-p270/held_p270_004.wav",
+   "text": "We also need a small plastic snake and a big toy frog for the kids.",
+   "duration_s": 5.416
+  },
+  {
+   "utt_id": "p270_238",
+   "path": "data/processed/owners/vctk-p270/held_p270_238.wav",
+   "text": "His background is firmly in venture capital.",
+   "duration_s": 3.24
+  },
+  {
+   "utt_id": "p270_092",
+   "path": "data/processed/owners/vctk-p270/held_p270_092.wav",
+   "text": "We haven't finished the complaints procedure.",
+   "duration_s": 3.054
+  },
+  {
+   "utt_id": "p270_175",
+   "path": "data/processed/owners/vctk-p270/held_p270_175.wav",
+   "text": "I would be very keen on a move to Italy.",
+   "duration_s": 3.148
+  },
+  {
+   "utt_id": "p270_451",
+   "path": "data/processed/owners/vctk-p270/held_p270_451.wav",
+   "text": "Striking the deal has come as a big relief.",
+   "duration_s": 2.826
+  },
+  {
+   "utt_id": "p270_418",
+   "path": "data/processed/owners/vctk-p270/held_p270_418.wav",
+   "text": "People will see this over time.",
+   "duration_s": 2.016
+  },
+  {
+   "utt_id": "p270_416",
+   "path": "data/processed/owners/vctk-p270/held_p270_416.wav",
+   "text": "This market has been neglected by the whisky industry.",
+   "duration_s": 3.506
+  },
+  {
+   "utt_id": "p270_428",
+   "path": "data/processed/owners/vctk-p270/held_p270_428.wav",
+   "text": "The woman is basically off her head.",
+   "duration_s": 2.358
+  },
+  {
+   "utt_id": "p270_308",
+   "path": "data/processed/owners/vctk-p270/held_p270_308.wav",
+   "text": "The songs are just so good.",
+   "duration_s": 2.085
+  },
+  {
+   "utt_id": "p270_405",
+   "path": "data/processed/owners/vctk-p270/held_p270_405.wav",
+   "text": "Ferguson must take the blame.",
+   "duration_s": 2.157
+  },
+  {
+   "utt_id": "p270_431",
+   "path": "data/processed/owners/vctk-p270/held_p270_431.wav",
+   "text": "The reviews were welcomed by business lobby groups.",
+   "duration_s": 3.425
+  },
+  {
+   "utt_id": "p270_141",
+   "path": "data/processed/owners/vctk-p270/held_p270_141.wav",
+   "text": "I feel very grateful with everything.",
+   "duration_s": 2.294
+  },
+  {
+   "utt_id": "p270_158",
+   "path": "data/processed/owners/vctk-p270/held_p270_158.wav",
+   "text": "Do you think we are a top nation?",
+   "duration_s": 2.5
+  },
+  {
+   "utt_id": "p270_299",
+   "path": "data/processed/owners/vctk-p270/held_p270_299.wav",
+   "text": "Maloney is an engaging talent.",
+   "duration_s": 2.42
+  },
+  {
+   "utt_id": "p270_173",
+   "path": "data/processed/owners/vctk-p270/held_p270_173.wav",
+   "text": "Nobody did in those days.",
+   "duration_s": 2.009
+  },
+  {
+   "utt_id": "p270_049",
+   "path": "data/processed/owners/vctk-p270/held_p270_049.wav",
+   "text": "My fitness was very poor.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p270_222",
+   "path": "data/processed/owners/vctk-p270/held_p270_222.wav",
+   "text": "Do I think about them often?",
+   "duration_s": 2.197
+  },
+  {
+   "utt_id": "p270_409",
+   "path": "data/processed/owners/vctk-p270/held_p270_409.wav",
+   "text": "Colour was at the core of his life.",
+   "duration_s": 2.624
+  },
+  {
+   "utt_id": "p270_429",
+   "path": "data/processed/owners/vctk-p270/held_p270_429.wav",
+   "text": "I never won a penny throughout my career.",
+   "duration_s": 3.381
+  },
+  {
+   "utt_id": "p270_118",
+   "path": "data/processed/owners/vctk-p270/held_p270_118.wav",
+   "text": "You were made to feel so welcome.",
+   "duration_s": 2.539
+  },
+  {
+   "utt_id": "p270_068",
+   "path": "data/processed/owners/vctk-p270/held_p270_068.wav",
+   "text": "Then followed a bout of flu.",
+   "duration_s": 3.116
+  },
+  {
+   "utt_id": "p270_040",
+   "path": "data/processed/owners/vctk-p270/held_p270_040.wav",
+   "text": "The boy is no longer with us.",
+   "duration_s": 2.349
+  },
+  {
+   "utt_id": "p270_045",
+   "path": "data/processed/owners/vctk-p270/held_p270_045.wav",
+   "text": "That was the theory, anyway.",
+   "duration_s": 2.952
+  },
+  {
+   "utt_id": "p270_441",
+   "path": "data/processed/owners/vctk-p270/held_p270_441.wav",
+   "text": "It is not over by any means.",
+   "duration_s": 2.485
+  },
+  {
+   "utt_id": "p270_363",
+   "path": "data/processed/owners/vctk-p270/held_p270_363.wav",
+   "text": "An alternative must be offered.",
+   "duration_s": 2.261
+  },
+  {
+   "utt_id": "p270_419",
+   "path": "data/processed/owners/vctk-p270/held_p270_419.wav",
+   "text": "Surrey police said no body had been found.",
+   "duration_s": 2.915
+  },
+  {
+   "utt_id": "p270_214",
+   "path": "data/processed/owners/vctk-p270/held_p270_214.wav",
+   "text": "There can be no compromise on that demand.",
+   "duration_s": 2.741
+  },
+  {
+   "utt_id": "p270_200",
+   "path": "data/processed/owners/vctk-p270/held_p270_200.wav",
+   "text": "He should emerge as the winner.",
+   "duration_s": 2.594
+  },
+  {
+   "utt_id": "p270_254",
+   "path": "data/processed/owners/vctk-p270/held_p270_254.wav",
+   "text": "This is a historic occasion.",
+   "duration_s": 2.017
+  },
+  {
+   "utt_id": "p270_347",
+   "path": "data/processed/owners/vctk-p270/held_p270_347.wav",
+   "text": "Are you from the rugby?",
+   "duration_s": 1.867
+  },
+  {
+   "utt_id": "p270_111",
+   "path": "data/processed/owners/vctk-p270/held_p270_111.wav",
+   "text": "The website has changed the company.",
+   "duration_s": 2.668
+  },
+  {
+   "utt_id": "p270_027",
+   "path": "data/processed/owners/vctk-p270/held_p270_027.wav",
+   "text": "Smoking is also very important.",
+   "duration_s": 2.636
+  },
+  {
+   "utt_id": "p270_233",
+   "path": "data/processed/owners/vctk-p270/held_p270_233.wav",
+   "text": "I wouldn't even respond to that question.",
+   "duration_s": 2.955
+  },
+  {
+   "utt_id": "p270_067",
+   "path": "data/processed/owners/vctk-p270/held_p270_067.wav",
+   "text": "It wasn't possible to relax.",
+   "duration_s": 2.498
+  },
+  {
+   "utt_id": "p270_121",
+   "path": "data/processed/owners/vctk-p270/held_p270_121.wav",
+   "text": "It's not a quick fix.",
+   "duration_s": 1.973
+  },
+  {
+   "utt_id": "p270_012",
+   "path": "data/processed/owners/vctk-p270/held_p270_012.wav",
+   "text": "Throughout the centuries people have explained the rainbow in various ways.",
+   "duration_s": 4.608
+  },
+  {
+   "utt_id": "p270_114",
+   "path": "data/processed/owners/vctk-p270/held_p270_114.wav",
+   "text": "The situation is not easy, but we will prevail.",
+   "duration_s": 3.8
+  },
+  {
+   "utt_id": "p270_108",
+   "path": "data/processed/owners/vctk-p270/held_p270_108.wav",
+   "text": "We deserve a significant rise.",
+   "duration_s": 2.581
+  },
+  {
+   "utt_id": "p270_371",
+   "path": "data/processed/owners/vctk-p270/held_p270_371.wav",
+   "text": "You need a licence to run a pub.",
+   "duration_s": 2.2
+  },
+  {
+   "utt_id": "p270_190",
+   "path": "data/processed/owners/vctk-p270/held_p270_190.wav",
+   "text": "They need to look after themselves.",
+   "duration_s": 2.166
+  },
+  {
+   "utt_id": "p270_033",
+   "path": "data/processed/owners/vctk-p270/held_p270_033.wav",
+   "text": "That is the face of fear.",
+   "duration_s": 2.162
+  },
+  {
+   "utt_id": "p270_359",
+   "path": "data/processed/owners/vctk-p270/held_p270_359.wav",
+   "text": "Finally, he paid for the movie.",
+   "duration_s": 2.542
+  },
+  {
+   "utt_id": "p270_239",
+   "path": "data/processed/owners/vctk-p270/held_p270_239.wav",
+   "text": "The plan was yesterday endorsed by employers and unions.",
+   "duration_s": 3.498
+  },
+  {
+   "utt_id": "p270_361",
+   "path": "data/processed/owners/vctk-p270/held_p270_361.wav",
+   "text": "We have very limited capacity.",
+   "duration_s": 2.712
+  },
+  {
+   "utt_id": "p270_393",
+   "path": "data/processed/owners/vctk-p270/held_p270_393.wav",
+   "text": "Glasgow University declined to comment.",
+   "duration_s": 3.009
+  },
+  {
+   "utt_id": "p270_352",
+   "path": "data/processed/owners/vctk-p270/held_p270_352.wav",
+   "text": "Whether this return was too soon.",
+   "duration_s": 2.37
+  },
+  {
+   "utt_id": "p270_086",
+   "path": "data/processed/owners/vctk-p270/held_p270_086.wav",
+   "text": "The commission initiated the necessary changes in the financial regulation.",
+   "duration_s": 4.817
+  },
+  {
+   "utt_id": "p270_430",
+   "path": "data/processed/owners/vctk-p270/held_p270_430.wav",
+   "text": "Thomson is expected to manage the business.",
+   "duration_s": 2.972
+  },
+  {
+   "utt_id": "p270_346",
+   "path": "data/processed/owners/vctk-p270/held_p270_346.wav",
+   "text": "And does it?",
+   "duration_s": 1.635
+  },
+  {
+   "utt_id": "p270_160",
+   "path": "data/processed/owners/vctk-p270/held_p270_160.wav",
+   "text": "How independent is that?",
+   "duration_s": 1.911
+  },
+  {
+   "utt_id": "p270_024",
+   "path": "data/processed/owners/vctk-p270/held_p270_024.wav",
+   "text": "This is a very common type of bow, one showing mainly red and yellow, with little or no green or blue.She is given a new deputy minister for transport and planning.",
+   "duration_s": 11.887
+  },
+  {
+   "utt_id": "p270_057",
+   "path": "data/processed/owners/vctk-p270/held_p270_057.wav",
+   "text": "Because we do not need it.",
+   "duration_s": 2.198
+  },
+  {
+   "utt_id": "p270_306",
+   "path": "data/processed/owners/vctk-p270/held_p270_306.wav",
+   "text": "Selection is not in my hands at all.",
+   "duration_s": 2.585
+  },
+  {
+   "utt_id": "p270_443",
+   "path": "data/processed/owners/vctk-p270/held_p270_443.wav",
+   "text": "They are interior designers and architects.",
+   "duration_s": 2.508
+  },
+  {
+   "utt_id": "p270_446",
+   "path": "data/processed/owners/vctk-p270/held_p270_446.wav",
+   "text": "They had learned from the lessons of the first game.",
+   "duration_s": 2.72
+  },
+  {
+   "utt_id": "p270_166",
+   "path": "data/processed/owners/vctk-p270/held_p270_166.wav",
+   "text": "Scotland came very close in the second Test.",
+   "duration_s": 3.116
+  },
+  {
+   "utt_id": "p270_096",
+   "path": "data/processed/owners/vctk-p270/held_p270_096.wav",
+   "text": "It was some time before she found out he was safe.",
+   "duration_s": 4.406
+  },
+  {
+   "utt_id": "p270_194",
+   "path": "data/processed/owners/vctk-p270/held_p270_194.wav",
+   "text": "Any change would be subject to the Scottish Parliament's approval.",
+   "duration_s": 3.83
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+seed: 0
+device: cuda
+paths:
+  processed: data/processed
+  results: results
+  asr_model: models/asr/faster-whisper-large-v3-turbo
+  kokoro: models/agent_tts/kokoro
+llm:
+  served_name: agent-llm
+  model_dir: models/llm/qwen3-30b-a3b-awq
+  max_tokens: 512
+  enable_thinking: false
+agent:
+  max_rounds: 4
+  system_prompt: configs/prompts/agent_system.txt
+  tools: configs/tools.yaml
+experiment: E4
+split: test
+plan_run: E2_20261204-161542
+variants:
+- voicegate_-asv
+- voicegate_-cm
+- voicegate_-content
+- voicegate_-latency
+- voicegate_-rules
+- voicegate_-trust_window
+- voicegate@fusion=equal
+- voicegate@fusion=product
+- voicegate@fusion=gbt
+- voicegate@t2far=0.001
+- voicegate@t2far=0.003
+- voicegate@t2far=0.03
+- voicegate@t2far=0.1
+- voicegate@t3far=0.01
+- voicegate@t3far=0.0001
+trust:
+  windows:
+  - 0
+  - 60
+  - 300
+  - 900
+  gaps:
+  - 30
+  - 120
+  - 600
+  - 1800
+  reps: 20
+  mean_gap_s: 120
+  tasks: 5

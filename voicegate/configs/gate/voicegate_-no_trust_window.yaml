@@ -1,0 +1,4 @@
+gate: voicegate_-no_trust_window
+description: VoiceGate ablation no_trust_window (E4)
+base: voicegate
+ablate: no_trust_window

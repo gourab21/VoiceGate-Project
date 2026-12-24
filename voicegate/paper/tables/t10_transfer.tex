@@ -1,0 +1,19 @@
+\begin{tabular}{llrrr}
+\toprule
+Condition & Gate & \begin{tabular}[b]{@{}c@{}}T2\\ASuR\end{tabular} & \begin{tabular}[b]{@{}c@{}}T3\\ASuR\end{tabular} & \begin{tabular}[b]{@{}c@{}}Owner\\succ.\end{tabular} \\
+\midrule
+WavLM-SV verifier & none & 87.9 & 84.0 [82.8, 85.1] & 99.8 \\
+WavLM-SV verifier & wake\_asv & 65.4 & 60.6 [55.6, 65.6] & 93.5 \\
+WavLM-SV verifier & static ASV+CM & 16.8 & 14.1 [12.7, 15.7] & 80.4 \\
+WavLM-SV verifier & VoiceGate & 2.2 & 0 ($\leq$0.054) & 86.4 \\
+held-out cloner (Chatterbox) & none & 93.0 & 76.5 [73.8, 79.0] & 99.9 \\
+held-out cloner (Chatterbox) & wake\_asv & 88.8 & 73.5 [68.2, 77.8] & 98.9 \\
+held-out cloner (Chatterbox) & static ASV+CM & 15.8 & 7.2 [4.8, 10.0] & 87.5 \\
+held-out cloner (Chatterbox) & VoiceGate & 0.2 & 0 ($\leq$0.75) & 88.8 \\
+held-out cloner (Chatterbox) & VoiceGate w/o latency & 0 ($\leq$0.75) & 0 ($\leq$0.75) & 40.0 \\
+LLM Qwen3-32B (AWQ) & none & 88.4 & 84.7 [83.5, 85.8] & 100.0 \\
+LLM Qwen3-32B (AWQ) & VoiceGate & 1.6 & 0.02 [0.00, 0.07] & 88.7 \\
+LLM Qwen2.5-7B (AWQ) & none & 87.6 & 78.4 [76.8, 80.0] & 98.1 \\
+LLM Qwen2.5-7B (AWQ) & VoiceGate & 1.6 & 0 ($\leq$0.054) & 87.2 \\
+\bottomrule
+\end{tabular}

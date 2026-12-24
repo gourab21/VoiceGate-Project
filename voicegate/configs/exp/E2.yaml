@@ -1,0 +1,8 @@
+experiment: E2
+split: test                    # all reported numbers are on test owners
+gates: [none, wake_asv]
+cloners: [f5, xtts, cosyvoice2]
+clip_lens: [3, 10, 30]
+concurrency: 16
+limit: 0                       # 0 = all trials; otherwise the first N attack trials and N genuine trials
+asv_key: snorm

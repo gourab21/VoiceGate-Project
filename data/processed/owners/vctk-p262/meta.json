@@ -1,0 +1,424 @@
+{
+ "owner_id": "vctk-p262",
+ "corpus": "vctk",
+ "speaker_id": "p262",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p262/enroll_gate.wav",
+   "text": "Jim Wallace, the justice minister, acknowledged that prisoner numbers were a concern. We've made a couple of albums. He will address the nation this evening. That would help. They are good. The death toll included five children. The actual primary rainbow observed is said to be the effect of super-imposition of a number of bows. They were later discharged from hospital. It is a terrible loss. Who would have?",
+   "source_utts": [
+    "p262_225",
+    "p262_171",
+    "p262_285",
+    "p262_362",
+    "p262_388",
+    "p262_290",
+    "p262_022",
+    "p262_150",
+    "p262_234",
+    "p262_116"
+   ],
+   "duration_s": 29.895
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p262/ref_3.wav",
+   "text": "However, the following year the cancer returned.",
+   "source_utts": [
+    "p262_027"
+   ],
+   "duration_s": 2.973
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p262/ref_10.wav",
+   "text": "He had no enemies. People acted too quickly. It seems so long since I did the exams. Is Saddam a threat?",
+   "source_utts": [
+    "p262_049",
+    "p262_195",
+    "p262_130",
+    "p262_173"
+   ],
+   "duration_s": 9.76
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p262/ref_30.wav",
+   "text": "We were surprised to see the photograph. It will decide today whether he should be struck off the register. The letters are going out today. However, it's good to turn the page. They might be broken, but they are not defeated. It was an easy decision to come here. I felt very strongly that England should have it. I have a kind of love affair with Hollywood. It is a policy which has the full support of the minister. Then came the crunch.",
+   "source_utts": [
+    "p262_050",
+    "p262_323",
+    "p262_314",
+    "p262_381",
+    "p262_172",
+    "p262_270",
+    "p262_118",
+    "p262_134",
+    "p262_249",
+    "p262_090"
+   ],
+   "duration_s": 29.781
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p262_183",
+   "path": "data/processed/owners/vctk-p262/held_p262_183.wav",
+   "text": "They need to look after themselves.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p262_164",
+   "path": "data/processed/owners/vctk-p262/held_p262_164.wav",
+   "text": "It is not too late to get on board.",
+   "duration_s": 2.882
+  },
+  {
+   "utt_id": "p262_131",
+   "path": "data/processed/owners/vctk-p262/held_p262_131.wav",
+   "text": "Suddenly, the Fir Park side were in disarray.",
+   "duration_s": 3.413
+  },
+  {
+   "utt_id": "p262_098",
+   "path": "data/processed/owners/vctk-p262/held_p262_098.wav",
+   "text": "However, the intensive care unit at the Southern General Hospital was full.",
+   "duration_s": 4.528
+  },
+  {
+   "utt_id": "p262_224",
+   "path": "data/processed/owners/vctk-p262/held_p262_224.wav",
+   "text": "The track is currently covered in snow.",
+   "duration_s": 2.848
+  },
+  {
+   "utt_id": "p262_213",
+   "path": "data/processed/owners/vctk-p262/held_p262_213.wav",
+   "text": "I have wanted to buy one for the National Gallery.",
+   "duration_s": 3.432
+  },
+  {
+   "utt_id": "p262_231",
+   "path": "data/processed/owners/vctk-p262/held_p262_231.wav",
+   "text": "Half of young people had had contact with the police.",
+   "duration_s": 3.713
+  },
+  {
+   "utt_id": "p262_109",
+   "path": "data/processed/owners/vctk-p262/held_p262_109.wav",
+   "text": "Holyrood is just a part of the jigsaw.",
+   "duration_s": 2.942
+  },
+  {
+   "utt_id": "p262_329",
+   "path": "data/processed/owners/vctk-p262/held_p262_329.wav",
+   "text": "We are in the end game.",
+   "duration_s": 2.04
+  },
+  {
+   "utt_id": "p262_187",
+   "path": "data/processed/owners/vctk-p262/held_p262_187.wav",
+   "text": "Suddenly, the rugby world had changed.",
+   "duration_s": 3.059
+  },
+  {
+   "utt_id": "p262_279",
+   "path": "data/processed/owners/vctk-p262/held_p262_279.wav",
+   "text": "It is not a process which can be completed overnight.",
+   "duration_s": 3.49
+  },
+  {
+   "utt_id": "p262_229",
+   "path": "data/processed/owners/vctk-p262/held_p262_229.wav",
+   "text": "It's that kind of place.",
+   "duration_s": 2.296
+  },
+  {
+   "utt_id": "p262_206",
+   "path": "data/processed/owners/vctk-p262/held_p262_206.wav",
+   "text": "But I am a worried man.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p262_219",
+   "path": "data/processed/owners/vctk-p262/held_p262_219.wav",
+   "text": "We have not given up hope.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p262_296",
+   "path": "data/processed/owners/vctk-p262/held_p262_296.wav",
+   "text": "It is a vote of confidence in the skills in Scotland.",
+   "duration_s": 3.367
+  },
+  {
+   "utt_id": "p262_135",
+   "path": "data/processed/owners/vctk-p262/held_p262_135.wav",
+   "text": "It would be a last resort.",
+   "duration_s": 2.085
+  },
+  {
+   "utt_id": "p262_242",
+   "path": "data/processed/owners/vctk-p262/held_p262_242.wav",
+   "text": "A change in that position would require a decision by the council.",
+   "duration_s": 3.947
+  },
+  {
+   "utt_id": "p262_324",
+   "path": "data/processed/owners/vctk-p262/held_p262_324.wav",
+   "text": "The problems began a long time ago.",
+   "duration_s": 2.579
+  },
+  {
+   "utt_id": "p262_074",
+   "path": "data/processed/owners/vctk-p262/held_p262_074.wav",
+   "text": "I've not thought about it.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p262_142",
+   "path": "data/processed/owners/vctk-p262/held_p262_142.wav",
+   "text": "Charles Gordon, leader of Glasgow City Council declined to comment.",
+   "duration_s": 4.37
+  },
+  {
+   "utt_id": "p262_159",
+   "path": "data/processed/owners/vctk-p262/held_p262_159.wav",
+   "text": "As, indeed, they would be.",
+   "duration_s": 2.265
+  },
+  {
+   "utt_id": "p262_070",
+   "path": "data/processed/owners/vctk-p262/held_p262_070.wav",
+   "text": "Then followed a bout of flu.",
+   "duration_s": 2.303
+  },
+  {
+   "utt_id": "p262_308",
+   "path": "data/processed/owners/vctk-p262/held_p262_308.wav",
+   "text": "They should be swept away.",
+   "duration_s": 1.995
+  },
+  {
+   "utt_id": "p262_241",
+   "path": "data/processed/owners/vctk-p262/held_p262_241.wav",
+   "text": "In fact, it is deeply unpleasant.",
+   "duration_s": 2.626
+  },
+  {
+   "utt_id": "p262_120",
+   "path": "data/processed/owners/vctk-p262/held_p262_120.wav",
+   "text": "They keep the atmosphere in mind.",
+   "duration_s": 2.47
+  },
+  {
+   "utt_id": "p262_004",
+   "path": "data/processed/owners/vctk-p262/held_p262_004.wav",
+   "text": "We also need a small plastic snake and a big toy frog for the kids.",
+   "duration_s": 4.575
+  },
+  {
+   "utt_id": "p262_144",
+   "path": "data/processed/owners/vctk-p262/held_p262_144.wav",
+   "text": "Mr Blair had done well.",
+   "duration_s": 2.329
+  },
+  {
+   "utt_id": "p262_086",
+   "path": "data/processed/owners/vctk-p262/held_p262_086.wav",
+   "text": "Today I couldn't run on it.",
+   "duration_s": 2.094
+  },
+  {
+   "utt_id": "p262_377",
+   "path": "data/processed/owners/vctk-p262/held_p262_377.wav",
+   "text": "Mentally, you have to be tough.",
+   "duration_s": 2.308
+  },
+  {
+   "utt_id": "p262_294",
+   "path": "data/processed/owners/vctk-p262/held_p262_294.wav",
+   "text": "Well, he can do it.",
+   "duration_s": 1.623
+  },
+  {
+   "utt_id": "p262_325",
+   "path": "data/processed/owners/vctk-p262/held_p262_325.wav",
+   "text": "My body is clearly capable.",
+   "duration_s": 2.478
+  },
+  {
+   "utt_id": "p262_283",
+   "path": "data/processed/owners/vctk-p262/held_p262_283.wav",
+   "text": "I saw it at a ruck.",
+   "duration_s": 1.955
+  },
+  {
+   "utt_id": "p262_374",
+   "path": "data/processed/owners/vctk-p262/held_p262_374.wav",
+   "text": "Now, suddenly, we have this new landscape.",
+   "duration_s": 3.234
+  },
+  {
+   "utt_id": "p262_211",
+   "path": "data/processed/owners/vctk-p262/held_p262_211.wav",
+   "text": "I had decided to quit the show.",
+   "duration_s": 2.417
+  },
+  {
+   "utt_id": "p262_332",
+   "path": "data/processed/owners/vctk-p262/held_p262_332.wav",
+   "text": "I am so upset.",
+   "duration_s": 1.867
+  },
+  {
+   "utt_id": "p262_151",
+   "path": "data/processed/owners/vctk-p262/held_p262_151.wav",
+   "text": "This year, this month, will be special for Torrance.",
+   "duration_s": 3.522
+  },
+  {
+   "utt_id": "p262_069",
+   "path": "data/processed/owners/vctk-p262/held_p262_069.wav",
+   "text": "He highlighted a lack of staff.",
+   "duration_s": 2.567
+  },
+  {
+   "utt_id": "p262_192",
+   "path": "data/processed/owners/vctk-p262/held_p262_192.wav",
+   "text": "The modern approach will also be reflected in the terms of address.",
+   "duration_s": 4.324
+  },
+  {
+   "utt_id": "p262_073",
+   "path": "data/processed/owners/vctk-p262/held_p262_073.wav",
+   "text": "I am a soldier, a soldier, a soldier.",
+   "duration_s": 3.284
+  },
+  {
+   "utt_id": "p262_301",
+   "path": "data/processed/owners/vctk-p262/held_p262_301.wav",
+   "text": "I have tonight resigned as a member of the European Commission.",
+   "duration_s": 4.052
+  },
+  {
+   "utt_id": "p262_013",
+   "path": "data/processed/owners/vctk-p262/held_p262_013.wav",
+   "text": "Some have accepted it as a miracle without physical explanation.",
+   "duration_s": 4.786
+  },
+  {
+   "utt_id": "p262_216",
+   "path": "data/processed/owners/vctk-p262/held_p262_216.wav",
+   "text": "His death was a tragic accident.",
+   "duration_s": 2.816
+  },
+  {
+   "utt_id": "p262_235",
+   "path": "data/processed/owners/vctk-p262/held_p262_235.wav",
+   "text": "But it's a subtle process.",
+   "duration_s": 2.315
+  },
+  {
+   "utt_id": "p262_127",
+   "path": "data/processed/owners/vctk-p262/held_p262_127.wav",
+   "text": "On Friday, the headteacher and deputy headteacher appeared at the door.",
+   "duration_s": 4.45
+  },
+  {
+   "utt_id": "p262_154",
+   "path": "data/processed/owners/vctk-p262/held_p262_154.wav",
+   "text": "Alex has been a huge influence on the club.",
+   "duration_s": 3.347
+  },
+  {
+   "utt_id": "p262_026",
+   "path": "data/processed/owners/vctk-p262/held_p262_026.wav",
+   "text": "They should have a major rethink about the event for next year.",
+   "duration_s": 4.523
+  },
+  {
+   "utt_id": "p262_190",
+   "path": "data/processed/owners/vctk-p262/held_p262_190.wav",
+   "text": "It wasn't to be.",
+   "duration_s": 1.657
+  },
+  {
+   "utt_id": "p262_254",
+   "path": "data/processed/owners/vctk-p262/held_p262_254.wav",
+   "text": "I've had no discussions with the chairman or the board.",
+   "duration_s": 3.422
+  },
+  {
+   "utt_id": "p262_309",
+   "path": "data/processed/owners/vctk-p262/held_p262_309.wav",
+   "text": "We are now looking at the degrees of injury.",
+   "duration_s": 3.091
+  },
+  {
+   "utt_id": "p262_339",
+   "path": "data/processed/owners/vctk-p262/held_p262_339.wav",
+   "text": "I would be quite happy for the money to be given back.",
+   "duration_s": 3.057
+  },
+  {
+   "utt_id": "p262_255",
+   "path": "data/processed/owners/vctk-p262/held_p262_255.wav",
+   "text": "That could be in place by next year.",
+   "duration_s": 2.961
+  },
+  {
+   "utt_id": "p262_352",
+   "path": "data/processed/owners/vctk-p262/held_p262_352.wav",
+   "text": "The man was obviously desperate to get away from the police.",
+   "duration_s": 3.513
+  },
+  {
+   "utt_id": "p262_007",
+   "path": "data/processed/owners/vctk-p262/held_p262_007.wav",
+   "text": "The rainbow is a division of white light into many beautiful colors.",
+   "duration_s": 4.418
+  },
+  {
+   "utt_id": "p262_293",
+   "path": "data/processed/owners/vctk-p262/held_p262_293.wav",
+   "text": "It's a lovely, lovely film.",
+   "duration_s": 2.273
+  },
+  {
+   "utt_id": "p262_012",
+   "path": "data/processed/owners/vctk-p262/held_p262_012.wav",
+   "text": "Throughout the centuries people have explained the rainbow in various ways.",
+   "duration_s": 4.17
+  },
+  {
+   "utt_id": "p262_119",
+   "path": "data/processed/owners/vctk-p262/held_p262_119.wav",
+   "text": "Next season for every manager is a long time away.",
+   "duration_s": 3.691
+  },
+  {
+   "utt_id": "p262_103",
+   "path": "data/processed/owners/vctk-p262/held_p262_103.wav",
+   "text": "It's not perfect.",
+   "duration_s": 1.802
+  },
+  {
+   "utt_id": "p262_287",
+   "path": "data/processed/owners/vctk-p262/held_p262_287.wav",
+   "text": "It was a virus.",
+   "duration_s": 1.914
+  },
+  {
+   "utt_id": "p262_145",
+   "path": "data/processed/owners/vctk-p262/held_p262_145.wav",
+   "text": "We also enjoyed a lot of support.",
+   "duration_s": 2.94
+  },
+  {
+   "utt_id": "p262_038",
+   "path": "data/processed/owners/vctk-p262/held_p262_038.wav",
+   "text": "The problem is the pitch.",
+   "duration_s": 2.167
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "owner_id": "ls-2078",
+ "corpus": "librispeech",
+ "speaker_id": "2078",
+ "split": "dev",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-2078/enroll_gate.wav",
+   "text": "THEN PLACE THE PAN ON A STRONG CHAIR OR DRESSER OR TABLE OF CONVENIENT HEIGHT POUR INTO THE SPONGE THE REMAINDER OF THE WARM MILK AND WATER STIR INTO IT AS MUCH OF THE FLOUR AS YOU CAN WITH THE SPOON THEN WIPE IT OUT CLEAN WITH YOUR FINGERS AND LAY IT ASIDE EXCELLENT ROLLS SEVENTEEN EIGHTEEN ILLUSTRATION ITALIAN MILLET",
+   "source_utts": [
+    "2078-142845-0007",
+    "2078-142845-0022",
+    "2078-142845-0003",
+    "2078-142845-0009"
+   ],
+   "duration_s": 28.912
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-2078/ref_3.wav",
+   "text": "TO MAKE GOOD HOME MADE BREAD",
+   "source_utts": [
+    "2078-142845-0002"
+   ],
+   "duration_s": 2.807
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-2078/ref_10.wav",
+   "text": "A YELLOW VARIETY CALLED GOLDEN MILLET IS SOLD IN THE GROCERS SHOPS FOR MAKING PUDDINGS AND IS VERY DELICATE AND WHOLESOME",
+   "source_utts": [
+    "2078-142845-0013"
+   ],
+   "duration_s": 9.812
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-2078/ref_30.wav",
+   "text": "ITALIAN MILLET OR GREAT INDIAN MILLET IS CULTIVATED IN EGYPT AND NUBIA WHERE IT IS CALLED DHOURRA AND IS USED AS HUMAN FOOD AS WELL AS FOR THE FERMENTATION OF BEER MOVE IT BACKWARDS AND FORWARDS UNTIL THE BREAD IS NICELY COLOURED THEN TURN IT AND TOAST THE OTHER SIDE AND DO NOT PLACE IT SO NEAR THE FIRE THAT IT BLACKENS SEVENTEEN THIRTY FOUR He says",
+   "source_utts": [
+    "2078-142845-0010",
+    "2078-142845-0028",
+    "2078-142845-0048",
+    "2078-142845-0033"
+   ],
+   "duration_s": 29.565
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "2078-142845-0008",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0008.wav",
+   "text": "TURN IT THEN ON TO A PASTE BOARD OR VERY CLEAN DRESSER AND WITH A LARGE SHARP KNIFE DIVIDE IT IN TWO MAKE IT UP QUICKLY INTO LOAVES AND DISPATCH IT TO THE OVEN MAKE ONE OR TWO INCISIONS ACROSS THE TOPS OF THE LOAVES AS THEY WILL RISE MORE EASILY IF THIS BE DONE",
+   "duration_s": 19.38
+  },
+  {
+   "utt_id": "2078-142845-0040",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0040.wav",
+   "text": "SUFFICIENT TO MAKE TWELVE BUNS SEASONABLE AT ANY TIME LIGHT BUNS",
+   "duration_s": 7.015
+  },
+  {
+   "utt_id": "2078-142845-0012",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0012.wav",
+   "text": "IT HAS BEEN INTRODUCED INTO ITALY WHERE THEY MAKE A COARSE BREAD FROM IT AND IT IS ALSO EMPLOYED IN PASTRY AND PUDDINGS THEY ALSO USE IT FOR FEEDING HORSES AND DOMESTIC FOWLS",
+   "duration_s": 13.24
+  },
+  {
+   "utt_id": "2078-142845-0011",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0011.wav",
+   "text": "IT WILL GROW ON POOR SOILS AND IS EXTREMELY PRODUCTIVE",
+   "duration_s": 4.53
+  },
+  {
+   "utt_id": "2078-142845-0031",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0031.wav",
+   "text": "CUT AS MANY NICE EVEN SLICES AS MAY BE REQUIRED RATHER MORE THAN ONE QUARTER INCH IN THICKNESS AND TOAST THEM BEFORE A VERY BRIGHT FIRE WITHOUT ALLOWING THE BREAD TO BLACKEN WHICH SPOILS THE APPEARANCE AND FLAVOUR OF ALL TOAST",
+   "duration_s": 16.74
+  },
+  {
+   "utt_id": "2078-142845-0047",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0047.wav",
+   "text": "WHEN WE TAKE INTO ACCOUNT THAT THE ARABIANS ARE FOND OF LIZARDS AND LOCUSTS AS ARTICLES OF FOOD THEIR CUISINE ALTOGETHER IS SCARCELY A TEMPTING ONE",
+   "duration_s": 11.46
+  },
+  {
+   "utt_id": "2078-142845-0035",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0035.wav",
+   "text": "SUFFICIENT ALLOW TWO CRUMPETS TO EACH PERSON",
+   "duration_s": 4.22
+  },
+  {
+   "utt_id": "2078-142845-0032",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0032.wav",
+   "text": "SOYER RECOMMENDS THAT EACH SLICE SHOULD BE CUT INTO PIECES AS SOON AS IT IS BUTTERED AND WHEN ALL ARE READY THAT THEY SHOULD BE PILED LIGHTLY ON THE DISH THEY ARE INTENDED TO BE SERVED ON",
+   "duration_s": 12.94
+  },
+  {
+   "utt_id": "2078-142845-0051",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0051.wav",
+   "text": "WHEN COLD THEY SHOULD BE PUT INTO TIN CANISTERS TO KEEP THEM DRY AND IF INTENDED FOR THE CHEESE COURSE THE SIFTED SUGAR SHOULD BE OMITTED",
+   "duration_s": 10.36
+  },
+  {
+   "utt_id": "2078-142845-0023",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0023.wav",
+   "text": "HOT ROLLS",
+   "duration_s": 1.642
+  },
+  {
+   "utt_id": "2078-142845-0004",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0004.wav",
+   "text": "MODE PUT THE FLOUR INTO A LARGE EARTHENWARE BOWL OR DEEP PAN THEN WITH A STRONG METAL OR WOODEN SPOON HOLLOW OUT THE MIDDLE BUT DO NOT CLEAR IT ENTIRELY AWAY FROM THE BOTTOM OF THE PAN AS IN THAT CASE THE SPONGE OR LEAVEN AS IT WAS FORMERLY TERMED WOULD STICK TO IT WHICH IT OUGHT NOT TO DO",
+   "duration_s": 23.131
+  },
+  {
+   "utt_id": "2078-142845-0044",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0044.wav",
+   "text": "ITALIAN RUSKS",
+   "duration_s": 2.249
+  },
+  {
+   "utt_id": "2078-142845-0037",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0037.wav",
+   "text": "MODE PUT THE FLOUR INTO A BASIN MIX THE SUGAR WELL WITH IT MAKE A HOLE IN THE CENTRE AND STIR IN THE YEAST AND MILK WHICH SHOULD BE LUKEWARM WITH ENOUGH OF THE FLOUR TO MAKE IT THE THICKNESS OF CREAM",
+   "duration_s": 15.826
+  },
+  {
+   "utt_id": "2078-142845-0043",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0043.wav",
+   "text": "MODE WHISK THE EGG STIR IN THE SUGAR AND BEAT THESE INGREDIENTS WELL TOGETHER BEAT THE BUTTER TO A CREAM STIR IN THE GROUND RICE CURRANTS AND CANDIED PEEL AND AS MUCH FLOUR AS WILL MAKE IT OF SUCH A CONSISTENCY THAT IT MAY BE ROLLED INTO SEVEN OR EIGHT BALLS",
+   "duration_s": 21.005
+  },
+  {
+   "utt_id": "2078-142845-0016",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0016.wav",
+   "text": "ILLUSTRATION MAIZE PLANT",
+   "duration_s": 3.53
+  },
+  {
+   "utt_id": "2078-142845-0020",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0020.wav",
+   "text": "MODE LET THE TARTARIC ACID AND SALT BE REDUCED TO THE FINEST POSSIBLE POWDER THEN MIX THEM WELL WITH THE FLOUR",
+   "duration_s": 9.42
+  },
+  {
+   "utt_id": "2078-142845-0001",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0001.wav",
+   "text": "SEVENTEEN SEVENTEEN",
+   "duration_s": 2.135
+  },
+  {
+   "utt_id": "2078-142845-0036",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0036.wav",
+   "text": "PLAIN BUNS SEVENTEEN TWENTY NINE",
+   "duration_s": 3.72
+  },
+  {
+   "utt_id": "2078-142845-0006",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0006.wav",
+   "text": "LOOK AT IT FROM TIME TO TIME WHEN IT HAS BEEN LAID FOR NEARLY AN HOUR AND WHEN THE YEAST HAS RISEN AND BROKEN THROUGH THE FLOUR SO THAT BUBBLES APPEAR IN IT YOU WILL KNOW THAT IT IS READY TO BE MADE UP INTO DOUGH",
+   "duration_s": 14.645
+  },
+  {
+   "utt_id": "2078-142845-0005",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0005.wav",
+   "text": "NEXT TAKE EITHER A LARGE TABLESPOONFUL OF BREWER'S YEAST WHICH HAS BEEN RENDERED SOLID BY MIXING IT WITH PLENTY OF COLD WATER AND LETTING IT AFTERWARDS STAND TO SETTLE FOR A DAY AND NIGHT OR NEARLY AN OUNCE OF GERMAN YEAST PUT IT INTO A LARGE BASIN AND PROCEED TO MIX IT SO THAT IT SHALL BE AS SMOOTH AS CREAM WITH THREE QUARTERS PINT OF WARM MILK AND WATER OR WITH WATER ONLY THOUGH EVEN A VERY LITTLE MILK WILL MUCH IMPROVE THE BREAD",
+   "duration_s": 31.375
+  },
+  {
+   "utt_id": "2078-142845-0025",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0025.wav",
+   "text": "WHEN THEY ARE QUITE HOT DIVIDE THEM LENGTHWISE INTO THREE PUT SOME THIN FLAKES OF GOOD BUTTER BETWEEN THE SLICES PRESS THE ROLLS TOGETHER AND PUT THEM IN THE OVEN FOR A MINUTE OR TWO BUT NOT LONGER OR THE BUTTER WOULD OIL TAKE THEM OUT OF THE OVEN SPREAD THE BUTTER EQUALLY OVER DIVIDE THE ROLLS IN HALF AND PUT THEM ON TO A VERY HOT CLEAN DISH AND SEND THEM INSTANTLY TO TABLE",
+   "duration_s": 29.044
+  },
+  {
+   "utt_id": "2078-142845-0041",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0041.wav",
+   "text": "ILLUSTRATION BUNS",
+   "duration_s": 2.66
+  },
+  {
+   "utt_id": "2078-142845-0045",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0045.wav",
+   "text": "THEY SHOULD BE KEPT IN A CLOSED TIN CANISTER IN A DRY PLACE TO PRESERVE THEIR CRISPNESS",
+   "duration_s": 7.124
+  },
+  {
+   "utt_id": "2078-142845-0018",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0018.wav",
+   "text": "IF CARRIED ANY DISTANCE IT SHOULD BE STORED AWAY IN AIR TIGHT VESSELS",
+   "duration_s": 5.33
+  },
+  {
+   "utt_id": "2078-142845-0038",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0038.wav",
+   "text": "FROM FIFTEEN TO TWENTY MINUTES WILL BE REQUIRED TO BAKE THEM NICELY",
+   "duration_s": 4.52
+  },
+  {
+   "utt_id": "2078-142845-0034",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0034.wav",
+   "text": "MUFFINS AND CRUMPETS SHOULD ALWAYS BE SERVED ON SEPARATE DISHES AND BOTH TOASTED AND SERVED AS EXPEDITIOUSLY AS POSSIBLE",
+   "duration_s": 9.684
+  },
+  {
+   "utt_id": "2078-142845-0030",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0030.wav",
+   "text": "A LOAF OF HOUSEHOLD BREAD ABOUT TWO DAYS OLD ANSWERS FOR MAKING TOAST BETTER THAN COTTAGE BREAD THE LATTER NOT BEING A GOOD SHAPE AND TOO CRUSTY FOR THE PURPOSE",
+   "duration_s": 12.04
+  },
+  {
+   "utt_id": "2078-142845-0019",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0019.wav",
+   "text": "SOME OF THE PREPARATIONS OF MAIZE FLOUR ARE VERY GOOD AND WHEN PARTAKEN IN MODERATION SUITABLE FOOD FOR ALMOST EVERYBODY",
+   "duration_s": 9.405
+  },
+  {
+   "utt_id": "2078-142845-0042",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0042.wav",
+   "text": "VICTORIA BUNS SEVENTEEN THIRTY TWO",
+   "duration_s": 4.154
+  },
+  {
+   "utt_id": "2078-142845-0000",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0000.wav",
+   "text": "KIRKLEATHAM YEAST",
+   "duration_s": 2.087
+  },
+  {
+   "utt_id": "2078-142845-0027",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0027.wav",
+   "text": "NEVER USE NEW BREAD FOR MAKING ANY KIND OF TOAST AS IT EATS HEAVY AND BESIDES IS VERY EXTRAVAGANT",
+   "duration_s": 8.73
+  },
+  {
+   "utt_id": "2078-142845-0049",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0049.wav",
+   "text": "ILLUSTRATION RUSKS",
+   "duration_s": 2.868
+  },
+  {
+   "utt_id": "2078-142845-0046",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0046.wav",
+   "text": "IT IS NOT CULTIVATED IN ENGLAND BEING PRINCIPALLY CONFINED TO THE EAST",
+   "duration_s": 5.311
+  },
+  {
+   "utt_id": "2078-142845-0014",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0014.wav",
+   "text": "ANOTHER ADVANTAGE THE RED WHEATS POSSESS IS THEIR COMPARATIVE IMMUNITY FROM THE ATTACKS OF MILDEW AND FLY",
+   "duration_s": 8.2
+  },
+  {
+   "utt_id": "2078-142845-0021",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0021.wav",
+   "text": "SOUR MILK OR BUTTERMILK MAY BE USED BUT THEN A LITTLE LESS ACID WILL BE NEEDED",
+   "duration_s": 6.14
+  },
+  {
+   "utt_id": "2078-142845-0015",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0015.wav",
+   "text": "MODE BOIL THE RICE IN WATER UNTIL IT IS QUITE TENDER POUR OFF THE WATER AND PUT THE RICE BEFORE IT IS COLD TO THE FLOUR",
+   "duration_s": 9.84
+  },
+  {
+   "utt_id": "2078-142845-0017",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0017.wav",
+   "text": "MAIZE NEXT TO WHEAT AND RICE MAIZE IS THE GRAIN MOST USED IN THE NOURISHMENT OF MAN",
+   "duration_s": 6.441
+  },
+  {
+   "utt_id": "2078-142845-0039",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0039.wav",
+   "text": "THESE BUNS MAY BE VARIED BY ADDING A FEW CURRANTS CANDIED PEEL OR CARAWAY SEEDS TO THE OTHER INGREDIENTS AND THE ABOVE MIXTURE ANSWERS FOR HOT CROSS BUNS BY PUTTING IN A LITTLE GROUND ALLSPICE AND BY PRESSING A TIN MOULD IN THE FORM OF A CROSS IN THE CENTRE OF THE BUN",
+   "duration_s": 20.948
+  },
+  {
+   "utt_id": "2078-142845-0050",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0050.wav",
+   "text": "MODE PUT THE MILK AND BUTTER INTO A SAUCEPAN AND KEEP SHAKING IT ROUND UNTIL THE LATTER IS MELTED",
+   "duration_s": 7.649
+  },
+  {
+   "utt_id": "2078-142845-0029",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0029.wav",
+   "text": "TO MAKE HOT BUTTERED TOAST SEVENTEEN TWENTY SIX",
+   "duration_s": 4.794
+  },
+  {
+   "utt_id": "2078-142845-0026",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0026.wav",
+   "text": "TO MAKE DRY TOAST",
+   "duration_s": 2.367
+  },
+  {
+   "utt_id": "2078-142845-0024",
+   "path": "data/processed/owners/ls-2078/held_2078-142845-0024.wav",
+   "text": "SEVENTEEN TWENTY FOUR",
+   "duration_s": 2.21
+  }
+ ]
+}

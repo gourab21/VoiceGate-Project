@@ -1,0 +1,333 @@
+{
+ "owner_id": "ls-7021",
+ "corpus": "librispeech",
+ "speaker_id": "7021",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-7021/enroll_gate.wav",
+   "text": "TO GIVE AN IDEA OF THESE CONVERSATIONS I WILL REPORT ONE OF THEM IN FULL YES WHY NOT THOUGHT ANDERS AND SHE TOOK ANDERS HAND AND WALKED WITH HIM UP THE BROAD MARBLE STAIRS WHERE SOLDIERS WERE POSTED AT EVERY THIRD STEP AND THROUGH THE MAGNIFICENT HALLS WHERE COURTIERS IN SILK AND VELVET STOOD BOWING WHEREVER HE WENT I AM GOING TO THE COURT BALL ANSWERED ANDERS and this method of",
+   "source_utts": [
+    "7021-79740-0003",
+    "7021-85628-0004",
+    "7021-85628-0007",
+    "7021-85628-0006",
+    "7021-79740-0014"
+   ],
+   "duration_s": 29.677
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-7021/ref_3.wav",
+   "text": "NO MY LITTLE SON SHE SAID",
+   "source_utts": [
+    "7021-85628-0026"
+   ],
+   "duration_s": 2.74
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-7021/ref_10.wav",
+   "text": "HE DARTED LIKE AN ARROW THROUGH ALL THE HALLS DOWN ALL THE STAIRS AND ACROSS THE YARD BUT ANDERS CARED NOTHING ABOUT THAT",
+   "source_utts": [
+    "7021-85628-0020",
+    "7021-85628-0000"
+   ],
+   "duration_s": 9.576
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-7021/ref_30.wav",
+   "text": "HE MADE A BOW SO DEEP THAT HIS BACK CAME NEAR BREAKING AND HE WAS DUMBFOUNDED I CAN TELL YOU WHEN HE SAW IT WAS NOBODY BUT ANDERS BUT WHEN HIS BIG BROTHER HEARD THAT HE HAD REFUSED TO GIVE HIS CAP FOR A KING'S GOLDEN CROWN HE SAID THAT ANDERS WAS A STUPID THEY ARE CHIEFLY FORMED FROM COMBINATIONS OF THE IMPRESSIONS MADE IN CHILDHOOD SAID SHE POINTING TO THE PLAYTHINGS SEE",
+   "source_utts": [
+    "7021-85628-0001",
+    "7021-85628-0023",
+    "7021-79759-0002",
+    "7021-79740-0012"
+   ],
+   "duration_s": 29.32
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "7021-79740-0010",
+   "path": "data/processed/owners/ls-7021/held_7021-79740-0010.wav",
+   "text": "DELIA CAME TO THE PARLOR AND WITH AN AIR OF GREAT MYSTERY BECKONED THE CHILDREN ASIDE AND SAID TO THEM IN A WHISPER LEAVE ANDELLA AND ROSALIE HERE AND DON'T SAY A WORD TO THEM",
+   "duration_s": 12.025
+  },
+  {
+   "utt_id": "7021-79730-0009",
+   "path": "data/processed/owners/ls-7021/held_7021-79730-0009.wav",
+   "text": "IT IS INDEED TRUE THAT THE IMPORTANCE OF TACT AND SKILL IN THE TRAINING OF THE YOUNG AND OF CULTIVATING THEIR REASON AND SECURING THEIR AFFECTION CAN NOT BE OVERRATED",
+   "duration_s": 12.585
+  },
+  {
+   "utt_id": "7021-79730-0005",
+   "path": "data/processed/owners/ls-7021/held_7021-79730-0005.wav",
+   "text": "SO YOU WILL BE A GOOD GIRL I KNOW AND NOT MAKE ANY TROUBLE BUT WILL STAY AT HOME CONTENTEDLY WON'T YOU",
+   "duration_s": 8.01
+  },
+  {
+   "utt_id": "7021-79740-0002",
+   "path": "data/processed/owners/ls-7021/held_7021-79740-0002.wav",
+   "text": "NOW DELIA CONTRIVED TO OBTAIN A GREAT INFLUENCE AND ASCENDENCY OVER THE MINDS OF THE CHILDREN BY MEANS OF THESE DOLLS",
+   "duration_s": 9.225
+  },
+  {
+   "utt_id": "7021-85628-0002",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0002.wav",
+   "text": "HE WAS SUCH A BIG BOY THAT HE WORE HIGH BOOTS AND CARRIED A JACK KNIFE",
+   "duration_s": 6.455
+  },
+  {
+   "utt_id": "7021-79740-0006",
+   "path": "data/processed/owners/ls-7021/held_7021-79740-0006.wav",
+   "text": "I EXPECT YOU HAVE BEEN A VERY GOOD GIRL ANDELLA SINCE YOU WERE HERE LAST",
+   "duration_s": 5.965
+  },
+  {
+   "utt_id": "7021-85628-0013",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0013.wav",
+   "text": "THE PRINCESS CERTAINLY WAS BEAUTIFUL AND HE WOULD HAVE DEARLY LIKED TO BE KISSED BY HER BUT THE CAP WHICH HIS MOTHER HAD MADE HE WOULD NOT GIVE UP ON ANY CONDITION",
+   "duration_s": 12.13
+  },
+  {
+   "utt_id": "7021-85628-0015",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0015.wav",
+   "text": "WELL BUT NOW SAID THE PRINCESS AND SHE FILLED HIS POCKETS WITH CAKES AND PUT HER OWN HEAVY GOLD CHAIN AROUND HIS NECK AND BENT DOWN AND KISSED HIM",
+   "duration_s": 11.545
+  },
+  {
+   "utt_id": "7021-79740-0000",
+   "path": "data/processed/owners/ls-7021/held_7021-79740-0000.wav",
+   "text": "TO SUCH PERSONS THESE INDIRECT MODES OF TRAINING CHILDREN IN HABITS OF SUBORDINATION TO THEIR WILL OR RATHER OF YIELDING TO THEIR INFLUENCE ARE SPECIALLY USEFUL",
+   "duration_s": 11.125
+  },
+  {
+   "utt_id": "7021-79730-0007",
+   "path": "data/processed/owners/ls-7021/held_7021-79730-0007.wav",
+   "text": "IF YOU SHOULD NOT BE A GOOD GIRL BUT SHOULD SHOW SIGNS OF MAKING US ANY TROUBLE I SHALL HAVE TO SEND YOU OUT SOMEWHERE TO THE BACK PART OF THE HOUSE UNTIL WE ARE GONE",
+   "duration_s": 12.347
+  },
+  {
+   "utt_id": "7021-85628-0010",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0010.wav",
+   "text": "ON HUGE SILVER PLATTERS WERE PYRAMIDS OF TARTS AND CAKES AND RED WINE SPARKLED IN GLITTERING DECANTERS",
+   "duration_s": 8.015
+  },
+  {
+   "utt_id": "7021-79740-0009",
+   "path": "data/processed/owners/ls-7021/held_7021-79740-0009.wav",
+   "text": "THEY WERE NOW PLAYING WITH THEIR DOLLS IN THE PARLOR",
+   "duration_s": 3.635
+  },
+  {
+   "utt_id": "7021-79759-0003",
+   "path": "data/processed/owners/ls-7021/held_7021-79759-0003.wav",
+   "text": "VAST IMPORTANCE AND INFLUENCE OF THIS MENTAL FURNISHING",
+   "duration_s": 4.352
+  },
+  {
+   "utt_id": "7021-85628-0018",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0018.wav",
+   "text": "AND IT IS MADE OF MOTHER'S BEST YARN AND SHE KNITTED IT HERSELF AND EVERYBODY WANTS TO GET IT AWAY FROM ME",
+   "duration_s": 8.22
+  },
+  {
+   "utt_id": "7021-79740-0001",
+   "path": "data/processed/owners/ls-7021/held_7021-79740-0001.wav",
+   "text": "DELLA HAD A YOUNG SISTER NAMED MARIA AND A COUSIN WHOSE NAME WAS JANE",
+   "duration_s": 5.919
+  },
+  {
+   "utt_id": "7021-79730-0006",
+   "path": "data/processed/owners/ls-7021/held_7021-79730-0006.wav",
+   "text": "THE MOTHER IN MANAGING THE CASE IN THIS WAY RELIES PARTLY ON CONVINCING THE REASON OF THE CHILD AND PARTLY ON AN APPEAL TO HER AFFECTION",
+   "duration_s": 11.176
+  },
+  {
+   "utt_id": "7021-85628-0021",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0021.wav",
+   "text": "HE STILL HELD ON TO IT WITH BOTH HANDS AS HE RUSHED INTO HIS MOTHER'S COTTAGE",
+   "duration_s": 5.365
+  },
+  {
+   "utt_id": "7021-85628-0014",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0014.wav",
+   "text": "HE ONLY SHOOK HIS HEAD",
+   "duration_s": 2.219
+  },
+  {
+   "utt_id": "7021-85628-0009",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0009.wav",
+   "text": "AT THE FARTHER END OF THE LARGEST HALL A TABLE WAS SET WITH GOLDEN CUPS AND GOLDEN PLATES IN LONG ROWS",
+   "duration_s": 8.528
+  },
+  {
+   "utt_id": "7021-85628-0003",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0003.wav",
+   "text": "NOW THIS KNIFE WAS A SPLENDID ONE THOUGH HALF THE BLADE WAS GONE AND THE HANDLE WAS A LITTLE CRACKED AND ANDERS KNEW THAT ONE IS ALMOST A MAN AS SOON AS ONE HAS A JACK KNIFE",
+   "duration_s": 15.08
+  },
+  {
+   "utt_id": "7021-79759-0001",
+   "path": "data/processed/owners/ls-7021/held_7021-79759-0001.wav",
+   "text": "THAT IS COMPARATIVELY NOTHING",
+   "duration_s": 2.436
+  },
+  {
+   "utt_id": "7021-85628-0012",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0012.wav",
+   "text": "BUT YOU MUST NOT EAT WITH YOUR CAP ON YOUR HEAD SHE SAID AND WAS GOING TO TAKE IT OFF",
+   "duration_s": 5.33
+  },
+  {
+   "utt_id": "7021-79759-0000",
+   "path": "data/processed/owners/ls-7021/held_7021-79759-0000.wav",
+   "text": "NATURE OF THE EFFECT PRODUCED BY EARLY IMPRESSIONS",
+   "duration_s": 4.667
+  },
+  {
+   "utt_id": "7021-79740-0008",
+   "path": "data/processed/owners/ls-7021/held_7021-79740-0008.wav",
+   "text": "FOR INSTANCE ONE DAY THE CHILDREN HAD BEEN PLAYING UPON THE PIAZZA WITH BLOCKS AND OTHER PLAYTHINGS AND FINALLY HAD GONE INTO THE HOUSE LEAVING ALL THE THINGS ON THE FLOOR OF THE PIAZZA INSTEAD OF PUTTING THEM AWAY IN THEIR PLACES AS THEY OUGHT TO HAVE DONE",
+   "duration_s": 18.339
+  },
+  {
+   "utt_id": "7021-85628-0024",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0024.wav",
+   "text": "ANDERS FACE GREW RED",
+   "duration_s": 2.165
+  },
+  {
+   "utt_id": "7021-79759-0005",
+   "path": "data/processed/owners/ls-7021/held_7021-79759-0005.wav",
+   "text": "THE PAIN PRODUCED BY AN ACT OF HASTY AND ANGRY VIOLENCE TO WHICH A FATHER SUBJECTS HIS SON MAY SOON PASS AWAY BUT THE MEMORY OF IT DOES NOT PASS AWAY WITH THE PAIN",
+   "duration_s": 12.848
+  },
+  {
+   "utt_id": "7021-79730-0004",
+   "path": "data/processed/owners/ls-7021/held_7021-79730-0004.wav",
+   "text": "THE MOTHER AS SOON AS THE CHAISE IS SO FAR TURNED THAT MARY CAN NO LONGER WATCH THE EXPRESSION OF HER COUNTENANCE GOES AWAY FROM THE DOOR WITH A SMILE OF COMPLACENCY AND SATISFACTION UPON HER FACE AT THE INGENUITY AND SUCCESS OF HER LITTLE ARTIFICE",
+   "duration_s": 17.945
+  },
+  {
+   "utt_id": "7021-79740-0007",
+   "path": "data/processed/owners/ls-7021/held_7021-79740-0007.wav",
+   "text": "THEN TURNING TO JANE SHE ASKED IN A SOMEWHAT ALTERED TONE HAS SHE BEEN A GOOD GIRL JANE",
+   "duration_s": 6.99
+  },
+  {
+   "utt_id": "7021-85628-0011",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0011.wav",
+   "text": "THE PRINCESS SAT DOWN UNDER A BLUE CANOPY WITH BOUQUETS OF ROSES AND SHE LET ANDERS SIT IN A GOLDEN CHAIR BY HER SIDE",
+   "duration_s": 8.995
+  },
+  {
+   "utt_id": "7021-79740-0005",
+   "path": "data/processed/owners/ls-7021/held_7021-79740-0005.wav",
+   "text": "I AM VERY GLAD",
+   "duration_s": 2.11
+  },
+  {
+   "utt_id": "7021-85628-0022",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0022.wav",
+   "text": "AND ALL HIS BROTHERS AND SISTERS STOOD ROUND AND LISTENED WITH THEIR MOUTHS OPEN",
+   "duration_s": 5.145
+  },
+  {
+   "utt_id": "7021-79740-0011",
+   "path": "data/processed/owners/ls-7021/held_7021-79740-0011.wav",
+   "text": "SO SAYING SHE LED THE WAY ON TIPTOE FOLLOWED BY THE CHILDREN OUT OF THE ROOM AND ROUND BY A CIRCUITOUS ROUTE TO THE PIAZZA THERE",
+   "duration_s": 10.143
+  },
+  {
+   "utt_id": "7021-85628-0019",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0019.wav",
+   "text": "WITH ONE JUMP ANDERS GOT OUT OF HIS CHAIR",
+   "duration_s": 3.179
+  },
+  {
+   "utt_id": "7021-85628-0025",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0025.wav",
+   "text": "BUT HIS MOTHER HUGGED HIM CLOSE",
+   "duration_s": 2.775
+  },
+  {
+   "utt_id": "7021-79730-0001",
+   "path": "data/processed/owners/ls-7021/held_7021-79730-0001.wav",
+   "text": "TO SUPPOSE THAT THE OBJECT OF THIS WORK IS TO AID IN EFFECTING SUCH A SUBSTITUTION AS THAT IS ENTIRELY TO MISTAKE ITS NATURE AND DESIGN",
+   "duration_s": 11.49
+  },
+  {
+   "utt_id": "7021-79730-0002",
+   "path": "data/processed/owners/ls-7021/held_7021-79730-0002.wav",
+   "text": "BY REASON AND AFFECTION",
+   "duration_s": 2.646
+  },
+  {
+   "utt_id": "7021-85628-0005",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0005.wav",
+   "text": "SEEING THAT I AM SO FINE I MAY AS WELL GO AND VISIT THE KING",
+   "duration_s": 5.015
+  },
+  {
+   "utt_id": "7021-79759-0004",
+   "path": "data/processed/owners/ls-7021/held_7021-79759-0004.wav",
+   "text": "WITHOUT GOING TO ANY SUCH EXTREME AS THIS WE CAN EASILY SEE ON REFLECTION HOW VAST AN INFLUENCE ON THE IDEAS AND CONCEPTIONS AS WELL AS ON THE PRINCIPLES OF ACTION IN MATURE YEARS MUST BE EXERTED BY THE NATURE AND CHARACTER OF THE IMAGES WHICH THE PERIOD OF INFANCY AND CHILDHOOD IMPRESSES UPON THE MIND",
+   "duration_s": 24.426
+  },
+  {
+   "utt_id": "7021-85628-0008",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0008.wav",
+   "text": "FOR LIKE AS NOT THEY MUST HAVE THOUGHT HIM A PRINCE WHEN THEY SAW HIS FINE CAP",
+   "duration_s": 7.125
+  },
+  {
+   "utt_id": "7021-79730-0000",
+   "path": "data/processed/owners/ls-7021/held_7021-79730-0000.wav",
+   "text": "THE THREE MODES OF MANAGEMENT",
+   "duration_s": 2.42
+  },
+  {
+   "utt_id": "7021-85628-0017",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0017.wav",
+   "text": "SO IT IS SAID ANDERS",
+   "duration_s": 2.155
+  },
+  {
+   "utt_id": "7021-79740-0004",
+   "path": "data/processed/owners/ls-7021/held_7021-79740-0004.wav",
+   "text": "YOU HAVE COME ANDELLA ANDELLA WAS THE NAME OF JANE'S DOLL TO MAKE ROSALIE A VISIT",
+   "duration_s": 6.465
+  },
+  {
+   "utt_id": "7021-79740-0013",
+   "path": "data/processed/owners/ls-7021/held_7021-79740-0013.wav",
+   "text": "PUT THESE PLAYTHINGS ALL AWAY QUICK AND CAREFULLY AND WE WILL NOT LET THEM KNOW ANY THING ABOUT YOUR LEAVING THEM OUT",
+   "duration_s": 7.365
+  },
+  {
+   "utt_id": "7021-79730-0008",
+   "path": "data/processed/owners/ls-7021/held_7021-79730-0008.wav",
+   "text": "BUT THIS LAST SUPPOSITION IS ALMOST ALWAYS UNNECESSARY FOR IF MARY HAS BEEN HABITUALLY MANAGED ON THIS PRINCIPLE SHE WILL NOT MAKE ANY TROUBLE",
+   "duration_s": 11.765
+  },
+  {
+   "utt_id": "7021-85628-0027",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0027.wav",
+   "text": "IF YOU DRESSED IN SILK AND GOLD FROM TOP TO TOE YOU COULD NOT LOOK ANY NICER THAN IN YOUR LITTLE RED CAP",
+   "duration_s": 8.5
+  },
+  {
+   "utt_id": "7021-79730-0003",
+   "path": "data/processed/owners/ls-7021/held_7021-79730-0003.wav",
+   "text": "AS THE CHAISE DRIVES AWAY MARY STANDS BEWILDERED AND PERPLEXED ON THE DOOR STEP HER MIND IN A TUMULT OF EXCITEMENT IN WHICH HATRED OF THE DOCTOR DISTRUST AND SUSPICION OF HER MOTHER DISAPPOINTMENT VEXATION AND ILL HUMOR SURGE AND SWELL AMONG THOSE DELICATE ORGANIZATIONS ON WHICH THE STRUCTURE AND DEVELOPMENT OF THE SOUL SO CLOSELY DEPEND DOING PERHAPS AN IRREPARABLE INJURY",
+   "duration_s": 32.88
+  },
+  {
+   "utt_id": "7021-85628-0016",
+   "path": "data/processed/owners/ls-7021/held_7021-85628-0016.wav",
+   "text": "THAT IS A VERY FINE CAP YOU HAVE HE SAID",
+   "duration_s": 4.172
+  }
+ ]
+}

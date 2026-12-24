@@ -1,0 +1,334 @@
+{
+ "owner_id": "ls-4507",
+ "corpus": "librispeech",
+ "speaker_id": "4507",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-4507/enroll_gate.wav",
+   "text": "ONE PERCEIVES WITHOUT UNDERSTANDING IT A HIDEOUS MURMUR SOUNDING ALMOST LIKE HUMAN ACCENTS BUT MORE NEARLY RESEMBLING A HOWL THAN AN ARTICULATE WORD THERE IS HARDLY ONE DAY OUT OF A HUNDRED WHICH IS WHOLLY JOYOUS AND SUNNY CHAPTER ONE ORIGIN AND YOU BELONG TO THAT SMALL CLASS WHO ARE HAPPY To teach reading",
+   "source_utts": [
+    "4507-16021-0039",
+    "4507-16021-0049",
+    "4507-16021-0000",
+    "4507-16021-0050",
+    "4507-16021-0055"
+   ],
+   "duration_s": 29.515
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-4507/ref_3.wav",
+   "text": "IT IS UNINTELLIGIBLE IN THE DARK",
+   "source_utts": [
+    "4507-16021-0041"
+   ],
+   "duration_s": 2.899
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-4507/ref_10.wav",
+   "text": "NOW WHEN HAS HORROR EVER EXCLUDED STUDY THE FLAME IS THE ENEMY OF THE WING",
+   "source_utts": [
+    "4507-16021-0014",
+    "4507-16021-0058"
+   ],
+   "duration_s": 9.255
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-4507/ref_30.wav",
+   "text": "THE SUGAR MANUFACTURER WHO SAYS LOAF CLARIFIED LUMPS BASTARD COMMON BURNT THIS HONEST MANUFACTURER TALKS SLANG THERE IS THE SLANG OF THE AFFECTED LADY AS WELL AS OF THE PRECIEUSES SINCE WHEN HAS MALADY BANISHED MEDICINE THERE IT CLOTHES ITSELF IN WORD MASKS IN METAPHOR RAGS when it is a question of",
+   "source_utts": [
+    "4507-16021-0023",
+    "4507-16021-0022",
+    "4507-16021-0015",
+    "4507-16021-0037",
+    "4507-16021-0009"
+   ],
+   "duration_s": 29.644
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "4507-16021-0018",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0018.wav",
+   "text": "WHAT IS SLANG PROPERLY SPEAKING",
+   "duration_s": 3.375
+  },
+  {
+   "utt_id": "4507-16021-0002",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0002.wav",
+   "text": "THUS IDLENESS IS THE MOTHER",
+   "duration_s": 3.185
+  },
+  {
+   "utt_id": "4507-16021-0017",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0017.wav",
+   "text": "HE WOULD BE LIKE A PHILOLOGIST REFUSING TO EXAMINE A FACT IN LANGUAGE A PHILOSOPHER HESITATING TO SCRUTINIZE A FACT IN HUMANITY",
+   "duration_s": 10.585
+  },
+  {
+   "utt_id": "4507-16021-0027",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0027.wav",
+   "text": "PHOENICIAN VERY GOOD",
+   "duration_s": 1.995
+  },
+  {
+   "utt_id": "4507-16021-0016",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0016.wav",
+   "text": "CAN ONE IMAGINE A NATURALIST REFUSING TO STUDY THE VIPER THE BAT THE SCORPION THE CENTIPEDE THE TARANTULA AND ONE WHO WOULD CAST THEM BACK INTO THEIR DARKNESS SAYING OH HOW UGLY THAT IS",
+   "duration_s": 17.221
+  },
+  {
+   "utt_id": "4507-16021-0011",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0011.wav",
+   "text": "WHY SHOULD ONE NOT EXPLORE EVERYTHING AND STUDY EVERYTHING",
+   "duration_s": 5.615
+  },
+  {
+   "utt_id": "4507-16021-0059",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0059.wav",
+   "text": "TO BURN WITHOUT CEASING TO FLY THEREIN LIES THE MARVEL OF GENIUS",
+   "duration_s": 6.205
+  },
+  {
+   "utt_id": "4507-16021-0025",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0025.wav",
+   "text": "TO MEET THE NEEDS OF THIS CONFLICT WRETCHEDNESS HAS INVENTED A LANGUAGE OF COMBAT WHICH IS SLANG",
+   "duration_s": 9.171
+  },
+  {
+   "utt_id": "4507-16021-0024",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0024.wav",
+   "text": "ALGEBRA MEDICINE BOTANY HAVE EACH THEIR SLANG",
+   "duration_s": 5.064
+  },
+  {
+   "utt_id": "4507-16021-0057",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0057.wav",
+   "text": "PEOPLE SUFFER IN THE LIGHT EXCESS BURNS",
+   "duration_s": 4.566
+  },
+  {
+   "utt_id": "4507-16021-0020",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0020.wav",
+   "text": "WE MAY BE STOPPED THE FACT MAY BE PUT TO US IN GENERAL TERMS WHICH IS ONE WAY OF ATTENUATING IT WE MAY BE TOLD THAT ALL TRADES PROFESSIONS IT MAY BE ADDED ALL THE ACCIDENTS OF THE SOCIAL HIERARCHY AND ALL FORMS OF INTELLIGENCE HAVE THEIR OWN SLANG",
+   "duration_s": 22.392
+  },
+  {
+   "utt_id": "4507-16021-0035",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0035.wav",
+   "text": "TRUE HISTORY BEING A MIXTURE OF ALL THINGS THE TRUE HISTORIAN MINGLES IN EVERYTHING",
+   "duration_s": 7.459
+  },
+  {
+   "utt_id": "4507-16021-0054",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0054.wav",
+   "text": "THAT IS WHY WE CRY EDUCATION SCIENCE",
+   "duration_s": 4.315
+  },
+  {
+   "utt_id": "4507-16021-0056",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0056.wav",
+   "text": "HOWEVER HE WHO SAYS LIGHT DOES NOT NECESSARILY SAY JOY",
+   "duration_s": 6.205
+  },
+  {
+   "utt_id": "4507-16021-0008",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0008.wav",
+   "text": "WHO DENIES THAT OF COURSE IT DOES",
+   "duration_s": 3.514
+  },
+  {
+   "utt_id": "4507-16021-0010",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0010.wav",
+   "text": "WE HAVE ALWAYS THOUGHT THAT IT WAS SOMETIMES A COURAGEOUS ACT AND AT LEAST A SIMPLE AND USEFUL DEED WORTHY OF THE SYMPATHETIC ATTENTION WHICH DUTY ACCEPTED AND FULFILLED MERITS",
+   "duration_s": 15.165
+  },
+  {
+   "utt_id": "4507-16021-0028",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0028.wav",
+   "text": "EVEN DIALECT LET THAT PASS",
+   "duration_s": 3.265
+  },
+  {
+   "utt_id": "4507-16021-0032",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0032.wav",
+   "text": "HE MUST DESCEND WITH HIS HEART FULL OF CHARITY AND SEVERITY AT THE SAME TIME AS A BROTHER AND AS A JUDGE TO THOSE IMPENETRABLE CASEMATES WHERE CRAWL PELL MELL THOSE WHO BLEED AND THOSE WHO DEAL THE BLOW THOSE WHO WEEP AND THOSE WHO CURSE THOSE WHO FAST AND THOSE WHO DEVOUR THOSE WHO ENDURE EVIL AND THOSE WHO INFLICT IT",
+   "duration_s": 28.09
+  },
+  {
+   "utt_id": "4507-16021-0048",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0048.wav",
+   "text": "THIS WITHOUT RECKONING IN THE PAINS OF THE HEART AND SO IT GOES ON",
+   "duration_s": 5.215
+  },
+  {
+   "utt_id": "4507-16021-0012",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0012.wav",
+   "text": "WHY SHOULD ONE HALT ON THE WAY",
+   "duration_s": 2.659
+  },
+  {
+   "utt_id": "4507-16021-0034",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0034.wav",
+   "text": "THEY CONSTITUTE TWO DIFFERENT ORDERS OF FACTS WHICH CORRESPOND TO EACH OTHER WHICH ARE ALWAYS INTERLACED AND WHICH OFTEN BRING FORTH RESULTS",
+   "duration_s": 11.27
+  },
+  {
+   "utt_id": "4507-16021-0042",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0042.wav",
+   "text": "IT IS BLACK IN MISFORTUNE IT IS BLACKER STILL IN CRIME THESE TWO BLACKNESSES AMALGAMATED COMPOSE SLANG",
+   "duration_s": 10.375
+  },
+  {
+   "utt_id": "4507-16021-0006",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0006.wav",
+   "text": "SLANG IS ODIOUS",
+   "duration_s": 2.11
+  },
+  {
+   "utt_id": "4507-16021-0019",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0019.wav",
+   "text": "IT IS THE LANGUAGE OF WRETCHEDNESS",
+   "duration_s": 2.93
+  },
+  {
+   "utt_id": "4507-16021-0040",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0040.wav",
+   "text": "ONE THINKS ONE HEARS HYDRAS TALKING",
+   "duration_s": 3.86
+  },
+  {
+   "utt_id": "4507-16021-0043",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0043.wav",
+   "text": "THE EARTH IS NOT DEVOID OF RESEMBLANCE TO A JAIL",
+   "duration_s": 3.99
+  },
+  {
+   "utt_id": "4507-16021-0029",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0029.wav",
+   "text": "TO THIS WE REPLY IN ONE WORD ONLY",
+   "duration_s": 3.73
+  },
+  {
+   "utt_id": "4507-16021-0047",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0047.wav",
+   "text": "YESTERDAY YOU WERE TREMBLING FOR A HEALTH THAT IS DEAR TO YOU TO DAY YOU FEAR FOR YOUR OWN TO MORROW IT WILL BE ANXIETY ABOUT MONEY THE DAY AFTER TO MORROW THE DIATRIBE OF A SLANDERER THE DAY AFTER THAT THE MISFORTUNE OF SOME FRIEND THEN THE PREVAILING WEATHER THEN SOMETHING THAT HAS BEEN BROKEN OR LOST THEN A PLEASURE WITH WHICH YOUR CONSCIENCE AND YOUR VERTEBRAL COLUMN REPROACH YOU AGAIN THE COURSE OF PUBLIC AFFAIRS",
+   "duration_s": 34.955
+  },
+  {
+   "utt_id": "4507-16021-0026",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0026.wav",
+   "text": "TO KEEP AFLOAT AND TO RESCUE FROM OBLIVION TO HOLD ABOVE THE GULF WERE IT BUT A FRAGMENT OF SOME LANGUAGE WHICH MAN HAS SPOKEN AND WHICH WOULD OTHERWISE BE LOST THAT IS TO SAY ONE OF THE ELEMENTS GOOD OR BAD OF WHICH CIVILIZATION IS COMPOSED OR BY WHICH IT IS COMPLICATED TO EXTEND THE RECORDS OF SOCIAL OBSERVATION IS TO SERVE CIVILIZATION ITSELF",
+   "duration_s": 31.507
+  },
+  {
+   "utt_id": "4507-16021-0021",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0021.wav",
+   "text": "THE PAINTER WHO SAYS MY GRINDER THE NOTARY WHO SAYS MY SKIP THE GUTTER THE HAIRDRESSER WHO SAYS MY MEALYBACK THE COBBLER WHO SAYS MY CUB TALKS SLANG",
+   "duration_s": 14.404
+  },
+  {
+   "utt_id": "4507-16021-0003",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0003.wav",
+   "text": "SHE HAS A SON THEFT AND A DAUGHTER HUNGER",
+   "duration_s": 4.755
+  },
+  {
+   "utt_id": "4507-16021-0004",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0004.wav",
+   "text": "WHAT IS SLANG",
+   "duration_s": 2.135
+  },
+  {
+   "utt_id": "4507-16021-0030",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0030.wav",
+   "text": "ASSUREDLY IF THE TONGUE WHICH A NATION OR A PROVINCE HAS SPOKEN IS WORTHY OF INTEREST THE LANGUAGE WHICH HAS BEEN SPOKEN BY A MISERY IS STILL MORE WORTHY OF ATTENTION AND STUDY",
+   "duration_s": 14.79
+  },
+  {
+   "utt_id": "4507-16021-0007",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0007.wav",
+   "text": "SLANG MAKES ONE SHUDDER",
+   "duration_s": 2.63
+  },
+  {
+   "utt_id": "4507-16021-0038",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0038.wav",
+   "text": "IN THIS GUISE IT BECOMES HORRIBLE",
+   "duration_s": 3.796
+  },
+  {
+   "utt_id": "4507-16021-0052",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0052.wav",
+   "text": "THE REAL HUMAN DIVISION IS THIS THE LUMINOUS AND THE SHADY",
+   "duration_s": 6.199
+  },
+  {
+   "utt_id": "4507-16021-0045",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0045.wav",
+   "text": "IT IS SO MADE THAT EVERYWHERE WE FEEL THE SENSE OF PUNISHMENT",
+   "duration_s": 4.89
+  },
+  {
+   "utt_id": "4507-16021-0036",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0036.wav",
+   "text": "FACTS FORM ONE OF THESE AND IDEAS THE OTHER",
+   "duration_s": 5.435
+  },
+  {
+   "utt_id": "4507-16021-0053",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0053.wav",
+   "text": "TO DIMINISH THE NUMBER OF THE SHADY TO AUGMENT THE NUMBER OF THE LUMINOUS THAT IS THE OBJECT",
+   "duration_s": 8.095
+  },
+  {
+   "utt_id": "4507-16021-0013",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0013.wav",
+   "text": "NOTHING IS MORE LUGUBRIOUS THAN THE CONTEMPLATION THUS IN ITS NUDITY IN THE BROAD LIGHT OF THOUGHT OF THE HORRIBLE SWARMING OF SLANG",
+   "duration_s": 10.428
+  },
+  {
+   "utt_id": "4507-16021-0033",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0033.wav",
+   "text": "DO WE REALLY KNOW THE MOUNTAIN WELL WHEN WE ARE NOT ACQUAINTED WITH THE CAVERN",
+   "duration_s": 5.533
+  },
+  {
+   "utt_id": "4507-16021-0051",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0051.wav",
+   "text": "IN THIS WORLD EVIDENTLY THE VESTIBULE OF ANOTHER THERE ARE NO FORTUNATE",
+   "duration_s": 6.17
+  },
+  {
+   "utt_id": "4507-16021-0046",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0046.wav",
+   "text": "EACH DAY HAS ITS OWN GREAT GRIEF OR ITS LITTLE CARE",
+   "duration_s": 4.59
+  },
+  {
+   "utt_id": "4507-16021-0005",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0005.wav",
+   "text": "WE HAVE NEVER UNDERSTOOD THIS SORT OF OBJECTIONS",
+   "duration_s": 4.198
+  },
+  {
+   "utt_id": "4507-16021-0044",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0044.wav",
+   "text": "LOOK CLOSELY AT LIFE",
+   "duration_s": 2.19
+  },
+  {
+   "utt_id": "4507-16021-0001",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0001.wav",
+   "text": "IT ENGENDERS A WHOLE WORLD LA PEGRE FOR WHICH READ THEFT AND A HELL LA PEGRENNE FOR WHICH READ HUNGER",
+   "duration_s": 11.244
+  },
+  {
+   "utt_id": "4507-16021-0031",
+   "path": "data/processed/owners/ls-4507/held_4507-16021-0031.wav",
+   "text": "AND THEN WE INSIST UPON IT THE STUDY OF SOCIAL DEFORMITIES AND INFIRMITIES AND THE TASK OF POINTING THEM OUT WITH A VIEW TO REMEDY IS NOT A BUSINESS IN WHICH CHOICE IS PERMITTED",
+   "duration_s": 14.17
+  }
+ ]
+}

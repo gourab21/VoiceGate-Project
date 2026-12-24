@@ -1,0 +1,326 @@
+{
+ "owner_id": "ls-2803",
+ "corpus": "librispeech",
+ "speaker_id": "2803",
+ "split": "dev",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-2803/enroll_gate.wav",
+   "text": "JOHN MANGLES THEREFORE HOPED THAT THE WRETCHED HULL WOULD REACH PORT WITHOUT ACCIDENT BUT IT GRIEVED HIM THAT HIS COMPANIONS SHOULD HAVE TO SUFFER SO MUCH DISCOMFORT FROM THE DEFECTIVE ARRANGEMENTS OF THE BRIG WHEN YOUR HANDS OR LIPS ARE CRACKED AND ROUGH FROM THE COLD DOES YOUR MOTHER EVER PUT ON GLYCERIN TO HEAL THEM YES MY LORD WE SHOULD TRY IN VAIN THE MEAL ENDED",
+   "source_utts": [
+    "2803-154320-0001",
+    "2803-161169-0017",
+    "2803-154320-0009",
+    "2803-154328-0002"
+   ],
+   "duration_s": 28.693
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-2803/ref_3.wav",
+   "text": "my child my child murmured",
+   "source_utts": [
+    "2803-154328-0023"
+   ],
+   "duration_s": 2.72
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-2803/ref_10.wav",
+   "text": "THEIR FRIENDS DID THEIR BEST TO AMUSE THEM BUT AS TO GETTING ALONGSIDE THE DUNCAN GOD FORBID",
+   "source_utts": [
+    "2803-154320-0002",
+    "2803-154320-0014"
+   ],
+   "duration_s": 8.85
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-2803/ref_30.wav",
+   "text": "ONCE THERE WAS A FATHER WHO THOUGHT HE WOULD BUILD FOR HIS CHILDREN A BEAUTIFUL HOME PUTTING INTO IT EVERY THING THEY COULD NEED OR DESIRE THROUGHOUT THEIR LIVES WILL HALLEY IS A BRUTE BUT I AM KEEPING MY EYES OPEN AND IF THE COAST LOOKS DANGEROUS I WILL PUT THE SHIP'S HEAD TO SEA AGAIN SO THAT ON THAT SCORE THERE IS LITTLE OR NO DANGER WHAT THEN MY LORD",
+   "source_utts": [
+    "2803-161169-0000",
+    "2803-154320-0012",
+    "2803-154320-0013",
+    "2803-154320-0006"
+   ],
+   "duration_s": 28.505
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "2803-154320-0005",
+   "path": "data/processed/owners/ls-2803/held_2803-154320-0005.wav",
+   "text": "HIS EYES WANDERED CEASELESSLY OVER THE BLANK HORIZON",
+   "duration_s": 4.694
+  },
+  {
+   "utt_id": "2803-154328-0013",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0013.wav",
+   "text": "LISTEN SAID HE MOTIONING THEM TO STOOP",
+   "duration_s": 3.892
+  },
+  {
+   "utt_id": "2803-154328-0014",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0014.wav",
+   "text": "ANIMAL OR MAN ANSWERED THE MAJOR I WILL SOON FIND OUT",
+   "duration_s": 4.916
+  },
+  {
+   "utt_id": "2803-154328-0003",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0003.wav",
+   "text": "SLEEP WHICH KEEPS ALL SORROW IN ABEYANCE SOON WEIGHED DOWN THEIR EYELIDS THEY SLEPT IN EACH OTHER'S ARMS OVERCOME BY EXHAUSTION AND PROLONGED WATCHING",
+   "duration_s": 12.584
+  },
+  {
+   "utt_id": "2803-154320-0008",
+   "path": "data/processed/owners/ls-2803/held_2803-154320-0008.wav",
+   "text": "WE COULD NOT EVEN FLY FLY JOHN",
+   "duration_s": 3.59
+  },
+  {
+   "utt_id": "2803-161169-0005",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0005.wav",
+   "text": "WALK DOWN THE SLOPING FOOT PATH NOW AND BE CAREFUL TO KEEP OUT OF THE WAY OF THE LITTLE CARS THAT ARE COMING AND GOING ON EACH SIDE OF YOU LOADED ON ONE SIDE AND EMPTY ON THE OTHER AND SEEMING TO RUN UP AND DOWN BY THEMSELVES",
+   "duration_s": 16.795
+  },
+  {
+   "utt_id": "2803-154328-0005",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0005.wav",
+   "text": "GOD WHO READS OUR HEARTS KNOWS THAT WE HAD A NOBLE END IN VIEW",
+   "duration_s": 6.024
+  },
+  {
+   "utt_id": "2803-154328-0020",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0020.wav",
+   "text": "BUT SOFTLY AS THE NAME WAS BREATHED MARY GRANT ALREADY AWAKENED BY THE SOUNDS IN THE HUT SLIPPED OVER TOWARD GLENARVAN AND SEIZING THE HAND ALL STAINED WITH EARTH SHE COVERED IT WITH KISSES",
+   "duration_s": 13.908
+  },
+  {
+   "utt_id": "2803-154320-0010",
+   "path": "data/processed/owners/ls-2803/held_2803-154320-0010.wav",
+   "text": "WE WOULD FIGHT TO THE DEATH OF COURSE BUT AFTER THAT",
+   "duration_s": 4.01
+  },
+  {
+   "utt_id": "2803-161169-0006",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0006.wav",
+   "text": "LOOK A LITTLE CLOSER WHILE OUR GUIDE LETS THE LIGHT OF HIS LAMP FALL UPON THE BLACK WALL AT YOUR SIDE",
+   "duration_s": 8.47
+  },
+  {
+   "utt_id": "2803-161169-0002",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0002.wav",
+   "text": "WHY DID HE GIVE THAT SO ODD A SHAPE OR SO STRANGE A COVERING",
+   "duration_s": 4.91
+  },
+  {
+   "utt_id": "2803-154320-0003",
+   "path": "data/processed/owners/ls-2803/held_2803-154320-0003.wav",
+   "text": "THEIR MINDS WERE SO DISTRACTED AT THIS CHANGE OF ROUTE AS TO BE QUITE UNHINGED",
+   "duration_s": 6.452
+  },
+  {
+   "utt_id": "2803-161169-0009",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0009.wav",
+   "text": "FERNS AND PALMS MOSSES AND TREES AND ANIMALS ALL PERFECT ALL BEAUTIFUL AND YET ALL HIDDEN AWAY UNDER THIS HILL AND TURNED INTO SHINING BLACK COAL NOW I CAN VERY WELL REMEMBER WHEN I FIRST SAW A COAL FIRE AND HOW ODD IT LOOKED TO SEE WHAT SEEMED TO BE BURNING STONES",
+   "duration_s": 24.695
+  },
+  {
+   "utt_id": "2803-154328-0007",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0007.wav",
+   "text": "JOHN YOU HAVE PROMISED MARY WHAT I PROMISED LADY HELENA WHAT IS YOUR PLAN",
+   "duration_s": 6.6
+  },
+  {
+   "utt_id": "2803-161169-0001",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0001.wav",
+   "text": "THE SWEETEST PERFUMES FLOATED THROUGH THE AIR WHILE THOUSANDS OF BIRDS ANSWERED THE MUSIC OF FOUNTAINS WITH THEIR SONGS",
+   "duration_s": 9.48
+  },
+  {
+   "utt_id": "2803-154328-0015",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0015.wav",
+   "text": "WILSON AND OLBINETT JOINED THEIR COMPANIONS AND ALL UNITED TO DIG THROUGH THE WALL JOHN WITH HIS DAGGER THE OTHERS WITH STONES TAKEN FROM THE GROUND OR WITH THEIR NAILS WHILE MULRADY STRETCHED ALONG THE GROUND WATCHED THE NATIVE GUARD THROUGH A CREVICE OF THE MATTING",
+   "duration_s": 20.55
+  },
+  {
+   "utt_id": "2803-154328-0011",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0011.wav",
+   "text": "THE JAILER MAY FORGET THAT HE IS ON GUARD THE PRISONER NEVER FORGETS THAT HE IS GUARDED",
+   "duration_s": 6.551
+  },
+  {
+   "utt_id": "2803-161169-0004",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0004.wav",
+   "text": "THE ENTRANCE IS LIGHT BECAUSE IT OPENS SO WIDE BUT WE CAN SEE THAT THE FLOOR SLOPES DOWNWARD AND THE WAY LOOKS DARK AND NARROW BEFORE US",
+   "duration_s": 11.225
+  },
+  {
+   "utt_id": "2803-154328-0006",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0006.wav",
+   "text": "GLENARVAN'S VOICE FIRM TILL NOW FALTERED",
+   "duration_s": 3.929
+  },
+  {
+   "utt_id": "2803-161169-0003",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0003.wav",
+   "text": "AND SO THROUGH MANY QUESTIONS AND MANY EXPERIMENTS THEY LEARN AT LAST HOW TO USE THE CONTENTS OF THIS ONE STOREHOUSE",
+   "duration_s": 10.14
+  },
+  {
+   "utt_id": "2803-161169-0011",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0011.wav",
+   "text": "WHAT SHOULD WE HAVE DONE IF EVERYBODY HAD KEPT ON BURNING WOOD TO THIS DAY",
+   "duration_s": 5.495
+  },
+  {
+   "utt_id": "2803-154328-0010",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0010.wav",
+   "text": "AT LAST THE MAJOR SAID MY FRIENDS KEEP THAT TO THE LAST MOMENT",
+   "duration_s": 6.264
+  },
+  {
+   "utt_id": "2803-154320-0004",
+   "path": "data/processed/owners/ls-2803/held_2803-154320-0004.wav",
+   "text": "MUCH AS THEY HAD BEEN INTERESTED IN HIS DISSERTATION ON THE PAMPAS OR AUSTRALIA HIS LECTURES ON NEW ZEALAND FELL ON COLD AND INDIFFERENT EARS",
+   "duration_s": 11.897
+  },
+  {
+   "utt_id": "2803-161169-0015",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0015.wav",
+   "text": "IT WAS ONLY A TROUBLE TO THE GAS MAKERS WHO HAD NO USE FOR IT AND EVEN THREW IT AWAY UNTIL SOME ONE MORE THOUGHTFUL THAN THE OTHERS FOUND OUT THAT WATER WOULD NOT PASS THROUGH IT",
+   "duration_s": 13.115
+  },
+  {
+   "utt_id": "2803-154320-0011",
+   "path": "data/processed/owners/ls-2803/held_2803-154320-0011.wav",
+   "text": "THINK OF LADY GLENARVAN THINK OF MARY GRANT",
+   "duration_s": 4.28
+  },
+  {
+   "utt_id": "2803-154328-0018",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0018.wav",
+   "text": "THEIR FINGERS BLED BUT STILL THEY WORKED ON AFTER HALF AN HOUR THEY HAD GONE THREE FEET DEEP THEY PERCEIVED BY THE INCREASED SHARPNESS OF THE SOUNDS THAT ONLY A THIN LAYER OF EARTH PREVENTED IMMEDIATE COMMUNICATION",
+   "duration_s": 15.38
+  },
+  {
+   "utt_id": "2803-154328-0017",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0017.wav",
+   "text": "DID THEY KNOW OF THE EXISTENCE OF THE PRISONERS OR WAS IT SOME PRIVATE ENTERPRISE THAT LED TO THE UNDERTAKING",
+   "duration_s": 7.435
+  },
+  {
+   "utt_id": "2803-154328-0000",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0000.wav",
+   "text": "THEY WERE NOT TO LEAVE IT AGAIN TILL THE TOPS OF THE WAHITI RANGES WERE LIT WITH THE FIRST FIRES OF DAY",
+   "duration_s": 7.816
+  },
+  {
+   "utt_id": "2803-154328-0019",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0019.wav",
+   "text": "JOHN MANGLES INSERTING THE BLADE OF HIS PONIARD AVOIDED THE KNIFE WHICH NOW PROTRUDED ABOVE THE SOIL BUT SEIZED THE HAND THAT WIELDED IT",
+   "duration_s": 10.024
+  },
+  {
+   "utt_id": "2803-154320-0007",
+   "path": "data/processed/owners/ls-2803/held_2803-154320-0007.wav",
+   "text": "GOD KEEP US FROM SUCH A MEETING WHY JOHN",
+   "duration_s": 4.51
+  },
+  {
+   "utt_id": "2803-161169-0016",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0016.wav",
+   "text": "DON'T YOU SEE HOW MANY USES WE HAVE FOUND FOR THIS REFUSE COAL TAR",
+   "duration_s": 5.785
+  },
+  {
+   "utt_id": "2803-161169-0007",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0007.wav",
+   "text": "SEE BENEATH YOUR FEET IS THE MARKING OF GREAT TREE TRUNKS LYING ASLANT ACROSS THE FLOOR AND THE FORMS OF GIGANTIC PALM LEAVES STREWED AMONG THEM",
+   "duration_s": 12.543
+  },
+  {
+   "utt_id": "2803-154328-0012",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0012.wav",
+   "text": "ON THAT SIDE DESCENT WAS IMPOSSIBLE AND HAD IT BEEN POSSIBLE THE BOTTOM WAS SHUT IN BY THE ENORMOUS ROCK",
+   "duration_s": 9.494
+  },
+  {
+   "utt_id": "2803-154328-0008",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0008.wav",
+   "text": "I BELIEVE SAID JOHN THAT IN THE SIGHT OF GOD I HAVE A RIGHT TO FULFILL THAT PROMISE",
+   "duration_s": 7.304
+  },
+  {
+   "utt_id": "2803-154328-0001",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0001.wav",
+   "text": "THEY HAD ONE NIGHT IN WHICH TO PREPARE FOR DEATH",
+   "duration_s": 3.749
+  },
+  {
+   "utt_id": "2803-154328-0022",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0022.wav",
+   "text": "ROUND HIS BODY WAS ROLLED A LONG COIL OF FLAX ROPE",
+   "duration_s": 4.805
+  },
+  {
+   "utt_id": "2803-154328-0004",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0004.wav",
+   "text": "IF IT IS DECREED THAT WE DIE TO MORROW LET US DIE BRAVELY LIKE CHRISTIAN MEN READY TO APPEAR WITHOUT TERROR BEFORE THE SUPREME JUDGE",
+   "duration_s": 11.188
+  },
+  {
+   "utt_id": "2803-154328-0016",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0016.wav",
+   "text": "WHAT COULD BE THE OBJECT",
+   "duration_s": 2.18
+  },
+  {
+   "utt_id": "2803-154328-0021",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0021.wav",
+   "text": "WATCH THE SAVAGES OUTSIDE SAID ROBERT",
+   "duration_s": 3.05
+  },
+  {
+   "utt_id": "2803-154320-0000",
+   "path": "data/processed/owners/ls-2803/held_2803-154320-0000.wav",
+   "text": "FORTUNATELY WILL HALLEY WAS NOT A MAN IN A HURRY AND DID NOT USE A PRESS OF CANVAS OR HIS MASTS WOULD INEVITABLY HAVE COME DOWN",
+   "duration_s": 11.4
+  },
+  {
+   "utt_id": "2803-161169-0012",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0012.wav",
+   "text": "THESE FORESTS WERE OF TREES DIFFERENT IN SOME WAYS FROM THOSE WE HAVE NOW GREAT FERNS AS TALL AS THIS HOUSE AND MOSSES AS HIGH AS LITTLE TREES AND PALM LEAVES OF ENORMOUS SIZE",
+   "duration_s": 15.528
+  },
+  {
+   "utt_id": "2803-161169-0013",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0013.wav",
+   "text": "THEN THE HILLS WERE PILED UP ON TOP OF IT ALL BUT HERE AND THERE SOME EDGE OF A COAL BED WAS TILTED UP AND APPEARED ABOVE THE GROUND",
+   "duration_s": 11.51
+  },
+  {
+   "utt_id": "2803-161169-0008",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0008.wav",
+   "text": "HERE IS SOMETHING DIFFERENT ROUNDED LIKE A NUT SHELL YOU CAN SPLIT OFF ONE SIDE AND BEHOLD THERE IS THE NUT LYING SNUGLY AS DOES ANY CHESTNUT IN ITS BUR",
+   "duration_s": 14.064
+  },
+  {
+   "utt_id": "2803-154328-0009",
+   "path": "data/processed/owners/ls-2803/held_2803-154328-0009.wav",
+   "text": "MY LORD WHICHEVER OF US SURVIVES THE OTHER WILL FULFILL THE WISH OF LADY HELENA AND MARY GRANT",
+   "duration_s": 8.104
+  },
+  {
+   "utt_id": "2803-161169-0014",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0014.wav",
+   "text": "BUT BY AND BY THE WISE MEN THOUGHT ABOUT IT AND SAID TO THEMSELVES WE MUST FIND OUT WHAT USEFUL PURPOSE GOD MADE THE GAS FOR WE KNOW THAT HE DOES NOT MAKE ANY THING FOR HARM ONLY",
+   "duration_s": 13.6
+  },
+  {
+   "utt_id": "2803-161169-0010",
+   "path": "data/processed/owners/ls-2803/held_2803-161169-0010.wav",
+   "text": "FOR WHEN I WAS A LITTLE GIRL WE ALWAYS HAD LOGS OF WOOD BLAZING IN AN OPEN FIREPLACE AND SO DID MANY OTHER PEOPLE AND COAL WAS JUST COMING INTO USE FOR FUEL",
+   "duration_s": 13.815
+  }
+ ]
+}

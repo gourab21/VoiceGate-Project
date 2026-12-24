@@ -1,0 +1,415 @@
+{
+ "owner_id": "ls-260",
+ "corpus": "librispeech",
+ "speaker_id": "260",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-260/enroll_gate.wav",
+   "text": "AS FOR THE ICHTHYOSAURUS HAS HE RETURNED TO HIS SUBMARINE CAVERN ALL MY DANGER AND SUFFERINGS WERE NEEDED TO STRIKE A SPARK OF HUMAN FEELING OUT OF HIM BUT NOW THAT I AM WELL HIS NATURE HAS RESUMED ITS SWAY I SHALL BE PUNISHED FOR IT NOW I SUPPOSE BY BEING DROWNED IN MY OWN TEARS I WISH I HADN'T CRIED SO MUCH SAID ALICE AS SHE SWAM ABOUT TRYING TO FIND HER WAY OUT THE RAFT BEARS ON STILL TO THE SOUTH EAST",
+   "source_utts": [
+    "260-123286-0031",
+    "260-123286-0002",
+    "260-123440-0016",
+    "260-123440-0015",
+    "260-123288-0018"
+   ],
+   "duration_s": 29.789
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-260/ref_3.wav",
+   "text": "DURING HIS WATCH I SLEPT",
+   "source_utts": [
+    "260-123286-0021"
+   ],
+   "duration_s": 2.55
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-260/ref_10.wav",
+   "text": "THE SHADOW OF THE RAFT WAS CLEARLY OUTLINED UPON THE SURFACE OF THE WAVES THAT WILL BE SAFEST NO NO NEVER And I declare",
+   "source_utts": [
+    "260-123286-0013",
+    "260-123288-0012",
+    "260-123440-0014"
+   ],
+   "duration_s": 9.729
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-260/ref_30.wav",
+   "text": "IT'LL BE NO USE THEIR PUTTING THEIR HEADS DOWN AND SAYING COME UP AGAIN DEAR OH WON'T SHE BE SAVAGE IF I'VE KEPT HER WAITING TRULY THIS SEA IS OF INFINITE WIDTH I ALMOST THINK I CAN REMEMBER FEELING A LITTLE DIFFERENT THERE'S A HEAVY STORM COMING ON I CRIED POINTING TOWARDS THE HORIZON THOSE HUGE CREATURES ATTACKED EACH OTHER WITH THE GREATEST ANIMOSITY I WONDER IF I'VE BEEN CHANGED IN THE NIGHT",
+   "source_utts": [
+    "260-123440-0012",
+    "260-123440-0003",
+    "260-123286-0014",
+    "260-123440-0007",
+    "260-123288-0008",
+    "260-123286-0029",
+    "260-123440-0006"
+   ],
+   "duration_s": 28.654
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "260-123286-0030",
+   "path": "data/processed/owners/ls-260/held_260-123286-0030.wav",
+   "text": "SUDDENLY THE ICHTHYOSAURUS AND THE PLESIOSAURUS DISAPPEAR BELOW LEAVING A WHIRLPOOL EDDYING IN THE WATER",
+   "duration_s": 7.454
+  },
+  {
+   "utt_id": "260-123286-0009",
+   "path": "data/processed/owners/ls-260/held_260-123286-0009.wav",
+   "text": "I TAKE THIS AS MY ANSWER AND I LEAVE THE PROFESSOR TO BITE HIS LIPS WITH IMPATIENCE",
+   "duration_s": 5.795
+  },
+  {
+   "utt_id": "260-123288-0021",
+   "path": "data/processed/owners/ls-260/held_260-123288-0021.wav",
+   "text": "THE WAVES RISE ABOVE OUR HEADS",
+   "duration_s": 2.71
+  },
+  {
+   "utt_id": "260-123286-0000",
+   "path": "data/processed/owners/ls-260/held_260-123286-0000.wav",
+   "text": "SATURDAY AUGUST FIFTEENTH THE SEA UNBROKEN ALL ROUND NO LAND IN SIGHT",
+   "duration_s": 6.868
+  },
+  {
+   "utt_id": "260-123288-0015",
+   "path": "data/processed/owners/ls-260/held_260-123288-0015.wav",
+   "text": "FROM THE UNDER SURFACE OF THE CLOUDS THERE ARE CONTINUAL EMISSIONS OF LURID LIGHT ELECTRIC MATTER IS IN CONTINUAL EVOLUTION FROM THEIR COMPONENT MOLECULES THE GASEOUS ELEMENTS OF THE AIR NEED TO BE SLAKED WITH MOISTURE FOR INNUMERABLE COLUMNS OF WATER RUSH UPWARDS INTO THE AIR AND FALL BACK AGAIN IN WHITE FOAM",
+   "duration_s": 21.077
+  },
+  {
+   "utt_id": "260-123288-0027",
+   "path": "data/processed/owners/ls-260/held_260-123288-0027.wav",
+   "text": "A SUFFOCATING SMELL OF NITROGEN FILLS THE AIR IT ENTERS THE THROAT IT FILLS THE LUNGS",
+   "duration_s": 6.229
+  },
+  {
+   "utt_id": "260-123288-0016",
+   "path": "data/processed/owners/ls-260/held_260-123288-0016.wav",
+   "text": "I REFER TO THE THERMOMETER IT INDICATES THE FIGURE IS OBLITERATED",
+   "duration_s": 4.852
+  },
+  {
+   "utt_id": "260-123288-0006",
+   "path": "data/processed/owners/ls-260/held_260-123288-0006.wav",
+   "text": "THE ATMOSPHERE IS EVIDENTLY CHARGED AND SURCHARGED WITH ELECTRICITY",
+   "duration_s": 4.804
+  },
+  {
+   "utt_id": "260-123288-0011",
+   "path": "data/processed/owners/ls-260/held_260-123288-0011.wav",
+   "text": "BUT IF WE HAVE NOW CEASED TO ADVANCE WHY DO WE YET LEAVE THAT SAIL LOOSE WHICH AT THE FIRST SHOCK OF THE TEMPEST MAY CAPSIZE US IN A MOMENT",
+   "duration_s": 8.872
+  },
+  {
+   "utt_id": "260-123286-0003",
+   "path": "data/processed/owners/ls-260/held_260-123286-0003.wav",
+   "text": "YOU SEEM ANXIOUS MY UNCLE I SAID SEEING HIM CONTINUALLY WITH HIS GLASS TO HIS EYE ANXIOUS",
+   "duration_s": 7.294
+  },
+  {
+   "utt_id": "260-123286-0010",
+   "path": "data/processed/owners/ls-260/held_260-123286-0010.wav",
+   "text": "SUNDAY AUGUST SIXTEENTH",
+   "duration_s": 2.371
+  },
+  {
+   "utt_id": "260-123288-0014",
+   "path": "data/processed/owners/ls-260/held_260-123288-0014.wav",
+   "text": "HANS STIRS NOT",
+   "duration_s": 1.729
+  },
+  {
+   "utt_id": "260-123440-0009",
+   "path": "data/processed/owners/ls-260/held_260-123440-0009.wav",
+   "text": "I SHALL NEVER GET TO TWENTY AT THAT RATE",
+   "duration_s": 3.115
+  },
+  {
+   "utt_id": "260-123440-0017",
+   "path": "data/processed/owners/ls-260/held_260-123440-0017.wav",
+   "text": "THAT WILL BE A QUEER THING TO BE SURE",
+   "duration_s": 3.07
+  },
+  {
+   "utt_id": "260-123286-0012",
+   "path": "data/processed/owners/ls-260/held_260-123286-0012.wav",
+   "text": "BUT THERE SEEMED NO REASON TO FEAR",
+   "duration_s": 2.43
+  },
+  {
+   "utt_id": "260-123286-0027",
+   "path": "data/processed/owners/ls-260/held_260-123286-0027.wav",
+   "text": "I CAN DISTINGUISH THE EYE OF THE ICHTHYOSAURUS GLOWING LIKE A RED HOT COAL AND AS LARGE AS A MAN'S HEAD",
+   "duration_s": 7.17
+  },
+  {
+   "utt_id": "260-123286-0001",
+   "path": "data/processed/owners/ls-260/held_260-123286-0001.wav",
+   "text": "THE HORIZON SEEMS EXTREMELY DISTANT",
+   "duration_s": 3.07
+  },
+  {
+   "utt_id": "260-123288-0013",
+   "path": "data/processed/owners/ls-260/held_260-123288-0013.wav",
+   "text": "THE PILED UP VAPOURS CONDENSE INTO WATER AND THE AIR PUT INTO VIOLENT ACTION TO SUPPLY THE VACUUM LEFT BY THE CONDENSATION OF THE MISTS ROUSES ITSELF INTO A WHIRLWIND",
+   "duration_s": 11.385
+  },
+  {
+   "utt_id": "260-123288-0005",
+   "path": "data/processed/owners/ls-260/held_260-123288-0005.wav",
+   "text": "FROM TIME TO TIME A FLEECY TUFT OF MIST WITH YET SOME GLEAMING LIGHT LEFT UPON IT DROPS DOWN UPON THE DENSE FLOOR OF GREY AND LOSES ITSELF IN THE OPAQUE AND IMPENETRABLE MASS",
+   "duration_s": 12.532
+  },
+  {
+   "utt_id": "260-123440-0002",
+   "path": "data/processed/owners/ls-260/held_260-123440-0002.wav",
+   "text": "IT WAS THE WHITE RABBIT RETURNING SPLENDIDLY DRESSED WITH A PAIR OF WHITE KID GLOVES IN ONE HAND AND A LARGE FAN IN THE OTHER HE CAME TROTTING ALONG IN A GREAT HURRY MUTTERING TO HIMSELF AS HE CAME OH THE DUCHESS THE DUCHESS",
+   "duration_s": 14.715
+  },
+  {
+   "utt_id": "260-123288-0000",
+   "path": "data/processed/owners/ls-260/held_260-123288-0000.wav",
+   "text": "THE ROARINGS BECOME LOST IN THE DISTANCE",
+   "duration_s": 3.016
+  },
+  {
+   "utt_id": "260-123286-0016",
+   "path": "data/processed/owners/ls-260/held_260-123286-0016.wav",
+   "text": "THESE THOUGHTS AGITATED ME ALL DAY AND MY IMAGINATION SCARCELY CALMED DOWN AFTER SEVERAL HOURS SLEEP",
+   "duration_s": 6.892
+  },
+  {
+   "utt_id": "260-123440-0000",
+   "path": "data/processed/owners/ls-260/held_260-123440-0000.wav",
+   "text": "AND HOW ODD THE DIRECTIONS WILL LOOK",
+   "duration_s": 2.165
+  },
+  {
+   "utt_id": "260-123286-0011",
+   "path": "data/processed/owners/ls-260/held_260-123286-0011.wav",
+   "text": "NOTHING NEW WEATHER UNCHANGED THE WIND FRESHENS",
+   "duration_s": 4.255
+  },
+  {
+   "utt_id": "260-123440-0010",
+   "path": "data/processed/owners/ls-260/held_260-123440-0010.wav",
+   "text": "HOW CHEERFULLY HE SEEMS TO GRIN HOW NEATLY SPREAD HIS CLAWS AND WELCOME LITTLE FISHES IN WITH GENTLY SMILING JAWS",
+   "duration_s": 8.315
+  },
+  {
+   "utt_id": "260-123440-0011",
+   "path": "data/processed/owners/ls-260/held_260-123440-0011.wav",
+   "text": "NO I'VE MADE UP MY MIND ABOUT IT IF I'M MABEL I'LL STAY DOWN HERE",
+   "duration_s": 4.87
+  },
+  {
+   "utt_id": "260-123288-0003",
+   "path": "data/processed/owners/ls-260/held_260-123288-0003.wav",
+   "text": "THE ELECTRIC LIGHT CAN SCARCELY PENETRATE THROUGH THE DENSE CURTAIN WHICH HAS DROPPED OVER THE THEATRE ON WHICH THE BATTLE OF THE ELEMENTS IS ABOUT TO BE WAGED",
+   "duration_s": 8.905
+  },
+  {
+   "utt_id": "260-123440-0004",
+   "path": "data/processed/owners/ls-260/held_260-123440-0004.wav",
+   "text": "ALICE TOOK UP THE FAN AND GLOVES AND AS THE HALL WAS VERY HOT SHE KEPT FANNING HERSELF ALL THE TIME SHE WENT ON TALKING DEAR DEAR HOW QUEER EVERYTHING IS TO DAY",
+   "duration_s": 11.912
+  },
+  {
+   "utt_id": "260-123288-0024",
+   "path": "data/processed/owners/ls-260/held_260-123288-0024.wav",
+   "text": "THE FIREBALL HALF OF IT WHITE HALF AZURE BLUE AND THE SIZE OF A TEN INCH SHELL MOVED SLOWLY ABOUT THE RAFT BUT REVOLVING ON ITS OWN AXIS WITH ASTONISHING VELOCITY AS IF WHIPPED ROUND BY THE FORCE OF THE WHIRLWIND",
+   "duration_s": 14.595
+  },
+  {
+   "utt_id": "260-123286-0017",
+   "path": "data/processed/owners/ls-260/held_260-123286-0017.wav",
+   "text": "I SHUDDER AS I RECALL THESE MONSTERS TO MY REMEMBRANCE",
+   "duration_s": 3.931
+  },
+  {
+   "utt_id": "260-123288-0007",
+   "path": "data/processed/owners/ls-260/held_260-123288-0007.wav",
+   "text": "THE WIND NEVER LULLS BUT TO ACQUIRE INCREASED STRENGTH THE VAST BANK OF HEAVY CLOUDS IS A HUGE RESERVOIR OF FEARFUL WINDY GUSTS AND RUSHING STORMS",
+   "duration_s": 11.2
+  },
+  {
+   "utt_id": "260-123440-0001",
+   "path": "data/processed/owners/ls-260/held_260-123440-0001.wav",
+   "text": "POOR ALICE",
+   "duration_s": 1.6
+  },
+  {
+   "utt_id": "260-123288-0023",
+   "path": "data/processed/owners/ls-260/held_260-123288-0023.wav",
+   "text": "HE NODS HIS CONSENT",
+   "duration_s": 2.385
+  },
+  {
+   "utt_id": "260-123286-0023",
+   "path": "data/processed/owners/ls-260/held_260-123286-0023.wav",
+   "text": "THE RAFT WAS HEAVED UP ON A WATERY MOUNTAIN AND PITCHED DOWN AGAIN AT A DISTANCE OF TWENTY FATHOMS",
+   "duration_s": 5.875
+  },
+  {
+   "utt_id": "260-123288-0022",
+   "path": "data/processed/owners/ls-260/held_260-123288-0022.wav",
+   "text": "THEY SEEM TO BE WE ARE LOST BUT I AM NOT SURE",
+   "duration_s": 3.7
+  },
+  {
+   "utt_id": "260-123286-0028",
+   "path": "data/processed/owners/ls-260/held_260-123286-0028.wav",
+   "text": "ITS JAW IS ENORMOUS AND ACCORDING TO NATURALISTS IT IS ARMED WITH NO LESS THAN ONE HUNDRED AND EIGHTY TWO TEETH",
+   "duration_s": 7.453
+  },
+  {
+   "utt_id": "260-123286-0026",
+   "path": "data/processed/owners/ls-260/held_260-123286-0026.wav",
+   "text": "TWO MONSTERS ONLY WERE CREATING ALL THIS COMMOTION AND BEFORE MY EYES ARE TWO REPTILES OF THE PRIMITIVE WORLD",
+   "duration_s": 6.94
+  },
+  {
+   "utt_id": "260-123286-0007",
+   "path": "data/processed/owners/ls-260/held_260-123286-0007.wav",
+   "text": "HE CALLED THIS SEA A POND AND OUR LONG VOYAGE TAKING A LITTLE SAIL",
+   "duration_s": 4.55
+  },
+  {
+   "utt_id": "260-123286-0018",
+   "path": "data/processed/owners/ls-260/held_260-123286-0018.wav",
+   "text": "I SAW AT THE HAMBURG MUSEUM THE SKELETON OF ONE OF THESE CREATURES THIRTY FEET IN LENGTH",
+   "duration_s": 5.67
+  },
+  {
+   "utt_id": "260-123286-0020",
+   "path": "data/processed/owners/ls-260/held_260-123286-0020.wav",
+   "text": "TUESDAY AUGUST EIGHTEENTH",
+   "duration_s": 2.952
+  },
+  {
+   "utt_id": "260-123286-0019",
+   "path": "data/processed/owners/ls-260/held_260-123286-0019.wav",
+   "text": "I SUPPOSE PROFESSOR LIEDENBROCK WAS OF MY OPINION TOO AND EVEN SHARED MY FEARS FOR AFTER HAVING EXAMINED THE PICK HIS EYES TRAVERSED THE OCEAN FROM SIDE TO SIDE",
+   "duration_s": 11.797
+  },
+  {
+   "utt_id": "260-123288-0009",
+   "path": "data/processed/owners/ls-260/held_260-123288-0009.wav",
+   "text": "THOSE CLOUDS SEEM AS IF THEY WERE GOING TO CRUSH THE SEA",
+   "duration_s": 3.412
+  },
+  {
+   "utt_id": "260-123440-0005",
+   "path": "data/processed/owners/ls-260/held_260-123440-0005.wav",
+   "text": "AND YESTERDAY THINGS WENT ON JUST AS USUAL",
+   "duration_s": 3.105
+  },
+  {
+   "utt_id": "260-123288-0026",
+   "path": "data/processed/owners/ls-260/held_260-123288-0026.wav",
+   "text": "WE SHALL BE BLOWN UP BUT NO THE DAZZLING DISK OF MYSTERIOUS LIGHT NIMBLY LEAPS ASIDE IT APPROACHES HANS WHO FIXES HIS BLUE EYE UPON IT STEADILY IT THREATENS THE HEAD OF MY UNCLE WHO FALLS UPON HIS KNEES WITH HIS HEAD DOWN TO AVOID IT",
+   "duration_s": 16.04
+  },
+  {
+   "utt_id": "260-123288-0020",
+   "path": "data/processed/owners/ls-260/held_260-123288-0020.wav",
+   "text": "EACH OF US IS LASHED TO SOME PART OF THE RAFT",
+   "duration_s": 2.9
+  },
+  {
+   "utt_id": "260-123286-0004",
+   "path": "data/processed/owners/ls-260/held_260-123286-0004.wav",
+   "text": "ONE MIGHT BE WITH LESS REASON THAN NOW",
+   "duration_s": 3.453
+  },
+  {
+   "utt_id": "260-123286-0025",
+   "path": "data/processed/owners/ls-260/held_260-123286-0025.wav",
+   "text": "FLIGHT WAS OUT OF THE QUESTION NOW THE REPTILES ROSE THEY WHEELED AROUND OUR LITTLE RAFT WITH A RAPIDITY GREATER THAN THAT OF EXPRESS TRAINS",
+   "duration_s": 9.033
+  },
+  {
+   "utt_id": "260-123440-0020",
+   "path": "data/processed/owners/ls-260/held_260-123440-0020.wav",
+   "text": "WE WON'T TALK ABOUT HER ANY MORE IF YOU'D RATHER NOT WE INDEED",
+   "duration_s": 4.995
+  },
+  {
+   "utt_id": "260-123440-0008",
+   "path": "data/processed/owners/ls-260/held_260-123440-0008.wav",
+   "text": "I'LL TRY IF I KNOW ALL THE THINGS I USED TO KNOW",
+   "duration_s": 3.745
+  },
+  {
+   "utt_id": "260-123440-0019",
+   "path": "data/processed/owners/ls-260/held_260-123440-0019.wav",
+   "text": "CRIED ALICE AGAIN FOR THIS TIME THE MOUSE WAS BRISTLING ALL OVER AND SHE FELT CERTAIN IT MUST BE REALLY OFFENDED",
+   "duration_s": 6.63
+  },
+  {
+   "utt_id": "260-123288-0017",
+   "path": "data/processed/owners/ls-260/held_260-123288-0017.wav",
+   "text": "IS THE ATMOSPHERIC CONDITION HAVING ONCE REACHED THIS DENSITY TO BECOME FINAL",
+   "duration_s": 5.225
+  },
+  {
+   "utt_id": "260-123286-0008",
+   "path": "data/processed/owners/ls-260/held_260-123286-0008.wav",
+   "text": "THEREFORE DON'T TALK TO ME ABOUT VIEWS AND PROSPECTS",
+   "duration_s": 3.735
+  },
+  {
+   "utt_id": "260-123286-0005",
+   "path": "data/processed/owners/ls-260/held_260-123286-0005.wav",
+   "text": "I AM NOT COMPLAINING THAT THE RATE IS SLOW BUT THAT THE SEA IS SO WIDE",
+   "duration_s": 4.81
+  },
+  {
+   "utt_id": "260-123440-0018",
+   "path": "data/processed/owners/ls-260/held_260-123440-0018.wav",
+   "text": "I AM VERY TIRED OF SWIMMING ABOUT HERE O MOUSE",
+   "duration_s": 3.636
+  },
+  {
+   "utt_id": "260-123288-0019",
+   "path": "data/processed/owners/ls-260/held_260-123288-0019.wav",
+   "text": "AT NOON THE VIOLENCE OF THE STORM REDOUBLES",
+   "duration_s": 2.879
+  },
+  {
+   "utt_id": "260-123286-0015",
+   "path": "data/processed/owners/ls-260/held_260-123286-0015.wav",
+   "text": "IT MUST BE AS WIDE AS THE MEDITERRANEAN OR THE ATLANTIC AND WHY NOT",
+   "duration_s": 5.21
+  },
+  {
+   "utt_id": "260-123288-0004",
+   "path": "data/processed/owners/ls-260/held_260-123288-0004.wav",
+   "text": "THE AIR IS HEAVY THE SEA IS CALM",
+   "duration_s": 4.202
+  },
+  {
+   "utt_id": "260-123286-0006",
+   "path": "data/processed/owners/ls-260/held_260-123286-0006.wav",
+   "text": "WE ARE LOSING TIME AND THE FACT IS I HAVE NOT COME ALL THIS WAY TO TAKE A LITTLE SAIL UPON A POND ON A RAFT",
+   "duration_s": 7.405
+  },
+  {
+   "utt_id": "260-123288-0028",
+   "path": "data/processed/owners/ls-260/held_260-123288-0028.wav",
+   "text": "WE SUFFER STIFLING PAINS",
+   "duration_s": 2.61
+  },
+  {
+   "utt_id": "260-123440-0013",
+   "path": "data/processed/owners/ls-260/held_260-123440-0013.wav",
+   "text": "I AM SO VERY TIRED OF BEING ALL ALONE HERE",
+   "duration_s": 3.475
+  }
+ ]
+}

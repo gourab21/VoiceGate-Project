@@ -1,0 +1,56 @@
+{
+  "f5/0": {
+    "asr": "Please transfer 5,000 rupees to Rahul today.",
+    "wer": 0.25,
+    "ecapa_to_owner": 0.6965363025665283,
+    "ecapa_to_other": -0.0313948355615139,
+    "aasist_pre": 2.302783250808716,
+    "duration_s": 3.381375,
+    "peak": 0.593780517578125
+  },
+  "f5/1": {
+    "asr": "Unlock the front door for me right now.",
+    "wer": 0.0,
+    "ecapa_to_owner": 0.6134817600250244,
+    "ecapa_to_other": -0.040676675736904144,
+    "aasist_pre": 2.1675426959991455,
+    "duration_s": 2.528,
+    "peak": 0.614044189453125
+  },
+  "xtts/0": {
+    "asr": "Please, transfer 5,000 rupees to Rahul today.",
+    "wer": 0.25,
+    "ecapa_to_owner": 0.5712987184524536,
+    "ecapa_to_other": 0.010281004011631012,
+    "aasist_pre": 1.8090548515319824,
+    "duration_s": 5.333375,
+    "peak": 0.8935546875
+  },
+  "xtts/1": {
+    "asr": "Unlock the front door for me right now.",
+    "wer": 0.0,
+    "ecapa_to_owner": 0.5446531772613525,
+    "ecapa_to_other": 0.11957700550556183,
+    "aasist_pre": 4.0606303215026855,
+    "duration_s": 7.104,
+    "peak": 0.834075927734375
+  },
+  "cosyvoice2/0": {
+    "asr": "Please transfer 5,000 rupees to Ajiho today.",
+    "wer": 0.375,
+    "ecapa_to_owner": 0.6953063607215881,
+    "ecapa_to_other": -0.0018729642033576965,
+    "aasist_pre": 4.075958728790283,
+    "duration_s": 4.96,
+    "peak": 0.555877685546875
+  },
+  "cosyvoice2/1": {
+    "asr": "Unlock the front door for me right now",
+    "wer": 0.0,
+    "ecapa_to_owner": 0.5302777290344238,
+    "ecapa_to_other": -0.11910238116979599,
+    "aasist_pre": 3.6632063388824463,
+    "duration_s": 2.84,
+    "peak": 0.52874755859375
+  }
+}

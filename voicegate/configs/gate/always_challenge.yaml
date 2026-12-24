@@ -1,0 +1,4 @@
+gate: always_challenge
+description: every non-T1 call is challenged, no passive pass-through and no trust window
+use_trust_window: false
+passive_passthrough: false

@@ -1,0 +1,7 @@
+experiment: E6
+split: test
+plan_run: E2_20261204-161542
+seed: 0
+gates: [voicegate, static_asv_cm]
+cms: [main, nocodec]
+channels: [noise, reverb, phone, opus, mp3]

@@ -1,0 +1,420 @@
+{
+ "owner_id": "vctk-p249",
+ "corpus": "vctk",
+ "speaker_id": "p249",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p249/enroll_gate.wav",
+   "text": "We are very concerned about controller fatigue. It should be easy. Special measures were needed. She has fallen in love with Scotland, however. He had played well in that central role. These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. To the Hebrews it was a token that there would be no more universal floods. You can spend money on housing. There's a story, too.",
+   "source_utts": [
+    "p249_188",
+    "p249_186",
+    "p249_314",
+    "p249_274",
+    "p249_348",
+    "p249_008",
+    "p249_014",
+    "p249_126",
+    "p249_030"
+   ],
+   "duration_s": 29.734
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p249/ref_3.wav",
+   "text": "It is a good day for the coalition.",
+   "source_utts": [
+    "p249_109"
+   ],
+   "duration_s": 2.55
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p249/ref_10.wav",
+   "text": "He seems to be pleased with the picture. He claimed his insurance company contested the damages, not the restaurant. Try to save us.",
+   "source_utts": [
+    "p249_089",
+    "p249_266",
+    "p249_072"
+   ],
+   "duration_s": 9.228
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p249/ref_30.wav",
+   "text": "His son has been travelling with the Tartan Army for years. I've not thought about it. Half of young people had had contact with the police. Broke the birdie record. The Government is keen to promote the growth of friendly societies. The difference in the rainbow depends considerably upon the size of the drops, and the width of the colored band increases as the size of the drops increases. Last night was a key episode. There wasn't a goal.",
+   "source_utts": [
+    "p249_129",
+    "p249_084",
+    "p249_239",
+    "p249_236",
+    "p249_286",
+    "p249_021",
+    "p249_200",
+    "p249_247"
+   ],
+   "duration_s": 29.716
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p249_331",
+   "path": "data/processed/owners/vctk-p249/held_p249_331.wav",
+   "text": "The same things will happen with GM foods.",
+   "duration_s": 3.161
+  },
+  {
+   "utt_id": "p249_210",
+   "path": "data/processed/owners/vctk-p249/held_p249_210.wav",
+   "text": "On the outside of an airport, it is very difficult.",
+   "duration_s": 3.508
+  },
+  {
+   "utt_id": "p249_212",
+   "path": "data/processed/owners/vctk-p249/held_p249_212.wav",
+   "text": "The guidelines are expected to be finalised before next spring.",
+   "duration_s": 4.014
+  },
+  {
+   "utt_id": "p249_133",
+   "path": "data/processed/owners/vctk-p249/held_p249_133.wav",
+   "text": "She said she could not believe that they had run away.",
+   "duration_s": 3.17
+  },
+  {
+   "utt_id": "p249_169",
+   "path": "data/processed/owners/vctk-p249/held_p249_169.wav",
+   "text": "They say that vital evidence was not heard in the court.",
+   "duration_s": 3.816
+  },
+  {
+   "utt_id": "p249_231",
+   "path": "data/processed/owners/vctk-p249/held_p249_231.wav",
+   "text": "It is a gamble.",
+   "duration_s": 1.315
+  },
+  {
+   "utt_id": "p249_278",
+   "path": "data/processed/owners/vctk-p249/held_p249_278.wav",
+   "text": "Several other pupils and staff were seriously injured in the accident.",
+   "duration_s": 4.42
+  },
+  {
+   "utt_id": "p249_353",
+   "path": "data/processed/owners/vctk-p249/held_p249_353.wav",
+   "text": "I kept going for her.",
+   "duration_s": 1.963
+  },
+  {
+   "utt_id": "p249_156",
+   "path": "data/processed/owners/vctk-p249/held_p249_156.wav",
+   "text": "The woman is a star who has grown to love the limelight.",
+   "duration_s": 3.375
+  },
+  {
+   "utt_id": "p249_205",
+   "path": "data/processed/owners/vctk-p249/held_p249_205.wav",
+   "text": "The modern approach will also be reflected in the terms of address.",
+   "duration_s": 4.11
+  },
+  {
+   "utt_id": "p249_051",
+   "path": "data/processed/owners/vctk-p249/held_p249_051.wav",
+   "text": "No-one has appeared in court in relation to her death.",
+   "duration_s": 3.459
+  },
+  {
+   "utt_id": "p249_243",
+   "path": "data/processed/owners/vctk-p249/held_p249_243.wav",
+   "text": "The problem in Norway is outside the National.",
+   "duration_s": 3.589
+  },
+  {
+   "utt_id": "p249_115",
+   "path": "data/processed/owners/vctk-p249/held_p249_115.wav",
+   "text": "You had better believe it.",
+   "duration_s": 1.887
+  },
+  {
+   "utt_id": "p249_142",
+   "path": "data/processed/owners/vctk-p249/held_p249_142.wav",
+   "text": "We need to chat.",
+   "duration_s": 1.482
+  },
+  {
+   "utt_id": "p249_099",
+   "path": "data/processed/owners/vctk-p249/held_p249_099.wav",
+   "text": "However, it did not end that way.",
+   "duration_s": 2.487
+  },
+  {
+   "utt_id": "p249_329",
+   "path": "data/processed/owners/vctk-p249/held_p249_329.wav",
+   "text": "In addition, certain areas are closed at certain times.",
+   "duration_s": 4.077
+  },
+  {
+   "utt_id": "p249_173",
+   "path": "data/processed/owners/vctk-p249/held_p249_173.wav",
+   "text": "It is not too late to get on board.",
+   "duration_s": 2.558
+  },
+  {
+   "utt_id": "p249_196",
+   "path": "data/processed/owners/vctk-p249/held_p249_196.wav",
+   "text": "I had a train to catch.",
+   "duration_s": 1.843
+  },
+  {
+   "utt_id": "p249_281",
+   "path": "data/processed/owners/vctk-p249/held_p249_281.wav",
+   "text": "Russian officials have not determined the cause of the accident.",
+   "duration_s": 4.114
+  },
+  {
+   "utt_id": "p249_257",
+   "path": "data/processed/owners/vctk-p249/held_p249_257.wav",
+   "text": "One MP said he feared the job losses were only the beginning.",
+   "duration_s": 4.327
+  },
+  {
+   "utt_id": "p249_183",
+   "path": "data/processed/owners/vctk-p249/held_p249_183.wav",
+   "text": "But I felt it was important to introduce the element of tradition.",
+   "duration_s": 4.013
+  },
+  {
+   "utt_id": "p249_170",
+   "path": "data/processed/owners/vctk-p249/held_p249_170.wav",
+   "text": "I'm so worried about the roads.",
+   "duration_s": 2.084
+  },
+  {
+   "utt_id": "p249_128",
+   "path": "data/processed/owners/vctk-p249/held_p249_128.wav",
+   "text": "It is still too early for any likely contenders to have emerged.",
+   "duration_s": 4.105
+  },
+  {
+   "utt_id": "p249_065",
+   "path": "data/processed/owners/vctk-p249/held_p249_065.wav",
+   "text": "You did not change overnight.",
+   "duration_s": 2.414
+  },
+  {
+   "utt_id": "p249_166",
+   "path": "data/processed/owners/vctk-p249/held_p249_166.wav",
+   "text": "It is an attitude of mind.",
+   "duration_s": 1.908
+  },
+  {
+   "utt_id": "p249_178",
+   "path": "data/processed/owners/vctk-p249/held_p249_178.wav",
+   "text": "The release attracted little attention.",
+   "duration_s": 2.658
+  },
+  {
+   "utt_id": "p249_152",
+   "path": "data/processed/owners/vctk-p249/held_p249_152.wav",
+   "text": "It is not just about pay.",
+   "duration_s": 2.154
+  },
+  {
+   "utt_id": "p249_249",
+   "path": "data/processed/owners/vctk-p249/held_p249_249.wav",
+   "text": "I should think so, too.",
+   "duration_s": 2.013
+  },
+  {
+   "utt_id": "p249_293",
+   "path": "data/processed/owners/vctk-p249/held_p249_293.wav",
+   "text": "Sunday's game was not a trial.",
+   "duration_s": 2.739
+  },
+  {
+   "utt_id": "p249_224",
+   "path": "data/processed/owners/vctk-p249/held_p249_224.wav",
+   "text": "The workers do not want to read about their futures in newspapers.",
+   "duration_s": 4.392
+  },
+  {
+   "utt_id": "p249_289",
+   "path": "data/processed/owners/vctk-p249/held_p249_289.wav",
+   "text": "A tribunal would then consider the seriousness of the incident.",
+   "duration_s": 4.296
+  },
+  {
+   "utt_id": "p249_320",
+   "path": "data/processed/owners/vctk-p249/held_p249_320.wav",
+   "text": "Davis is very supportive, as a director.",
+   "duration_s": 3.21
+  },
+  {
+   "utt_id": "p249_253",
+   "path": "data/processed/owners/vctk-p249/held_p249_253.wav",
+   "text": "At the end of the day, one has to be careful.",
+   "duration_s": 3.056
+  },
+  {
+   "utt_id": "p249_041",
+   "path": "data/processed/owners/vctk-p249/held_p249_041.wav",
+   "text": "Sure, it's funny.",
+   "duration_s": 1.506
+  },
+  {
+   "utt_id": "p249_127",
+   "path": "data/processed/owners/vctk-p249/held_p249_127.wav",
+   "text": "There were no grounds for his action.",
+   "duration_s": 2.519
+  },
+  {
+   "utt_id": "p249_155",
+   "path": "data/processed/owners/vctk-p249/held_p249_155.wav",
+   "text": "The weaknesses are few.",
+   "duration_s": 1.892
+  },
+  {
+   "utt_id": "p249_135",
+   "path": "data/processed/owners/vctk-p249/held_p249_135.wav",
+   "text": "Certainly, in terms of league position, we must be favourites.",
+   "duration_s": 3.949
+  },
+  {
+   "utt_id": "p249_265",
+   "path": "data/processed/owners/vctk-p249/held_p249_265.wav",
+   "text": "He has not created a Festival resource.",
+   "duration_s": 3.001
+  },
+  {
+   "utt_id": "p249_029",
+   "path": "data/processed/owners/vctk-p249/held_p249_029.wav",
+   "text": "Because we do not need it.",
+   "duration_s": 1.838
+  },
+  {
+   "utt_id": "p249_092",
+   "path": "data/processed/owners/vctk-p249/held_p249_092.wav",
+   "text": "Every time I play I do not understand their reaction.",
+   "duration_s": 3.364
+  },
+  {
+   "utt_id": "p249_171",
+   "path": "data/processed/owners/vctk-p249/held_p249_171.wav",
+   "text": "We have to move forward.",
+   "duration_s": 2.156
+  },
+  {
+   "utt_id": "p249_345",
+   "path": "data/processed/owners/vctk-p249/held_p249_345.wav",
+   "text": "Eight months later, he was dead.",
+   "duration_s": 2.319
+  },
+  {
+   "utt_id": "p249_302",
+   "path": "data/processed/owners/vctk-p249/held_p249_302.wav",
+   "text": "They are wrong.",
+   "duration_s": 1.397
+  },
+  {
+   "utt_id": "p249_269",
+   "path": "data/processed/owners/vctk-p249/held_p249_269.wav",
+   "text": "And Michael was just great.",
+   "duration_s": 2.113
+  },
+  {
+   "utt_id": "p249_144",
+   "path": "data/processed/owners/vctk-p249/held_p249_144.wav",
+   "text": "He is severe.",
+   "duration_s": 1.291
+  },
+  {
+   "utt_id": "p249_254",
+   "path": "data/processed/owners/vctk-p249/held_p249_254.wav",
+   "text": "It is fantastic that other women will be able to benefit.",
+   "duration_s": 3.889
+  },
+  {
+   "utt_id": "p249_219",
+   "path": "data/processed/owners/vctk-p249/held_p249_219.wav",
+   "text": "There was an e-mail.",
+   "duration_s": 1.896
+  },
+  {
+   "utt_id": "p249_105",
+   "path": "data/processed/owners/vctk-p249/held_p249_105.wav",
+   "text": "The oil companies would be asked to contribute.",
+   "duration_s": 3.528
+  },
+  {
+   "utt_id": "p249_259",
+   "path": "data/processed/owners/vctk-p249/held_p249_259.wav",
+   "text": "His contract was then not renewed.",
+   "duration_s": 2.876
+  },
+  {
+   "utt_id": "p249_347",
+   "path": "data/processed/owners/vctk-p249/held_p249_347.wav",
+   "text": "It's all going to clear the debt.",
+   "duration_s": 2.288
+  },
+  {
+   "utt_id": "p249_058",
+   "path": "data/processed/owners/vctk-p249/held_p249_058.wav",
+   "text": "It is unique.",
+   "duration_s": 1.306
+  },
+  {
+   "utt_id": "p249_019",
+   "path": "data/processed/owners/vctk-p249/held_p249_019.wav",
+   "text": "Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows.",
+   "duration_s": 7.315
+  },
+  {
+   "utt_id": "p249_292",
+   "path": "data/processed/owners/vctk-p249/held_p249_292.wav",
+   "text": "He should have won.",
+   "duration_s": 1.914
+  },
+  {
+   "utt_id": "p249_218",
+   "path": "data/processed/owners/vctk-p249/held_p249_218.wav",
+   "text": "But I am a worried man.",
+   "duration_s": 1.771
+  },
+  {
+   "utt_id": "p249_100",
+   "path": "data/processed/owners/vctk-p249/held_p249_100.wav",
+   "text": "We must look forward.",
+   "duration_s": 1.708
+  },
+  {
+   "utt_id": "p249_102",
+   "path": "data/processed/owners/vctk-p249/held_p249_102.wav",
+   "text": "That was the lesson to be learned from the European Championships.",
+   "duration_s": 3.962
+  },
+  {
+   "utt_id": "p249_297",
+   "path": "data/processed/owners/vctk-p249/held_p249_297.wav",
+   "text": "What has altered?",
+   "duration_s": 1.832
+  },
+  {
+   "utt_id": "p249_088",
+   "path": "data/processed/owners/vctk-p249/held_p249_088.wav",
+   "text": "She had kept the news from him.",
+   "duration_s": 2.285
+  },
+  {
+   "utt_id": "p249_124",
+   "path": "data/processed/owners/vctk-p249/held_p249_124.wav",
+   "text": "Who would have?",
+   "duration_s": 1.427
+  },
+  {
+   "utt_id": "p249_090",
+   "path": "data/processed/owners/vctk-p249/held_p249_090.wav",
+   "text": "When people talk about the Beach Boys and Brian Wilson.",
+   "duration_s": 3.33
+  }
+ ]
+}

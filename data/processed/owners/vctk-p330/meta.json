@@ -1,0 +1,423 @@
+{
+ "owner_id": "vctk-p330",
+ "corpus": "vctk",
+ "speaker_id": "p330",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p330/enroll_gate.wav",
+   "text": "I could do a better job. There is , according to legend, a boiling pot of gold at one end. Repayment is not part of the game. I didn't want to fall out with anyone. I am confident of the outcome this week. But, clearly, it is crucial to understand that point. You have to work with what you've got. The board of governors must act. I was proud of our lads.",
+   "source_utts": [
+    "p330_079",
+    "p330_009",
+    "p330_124",
+    "p330_221",
+    "p330_283",
+    "p330_268",
+    "p330_416",
+    "p330_250",
+    "p330_167"
+   ],
+   "duration_s": 29.78
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p330/ref_3.wav",
+   "text": "I felt really good until Friday.",
+   "source_utts": [
+    "p330_281"
+   ],
+   "duration_s": 2.856
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p330/ref_10.wav",
+   "text": "Subs not used, Fernandez. I am greatly encouraged. What is next? There's nothing for the kids.",
+   "source_utts": [
+    "p330_259",
+    "p330_407",
+    "p330_412",
+    "p330_099"
+   ],
+   "duration_s": 9.857
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p330/ref_30.wav",
+   "text": "You guys are not out of it yet. Everything will fall into place, it should be fine. They were at her bedside when she died. He will do very well. He will decide tomorrow. If only we had known. Jock Brown is appointed as general manager. I have no problem with that. The feeling is marvellous. He scored a touchdown.",
+   "source_utts": [
+    "p330_409",
+    "p330_092",
+    "p330_326",
+    "p330_311",
+    "p330_264",
+    "p330_389",
+    "p330_037",
+    "p330_423",
+    "p330_102",
+    "p330_373"
+   ],
+   "duration_s": 28.411
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p330_217",
+   "path": "data/processed/owners/vctk-p330/held_p330_217.wav",
+   "text": "Are there muscular problems?",
+   "duration_s": 2.533
+  },
+  {
+   "utt_id": "p330_307",
+   "path": "data/processed/owners/vctk-p330/held_p330_307.wav",
+   "text": "The festival idea has been a great success.",
+   "duration_s": 3.56
+  },
+  {
+   "utt_id": "p330_330",
+   "path": "data/processed/owners/vctk-p330/held_p330_330.wav",
+   "text": "There is a solution, she believes.",
+   "duration_s": 3.24
+  },
+  {
+   "utt_id": "p330_031",
+   "path": "data/processed/owners/vctk-p330/held_p330_031.wav",
+   "text": "The problem in Norway is outside the National.",
+   "duration_s": 3.656
+  },
+  {
+   "utt_id": "p330_068",
+   "path": "data/processed/owners/vctk-p330/held_p330_068.wav",
+   "text": "I think it is a release of tension.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p330_253",
+   "path": "data/processed/owners/vctk-p330/held_p330_253.wav",
+   "text": "It was to be published next month.",
+   "duration_s": 2.945
+  },
+  {
+   "utt_id": "p330_240",
+   "path": "data/processed/owners/vctk-p330/held_p330_240.wav",
+   "text": "A national strike would be dangerous and damaging.",
+   "duration_s": 3.721
+  },
+  {
+   "utt_id": "p330_215",
+   "path": "data/processed/owners/vctk-p330/held_p330_215.wav",
+   "text": "It had to be more flexible.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p330_404",
+   "path": "data/processed/owners/vctk-p330/held_p330_404.wav",
+   "text": "She had travelled to Spain to give evidence.",
+   "duration_s": 3.497
+  },
+  {
+   "utt_id": "p330_017",
+   "path": "data/processed/owners/vctk-p330/held_p330_017.wav",
+   "text": "Others have tried to explain the phenomenon physically.",
+   "duration_s": 3.511
+  },
+  {
+   "utt_id": "p330_390",
+   "path": "data/processed/owners/vctk-p330/held_p330_390.wav",
+   "text": "The line-up is a tasty one.",
+   "duration_s": 2.688
+  },
+  {
+   "utt_id": "p330_018",
+   "path": "data/processed/owners/vctk-p330/held_p330_018.wav",
+   "text": "Aristotle thought that the rainbow was caused by reflection of the sun's rays by the rain.",
+   "duration_s": 5.486
+  },
+  {
+   "utt_id": "p330_046",
+   "path": "data/processed/owners/vctk-p330/held_p330_046.wav",
+   "text": "They said we were out of touch.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p330_300",
+   "path": "data/processed/owners/vctk-p330/held_p330_300.wav",
+   "text": "We have to offer value for money.",
+   "duration_s": 2.549
+  },
+  {
+   "utt_id": "p330_152",
+   "path": "data/processed/owners/vctk-p330/held_p330_152.wav",
+   "text": "O, Is there a lot of blood?",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p330_415",
+   "path": "data/processed/owners/vctk-p330/held_p330_415.wav",
+   "text": "She has now been registered as disabled.",
+   "duration_s": 3.432
+  },
+  {
+   "utt_id": "p330_082",
+   "path": "data/processed/owners/vctk-p330/held_p330_082.wav",
+   "text": "I am here to play football.",
+   "duration_s": 2.284
+  },
+  {
+   "utt_id": "p330_321",
+   "path": "data/processed/owners/vctk-p330/held_p330_321.wav",
+   "text": "I am very happy with life.",
+   "duration_s": 2.592
+  },
+  {
+   "utt_id": "p330_284",
+   "path": "data/processed/owners/vctk-p330/held_p330_284.wav",
+   "text": "Equity declined to comment.",
+   "duration_s": 2.822
+  },
+  {
+   "utt_id": "p330_030",
+   "path": "data/processed/owners/vctk-p330/held_p330_030.wav",
+   "text": "It was nothing to do with my daughter.",
+   "duration_s": 2.565
+  },
+  {
+   "utt_id": "p330_420",
+   "path": "data/processed/owners/vctk-p330/held_p330_420.wav",
+   "text": "But it looks good for next year.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p330_094",
+   "path": "data/processed/owners/vctk-p330/held_p330_094.wav",
+   "text": "He needed seven hours of surgery.",
+   "duration_s": 4.136
+  },
+  {
+   "utt_id": "p330_158",
+   "path": "data/processed/owners/vctk-p330/held_p330_158.wav",
+   "text": "His only reply was a laugh.",
+   "duration_s": 2.8
+  },
+  {
+   "utt_id": "p330_394",
+   "path": "data/processed/owners/vctk-p330/held_p330_394.wav",
+   "text": "They will now get that support.",
+   "duration_s": 2.646
+  },
+  {
+   "utt_id": "p330_421",
+   "path": "data/processed/owners/vctk-p330/held_p330_421.wav",
+   "text": "We will do so again.",
+   "duration_s": 2.112
+  },
+  {
+   "utt_id": "p330_295",
+   "path": "data/processed/owners/vctk-p330/held_p330_295.wav",
+   "text": "There were no formal announcements.",
+   "duration_s": 2.818
+  },
+  {
+   "utt_id": "p330_220",
+   "path": "data/processed/owners/vctk-p330/held_p330_220.wav",
+   "text": "Ordering online was very easy.",
+   "duration_s": 3.08
+  },
+  {
+   "utt_id": "p330_312",
+   "path": "data/processed/owners/vctk-p330/held_p330_312.wav",
+   "text": "It was a cry for help.",
+   "duration_s": 2.408
+  },
+  {
+   "utt_id": "p330_151",
+   "path": "data/processed/owners/vctk-p330/held_p330_151.wav",
+   "text": "They have worked with each other.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p330_328",
+   "path": "data/processed/owners/vctk-p330/held_p330_328.wav",
+   "text": "Building an underground, for example, has proved a nightmare.",
+   "duration_s": 4.345
+  },
+  {
+   "utt_id": "p330_097",
+   "path": "data/processed/owners/vctk-p330/held_p330_097.wav",
+   "text": "Jim Wallace, justice minister, has refused to hold an inquiry.",
+   "duration_s": 4.706
+  },
+  {
+   "utt_id": "p330_080",
+   "path": "data/processed/owners/vctk-p330/held_p330_080.wav",
+   "text": "I will not be in dialogue with her.",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p330_010",
+   "path": "data/processed/owners/vctk-p330/held_p330_010.wav",
+   "text": "People look, but no one ever finds it.",
+   "duration_s": 3.169
+  },
+  {
+   "utt_id": "p330_211",
+   "path": "data/processed/owners/vctk-p330/held_p330_211.wav",
+   "text": "The cold war is over.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p330_062",
+   "path": "data/processed/owners/vctk-p330/held_p330_062.wav",
+   "text": "Many, many people don't know who he is.",
+   "duration_s": 3.365
+  },
+  {
+   "utt_id": "p330_274",
+   "path": "data/processed/owners/vctk-p330/held_p330_274.wav",
+   "text": "All kinds of things occur.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p330_279",
+   "path": "data/processed/owners/vctk-p330/held_p330_279.wav",
+   "text": "It is always the same, isn't it?",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p330_406",
+   "path": "data/processed/owners/vctk-p330/held_p330_406.wav",
+   "text": "We will deal with the refugees.",
+   "duration_s": 2.463
+  },
+  {
+   "utt_id": "p330_129",
+   "path": "data/processed/owners/vctk-p330/held_p330_129.wav",
+   "text": "The party will make up its own mind.",
+   "duration_s": 3.048
+  },
+  {
+   "utt_id": "p330_065",
+   "path": "data/processed/owners/vctk-p330/held_p330_065.wav",
+   "text": "We have to expand.",
+   "duration_s": 2.122
+  },
+  {
+   "utt_id": "p330_003",
+   "path": "data/processed/owners/vctk-p330/held_p330_003.wav",
+   "text": "Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+   "duration_s": 7.301
+  },
+  {
+   "utt_id": "p330_205",
+   "path": "data/processed/owners/vctk-p330/held_p330_205.wav",
+   "text": "Only the scale of change differed.",
+   "duration_s": 2.909
+  },
+  {
+   "utt_id": "p330_327",
+   "path": "data/processed/owners/vctk-p330/held_p330_327.wav",
+   "text": "I think we showed that after half time.",
+   "duration_s": 3.24
+  },
+  {
+   "utt_id": "p330_338",
+   "path": "data/processed/owners/vctk-p330/held_p330_338.wav",
+   "text": "It's annoying in a way.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p330_140",
+   "path": "data/processed/owners/vctk-p330/held_p330_140.wav",
+   "text": "He will be judged by his actions.",
+   "duration_s": 2.765
+  },
+  {
+   "utt_id": "p330_356",
+   "path": "data/processed/owners/vctk-p330/held_p330_356.wav",
+   "text": "The guys have really enjoyed it.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p330_246",
+   "path": "data/processed/owners/vctk-p330/held_p330_246.wav",
+   "text": "Mr Finnie, however, said his hands were tied.",
+   "duration_s": 3.776
+  },
+  {
+   "utt_id": "p330_290",
+   "path": "data/processed/owners/vctk-p330/held_p330_290.wav",
+   "text": "If convicted, they face the death penalty.",
+   "duration_s": 3.592
+  },
+  {
+   "utt_id": "p330_308",
+   "path": "data/processed/owners/vctk-p330/held_p330_308.wav",
+   "text": "We really need research to help with that.",
+   "duration_s": 3.08
+  },
+  {
+   "utt_id": "p330_066",
+   "path": "data/processed/owners/vctk-p330/held_p330_066.wav",
+   "text": "Others may be trying to catch up.",
+   "duration_s": 2.732
+  },
+  {
+   "utt_id": "p330_146",
+   "path": "data/processed/owners/vctk-p330/held_p330_146.wav",
+   "text": "I never thought it would take this long.",
+   "duration_s": 2.661
+  },
+  {
+   "utt_id": "p330_369",
+   "path": "data/processed/owners/vctk-p330/held_p330_369.wav",
+   "text": "We know them as mobile telephones.",
+   "duration_s": 3.119
+  },
+  {
+   "utt_id": "p330_247",
+   "path": "data/processed/owners/vctk-p330/held_p330_247.wav",
+   "text": "They are also exploited by the markets.",
+   "duration_s": 3.123
+  },
+  {
+   "utt_id": "p330_134",
+   "path": "data/processed/owners/vctk-p330/held_p330_134.wav",
+   "text": "She goes to the opening of an envelope.",
+   "duration_s": 3.24
+  },
+  {
+   "utt_id": "p330_411",
+   "path": "data/processed/owners/vctk-p330/held_p330_411.wav",
+   "text": "You know, he was struggling with his game all week.",
+   "duration_s": 3.651
+  },
+  {
+   "utt_id": "p330_384",
+   "path": "data/processed/owners/vctk-p330/held_p330_384.wav",
+   "text": "So people will come out with these things.",
+   "duration_s": 2.969
+  },
+  {
+   "utt_id": "p330_306",
+   "path": "data/processed/owners/vctk-p330/held_p330_306.wav",
+   "text": "I do not want to wait until May.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p330_122",
+   "path": "data/processed/owners/vctk-p330/held_p330_122.wav",
+   "text": "Some people still think she should be English.",
+   "duration_s": 3.528
+  },
+  {
+   "utt_id": "p330_309",
+   "path": "data/processed/owners/vctk-p330/held_p330_309.wav",
+   "text": "We all work for nothing.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p330_108",
+   "path": "data/processed/owners/vctk-p330/held_p330_108.wav",
+   "text": "The partnership was set up during the summer.",
+   "duration_s": 3.112
+  }
+ ]
+}

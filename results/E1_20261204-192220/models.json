@@ -1,0 +1,24 @@
+{
+ "aasist": {
+  "date": "2026-12-01",
+  "licence": "mit",
+  "path": "models/cm/aasist",
+  "present": true,
+  "repo": "https://github.com/clovaai/aasist.git",
+  "revision": "a04c9863f63d44471dde8a6abcb3b082b07cd1d1",
+  "size_bytes": 1282529
+ },
+ "xlsr": {
+  "allow_patterns": [
+   "*.json",
+   "pytorch_model.bin"
+  ],
+  "date": "2026-12-01",
+  "licence": "apache-2.0",
+  "path": "models/cm/xlsr-300m",
+  "present": true,
+  "repo": "facebook/wav2vec2-xls-r-300m",
+  "revision": "1a640f32ac3e39899438a2931f9924c02f080a54",
+  "size_bytes": 1269738936
+ }
+}

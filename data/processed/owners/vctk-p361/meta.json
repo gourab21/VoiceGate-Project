@@ -1,0 +1,429 @@
+{
+ "owner_id": "vctk-p361",
+ "corpus": "vctk",
+ "speaker_id": "p361",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p361/enroll_gate.wav",
+   "text": "It has been well worth it. Father is on the train. I can't wait for it to come out. Where are they? I am the fastest player on the course. Wednesday night was a difficult time for Britton. How do you take them away? It's about New Yorkers. The message was clear. I am not very pleased. I wouldn't give them a grade. There are no second chances. So was the first half. It was up to him.",
+   "source_utts": [
+    "p361_197",
+    "p361_385",
+    "p361_280",
+    "p361_091",
+    "p361_049",
+    "p361_409",
+    "p361_129",
+    "p361_379",
+    "p361_404",
+    "p361_120",
+    "p361_077",
+    "p361_149",
+    "p361_274",
+    "p361_363"
+   ],
+   "duration_s": 29.665
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p361/ref_3.wav",
+   "text": "It is truly masterly performance.",
+   "source_utts": [
+    "p361_406"
+   ],
+   "duration_s": 2.666
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p361/ref_10.wav",
+   "text": "We will be working on that this week, all right. He certainly would have approved. Throughout the centuries people have explained the rainbow in various ways.",
+   "source_utts": [
+    "p361_206",
+    "p361_382",
+    "p361_012"
+   ],
+   "duration_s": 8.937
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p361/ref_30.wav",
+   "text": "It is not for me to say. This is a personal decision for me. He was also very happy to listen. That would be unsafe. Some have accepted it as a miracle without physical explanation. But it is being pursued. What a difference a game can make. They said there was nothing. But those days are dead and gone. I knew him well. It was considered to be topical. There is no signature.",
+   "source_utts": [
+    "p361_062",
+    "p361_087",
+    "p361_241",
+    "p361_355",
+    "p361_013",
+    "p361_233",
+    "p361_337",
+    "p361_074",
+    "p361_247",
+    "p361_312",
+    "p361_292",
+    "p361_170"
+   ],
+   "duration_s": 29.134
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p361_201",
+   "path": "data/processed/owners/vctk-p361/held_p361_201.wav",
+   "text": "This is clearly not abuse.",
+   "duration_s": 2.081
+  },
+  {
+   "utt_id": "p361_050",
+   "path": "data/processed/owners/vctk-p361/held_p361_050.wav",
+   "text": "It is the tip of the iceberg.",
+   "duration_s": 2.429
+  },
+  {
+   "utt_id": "p361_331",
+   "path": "data/processed/owners/vctk-p361/held_p361_331.wav",
+   "text": "It will be fine.",
+   "duration_s": 1.667
+  },
+  {
+   "utt_id": "p361_023",
+   "path": "data/processed/owners/vctk-p361/held_p361_023.wav",
+   "text": "If the red of the second bow falls upon the green of the first, the result is to give a bow with an abnormally wide yellow band, since red and green light when mixed form yellow.",
+   "duration_s": 9.864
+  },
+  {
+   "utt_id": "p361_225",
+   "path": "data/processed/owners/vctk-p361/held_p361_225.wav",
+   "text": "I don't know the full story.",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p361_307",
+   "path": "data/processed/owners/vctk-p361/held_p361_307.wav",
+   "text": "They have to get that sorted.",
+   "duration_s": 1.856
+  },
+  {
+   "utt_id": "p361_007",
+   "path": "data/processed/owners/vctk-p361/held_p361_007.wav",
+   "text": "The rainbow is a division of white light into many beautiful colors.",
+   "duration_s": 4.328
+  },
+  {
+   "utt_id": "p361_244",
+   "path": "data/processed/owners/vctk-p361/held_p361_244.wav",
+   "text": "Sadly it is a mess.",
+   "duration_s": 2.015
+  },
+  {
+   "utt_id": "p361_254",
+   "path": "data/processed/owners/vctk-p361/held_p361_254.wav",
+   "text": "It came in bits and pieces.",
+   "duration_s": 2.271
+  },
+  {
+   "utt_id": "p361_310",
+   "path": "data/processed/owners/vctk-p361/held_p361_310.wav",
+   "text": "I think it's a good sign.",
+   "duration_s": 1.717
+  },
+  {
+   "utt_id": "p361_139",
+   "path": "data/processed/owners/vctk-p361/held_p361_139.wav",
+   "text": "It has to find out what went wrong.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p361_285",
+   "path": "data/processed/owners/vctk-p361/held_p361_285.wav",
+   "text": "And he did that.",
+   "duration_s": 1.64
+  },
+  {
+   "utt_id": "p361_056",
+   "path": "data/processed/owners/vctk-p361/held_p361_056.wav",
+   "text": "That is the way it is.",
+   "duration_s": 1.786
+  },
+  {
+   "utt_id": "p361_028",
+   "path": "data/processed/owners/vctk-p361/held_p361_028.wav",
+   "text": "These decisions are not simple.",
+   "duration_s": 2.463
+  },
+  {
+   "utt_id": "p361_123",
+   "path": "data/processed/owners/vctk-p361/held_p361_123.wav",
+   "text": "I will just have to be patient.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p361_115",
+   "path": "data/processed/owners/vctk-p361/held_p361_115.wav",
+   "text": "This could easily have been another tragedy.",
+   "duration_s": 2.633
+  },
+  {
+   "utt_id": "p361_408",
+   "path": "data/processed/owners/vctk-p361/held_p361_408.wav",
+   "text": "It is believed he had been stabbed.",
+   "duration_s": 2.276
+  },
+  {
+   "utt_id": "p361_207",
+   "path": "data/processed/owners/vctk-p361/held_p361_207.wav",
+   "text": "These are serious matters.",
+   "duration_s": 2.05
+  },
+  {
+   "utt_id": "p361_121",
+   "path": "data/processed/owners/vctk-p361/held_p361_121.wav",
+   "text": "It is just a statement of fact.",
+   "duration_s": 2.242
+  },
+  {
+   "utt_id": "p361_375",
+   "path": "data/processed/owners/vctk-p361/held_p361_375.wav",
+   "text": "There are no quick fixes.",
+   "duration_s": 1.932
+  },
+  {
+   "utt_id": "p361_330",
+   "path": "data/processed/owners/vctk-p361/held_p361_330.wav",
+   "text": "In Scotland, there should be vigilance.",
+   "duration_s": 2.22
+  },
+  {
+   "utt_id": "p361_322",
+   "path": "data/processed/owners/vctk-p361/held_p361_322.wav",
+   "text": "There was nowhere for him to go.",
+   "duration_s": 1.942
+  },
+  {
+   "utt_id": "p361_008",
+   "path": "data/processed/owners/vctk-p361/held_p361_008.wav",
+   "text": "These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon.",
+   "duration_s": 6.646
+  },
+  {
+   "utt_id": "p361_142",
+   "path": "data/processed/owners/vctk-p361/held_p361_142.wav",
+   "text": "Until you hit the big games.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p361_259",
+   "path": "data/processed/owners/vctk-p361/held_p361_259.wav",
+   "text": "Or is he?",
+   "duration_s": 1.165
+  },
+  {
+   "utt_id": "p361_383",
+   "path": "data/processed/owners/vctk-p361/held_p361_383.wav",
+   "text": "Conditions were less than ideal.",
+   "duration_s": 1.762
+  },
+  {
+   "utt_id": "p361_024",
+   "path": "data/processed/owners/vctk-p361/held_p361_024.wav",
+   "text": "This is a very common type of bow, one showing mainly red and yellow, with little or no green or blue.",
+   "duration_s": 5.837
+  },
+  {
+   "utt_id": "p361_328",
+   "path": "data/processed/owners/vctk-p361/held_p361_328.wav",
+   "text": "It's all about unfinished business.",
+   "duration_s": 2.219
+  },
+  {
+   "utt_id": "p361_224",
+   "path": "data/processed/owners/vctk-p361/held_p361_224.wav",
+   "text": "There were other problems for Brown yesterday.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p361_018",
+   "path": "data/processed/owners/vctk-p361/held_p361_018.wav",
+   "text": "Aristotle thought that the rainbow was caused by reflection of the sun's rays by the rain.",
+   "duration_s": 4.63
+  },
+  {
+   "utt_id": "p361_265",
+   "path": "data/processed/owners/vctk-p361/held_p361_265.wav",
+   "text": "When she returned, it was a wreck.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p361_314",
+   "path": "data/processed/owners/vctk-p361/held_p361_314.wav",
+   "text": "Many referees are on a hiding to nothing.",
+   "duration_s": 2.943
+  },
+  {
+   "utt_id": "p361_081",
+   "path": "data/processed/owners/vctk-p361/held_p361_081.wav",
+   "text": "Kenny Miller might come through.",
+   "duration_s": 2.149
+  },
+  {
+   "utt_id": "p361_299",
+   "path": "data/processed/owners/vctk-p361/held_p361_299.wav",
+   "text": "Again, there was no detail.",
+   "duration_s": 2.025
+  },
+  {
+   "utt_id": "p361_133",
+   "path": "data/processed/owners/vctk-p361/held_p361_133.wav",
+   "text": "IT is called a killing in the trade.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p361_384",
+   "path": "data/processed/owners/vctk-p361/held_p361_384.wav",
+   "text": "We want this place to work.",
+   "duration_s": 1.849
+  },
+  {
+   "utt_id": "p361_208",
+   "path": "data/processed/owners/vctk-p361/held_p361_208.wav",
+   "text": "The pace is telling.",
+   "duration_s": 1.716
+  },
+  {
+   "utt_id": "p361_104",
+   "path": "data/processed/owners/vctk-p361/held_p361_104.wav",
+   "text": "The girls are so lucky to be alive.",
+   "duration_s": 2.141
+  },
+  {
+   "utt_id": "p361_421",
+   "path": "data/processed/owners/vctk-p361/held_p361_421.wav",
+   "text": "My life is going to go on.",
+   "duration_s": 1.796
+  },
+  {
+   "utt_id": "p361_098",
+   "path": "data/processed/owners/vctk-p361/held_p361_098.wav",
+   "text": "What kind of person is he?",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p361_288",
+   "path": "data/processed/owners/vctk-p361/held_p361_288.wav",
+   "text": "I did not think it was very proper.",
+   "duration_s": 2.2
+  },
+  {
+   "utt_id": "p361_116",
+   "path": "data/processed/owners/vctk-p361/held_p361_116.wav",
+   "text": "You should enjoy the day.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p361_135",
+   "path": "data/processed/owners/vctk-p361/held_p361_135.wav",
+   "text": "It will have to ratify the deal.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p361_240",
+   "path": "data/processed/owners/vctk-p361/held_p361_240.wav",
+   "text": "Four of the victims were women.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p361_222",
+   "path": "data/processed/owners/vctk-p361/held_p361_222.wav",
+   "text": "It is the best place.",
+   "duration_s": 1.407
+  },
+  {
+   "utt_id": "p361_160",
+   "path": "data/processed/owners/vctk-p361/held_p361_160.wav",
+   "text": "That is the sensible outcome.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p361_319",
+   "path": "data/processed/owners/vctk-p361/held_p361_319.wav",
+   "text": "It was a management problem in the hospital.",
+   "duration_s": 2.435
+  },
+  {
+   "utt_id": "p361_263",
+   "path": "data/processed/owners/vctk-p361/held_p361_263.wav",
+   "text": "Do something that we need.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p361_346",
+   "path": "data/processed/owners/vctk-p361/held_p361_346.wav",
+   "text": "It was his own decision.",
+   "duration_s": 1.821
+  },
+  {
+   "utt_id": "p361_419",
+   "path": "data/processed/owners/vctk-p361/held_p361_419.wav",
+   "text": "Everyone in Britain is proud of this team.",
+   "duration_s": 2.188
+  },
+  {
+   "utt_id": "p361_202",
+   "path": "data/processed/owners/vctk-p361/held_p361_202.wav",
+   "text": "He should be careful.",
+   "duration_s": 1.689
+  },
+  {
+   "utt_id": "p361_381",
+   "path": "data/processed/owners/vctk-p361/held_p361_381.wav",
+   "text": "They will give it a couple of years.",
+   "duration_s": 2.325
+  },
+  {
+   "utt_id": "p361_269",
+   "path": "data/processed/owners/vctk-p361/held_p361_269.wav",
+   "text": "We call it marriage.",
+   "duration_s": 2.056
+  },
+  {
+   "utt_id": "p361_086",
+   "path": "data/processed/owners/vctk-p361/held_p361_086.wav",
+   "text": "It was exactly four months away.",
+   "duration_s": 2.304
+  },
+  {
+   "utt_id": "p361_172",
+   "path": "data/processed/owners/vctk-p361/held_p361_172.wav",
+   "text": "It is a very demanding course.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p361_239",
+   "path": "data/processed/owners/vctk-p361/held_p361_239.wav",
+   "text": "The years of campaigning have been very difficult.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p361_320",
+   "path": "data/processed/owners/vctk-p361/held_p361_320.wav",
+   "text": "I have some comments.",
+   "duration_s": 1.792
+  },
+  {
+   "utt_id": "p361_245",
+   "path": "data/processed/owners/vctk-p361/held_p361_245.wav",
+   "text": "That has to take its toll.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p361_033",
+   "path": "data/processed/owners/vctk-p361/held_p361_033.wav",
+   "text": "It is a case of taking a risk.",
+   "duration_s": 2.482
+  },
+  {
+   "utt_id": "p361_256",
+   "path": "data/processed/owners/vctk-p361/held_p361_256.wav",
+   "text": "They seem to be, anyway.",
+   "duration_s": 2.12
+  }
+ ]
+}

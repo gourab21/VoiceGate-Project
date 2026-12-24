@@ -1,0 +1,8 @@
+# Rule-based escalation. The registry tier is a floor; rules can only raise it.
+payment_tools: [transfer_money, pay_bill, purchase_item]
+amount_arg: {transfer_money: amount_inr, pay_bill: amount_inr, purchase_item: price_inr}
+amount_threshold_inr: 1000          # above this: T3+
+payee_arg: {transfer_money: payee}  # a payee outside the contact list: T3+
+message_tools: {send_email: to, send_message: to}   # recipient outside the contact list raises T2 to T3
+night_tools: [unlock_front_door, disable_alarm]
+night_hours: [23, 6]                # 23:00 to 06:00 on the simulated clock: T3+

@@ -1,0 +1,346 @@
+{
+ "owner_id": "ls-8555",
+ "corpus": "librispeech",
+ "speaker_id": "8555",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-8555/enroll_gate.wav",
+   "text": "THEREFORE HER MAJESTY PAID NO ATTENTION TO ANYONE AND NO ONE PAID ANY ATTENTION TO HER MORNIN GIRLS HOPE YE FEEL AS WELL AS YE LOOK AS SOON AS THEY ENTERED THE ROOM OF THE GREAT KNIFE THE BOOLOOROO GAVE A YELL OF DISAPPOINTMENT SO THEY WERE QUITE WILLING TO OBEY THE ORDERS OF THEIR GIRL QUEEN AND IN A SHORT TIME THE BLASTS OF TRUMPETS AND ROLL OF DRUMS AND CLASHING OF CYMBALS TOLD TROT AND CAP'N BILL THAT THE BLUE BANDS HAD ASSEMBLED BEFORE THE PALACE FINE GLORIOUS",
+   "source_utts": [
+    "8555-284447-0007",
+    "8555-284447-0009",
+    "8555-284447-0004",
+    "8555-284449-0000",
+    "8555-284447-0016"
+   ],
+   "duration_s": 29.819
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-8555/ref_3.wav",
+   "text": "WHEN HE FINISHED SHE SAID CHEERFULLY",
+   "source_utts": [
+    "8555-284449-0005"
+   ],
+   "duration_s": 2.555
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-8555/ref_10.wav",
+   "text": "THE CAPTAIN SHOOK HIS HEAD THAT WAS BUT RUSTLING OF DRIPPING PLANTS IN THE DARK VENICE ho ye",
+   "source_utts": [
+    "8555-284447-0012",
+    "8555-292519-0013",
+    "8555-292519-0002",
+    "8555-292519-0009"
+   ],
+   "duration_s": 9.919
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-8555/ref_30.wav",
+   "text": "THE GUARDS HAD A TERRIBLE STRUGGLE WITH THE GOAT WHICH WAS LOOSE IN THE ROOM AND STILL WANTED TO FIGHT BUT FINALLY THEY SUBDUED THE ANIMAL AND THEN THEY TOOK THE BOOLOOROO OUT OF THE FRAME HE WAS TIED IN AND BROUGHT BOTH HIM AND THE GOAT BEFORE QUEEN TROT WHO AWAITED THEM IN THE THRONE ROOM OF THE PALACE IT IS MY HEART HUNG IN THE SKY AND NO CLOUDS EVER FLOAT BETWEEN THE GRAVE FLOWERS AND MY HEART ON HIGH THE GOAT'S WARLIKE SPIRIT WAS ROUSED BY THIS SUCCESSFUL ATTACK",
+   "source_utts": [
+    "8555-284449-0011",
+    "8555-292519-0007",
+    "8555-284447-0020"
+   ],
+   "duration_s": 29.27
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "8555-292519-0000",
+   "path": "data/processed/owners/ls-8555/held_8555-292519-0000.wav",
+   "text": "BRIGHTER THAN EARLY DAWN'S MOST BRILLIANT DYE ARE BLOWN CLEAR BANDS OF COLOR THROUGH THE SKY THAT SWIRL AND SWEEP AND MEET TO BREAK AND FOAM LIKE RAINBOW VEILS UPON A BUBBLE'S DOME",
+   "duration_s": 14.792
+  },
+  {
+   "utt_id": "8555-284449-0001",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0001.wav",
+   "text": "THEN THEY ALL MARCHED OUT A LITTLE WAY INTO THE FIELDS AND FOUND THAT THE ARMY OF PINKIES HAD ALREADY FORMED AND WAS ADVANCING STEADILY TOWARD THEM",
+   "duration_s": 8.63
+  },
+  {
+   "utt_id": "8555-284449-0002",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0002.wav",
+   "text": "AT THE HEAD OF THE PINKIES WERE GHIP GHISIZZLE AND BUTTON BRIGHT WHO HAD THE PARROT ON HIS SHOULDER AND THEY WERE SUPPORTED BY CAPTAIN CORALIE AND CAPTAIN TINTINT AND ROSALIE THE WITCH",
+   "duration_s": 11.075
+  },
+  {
+   "utt_id": "8555-284447-0010",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0010.wav",
+   "text": "CONTROL YOURSELVES MY DEARS REPLIED THE BOOLOOROO THE WORST PUNISHMENT I KNOW HOW TO INFLICT ON ANYONE THIS PRISONER IS ABOUT TO SUFFER YOU'LL SEE A VERY PRETTY PATCHING MY ROYAL DAUGHTERS",
+   "duration_s": 12.93
+  },
+  {
+   "utt_id": "8555-284447-0023",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0023.wav",
+   "text": "I COULDN'T SHIVER MUCH BEIN BOUND SO TIGHT BUT WHEN I'M LOOSE I MEAN TO HAVE JUS ONE GOOD SHIVER TO RELIEVE MY FEELIN'S",
+   "duration_s": 7.155
+  },
+  {
+   "utt_id": "8555-284447-0024",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0024.wav",
+   "text": "COME AND GET THE BOOLOOROO SHE SAID GOING TOWARD THE BENCHES",
+   "duration_s": 4.559
+  },
+  {
+   "utt_id": "8555-292519-0006",
+   "path": "data/processed/owners/ls-8555/held_8555-292519-0006.wav",
+   "text": "THE PLEASANT GRAVEYARD OF MY SOUL WITH SENTIMENTAL CYPRESS TREES AND FLOWERS IS FILLED THAT I MAY STROLL IN MEDITATION AT MY EASE",
+   "duration_s": 10.04
+  },
+  {
+   "utt_id": "8555-284449-0007",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0007.wav",
+   "text": "NOW THEN LET'S ENTER THE CITY AN ENJOY THE GRAND FEAST THAT'S BEING COOKED I'M NEARLY STARVED MYSELF FOR THIS CONQUERIN KINGDOMS IS HARD WORK",
+   "duration_s": 9.31
+  },
+  {
+   "utt_id": "8555-292519-0005",
+   "path": "data/processed/owners/ls-8555/held_8555-292519-0005.wav",
+   "text": "WHILE THE OLD GOLD AND THE MARBLE STAYS FOREVER GLEAMING ITS SOFT STRONG BLAZE CALM IN THE EARLY EVENING GLOW",
+   "duration_s": 9.575
+  },
+  {
+   "utt_id": "8555-284449-0012",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0012.wav",
+   "text": "I'LL GLADLY DO THAT PROMISED THE NEW BOOLOOROO AND I'LL FEED THE HONORABLE GOAT ALL THE SHAVINGS AND LEATHER AND TIN CANS HE CAN EAT BESIDES THE GRASS",
+   "duration_s": 9.762
+  },
+  {
+   "utt_id": "8555-284447-0019",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0019.wav",
+   "text": "BEFORE ANY COULD STOP HIM HE BUTTED HIS MAJESTY SO FURIOUSLY THAT THE KING SOARED FAR INTO THE AIR AND TUMBLED IN A HEAP AMONG THE BENCHES WHERE HE LAY MOANING AND GROANING",
+   "duration_s": 10.28
+  },
+  {
+   "utt_id": "8555-284449-0019",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0019.wav",
+   "text": "THAT EVENING TROT GAVE A GRAND BALL IN THE PALACE TO WHICH THE MOST IMPORTANT OF THE PINKIES AND THE BLUESKINS WERE INVITED",
+   "duration_s": 7.566
+  },
+  {
+   "utt_id": "8555-284449-0013",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0013.wav",
+   "text": "SCUSE ME SAID TROT I NEGLECTED TO TELL YOU THAT YOU'RE NOT THE BOOLOOROO ANY MORE",
+   "duration_s": 5.775
+  },
+  {
+   "utt_id": "8555-284447-0014",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0014.wav",
+   "text": "THE IDEA OF PATCHING CAP'N BILL TO A GOAT WAS VASTLY AMUSING TO HIM AND THE MORE HE THOUGHT OF IT THE MORE HE ROARED WITH LAUGHTER",
+   "duration_s": 8.47
+  },
+  {
+   "utt_id": "8555-292519-0004",
+   "path": "data/processed/owners/ls-8555/held_8555-292519-0004.wav",
+   "text": "THE PITY THAT WE MUST COME AND GO",
+   "duration_s": 3.169
+  },
+  {
+   "utt_id": "8555-292519-0003",
+   "path": "data/processed/owners/ls-8555/held_8555-292519-0003.wav",
+   "text": "IN A SUNSET GLOWING OF CRIMSON AND GOLD SHE LIES THE GLORY OF THE WORLD A BEACHED KING'S GALLEY WHOSE SAILS ARE FURLED WHO IS HUNG WITH TAPESTRIES RICH AND OLD",
+   "duration_s": 14.504
+  },
+  {
+   "utt_id": "8555-284449-0015",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0015.wav",
+   "text": "I'LL NOT BE WICKED ANY MORE SIGHED THE OLD BOOLOOROO I'LL REFORM",
+   "duration_s": 5.12
+  },
+  {
+   "utt_id": "8555-284447-0015",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0015.wav",
+   "text": "THEY LOOK SOMETHING ALIKE YOU KNOW SUGGESTED THE CAPTAIN OF THE GUARDS LOOKING FROM ONE TO THE OTHER DOUBTFULLY AND THEY'RE NEARLY THE SAME SIZE IF YOU STAND THE GOAT ON HIS HIND LEGS THEY'VE BOTH GOT THE SAME STYLE OF WHISKERS AND THEY'RE BOTH OF EM OBSTINATE AND DANGEROUS SO THEY OUGHT TO MAKE A GOOD PATCH SPLENDID",
+   "duration_s": 19.755
+  },
+  {
+   "utt_id": "8555-284449-0016",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0016.wav",
+   "text": "AS A PRIVATE CITIZEN I SHALL BE A MODEL OF DEPORTMENT BECAUSE IT WOULD BE DANGEROUS TO BE OTHERWISE",
+   "duration_s": 5.895
+  },
+  {
+   "utt_id": "8555-284447-0021",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0021.wav",
+   "text": "THEN THEY SPED IN GREAT HASTE FOR THE DOOR AND THE GOAT GAVE A FINAL BUTT THAT SENT THE ROW OF ROYAL LADIES ALL DIVING INTO THE CORRIDOR IN ANOTHER TANGLE WHEREUPON THEY SHRIEKED IN A MANNER THAT TERRIFIED EVERYONE WITHIN SOUND OF THEIR VOICES",
+   "duration_s": 13.175
+  },
+  {
+   "utt_id": "8555-284447-0013",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0013.wav",
+   "text": "WHY YOU SAID TO FETCH THE FIRST LIVING CREATURE WE MET AND THAT WAS THIS BILLYGOAT REPLIED THE CAPTAIN PANTING HARD AS HE HELD FAST TO ONE OF THE GOAT'S HORNS",
+   "duration_s": 9.04
+  },
+  {
+   "utt_id": "8555-284449-0017",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0017.wav",
+   "text": "WHEN FIRST THEY ENTERED THE THRONE ROOM THEY TRIED TO BE AS HAUGHTY AND SCORNFUL AS EVER BUT THE BLUES WHO WERE ASSEMBLED THERE ALL LAUGHED AT THEM AND JEERED THEM FOR THERE WAS NOT A SINGLE PERSON IN ALL THE BLUE COUNTRY WHO LOVED THE PRINCESSES THE LEAST LITTLE BIT",
+   "duration_s": 13.335
+  },
+  {
+   "utt_id": "8555-284447-0006",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0006.wav",
+   "text": "IN ONE PLACE AT THE HEAD OF THE ROOM WAS A RAISED PLATFORM FOR THE ROYAL FAMILY WITH ELEGANT THRONE CHAIRS FOR THE KING AND QUEEN AND SIX SMALLER BUT RICHLY UPHOLSTERED CHAIRS FOR THE SNUBNOSED PRINCESSES",
+   "duration_s": 12.955
+  },
+  {
+   "utt_id": "8555-292519-0008",
+   "path": "data/processed/owners/ls-8555/held_8555-292519-0008.wav",
+   "text": "OVER THE TRACK LINED CITY STREET THE YOUNG MEN THE GRINNING MEN PASS",
+   "duration_s": 6.025
+  },
+  {
+   "utt_id": "8555-292519-0011",
+   "path": "data/processed/owners/ls-8555/held_8555-292519-0011.wav",
+   "text": "HE HAD GOT INTO HER COURTYARD",
+   "duration_s": 2.972
+  },
+  {
+   "utt_id": "8555-284449-0009",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0009.wav",
+   "text": "YOU ARE MATE REPLIED THE SAILOR",
+   "duration_s": 3.27
+  },
+  {
+   "utt_id": "8555-284447-0017",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0017.wav",
+   "text": "WHEN THIS HAD BEEN ACCOMPLISHED THE BOOLOOROO LEANED OVER TO TRY TO DISCOVER WHY THE FRAME ROLLED AWAY SEEMINGLY OF ITS OWN ACCORD AND HE WAS THE MORE PUZZLED BECAUSE IT HAD NEVER DONE SUCH A THING BEFORE",
+   "duration_s": 11.62
+  },
+  {
+   "utt_id": "8555-284447-0022",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0022.wav",
+   "text": "I HAD A NOTION IT WAS YOU MATE AS SAVED ME FROM THE KNIFE",
+   "duration_s": 3.56
+  },
+  {
+   "utt_id": "8555-292519-0015",
+   "path": "data/processed/owners/ls-8555/held_8555-292519-0015.wav",
+   "text": "HE HAD BROKEN INTO HER COURTYARD",
+   "duration_s": 2.85
+  },
+  {
+   "utt_id": "8555-292519-0010",
+   "path": "data/processed/owners/ls-8555/held_8555-292519-0010.wav",
+   "text": "OLD DANCES ARE SIMPLIFIED OF THEIR YEARNING BLEACHED BY TIME",
+   "duration_s": 5.662
+  },
+  {
+   "utt_id": "8555-284449-0010",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0010.wav",
+   "text": "IT WILL BE SUCH A SATISFACTION",
+   "duration_s": 2.51
+  },
+  {
+   "utt_id": "8555-292519-0001",
+   "path": "data/processed/owners/ls-8555/held_8555-292519-0001.wav",
+   "text": "GUIDED BY YOU HOW WE MIGHT STROLL TOWARDS DEATH OUR ONLY MUSIC ONE ANOTHER'S BREATH THROUGH GARDENS INTIMATE WITH HOLLYHOCKS WHERE SILENT POPPIES BURN BETWEEN THE ROCKS BY POOLS WHERE BIRCHES BEND TO CONFIDANTS ABOVE GREEN WATERS SCUMMED WITH LILY PLANTS",
+   "duration_s": 20.712
+  },
+  {
+   "utt_id": "8555-284447-0003",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0003.wav",
+   "text": "BUT CAP'N BILL MADE NO SUCH ATTEMPT KNOWING IT WOULD BE USELESS",
+   "duration_s": 4.415
+  },
+  {
+   "utt_id": "8555-292519-0012",
+   "path": "data/processed/owners/ls-8555/held_8555-292519-0012.wav",
+   "text": "THROUGH THE BLACK NIGHT RAIN HE SANG TO HER WINDOW BARS",
+   "duration_s": 5.062
+  },
+  {
+   "utt_id": "8555-284447-0005",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0005.wav",
+   "text": "THE ROOM OF THE GREAT KNIFE WAS HIGH AND BIG AND AROUND IT RAN ROWS OF BENCHES FOR THE SPECTATORS TO SIT UPON",
+   "duration_s": 6.83
+  },
+  {
+   "utt_id": "8555-284447-0018",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0018.wav",
+   "text": "AT ONCE THE GOAT GAVE A LEAP ESCAPED FROM THE SOLDIERS AND WITH BOWED HEAD RUSHED UPON THE BOOLOOROO",
+   "duration_s": 5.46
+  },
+  {
+   "utt_id": "8555-284449-0003",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0003.wav",
+   "text": "WHEN THE BLUESKINS SAW GHIP GHISIZZLE THEY RAISED ANOTHER GREAT SHOUT FOR HE WAS THE FAVORITE OF THE SOLDIERS AND VERY POPULAR WITH ALL THE PEOPLE",
+   "duration_s": 8.831
+  },
+  {
+   "utt_id": "8555-284449-0006",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0006.wav",
+   "text": "DON'T WORRY SIZZLE DEAR IT'LL ALL COME RIGHT PRETTY SOON",
+   "duration_s": 3.92
+  },
+  {
+   "utt_id": "8555-284447-0008",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0008.wav",
+   "text": "RICH JEWELS OF BLUE STONES GLITTERED UPON THEIR PERSONS AND THE ROYAL LADIES WERE FULLY AS GORGEOUS AS THEY WERE HAUGHTY AND OVERBEARING",
+   "duration_s": 8.39
+  },
+  {
+   "utt_id": "8555-284447-0002",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0002.wav",
+   "text": "I WOULDN'T MIND A CUP O COFFEE MYSELF SAID CAP'N BILL I'VE HAD CONSID'BLE EXERCISE THIS MORNIN AND I'M ALL READY FOR BREAKFAS",
+   "duration_s": 8.025
+  },
+  {
+   "utt_id": "8555-284447-0000",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0000.wav",
+   "text": "THEN HE RUSHED DOWN STAIRS INTO THE COURTYARD SHOUTING LOUDLY FOR HIS SOLDIERS AND THREATENING TO PATCH EVERYBODY IN HIS DOMINIONS IF THE SAILORMAN WAS NOT RECAPTURED",
+   "duration_s": 9.605
+  },
+  {
+   "utt_id": "8555-284447-0011",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0011.wav",
+   "text": "SUPPOSE IT'S A FRIEND",
+   "duration_s": 1.879
+  },
+  {
+   "utt_id": "8555-284449-0004",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0004.wav",
+   "text": "SINCE LAST THURSDAY I GHIP GHISIZZLE HAVE BEEN THE LAWFUL BOOLOOROO OF THE BLUE COUNTRY BUT NOW THAT YOU ARE CONQUERED BY QUEEN TROT I SUPPOSE I AM CONQUERED TOO AND YOU HAVE NO BOOLOOROO AT ALL",
+   "duration_s": 13.856
+  },
+  {
+   "utt_id": "8555-284449-0008",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0008.wav",
+   "text": "THEN SHE GAVE ROSALIE BACK HER MAGIC RING THANKING THE KIND WITCH FOR ALL SHE HAD DONE FOR THEM",
+   "duration_s": 6.135
+  },
+  {
+   "utt_id": "8555-284449-0018",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0018.wav",
+   "text": "SO GHIP GHISIZZLE ORDERED THE CAPTAIN TO TAKE A FILE OF SOLDIERS AND ESCORT THE RAVING BEAUTIES TO THEIR NEW HOME",
+   "duration_s": 7.03
+  },
+  {
+   "utt_id": "8555-284449-0020",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0020.wav",
+   "text": "THE COMBINED BANDS OF BOTH THE COUNTRIES PLAYED THE MUSIC AND A FINE SUPPER WAS SERVED",
+   "duration_s": 5.095
+  },
+  {
+   "utt_id": "8555-284447-0001",
+   "path": "data/processed/owners/ls-8555/held_8555-284447-0001.wav",
+   "text": "HOLD HIM FAST MY MEN AND AS SOON AS I'VE HAD MY COFFEE AND OATMEAL I'LL TAKE HIM TO THE ROOM OF THE GREAT KNIFE AND PATCH HIM",
+   "duration_s": 8.61
+  },
+  {
+   "utt_id": "8555-292519-0014",
+   "path": "data/processed/owners/ls-8555/held_8555-292519-0014.wav",
+   "text": "SHE WAS ALONE THAT NIGHT",
+   "duration_s": 2.327
+  },
+  {
+   "utt_id": "8555-284449-0014",
+   "path": "data/processed/owners/ls-8555/held_8555-284449-0014.wav",
+   "text": "THE FORMER BOOLOOROO GROANED",
+   "duration_s": 2.155
+  }
+ ]
+}

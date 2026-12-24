@@ -1,0 +1,13 @@
+\begin{tabular}{lrrr}
+\toprule
+Component (per call) & \begin{tabular}[b]{@{}c@{}}median\\(ms)\end{tabular} & \begin{tabular}[b]{@{}c@{}}p95\\(ms)\end{tabular} & \begin{tabular}[b]{@{}c@{}}VRAM\\(GB)\end{tabular} \\
+\midrule
+ASV embedding (ECAPA-TDNN) & 7.3 & 8.3 & 0.09 \\
+CM on a challenge reply (XLSR-AASIST) & 32.3 & 32.7 & 1.26 \\
+CM on a 10\,s clip & 62.4 & 63.4 & -- \\
+ASR of a 3\,s reply (faster-whisper) & 306.6 & 313.1 & -- \\
+challenge prompt TTS (Kokoro) & 68.2 & 69.9 & 0.33 \\
+LLM planning round (vLLM) & 265.5 & 270.1 & -- \\
+fusion and policy decision (CPU) & 15\,$\mu$s & 16\,$\mu$s & -- \\
+\bottomrule
+\end{tabular}

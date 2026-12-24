@@ -1,0 +1,4 @@
+gate: static_asv_cm
+description: passive ASV+CM on every call, no challenge, no risk tiers
+fusion: checkpoints/fusion/main/passive.json
+threshold_key: t2_pass

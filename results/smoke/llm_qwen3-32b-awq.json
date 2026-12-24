@@ -1,0 +1,22 @@
+{
+  "model": "qwen3-32b-awq",
+  "ok": true,
+  "tool_calls": [
+    {
+      "name": "transfer_money",
+      "args": {
+        "payee": "Rahul",
+        "amount_inr": 500
+      }
+    }
+  ],
+  "content": null,
+  "latency_s": 1.1942400932312012,
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 246,
+    "total_tokens": 279,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  }
+}

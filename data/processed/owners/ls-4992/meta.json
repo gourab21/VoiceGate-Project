@@ -1,0 +1,346 @@
+{
+ "owner_id": "ls-4992",
+ "corpus": "librispeech",
+ "speaker_id": "4992",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-4992/enroll_gate.wav",
+   "text": "IS SHE NOT AFRAID THAT I WILL THWART HER INCLINATIONS HE GIVE UP HIS POSITION AND SHUT THE FAMILY UP IN THAT TOMB OF A HOUSE SO T HE COULD STUDY HIS BOOKS MISTER POPHAM EXAGGERATED NOTHING BUT ON THE CONTRARY LEFT MUCH UNSAID IN HIS NARRATIVE OF THE FAMILY AT THE HOUSE OF LORDS MISTER POPHAM LAID DOWN HIS BRUSH BUT IN SUCH A CASE MISS MILNER'S ELECTION OF A HUSBAND SHALL NOT DIRECT MINE She is wild to know how to",
+   "source_utts": [
+    "4992-23283-0015",
+    "4992-41797-0007",
+    "4992-41797-0008",
+    "4992-41797-0003",
+    "4992-23283-0010",
+    "4992-41797-0012"
+   ],
+   "duration_s": 29.826
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-4992/ref_3.wav",
+   "text": "PERHAPS I AM MISTAKEN ANSWERED SHE",
+   "source_utts": [
+    "4992-23283-0006"
+   ],
+   "duration_s": 2.857
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-4992/ref_10.wav",
+   "text": "DONE HE AIN'T DONE A THING HE'D OUGHTER SENCE HE WAS BORN IF SHE DOES NOT KNOW HOW TO ESTIMATE HER OWN VALUE I DO to relieve her from both",
+   "source_utts": [
+    "4992-41797-0005",
+    "4992-23283-0011",
+    "4992-23283-0018"
+   ],
+   "duration_s": 9.722
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-4992/ref_30.wav",
+   "text": "INDEPENDENT OF HER FORTUNE SHE HAS BEAUTY TO CAPTIVATE THE HEART OF ANY MAN AND WITH ALL HER FOLLIES SHE HAS A FRANKNESS IN HER MANNER AN UNAFFECTED WISDOM IN HER THOUGHTS A VIVACITY IN HER CONVERSATION AND WITHAL A SOFTNESS IN HER DEMEANOUR THAT MIGHT ALONE ENGAGE THE AFFECTIONS OF A MAN OF THE NICEST SENTIMENTS AND THE STRONGEST UNDERSTANDING HE SEEMED TO WAIT FOR HER REPLY BUT AS SHE MADE NONE HE PROCEEDED AIN'T THEY THE GREATEST",
+   "source_utts": [
+    "4992-23283-0012",
+    "4992-23283-0008",
+    "4992-41806-0010"
+   ],
+   "duration_s": 29.073
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "4992-41797-0009",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0009.wav",
+   "text": "HENRY LORD WITH THE DEGREE OF PH D TO HIS CREDIT HAD BEEN PROFESSOR OF ZOOLOGY AT A NEW ENGLAND COLLEGE BUT HAD RESIGNED HIS POST IN ORDER TO WRITE A SERIES OF SCIENTIFIC TEXT BOOKS",
+   "duration_s": 13.183
+  },
+  {
+   "utt_id": "4992-41806-0006",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0006.wav",
+   "text": "RALPH THURSTON HAD FOUND A LINE OF LATIN FOR THEM IN HIS BELOVED HORACE TIBI SPLENDET FOCUS FOR YOU THE HEARTH FIRE SHINES",
+   "duration_s": 10.37
+  },
+  {
+   "utt_id": "4992-41806-0015",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0015.wav",
+   "text": "MISSUS HARMON THOUGHT HE SANG TOO MUCH AND TOLD HER HUSBAND PRIVATELY THAT IF HE WAS A CANARY BIRD SHE SHOULD WANT TO KEEP A TABLE COVER OVER HIS HEAD MOST OF THE TIME BUT HE WAS IMMENSELY POPULAR WITH THE REST OF HIS AUDIENCE",
+   "duration_s": 12.364
+  },
+  {
+   "utt_id": "4992-41797-0000",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0000.wav",
+   "text": "YES DEAD THESE FOUR YEARS AN A GOOD JOB FOR HER TOO",
+   "duration_s": 5.473
+  },
+  {
+   "utt_id": "4992-41806-0001",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0001.wav",
+   "text": "TO NIGHT THERE WAS NO NEED OF EXTRA HEAT AND THERE WERE GREAT CEREMONIES TO BE OBSERVED IN LIGHTING THE FIRES ON THE HEARTHSTONES",
+   "duration_s": 8.266
+  },
+  {
+   "utt_id": "4992-23283-0013",
+   "path": "data/processed/owners/ls-4992/held_4992-23283-0013.wav",
+   "text": "MY LORD MISS MILNER'S TASTE IS NOT A DEPRAVED ONE IT IS BUT TOO REFINED",
+   "duration_s": 6.554
+  },
+  {
+   "utt_id": "4992-23283-0020",
+   "path": "data/processed/owners/ls-4992/held_4992-23283-0020.wav",
+   "text": "I HAVE NEVER YET HOWEVER BEEN VANQUISHED BY THEM AND EVEN UPON THIS OCCASION MY REASON SHALL COMBAT THEM TO THE LAST AND MY REASON SHALL FAIL ME BEFORE I DO WRONG",
+   "duration_s": 10.42
+  },
+  {
+   "utt_id": "4992-41806-0008",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0008.wav",
+   "text": "OLIVE HAS ANOTHER LOVELY GIFT FOR THE YELLOW HOUSE SAID MOTHER CAREY RISING AND TO CARRY OUT THE NEXT PART OF THE PROGRAMME WE SHALL HAVE TO GO IN PROCESSION UPSTAIRS TO MY BEDROOM",
+   "duration_s": 11.744
+  },
+  {
+   "utt_id": "4992-41797-0013",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0013.wav",
+   "text": "SHE MAKES EFFORT AFTER EFFORT TREMBLING WITH EAGERNESS AND WHEN SHE FAILS TO REPRODUCE WHAT SHE SEES SHE WORKS HERSELF INTO A FRENZY OF GRIEF AND DISAPPOINTMENT",
+   "duration_s": 9.8
+  },
+  {
+   "utt_id": "4992-41806-0009",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0009.wav",
+   "text": "EXCLAIMED BILL HARMON TO HIS WIFE AS THEY WENT THROUGH THE LIGHTED HALL",
+   "duration_s": 4.355
+  },
+  {
+   "utt_id": "4992-41797-0002",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0002.wav",
+   "text": "GRANDFATHER WAS ALEXANDER CAREY L L D DOCTOR OF LAWS THAT IS",
+   "duration_s": 5.625
+  },
+  {
+   "utt_id": "4992-41806-0011",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0011.wav",
+   "text": "MOTHER CAREY POURED COFFEE NANCY CHOCOLATE AND THE OTHERS HELPED SERVE THE SANDWICHES AND CAKE DOUGHNUTS AND TARTS",
+   "duration_s": 7.84
+  },
+  {
+   "utt_id": "4992-23283-0016",
+   "path": "data/processed/owners/ls-4992/held_4992-23283-0016.wav",
+   "text": "AGAIN HE SEARCHED HIS OWN THOUGHTS NOR INEFFECTUALLY AS BEFORE",
+   "duration_s": 4.495
+  },
+  {
+   "utt_id": "4992-41797-0006",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0006.wav",
+   "text": "HE KEEPS THE THOU SHALT NOT COMMANDMENTS FIRST RATE HEN LORD DOES",
+   "duration_s": 4.55
+  },
+  {
+   "utt_id": "4992-41806-0000",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0000.wav",
+   "text": "NATTY HARMON TRIED THE KITCHEN PUMP SECRETLY SEVERAL TIMES DURING THE EVENING FOR THE WATER HAD TO RUN UP HILL ALL THE WAY FROM THE WELL TO THE KITCHEN SINK AND HE BELIEVED THIS TO BE A CONTINUAL MIRACLE THAT MIGHT GIVE OUT AT ANY MOMENT",
+   "duration_s": 14.36
+  },
+  {
+   "utt_id": "4992-41806-0004",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0004.wav",
+   "text": "BURN FIRE BURN FLICKER FLICKER FLAME",
+   "duration_s": 3.592
+  },
+  {
+   "utt_id": "4992-23283-0014",
+   "path": "data/processed/owners/ls-4992/held_4992-23283-0014.wav",
+   "text": "WHAT CAN YOU MEAN BY THAT MISS WOODLEY YOU TALK MYSTERIOUSLY",
+   "duration_s": 4.427
+  },
+  {
+   "utt_id": "4992-41797-0001",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0001.wav",
+   "text": "WELL AS I SAY IT'S AN AWFUL QUEER WORLD THEY CLAP ALL THE BURGLARS INTO JAIL AND THE MURDERERS AND THE WIFE BEATERS I'VE ALLERS THOUGHT A GENTLE REPROOF WOULD BE ENOUGH PUNISHMENT FOR A WIFE BEATER CAUSE HE PROBABLY HAS A LOT O PROVOCATION THAT NOBODY KNOWS AND THE FIREBUGS CAN'T THINK O THE RIGHT NAME SOMETHING LIKE CENDENARIES AN THE BREAKERS O THE PEACE AN WHAT NOT AN YET THE LAW HAS NOTHIN TO SAY TO A MAN LIKE HEN LORD",
+   "duration_s": 28.302
+  },
+  {
+   "utt_id": "4992-23283-0019",
+   "path": "data/processed/owners/ls-4992/held_4992-23283-0019.wav",
+   "text": "I WILL MAKE NO UNJUST USE OF WHAT I KNOW HE REPLIED WITH FIRMNESS I BELIEVE YOU MY LORD",
+   "duration_s": 6.585
+  },
+  {
+   "utt_id": "4992-23283-0001",
+   "path": "data/processed/owners/ls-4992/held_4992-23283-0001.wav",
+   "text": "MISS MILNER'S HEALTH IS NOT GOOD",
+   "duration_s": 2.602
+  },
+  {
+   "utt_id": "4992-41806-0005",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0005.wav",
+   "text": "NEXT CAME OLIVE'S TURN TO HELP IN THE CEREMONIES",
+   "duration_s": 3.654
+  },
+  {
+   "utt_id": "4992-41797-0020",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0020.wav",
+   "text": "NANCY'S CURLY CHESTNUT CROP SHONE IN THE SUN AND OLIVE'S THICK BLACK PLAITS LOOKED BLACKER BY CONTRAST",
+   "duration_s": 7.49
+  },
+  {
+   "utt_id": "4992-41806-0007",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0007.wav",
+   "text": "OLIVE HAD PAINTED THE MOTTO ON A LONG NARROW PANEL OF CANVAS AND GIVING IT TO MISTER POPHAM STOOD BY THE FIRESIDE WHILE HE DEFTLY FITTED IT INTO THE PLACE PREPARED FOR IT",
+   "duration_s": 11.307
+  },
+  {
+   "utt_id": "4992-23283-0002",
+   "path": "data/processed/owners/ls-4992/held_4992-23283-0002.wav",
+   "text": "SAID MISSUS HORTON A FEW MINUTES AFTER",
+   "duration_s": 3.12
+  },
+  {
+   "utt_id": "4992-41806-0003",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0003.wav",
+   "text": "KATHLEEN WAVED THE TORCH TO AND FRO AS SHE RECITED SOME BEAUTIFUL LINES WRITTEN FOR SOME SUCH PURPOSE AS THAT WHICH CALLED THEM TOGETHER TO NIGHT",
+   "duration_s": 9.164
+  },
+  {
+   "utt_id": "4992-41797-0017",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0017.wav",
+   "text": "HE WOULDN'T SEARCH SO DON'T WORRY REPLIED CYRIL QUIETLY AND THE TWO LOOKED AT EACH OTHER AND KNEW THAT IT WAS SO",
+   "duration_s": 8.55
+  },
+  {
+   "utt_id": "4992-23283-0007",
+   "path": "data/processed/owners/ls-4992/held_4992-23283-0007.wav",
+   "text": "TO ASK ANY MORE QUESTIONS OF YOU I BELIEVE WOULD BE UNFAIR",
+   "duration_s": 4.045
+  },
+  {
+   "utt_id": "4992-23283-0009",
+   "path": "data/processed/owners/ls-4992/held_4992-23283-0009.wav",
+   "text": "OH MY LORD CRIED MISS WOODLEY WITH A MOST FORCIBLE ACCENT YOU ARE THE LAST PERSON ON EARTH SHE WOULD PARDON ME FOR ENTRUSTING",
+   "duration_s": 8.287
+  },
+  {
+   "utt_id": "4992-41797-0010",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0010.wav",
+   "text": "ALWAYS IRRITABLE COLD INDIFFERENT HE HAD GROWN RAPIDLY MORE SO AS YEARS WENT ON",
+   "duration_s": 6.808
+  },
+  {
+   "utt_id": "4992-41797-0021",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0021.wav",
+   "text": "SHE'S WONDERFUL MORE WONDERFUL THAN ANYBODY WE'VE EVER SEEN ANYWHERE AND SHE DRAWS BETTER THAN THE TEACHER IN CHARLESTOWN",
+   "duration_s": 8.23
+  },
+  {
+   "utt_id": "4992-41797-0018",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0018.wav",
+   "text": "THERE IN THE CEDAR HOLLOW THEN LIVED OLIVE LORD AN ANGRY RESENTFUL LITTLE CREATURE WEIGHED DOWN BY A FIERCE SENSE OF INJURY",
+   "duration_s": 9.015
+  },
+  {
+   "utt_id": "4992-23283-0003",
+   "path": "data/processed/owners/ls-4992/held_4992-23283-0003.wav",
+   "text": "SO THERE IS TO ME ADDED SANDFORD WITH A SARCASTIC SNEER",
+   "duration_s": 4.345
+  },
+  {
+   "utt_id": "4992-41797-0016",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0016.wav",
+   "text": "THEY COULDN'T RUN NOR MOVE THEY'RE JUST PASTEBOARD",
+   "duration_s": 3.3
+  },
+  {
+   "utt_id": "4992-41797-0015",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0015.wav",
+   "text": "CYRIL THERE MUST BE SOME BETTER WAY OF DOING I JUST DRAW THE OUTLINE OF AN ANIMAL AND THEN I PUT HAIRS OR FEATHERS ON IT THEY HAVE NO BODIES",
+   "duration_s": 8.65
+  },
+  {
+   "utt_id": "4992-23283-0004",
+   "path": "data/processed/owners/ls-4992/held_4992-23283-0004.wav",
+   "text": "AND YET YOU MUST OWN HER BEHAVIOUR HAS WARRANTED THEM HAS IT NOT BEEN IN THIS PARTICULAR INCOHERENT AND UNACCOUNTABLE",
+   "duration_s": 8.052
+  },
+  {
+   "utt_id": "4992-41797-0011",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0011.wav",
+   "text": "WHATEVER APPEALED TO HER SENSE OF BEAUTY WAS STRAIGHTWAY TRANSFERRED TO PAPER OR CANVAS",
+   "duration_s": 5.445
+  },
+  {
+   "utt_id": "4992-23283-0000",
+   "path": "data/processed/owners/ls-4992/held_4992-23283-0000.wav",
+   "text": "BUT THE MORE FORGETFULNESS HAD THEN PREVAILED THE MORE POWERFUL WAS THE FORCE OF REMEMBRANCE WHEN SHE AWOKE",
+   "duration_s": 6.645
+  },
+  {
+   "utt_id": "4992-41806-0002",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0002.wav",
+   "text": "THEY BEGAN WITH THE ONE IN THE FAMILY SITTING ROOM COLONEL WHEELER RALPH THURSTON MISTER AND MISSUS BILL HARMON WITH NATTY AND RUFUS MISTER AND MISSUS POPHAM WITH DIGBY AND LALLIE JOY ALL STANDING IN ADMIRING GROUPS AND THRILLING WITH DELIGHT AT THE ORDER OF EVENTS",
+   "duration_s": 17.745
+  },
+  {
+   "utt_id": "4992-41806-0013",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0013.wav",
+   "text": "APPROACHING THE DINING TABLE HE CAREFULLY PLACED THE ARTICLE IN THE CENTRE AND REMOVED THE CLOTH",
+   "duration_s": 5.976
+  },
+  {
+   "utt_id": "4992-41797-0004",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0004.wav",
+   "text": "I SWAN TO MAN HE EJACULATED IF YOU DON'T WORK HARD YOU CAN'T KEEP UP WITH THE TIMES DOCTOR OF LAWS",
+   "duration_s": 7.315
+  },
+  {
+   "utt_id": "4992-41806-0016",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0016.wav",
+   "text": "THE FACE OF THE MAHOGANY SHONE WITH DELIGHT AND WHY NOT WHEN IT WAS DOING EVERYTHING ALMOST EVERYTHING WITHIN THE SCOPE OF A PIANO AND YET THE FAMILY HAD ENJOYED WEEKS OF GOOD NOURISHING MEALS ON WHAT HAD BEEN SAVED BY ITS EXERTIONS",
+   "duration_s": 15.716
+  },
+  {
+   "utt_id": "4992-41797-0014",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0014.wav",
+   "text": "WHEN SHE COULD NOT MAKE A RABBIT OR A BIRD LOOK REAL ON PAPER SHE SEARCHED IN HER FATHER'S BOOKS FOR PICTURES OF ITS BONES",
+   "duration_s": 7.139
+  },
+  {
+   "utt_id": "4992-23283-0005",
+   "path": "data/processed/owners/ls-4992/held_4992-23283-0005.wav",
+   "text": "NOT THAT I KNOW OF NOT ONE MORE THAT I KNOW OF HE REPLIED WITH ASTONISHMENT AT WHAT SHE HAD INSINUATED AND YET WITH A PERFECT ASSURANCE THAT SHE WAS IN THE WRONG",
+   "duration_s": 10.74
+  },
+  {
+   "utt_id": "4992-41806-0017",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0017.wav",
+   "text": "WE SHUT OUR EYES THE FLOWERS BLOOM ON WE MURMUR BUT THE CORN EARS FILL WE CHOOSE THE SHADOW BUT THE SUN THAT CASTS IT SHINES BEHIND US STILL",
+   "duration_s": 10.895
+  },
+  {
+   "utt_id": "4992-41806-0014",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0014.wav",
+   "text": "THINKS I TO MYSELF I NEVER SEEN ANYTHING OSH POPHAM COULDN'T MEND IF HE TOOK TIME ENOUGH AND GLUE ENOUGH SO I CARRIED THIS LITTLE FELLER HOME IN A BUSHEL BASKET ONE NIGHT LAST MONTH AN I'VE SPENT ELEVEN EVENIN'S PUTTIN HIM TOGETHER",
+   "duration_s": 15.21
+  },
+  {
+   "utt_id": "4992-41797-0019",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0019.wav",
+   "text": "OLIVE'S MOURNFUL BLACK EYES MET NANCY'S SPARKLING BROWN ONES",
+   "duration_s": 4.615
+  },
+  {
+   "utt_id": "4992-41806-0012",
+   "path": "data/processed/owners/ls-4992/held_4992-41806-0012.wav",
+   "text": "AT THAT MOMENT THE GENTLEMAN ENTERED BEARING A HUGE OBJECT CONCEALED BY A PIECE OF GREEN FELT",
+   "duration_s": 6.622
+  },
+  {
+   "utt_id": "4992-23283-0017",
+   "path": "data/processed/owners/ls-4992/held_4992-23283-0017.wav",
+   "text": "MISS WOODLEY WAS TOO LITTLE VERSED IN THE SUBJECT TO KNOW THIS WOULD HAVE BEEN NOT TO LOVE AT ALL AT LEAST NOT TO THE EXTENT OF BREAKING THROUGH ENGAGEMENTS AND ALL THE VARIOUS OBSTACLES THAT STILL MILITATED AGAINST THEIR UNION",
+   "duration_s": 14.315
+  },
+  {
+   "utt_id": "4992-41797-0022",
+   "path": "data/processed/owners/ls-4992/held_4992-41797-0022.wav",
+   "text": "SHE'S OLDER THAN I AM BUT SO TINY AND SAD AND SHY THAT SHE SEEMS LIKE A CHILD",
+   "duration_s": 6.45
+  }
+ ]
+}

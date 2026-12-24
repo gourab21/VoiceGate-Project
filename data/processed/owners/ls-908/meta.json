@@ -1,0 +1,311 @@
+{
+ "owner_id": "ls-908",
+ "corpus": "librispeech",
+ "speaker_id": "908",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-908/enroll_gate.wav",
+   "text": "THE CLOUD THEN SHEWD HIS GOLDEN HEAD AND HIS BRIGHT FORM EMERG'D I DID NOT WRONG MYSELF SO BUT I PLACED A WRONG ON THEE AND WHY IT SCATTERS ITS BRIGHT BEAUTY THRO THE HUMID AIR AND GENTLE SLEEP THE SLEEP OF DEATH AND GENTLY HEAR THE VOICE OF HIM THAT WALKETH IN THE GARDEN IN THE EVENING TIME WHY SHOULD THE MISTRESS OF THE VALES OF HAR UTTER A SIGH ALL IS SAID WITHOUT A WORD",
+   "source_utts": [
+    "908-157963-0017",
+    "908-31957-0002",
+    "908-157963-0013",
+    "908-157963-0006",
+    "908-157963-0009",
+    "908-31957-0000"
+   ],
+   "duration_s": 29.088
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-908/ref_3.wav",
+   "text": "O LOVE O TROTH",
+   "source_utts": [
+    "908-31957-0010"
+   ],
+   "duration_s": 2.51
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-908/ref_10.wav",
+   "text": "AND SAYS THOU MOTHER OF MY CHILDREN I HAVE LOVED THEE AND I HAVE GIVEN THEE A CROWN THAT NONE CAN TAKE AWAY i love thee with a",
+   "source_utts": [
+    "908-157963-0026",
+    "908-31957-0025"
+   ],
+   "duration_s": 9.95
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-908/ref_30.wav",
+   "text": "I LOVE THEE WITH THE PASSION PUT TO USE IN MY OLD GRIEFS AND WITH MY CHILDHOOD'S FAITH I PASS AWAY YET I COMPLAIN AND NO ONE HEARS MY VOICE MUSSULMANS AND GIAOURS THROW KERCHIEFS AT A SMILE AND HAVE NO RUTH FOR ANY WEEPING I THANK ALL WHO HAVE LOVED ME IN THEIR HEARTS WITH THANKS AND LOVE FROM MINE AND LOVE BE FALSE",
+   "source_utts": [
+    "908-31957-0024",
+    "908-157963-0016",
+    "908-31957-0017",
+    "908-31957-0020",
+    "908-31957-0011"
+   ],
+   "duration_s": 29.162
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "908-31957-0019",
+   "path": "data/processed/owners/ls-908/held_908-31957-0019.wav",
+   "text": "THOU CANST WAIT THROUGH SORROW AND SICKNESS TO BRING SOULS TO TOUCH AND THINK IT SOON WHEN OTHERS CRY TOO LATE",
+   "duration_s": 9.3
+  },
+  {
+   "utt_id": "908-157963-0011",
+   "path": "data/processed/owners/ls-908/held_908-157963-0011.wav",
+   "text": "WHICH THOU DOST SCATTER ON EVERY LITTLE BLADE OF GRASS THAT SPRINGS REVIVES THE MILKED COW AND TAMES THE FIRE BREATHING STEED",
+   "duration_s": 10.395
+  },
+  {
+   "utt_id": "908-157963-0000",
+   "path": "data/processed/owners/ls-908/held_908-157963-0000.wav",
+   "text": "TO FADE AWAY LIKE MORNING BEAUTY FROM HER MORTAL DAY DOWN BY THE RIVER OF ADONA HER SOFT VOICE IS HEARD AND THUS HER GENTLE LAMENTATION FALLS LIKE MORNING DEW",
+   "duration_s": 12.564
+  },
+  {
+   "utt_id": "908-157963-0025",
+   "path": "data/processed/owners/ls-908/held_908-157963-0025.wav",
+   "text": "I SEE THEY LAY HELPLESS AND NAKED WEEPING AND NONE TO ANSWER NONE TO CHERISH THEE WITH MOTHERS SMILES",
+   "duration_s": 9.265
+  },
+  {
+   "utt_id": "908-157963-0020",
+   "path": "data/processed/owners/ls-908/held_908-157963-0020.wav",
+   "text": "TILL WE ARISE LINK'D IN A GOLDEN BAND AND NEVER PART BUT WALK UNITED BEARING FOOD TO ALL OUR TENDER FLOWERS",
+   "duration_s": 9.8
+  },
+  {
+   "utt_id": "908-157963-0015",
+   "path": "data/processed/owners/ls-908/held_908-157963-0015.wav",
+   "text": "O LITTLE CLOUD THE VIRGIN SAID I CHARGE THEE TO TELL ME WHY THOU COMPLAINEST NOW WHEN IN ONE HOUR THOU FADE AWAY THEN WE SHALL SEEK THEE BUT NOT FIND AH THEL IS LIKE TO THEE",
+   "duration_s": 14.389
+  },
+  {
+   "utt_id": "908-157963-0005",
+   "path": "data/processed/owners/ls-908/held_908-157963-0005.wav",
+   "text": "LIKE THE DOVES VOICE LIKE TRANSIENT DAY LIKE MUSIC IN THE AIR AH",
+   "duration_s": 7.035
+  },
+  {
+   "utt_id": "908-157963-0021",
+   "path": "data/processed/owners/ls-908/held_908-157963-0021.wav",
+   "text": "LIVES NOT ALONE NOR OR ITSELF FEAR NOT AND I WILL CALL THE WEAK WORM FROM ITS LOWLY BED AND THOU SHALT HEAR ITS VOICE",
+   "duration_s": 10.24
+  },
+  {
+   "utt_id": "908-157963-0024",
+   "path": "data/processed/owners/ls-908/held_908-157963-0024.wav",
+   "text": "IMAGE OF WEAKNESS ART THOU BUT A WORM",
+   "duration_s": 3.44
+  },
+  {
+   "utt_id": "908-157963-0003",
+   "path": "data/processed/owners/ls-908/held_908-157963-0003.wav",
+   "text": "WHY FADE THESE CHILDREN OF THE SPRING",
+   "duration_s": 3.08
+  },
+  {
+   "utt_id": "908-157963-0010",
+   "path": "data/processed/owners/ls-908/held_908-157963-0010.wav",
+   "text": "SHE CEASD AND SMILD IN TEARS THEN SAT DOWN IN HER SILVER SHRINE",
+   "duration_s": 6.204
+  },
+  {
+   "utt_id": "908-31957-0018",
+   "path": "data/processed/owners/ls-908/held_908-31957-0018.wav",
+   "text": "BUT THOU ART NOT SUCH A LOVER MY BELOVED",
+   "duration_s": 3.903
+  },
+  {
+   "utt_id": "908-31957-0009",
+   "path": "data/processed/owners/ls-908/held_908-31957-0009.wav",
+   "text": "AND THOUGH I HAVE GROWN SERENE AND STRONG SINCE THEN I THINK THAT GOD HAS WILLED A STILL RENEWABLE FEAR",
+   "duration_s": 7.705
+  },
+  {
+   "utt_id": "908-31957-0012",
+   "path": "data/processed/owners/ls-908/held_908-31957-0012.wav",
+   "text": "IF HE TO KEEP ONE OATH MUST LOSE ONE JOY BY HIS LIFE'S STAR FORETOLD",
+   "duration_s": 7.444
+  },
+  {
+   "utt_id": "908-157963-0018",
+   "path": "data/processed/owners/ls-908/held_908-157963-0018.wav",
+   "text": "AND FEAREST THOU BECAUSE I VANISH AND AM SEEN NO MORE",
+   "duration_s": 4.255
+  },
+  {
+   "utt_id": "908-157963-0004",
+   "path": "data/processed/owners/ls-908/held_908-157963-0004.wav",
+   "text": "THEL IS LIKE A WATRY BOW AND LIKE A PARTING CLOUD LIKE A REFLECTION IN A GLASS LIKE SHADOWS IN THE WATER LIKE DREAMS OF INFANTS LIKE A SMILE UPON AN INFANTS FACE",
+   "duration_s": 13.99
+  },
+  {
+   "utt_id": "908-31957-0003",
+   "path": "data/processed/owners/ls-908/held_908-31957-0003.wav",
+   "text": "WHEN CALLED BEFORE I TOLD HOW HASTILY I DROPPED MY FLOWERS OR BRAKE OFF FROM A GAME",
+   "duration_s": 6.565
+  },
+  {
+   "utt_id": "908-157963-0007",
+   "path": "data/processed/owners/ls-908/held_908-157963-0007.wav",
+   "text": "THE LILLY OF THE VALLEY BREATHING IN THE HUMBLE GRASS ANSWERD THE LOVELY MAID AND SAID I AM A WATRY WEED AND I AM VERY SMALL AND LOVE TO DWELL IN LOWLY VALES SO WEAK THE GILDED BUTTERFLY SCARCE PERCHES ON MY HEAD YET I AM VISITED FROM HEAVEN AND HE THAT SMILES ON ALL WALKS IN THE VALLEY AND EACH MORN OVER ME SPREADS HIS HAND SAYING REJOICE THOU HUMBLE GRASS THOU NEW BORN LILY FLOWER",
+   "duration_s": 32.77
+  },
+  {
+   "utt_id": "908-31957-0021",
+   "path": "data/processed/owners/ls-908/held_908-31957-0021.wav",
+   "text": "OH TO SHOOT MY SOUL'S FULL MEANING INTO FUTURE YEARS THAT THEY SHOULD LEND IT UTTERANCE AND SALUTE LOVE THAT ENDURES FROM LIFE THAT DISAPPEARS",
+   "duration_s": 10.905
+  },
+  {
+   "utt_id": "908-31957-0006",
+   "path": "data/processed/owners/ls-908/held_908-31957-0006.wav",
+   "text": "OPEN THY HEART WIDE AND FOLD WITHIN THE WET WINGS OF THY DOVE",
+   "duration_s": 5.748
+  },
+  {
+   "utt_id": "908-157963-0019",
+   "path": "data/processed/owners/ls-908/held_908-157963-0019.wav",
+   "text": "IT IS TO TENFOLD LIFE TO LOVE TO PEACE AND RAPTURES HOLY UNSEEN DESCENDING WEIGH MY LIGHT WINGS UPON BALMY FLOWERS AND COURT THE FAIR EYED DEW TO TAKE ME TO HER SHINING TENT THE WEEPING VIRGIN TREMBLING KNEELS BEFORE THE RISEN SUN",
+   "duration_s": 21.44
+  },
+  {
+   "utt_id": "908-31957-0015",
+   "path": "data/processed/owners/ls-908/held_908-31957-0015.wav",
+   "text": "THAT WAS THE CHRISM OF LOVE WHICH LOVE'S OWN CROWN WITH SANCTIFYING SWEETNESS DID PRECEDE THE THIRD UPON MY LIPS WAS FOLDED DOWN IN PERFECT PURPLE STATE SINCE WHEN INDEED I HAVE BEEN PROUD AND SAID MY LOVE MY OWN",
+   "duration_s": 21.172
+  },
+  {
+   "utt_id": "908-157963-0023",
+   "path": "data/processed/owners/ls-908/held_908-157963-0023.wav",
+   "text": "THE HELPLESS WORM AROSE AND SAT UPON THE LILLYS LEAF AND THE BRIGHT CLOUD SAILD ON TO FIND HIS PARTNER IN THE VALE",
+   "duration_s": 9.544
+  },
+  {
+   "utt_id": "908-31957-0005",
+   "path": "data/processed/owners/ls-908/held_908-31957-0005.wav",
+   "text": "ALAS I HAVE GRIEVED SO I AM HARD TO LOVE",
+   "duration_s": 4.49
+  },
+  {
+   "utt_id": "908-157963-0030",
+   "path": "data/processed/owners/ls-908/held_908-157963-0030.wav",
+   "text": "WHY AN EAR A WHIRLPOOL FIERCE TO DRAW CREATIONS IN",
+   "duration_s": 4.52
+  },
+  {
+   "utt_id": "908-157963-0008",
+   "path": "data/processed/owners/ls-908/held_908-157963-0008.wav",
+   "text": "THOU GENTLE MAID OF SILENT VALLEYS AND OF MODEST BROOKS FOR THOU SHALL BE CLOTHED IN LIGHT AND FED WITH MORNING MANNA TILL SUMMERS HEAT MELTS THEE BESIDE THE FOUNTAINS AND THE SPRINGS TO FLOURISH IN ETERNAL VALES THEY WHY SHOULD THEL COMPLAIN",
+   "duration_s": 19.95
+  },
+  {
+   "utt_id": "908-31957-0008",
+   "path": "data/processed/owners/ls-908/held_908-31957-0008.wav",
+   "text": "NAY I RATHER THRILLED DISTRUSTING EVERY LIGHT THAT SEEMED TO GILD THE ONWARD PATH AND FEARED TO OVERLEAN A FINGER EVEN",
+   "duration_s": 10.005
+  },
+  {
+   "utt_id": "908-31957-0016",
+   "path": "data/processed/owners/ls-908/held_908-31957-0016.wav",
+   "text": "DEAREST TEACH ME SO TO POUR OUT GRATITUDE AS THOU DOST GOOD",
+   "duration_s": 6.48
+  },
+  {
+   "utt_id": "908-157963-0014",
+   "path": "data/processed/owners/ls-908/held_908-157963-0014.wav",
+   "text": "DESCEND O LITTLE CLOUD AND HOVER BEFORE THE EYES OF THEL",
+   "duration_s": 4.52
+  },
+  {
+   "utt_id": "908-31957-0022",
+   "path": "data/processed/owners/ls-908/held_908-31957-0022.wav",
+   "text": "THEN I LONG TRIED BY NATURAL ILLS RECEIVED THE COMFORT FAST WHILE BUDDING AT THY SIGHT MY PILGRIM'S STAFF GAVE OUT GREEN LEAVES WITH MORNING DEWS IMPEARLED",
+   "duration_s": 14.1
+  },
+  {
+   "utt_id": "908-31957-0004",
+   "path": "data/processed/owners/ls-908/held_908-31957-0004.wav",
+   "text": "SHALL I NEVER MISS HOME TALK AND BLESSING AND THE COMMON KISS THAT COMES TO EACH IN TURN NOR COUNT IT STRANGE WHEN I LOOK UP TO DROP ON A NEW RANGE OF WALLS AND FLOORS ANOTHER HOME THAN THIS",
+   "duration_s": 14.755
+  },
+  {
+   "utt_id": "908-157963-0001",
+   "path": "data/processed/owners/ls-908/held_908-157963-0001.wav",
+   "text": "O LIFE OF THIS OUR SPRING",
+   "duration_s": 2.885
+  },
+  {
+   "utt_id": "908-157963-0022",
+   "path": "data/processed/owners/ls-908/held_908-157963-0022.wav",
+   "text": "COME FORTH WORM AND THE SILENT VALLEY TO THY PENSIVE QUEEN",
+   "duration_s": 4.61
+  },
+  {
+   "utt_id": "908-31957-0007",
+   "path": "data/processed/owners/ls-908/held_908-31957-0007.wav",
+   "text": "COULD IT MEAN TO LAST A LOVE SET PENDULOUS BETWEEN SORROW AND SORROW",
+   "duration_s": 5.8
+  },
+  {
+   "utt_id": "908-157963-0027",
+   "path": "data/processed/owners/ls-908/held_908-157963-0027.wav",
+   "text": "AND LAY ME DOWN IN THY COLD BED AND LEAVE MY SHINING LOT",
+   "duration_s": 5.108
+  },
+  {
+   "utt_id": "908-31957-0014",
+   "path": "data/processed/owners/ls-908/held_908-31957-0014.wav",
+   "text": "A RING OF AMETHYST I COULD NOT WEAR HERE PLAINER TO MY SIGHT THAN THAT FIRST KISS",
+   "duration_s": 7.56
+  },
+  {
+   "utt_id": "908-157963-0029",
+   "path": "data/processed/owners/ls-908/held_908-157963-0029.wav",
+   "text": "WHY A TONGUE IMPRESS'D WITH HONEY FROM EVERY WIND",
+   "duration_s": 3.63
+  },
+  {
+   "utt_id": "908-31957-0013",
+   "path": "data/processed/owners/ls-908/held_908-31957-0013.wav",
+   "text": "SLOW TO WORLD GREETINGS QUICK WITH ITS O LIST WHEN THE ANGELS SPEAK",
+   "duration_s": 6.18
+  },
+  {
+   "utt_id": "908-157963-0028",
+   "path": "data/processed/owners/ls-908/held_908-157963-0028.wav",
+   "text": "OR AN EYE OF GIFTS AND GRACES SHOWRING FRUITS AND COINED GOLD",
+   "duration_s": 4.955
+  },
+  {
+   "utt_id": "908-31957-0001",
+   "path": "data/processed/owners/ls-908/held_908-31957-0001.wav",
+   "text": "I SIT BENEATH THY LOOKS AS CHILDREN DO IN THE NOON SUN WITH SOULS THAT TREMBLE THROUGH THEIR HAPPY EYELIDS FROM AN UNAVERRED YET PRODIGAL INWARD JOY",
+   "duration_s": 11.315
+  },
+  {
+   "utt_id": "908-157963-0012",
+   "path": "data/processed/owners/ls-908/held_908-157963-0012.wav",
+   "text": "BUT THEL IS LIKE A FAINT CLOUD KINDLED AT THE RISING SUN I VANISH FROM MY PEARLY THRONE AND WHO SHALL FIND MY PLACE",
+   "duration_s": 10.09
+  },
+  {
+   "utt_id": "908-157963-0002",
+   "path": "data/processed/owners/ls-908/held_908-157963-0002.wav",
+   "text": "WHY FADES THE LOTUS OF THE WATER",
+   "duration_s": 2.755
+  },
+  {
+   "utt_id": "908-31957-0023",
+   "path": "data/processed/owners/ls-908/held_908-31957-0023.wav",
+   "text": "I LOVE THEE FREELY AS MEN STRIVE FOR RIGHT I LOVE THEE PURELY AS THEY TURN FROM PRAISE",
+   "duration_s": 8.439
+  }
+ ]
+}

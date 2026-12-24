@@ -1,0 +1,420 @@
+{
+ "owner_id": "vctk-p243",
+ "corpus": "vctk",
+ "speaker_id": "p243",
+ "split": "dev",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p243/enroll_gate.wav",
+   "text": "He had got himself into trouble with money and needed money. It was a day she thought she would never see. But the Sunday Herald said it stood by its story. One royal, however, was himself criticised yesterday. This is not a small amount of money. The Greeks used to imagine that it was a sign from the gods to foretell war or heavy rain. Scotland will not vote for New Labour next time. What are they for?",
+   "source_utts": [
+    "p243_378",
+    "p243_060",
+    "p243_034",
+    "p243_334",
+    "p243_381",
+    "p243_015",
+    "p243_219",
+    "p243_112"
+   ],
+   "duration_s": 29.253
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p243/ref_3.wav",
+   "text": "I could live without the attention, he admitted.",
+   "source_utts": [
+    "p243_130"
+   ],
+   "duration_s": 2.871
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p243/ref_10.wav",
+   "text": "As you see with the fuel duty business, they do. The important retail business continues to deliver excellent results, Stewart said. Did he trip?",
+   "source_utts": [
+    "p243_204",
+    "p243_054",
+    "p243_150"
+   ],
+   "duration_s": 9.899
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p243/ref_30.wav",
+   "text": "It is about control of our economy. When Germany played there recently, the match took place in the new stadium. This takes no account of hotel and tourism losses. It had little effect on European equity markets. He was failed by his health authority. That is the last thing they need. Murray spent the early part of his career elsewhere. We are still seeking that complete performance. Was it the wife?",
+   "source_utts": [
+    "p243_035",
+    "p243_163",
+    "p243_227",
+    "p243_076",
+    "p243_067",
+    "p243_236",
+    "p243_194",
+    "p243_222",
+    "p243_240"
+   ],
+   "duration_s": 29.243
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p243_027",
+   "path": "data/processed/owners/vctk-p243/held_p243_027.wav",
+   "text": "I've got the same feeling as I had last week in Germany.",
+   "duration_s": 3.912
+  },
+  {
+   "utt_id": "p243_201",
+   "path": "data/processed/owners/vctk-p243/held_p243_201.wav",
+   "text": "One in eight workers in Edinburgh works for Standard Life alone.",
+   "duration_s": 4.078
+  },
+  {
+   "utt_id": "p243_092",
+   "path": "data/processed/owners/vctk-p243/held_p243_092.wav",
+   "text": "Clark was delighted with the effort of Jones.",
+   "duration_s": 3.432
+  },
+  {
+   "utt_id": "p243_248",
+   "path": "data/processed/owners/vctk-p243/held_p243_248.wav",
+   "text": "The pair will meet again in Glasgow, and then train together in Australia.",
+   "duration_s": 4.673
+  },
+  {
+   "utt_id": "p243_242",
+   "path": "data/processed/owners/vctk-p243/held_p243_242.wav",
+   "text": "What do we want to do that for?",
+   "duration_s": 2.395
+  },
+  {
+   "utt_id": "p243_030",
+   "path": "data/processed/owners/vctk-p243/held_p243_030.wav",
+   "text": "She brought a lot to my life.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p243_086",
+   "path": "data/processed/owners/vctk-p243/held_p243_086.wav",
+   "text": "Clearly he knows nothing about Glasgow or Glasgow Green.",
+   "duration_s": 3.841
+  },
+  {
+   "utt_id": "p243_350",
+   "path": "data/processed/owners/vctk-p243/held_p243_350.wav",
+   "text": "I think the guilty ones speak for the whole lot of us.",
+   "duration_s": 3.432
+  },
+  {
+   "utt_id": "p243_379",
+   "path": "data/processed/owners/vctk-p243/held_p243_379.wav",
+   "text": "He would discuss the peace process in Northern Ireland.",
+   "duration_s": 3.56
+  },
+  {
+   "utt_id": "p243_134",
+   "path": "data/processed/owners/vctk-p243/held_p243_134.wav",
+   "text": "There is no future in rock music.",
+   "duration_s": 3.032
+  },
+  {
+   "utt_id": "p243_161",
+   "path": "data/processed/owners/vctk-p243/held_p243_161.wav",
+   "text": "This man could yet win over Scottish hearts.",
+   "duration_s": 3.081
+  },
+  {
+   "utt_id": "p243_074",
+   "path": "data/processed/owners/vctk-p243/held_p243_074.wav",
+   "text": "But two groups refused to sign up.",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p243_218",
+   "path": "data/processed/owners/vctk-p243/held_p243_218.wav",
+   "text": "A European final must be the millennium target.",
+   "duration_s": 3.34
+  },
+  {
+   "utt_id": "p243_290",
+   "path": "data/processed/owners/vctk-p243/held_p243_290.wav",
+   "text": "He has been chosen as captain because of the person he is.",
+   "duration_s": 4.168
+  },
+  {
+   "utt_id": "p243_308",
+   "path": "data/processed/owners/vctk-p243/held_p243_308.wav",
+   "text": "Further heavy charges are expected this year.",
+   "duration_s": 3.193
+  },
+  {
+   "utt_id": "p243_048",
+   "path": "data/processed/owners/vctk-p243/held_p243_048.wav",
+   "text": "After the match, do you?",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p243_170",
+   "path": "data/processed/owners/vctk-p243/held_p243_170.wav",
+   "text": "That is a big risk at any price.",
+   "duration_s": 2.694
+  },
+  {
+   "utt_id": "p243_256",
+   "path": "data/processed/owners/vctk-p243/held_p243_256.wav",
+   "text": "The British Government should follow the Irish example.",
+   "duration_s": 3.536
+  },
+  {
+   "utt_id": "p243_250",
+   "path": "data/processed/owners/vctk-p243/held_p243_250.wav",
+   "text": "He has many offers from the English Premiership.",
+   "duration_s": 2.994
+  },
+  {
+   "utt_id": "p243_101",
+   "path": "data/processed/owners/vctk-p243/held_p243_101.wav",
+   "text": "We are already seeing some positive results.",
+   "duration_s": 3.182
+  },
+  {
+   "utt_id": "p243_328",
+   "path": "data/processed/owners/vctk-p243/held_p243_328.wav",
+   "text": "He is not exactly a pretty child.",
+   "duration_s": 2.683
+  },
+  {
+   "utt_id": "p243_377",
+   "path": "data/processed/owners/vctk-p243/held_p243_377.wav",
+   "text": "The direct effects on trade will be limited.",
+   "duration_s": 3.232
+  },
+  {
+   "utt_id": "p243_335",
+   "path": "data/processed/owners/vctk-p243/held_p243_335.wav",
+   "text": "Sports Secretary Chris Smith welcomed the action.",
+   "duration_s": 3.765
+  },
+  {
+   "utt_id": "p243_126",
+   "path": "data/processed/owners/vctk-p243/held_p243_126.wav",
+   "text": "So I am going in the right direction.",
+   "duration_s": 2.394
+  },
+  {
+   "utt_id": "p243_057",
+   "path": "data/processed/owners/vctk-p243/held_p243_057.wav",
+   "text": "Her husband had been waiting for her return.",
+   "duration_s": 3.206
+  },
+  {
+   "utt_id": "p243_311",
+   "path": "data/processed/owners/vctk-p243/held_p243_311.wav",
+   "text": "He is keen to stay in public service.",
+   "duration_s": 2.844
+  },
+  {
+   "utt_id": "p243_138",
+   "path": "data/processed/owners/vctk-p243/held_p243_138.wav",
+   "text": "We must pay teachers to take rugby in schools.",
+   "duration_s": 3.276
+  },
+  {
+   "utt_id": "p243_148",
+   "path": "data/processed/owners/vctk-p243/held_p243_148.wav",
+   "text": "It is open season on the Old Firm.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p243_099",
+   "path": "data/processed/owners/vctk-p243/held_p243_099.wav",
+   "text": "Even if he doesn't have any lines.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p243_156",
+   "path": "data/processed/owners/vctk-p243/held_p243_156.wav",
+   "text": "No contact was made, although the arm was clearly raised.",
+   "duration_s": 3.775
+  },
+  {
+   "utt_id": "p243_337",
+   "path": "data/processed/owners/vctk-p243/held_p243_337.wav",
+   "text": "Why do you want to come to Edinburgh?",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p243_004",
+   "path": "data/processed/owners/vctk-p243/held_p243_004.wav",
+   "text": "We also need a small plastic snake and a big toy frog for the kids.",
+   "duration_s": 5.004
+  },
+  {
+   "utt_id": "p243_123",
+   "path": "data/processed/owners/vctk-p243/held_p243_123.wav",
+   "text": "Just two months ago it seemed an unlikely threat.",
+   "duration_s": 3.592
+  },
+  {
+   "utt_id": "p243_325",
+   "path": "data/processed/owners/vctk-p243/held_p243_325.wav",
+   "text": "His name was first linked last year to Business for Scotland.",
+   "duration_s": 4.072
+  },
+  {
+   "utt_id": "p243_205",
+   "path": "data/processed/owners/vctk-p243/held_p243_205.wav",
+   "text": "Hague will be leader at the election after next.",
+   "duration_s": 2.783
+  },
+  {
+   "utt_id": "p243_349",
+   "path": "data/processed/owners/vctk-p243/held_p243_349.wav",
+   "text": "I'm extremely confident something will happen within the next couple of days.",
+   "duration_s": 4.52
+  },
+  {
+   "utt_id": "p243_228",
+   "path": "data/processed/owners/vctk-p243/held_p243_228.wav",
+   "text": "Royal Bank provided debt funding for the deals.",
+   "duration_s": 3.247
+  },
+  {
+   "utt_id": "p243_164",
+   "path": "data/processed/owners/vctk-p243/held_p243_164.wav",
+   "text": "Surely it can't run for two years.",
+   "duration_s": 2.562
+  },
+  {
+   "utt_id": "p243_241",
+   "path": "data/processed/owners/vctk-p243/held_p243_241.wav",
+   "text": "Why change it?",
+   "duration_s": 1.474
+  },
+  {
+   "utt_id": "p243_189",
+   "path": "data/processed/owners/vctk-p243/held_p243_189.wav",
+   "text": "The story was not made public by this club.",
+   "duration_s": 3.061
+  },
+  {
+   "utt_id": "p243_051",
+   "path": "data/processed/owners/vctk-p243/held_p243_051.wav",
+   "text": "I'm as fit as I can get.",
+   "duration_s": 2.47
+  },
+  {
+   "utt_id": "p243_196",
+   "path": "data/processed/owners/vctk-p243/held_p243_196.wav",
+   "text": "was everything done to save people?",
+   "duration_s": 2.486
+  },
+  {
+   "utt_id": "p243_249",
+   "path": "data/processed/owners/vctk-p243/held_p243_249.wav",
+   "text": "My first New Year's wish is for him to change his mind.",
+   "duration_s": 3.624
+  },
+  {
+   "utt_id": "p243_008",
+   "path": "data/processed/owners/vctk-p243/held_p243_008.wav",
+   "text": "These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon.",
+   "duration_s": 7.496
+  },
+  {
+   "utt_id": "p243_094",
+   "path": "data/processed/owners/vctk-p243/held_p243_094.wav",
+   "text": "There is no issue of national security involved here.",
+   "duration_s": 3.586
+  },
+  {
+   "utt_id": "p243_125",
+   "path": "data/processed/owners/vctk-p243/held_p243_125.wav",
+   "text": "I think there's not much between them.",
+   "duration_s": 2.359
+  },
+  {
+   "utt_id": "p243_145",
+   "path": "data/processed/owners/vctk-p243/held_p243_145.wav",
+   "text": "All eight victims were based in Germany.",
+   "duration_s": 3.112
+  },
+  {
+   "utt_id": "p243_216",
+   "path": "data/processed/owners/vctk-p243/held_p243_216.wav",
+   "text": "I am not going to judge them.",
+   "duration_s": 2.17
+  },
+  {
+   "utt_id": "p243_064",
+   "path": "data/processed/owners/vctk-p243/held_p243_064.wav",
+   "text": "It also has a good labour supply.",
+   "duration_s": 2.575
+  },
+  {
+   "utt_id": "p243_323",
+   "path": "data/processed/owners/vctk-p243/held_p243_323.wav",
+   "text": "We still think this trade is on the increase.",
+   "duration_s": 2.661
+  },
+  {
+   "utt_id": "p243_304",
+   "path": "data/processed/owners/vctk-p243/held_p243_304.wav",
+   "text": "Had I heard?",
+   "duration_s": 1.454
+  },
+  {
+   "utt_id": "p243_343",
+   "path": "data/processed/owners/vctk-p243/held_p243_343.wav",
+   "text": "Getting that balance right can be very difficult.",
+   "duration_s": 3.181
+  },
+  {
+   "utt_id": "p243_132",
+   "path": "data/processed/owners/vctk-p243/held_p243_132.wav",
+   "text": "He said a review of the planning process should encourage fresh thinking.",
+   "duration_s": 4.441
+  },
+  {
+   "utt_id": "p243_182",
+   "path": "data/processed/owners/vctk-p243/held_p243_182.wav",
+   "text": "She is believed to be in South Africa.",
+   "duration_s": 2.825
+  },
+  {
+   "utt_id": "p243_296",
+   "path": "data/processed/owners/vctk-p243/held_p243_296.wav",
+   "text": "The strong performance is expected to continue.",
+   "duration_s": 3.528
+  },
+  {
+   "utt_id": "p243_174",
+   "path": "data/processed/owners/vctk-p243/held_p243_174.wav",
+   "text": "The company hopes to top seven million passengers in its current financial year.",
+   "duration_s": 5.247
+  },
+  {
+   "utt_id": "p243_104",
+   "path": "data/processed/owners/vctk-p243/held_p243_104.wav",
+   "text": "They won't actually make any money from it.",
+   "duration_s": 2.517
+  },
+  {
+   "utt_id": "p243_042",
+   "path": "data/processed/owners/vctk-p243/held_p243_042.wav",
+   "text": "He does not even trust his own members.",
+   "duration_s": 2.984
+  },
+  {
+   "utt_id": "p243_107",
+   "path": "data/processed/owners/vctk-p243/held_p243_107.wav",
+   "text": "They are a different team at home.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p243_266",
+   "path": "data/processed/owners/vctk-p243/held_p243_266.wav",
+   "text": "The full Cabinet will meet today to discuss the oil crisis.",
+   "duration_s": 4.003
+  }
+ ]
+}

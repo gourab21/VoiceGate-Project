@@ -1,0 +1,4 @@
+gate: voicegate_-no_risk_tiers
+description: VoiceGate ablation no_risk_tiers (E4)
+base: voicegate
+ablate: no_risk_tiers

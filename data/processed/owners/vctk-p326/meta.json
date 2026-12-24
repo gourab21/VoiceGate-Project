@@ -1,0 +1,423 @@
+{
+ "owner_id": "vctk-p326",
+ "corpus": "vctk",
+ "speaker_id": "p326",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p326/enroll_gate.wav",
+   "text": "Many complicated ideas about the rainbow have been formed. This is a very common type of bow, one showing mainly red and yellow, with little or no green or blue. There we were on the first tee. My game just seems to keep on improving. More patience and composure was required. I've beaten her a few times. She has seen, or heard, it all. It would be a miracle. I am a soldier, a soldier, a soldier.",
+   "source_utts": [
+    "p326_020",
+    "p326_024",
+    "p326_032",
+    "p326_256",
+    "p326_074",
+    "p326_127",
+    "p326_306",
+    "p326_041",
+    "p326_209"
+   ],
+   "duration_s": 29.158
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p326/ref_3.wav",
+   "text": "The mix with Tiger is perfect.",
+   "source_utts": [
+    "p326_362"
+   ],
+   "duration_s": 2.664
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p326/ref_10.wav",
+   "text": "Some have accepted it as a miracle without physical explanation. Yet she is one of the lucky ones. Then he did it twice. He was on a horse.",
+   "source_utts": [
+    "p326_013",
+    "p326_132",
+    "p326_398",
+    "p326_349"
+   ],
+   "duration_s": 9.998
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p326/ref_30.wav",
+   "text": "The property is owned by Glasgow City Council. We are very very proud of Alain. In short, the Scottish excess is not difficult to justify. I'm really looking forward to it. They treated me with respect and courtesy. She has now been registered as disabled. I saw the other car coming, but could do nothing. He will become the sovereign. It is a good result for Great Britain. There will be tough opponents to this report.",
+   "source_utts": [
+    "p326_081",
+    "p326_096",
+    "p326_285",
+    "p326_350",
+    "p326_319",
+    "p326_119",
+    "p326_030",
+    "p326_063",
+    "p326_046",
+    "p326_083"
+   ],
+   "duration_s": 29.547
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p326_382",
+   "path": "data/processed/owners/vctk-p326/held_p326_382.wav",
+   "text": "You feel the pride.",
+   "duration_s": 1.832
+  },
+  {
+   "utt_id": "p326_310",
+   "path": "data/processed/owners/vctk-p326/held_p326_310.wav",
+   "text": "We will meet again.",
+   "duration_s": 1.832
+  },
+  {
+   "utt_id": "p326_143",
+   "path": "data/processed/owners/vctk-p326/held_p326_143.wav",
+   "text": "It's not hard to get involved.",
+   "duration_s": 2.127
+  },
+  {
+   "utt_id": "p326_204",
+   "path": "data/processed/owners/vctk-p326/held_p326_204.wav",
+   "text": "Was this a new event?",
+   "duration_s": 2.008
+  },
+  {
+   "utt_id": "p326_338",
+   "path": "data/processed/owners/vctk-p326/held_p326_338.wav",
+   "text": "It's our worst nightmare.",
+   "duration_s": 1.827
+  },
+  {
+   "utt_id": "p326_037",
+   "path": "data/processed/owners/vctk-p326/held_p326_037.wav",
+   "text": "That was a stunning drive from Jon.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p326_215",
+   "path": "data/processed/owners/vctk-p326/held_p326_215.wav",
+   "text": "My view has now completely changed.",
+   "duration_s": 2.21
+  },
+  {
+   "utt_id": "p326_051",
+   "path": "data/processed/owners/vctk-p326/held_p326_051.wav",
+   "text": "I found a fault and worked at it.",
+   "duration_s": 2.458
+  },
+  {
+   "utt_id": "p326_098",
+   "path": "data/processed/owners/vctk-p326/held_p326_098.wav",
+   "text": "It was exactly four months away.",
+   "duration_s": 2.329
+  },
+  {
+   "utt_id": "p326_012",
+   "path": "data/processed/owners/vctk-p326/held_p326_012.wav",
+   "text": "Throughout the centuries people have explained the rainbow in various ways.",
+   "duration_s": 4.296
+  },
+  {
+   "utt_id": "p326_027",
+   "path": "data/processed/owners/vctk-p326/held_p326_027.wav",
+   "text": "She is an angel.",
+   "duration_s": 1.864
+  },
+  {
+   "utt_id": "p326_243",
+   "path": "data/processed/owners/vctk-p326/held_p326_243.wav",
+   "text": "It is just completely erased.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p326_066",
+   "path": "data/processed/owners/vctk-p326/held_p326_066.wav",
+   "text": "Now, suddenly, we have this new landscape.",
+   "duration_s": 3.293
+  },
+  {
+   "utt_id": "p326_002",
+   "path": "data/processed/owners/vctk-p326/held_p326_002.wav",
+   "text": "Ask her to bring these things with her from the store.",
+   "duration_s": 3.336
+  },
+  {
+   "utt_id": "p326_333",
+   "path": "data/processed/owners/vctk-p326/held_p326_333.wav",
+   "text": "Many innocent people will die.",
+   "duration_s": 2.408
+  },
+  {
+   "utt_id": "p326_315",
+   "path": "data/processed/owners/vctk-p326/held_p326_315.wav",
+   "text": "We're looking at the Citizens Theatre the Lyceum.",
+   "duration_s": 3.073
+  },
+  {
+   "utt_id": "p326_370",
+   "path": "data/processed/owners/vctk-p326/held_p326_370.wav",
+   "text": "I'm desperate to play in this match.",
+   "duration_s": 2.148
+  },
+  {
+   "utt_id": "p326_205",
+   "path": "data/processed/owners/vctk-p326/held_p326_205.wav",
+   "text": "As agreed, the prime minister was driven to Westminster Hall.",
+   "duration_s": 3.642
+  },
+  {
+   "utt_id": "p326_090",
+   "path": "data/processed/owners/vctk-p326/held_p326_090.wav",
+   "text": "There has been a sense of frustration.",
+   "duration_s": 2.578
+  },
+  {
+   "utt_id": "p326_042",
+   "path": "data/processed/owners/vctk-p326/held_p326_042.wav",
+   "text": "We just love to chat.",
+   "duration_s": 1.992
+  },
+  {
+   "utt_id": "p326_025",
+   "path": "data/processed/owners/vctk-p326/held_p326_025.wav",
+   "text": "Jimmy returned to Aberdeen, but she remained with George.",
+   "duration_s": 3.72
+  },
+  {
+   "utt_id": "p326_334",
+   "path": "data/processed/owners/vctk-p326/held_p326_334.wav",
+   "text": "The mood was defiant.",
+   "duration_s": 1.931
+  },
+  {
+   "utt_id": "p326_156",
+   "path": "data/processed/owners/vctk-p326/held_p326_156.wav",
+   "text": "It is worse because she suffers from angina.",
+   "duration_s": 3.176
+  },
+  {
+   "utt_id": "p326_375",
+   "path": "data/processed/owners/vctk-p326/held_p326_375.wav",
+   "text": "They did not threaten anyone.",
+   "duration_s": 2.056
+  },
+  {
+   "utt_id": "p326_021",
+   "path": "data/processed/owners/vctk-p326/held_p326_021.wav",
+   "text": "The difference in the rainbow depends considerably upon the size of the drops, and the width of the colored band increases as the size of the drops increases.",
+   "duration_s": 8.435
+  },
+  {
+   "utt_id": "p326_272",
+   "path": "data/processed/owners/vctk-p326/held_p326_272.wav",
+   "text": "Three bystanders were killed.",
+   "duration_s": 2.253
+  },
+  {
+   "utt_id": "p326_386",
+   "path": "data/processed/owners/vctk-p326/held_p326_386.wav",
+   "text": "Mrs Thatcher was in the right place, at the right time.",
+   "duration_s": 3.528
+  },
+  {
+   "utt_id": "p326_003",
+   "path": "data/processed/owners/vctk-p326/held_p326_003.wav",
+   "text": "Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+   "duration_s": 6.732
+  },
+  {
+   "utt_id": "p326_005",
+   "path": "data/processed/owners/vctk-p326/held_p326_005.wav",
+   "text": "She can scoop these things into three red bags, and we will go meet her Wednesday at the train station.",
+   "duration_s": 6.12
+  },
+  {
+   "utt_id": "p326_116",
+   "path": "data/processed/owners/vctk-p326/held_p326_116.wav",
+   "text": "What she will do next?",
+   "duration_s": 2.144
+  },
+  {
+   "utt_id": "p326_145",
+   "path": "data/processed/owners/vctk-p326/held_p326_145.wav",
+   "text": "For a moment it was all about her.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p326_146",
+   "path": "data/processed/owners/vctk-p326/held_p326_146.wav",
+   "text": "It changed my life.",
+   "duration_s": 1.992
+  },
+  {
+   "utt_id": "p326_372",
+   "path": "data/processed/owners/vctk-p326/held_p326_372.wav",
+   "text": "However, there are no plans for injecting rooms.",
+   "duration_s": 2.923
+  },
+  {
+   "utt_id": "p326_397",
+   "path": "data/processed/owners/vctk-p326/held_p326_397.wav",
+   "text": "My future is in the marathon.",
+   "duration_s": 1.914
+  },
+  {
+   "utt_id": "p326_174",
+   "path": "data/processed/owners/vctk-p326/held_p326_174.wav",
+   "text": "We are already under pressure.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p326_210",
+   "path": "data/processed/owners/vctk-p326/held_p326_210.wav",
+   "text": "River City is a showcase for Scottish talent.",
+   "duration_s": 3.208
+  },
+  {
+   "utt_id": "p326_016",
+   "path": "data/processed/owners/vctk-p326/held_p326_016.wav",
+   "text": "The Norsemen considered the rainbow as a bridge over which the gods passed from the earth to their home in the sky.",
+   "duration_s": 6.013
+  },
+  {
+   "utt_id": "p326_011",
+   "path": "data/processed/owners/vctk-p326/held_p326_011.wav",
+   "text": "When a man looks for something beyond his reach, his friends say he is looking for the pot of gold at the end of the rainbow.",
+   "duration_s": 5.736
+  },
+  {
+   "utt_id": "p326_131",
+   "path": "data/processed/owners/vctk-p326/held_p326_131.wav",
+   "text": "They failed in their duty to Mr Logan.",
+   "duration_s": 3.016
+  },
+  {
+   "utt_id": "p326_371",
+   "path": "data/processed/owners/vctk-p326/held_p326_371.wav",
+   "text": "That's always the case, isn't it?",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p326_092",
+   "path": "data/processed/owners/vctk-p326/held_p326_092.wav",
+   "text": "Their findings are published in the journal, Injury Prevention.",
+   "duration_s": 3.427
+  },
+  {
+   "utt_id": "p326_101",
+   "path": "data/processed/owners/vctk-p326/held_p326_101.wav",
+   "text": "It certainly gives you hope.",
+   "duration_s": 1.892
+  },
+  {
+   "utt_id": "p326_004",
+   "path": "data/processed/owners/vctk-p326/held_p326_004.wav",
+   "text": "We also need a small plastic snake and a big toy frog for the kids.",
+   "duration_s": 4.667
+  },
+  {
+   "utt_id": "p326_253",
+   "path": "data/processed/owners/vctk-p326/held_p326_253.wav",
+   "text": "The real problem is the Usher Hall.",
+   "duration_s": 2.147
+  },
+  {
+   "utt_id": "p326_281",
+   "path": "data/processed/owners/vctk-p326/held_p326_281.wav",
+   "text": "Mr Burrell was arrested almost a year ago.",
+   "duration_s": 2.988
+  },
+  {
+   "utt_id": "p326_157",
+   "path": "data/processed/owners/vctk-p326/held_p326_157.wav",
+   "text": "I felt he was excellent.",
+   "duration_s": 2.036
+  },
+  {
+   "utt_id": "p326_166",
+   "path": "data/processed/owners/vctk-p326/held_p326_166.wav",
+   "text": "There is no internal damage.",
+   "duration_s": 2.408
+  },
+  {
+   "utt_id": "p326_040",
+   "path": "data/processed/owners/vctk-p326/held_p326_040.wav",
+   "text": "The police believe the man was not injured.",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p326_393",
+   "path": "data/processed/owners/vctk-p326/held_p326_393.wav",
+   "text": "It is a temptation which should be resisted.",
+   "duration_s": 2.984
+  },
+  {
+   "utt_id": "p326_346",
+   "path": "data/processed/owners/vctk-p326/held_p326_346.wav",
+   "text": "It is also claimed that he was murdered.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p326_348",
+   "path": "data/processed/owners/vctk-p326/held_p326_348.wav",
+   "text": "I can't see him reversing that.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p326_217",
+   "path": "data/processed/owners/vctk-p326/held_p326_217.wav",
+   "text": "He scored a touchdown.",
+   "duration_s": 2.024
+  },
+  {
+   "utt_id": "p326_287",
+   "path": "data/processed/owners/vctk-p326/held_p326_287.wav",
+   "text": "We have to focus on what is important.",
+   "duration_s": 2.459
+  },
+  {
+   "utt_id": "p326_385",
+   "path": "data/processed/owners/vctk-p326/held_p326_385.wav",
+   "text": "I have to keep working hard.",
+   "duration_s": 2.093
+  },
+  {
+   "utt_id": "p326_341",
+   "path": "data/processed/owners/vctk-p326/held_p326_341.wav",
+   "text": "It would be a massive boost for them.",
+   "duration_s": 2.213
+  },
+  {
+   "utt_id": "p326_367",
+   "path": "data/processed/owners/vctk-p326/held_p326_367.wav",
+   "text": "We're not travel agents.",
+   "duration_s": 1.829
+  },
+  {
+   "utt_id": "p326_226",
+   "path": "data/processed/owners/vctk-p326/held_p326_226.wav",
+   "text": "He is a law unto himself.",
+   "duration_s": 2.043
+  },
+  {
+   "utt_id": "p326_122",
+   "path": "data/processed/owners/vctk-p326/held_p326_122.wav",
+   "text": "It is the stop-gap before extinction.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p326_380",
+   "path": "data/processed/owners/vctk-p326/held_p326_380.wav",
+   "text": "Even then he was in the media spotlight.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p326_323",
+   "path": "data/processed/owners/vctk-p326/held_p326_323.wav",
+   "text": "I don't want to change anything.",
+   "duration_s": 2.12
+  }
+ ]
+}

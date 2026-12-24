@@ -1,0 +1,410 @@
+{
+ "owner_id": "ls-237",
+ "corpus": "librispeech",
+ "speaker_id": "237",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-237/enroll_gate.wav",
+   "text": "AT THIS THE BUNDLE OPENED SUDDENLY AND OUT POPPED PHRONSIE I CAN'T PRAY TO HAVE THE THINGS I WANT HE SAID SLOWLY AND I WON'T PRAY NOT TO HAVE THEM NOT IF I'M DAMNED FOR IT NOW YOU'LL STAY CRIED VAN SAY POLLY WON'T YOU YES ALL ALONE BY HIMSELF ASSERTED JASPER VEHEMENTLY AND WINKING FURIOUSLY TO THE OTHERS TO STOP THEIR LAUGHING HE DID NOW TRULY PHRONSIE",
+   "source_utts": [
+    "237-126133-0006",
+    "237-134500-0041",
+    "237-126133-0009",
+    "237-126133-0015"
+   ],
+   "duration_s": 28.524
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-237/ref_3.wav",
+   "text": "HE DROPPED A HANDFUL INTO HER LAP",
+   "source_utts": [
+    "237-134500-0019"
+   ],
+   "duration_s": 2.74
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-237/ref_10.wav",
+   "text": "AND EMIL MOWED HIS WAY SLOWLY DOWN TOWARD THE CHERRY TREES SHE ASKED IMPULSIVELY I DIDN'T BELIEVE YOU COULD PERSUADE HER FATHER marie picked",
+   "source_utts": [
+    "237-134500-0014",
+    "237-126133-0021",
+    "237-134500-0013"
+   ],
+   "duration_s": 9.949
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-237/ref_30.wav",
+   "text": "SOMETIMES I DON'T WANT TO DO ANYTHING AT ALL AND SOMETIMES I WANT TO PULL THE FOUR CORNERS OF THE DIVIDE TOGETHER HE THREW OUT HIS ARM AND BROUGHT IT BACK WITH A JERK SO LIKE A TABLE CLOTH SOMEHOW OF ALL THE DAYS WHEN THE HOME FEELING WAS THE STRONGEST THIS DAY IT SEEMED AS IF SHE COULD BEAR IT NO LONGER HE WAS A SPLENDID FIGURE OF A BOY TALL AND STRAIGHT AS A YOUNG PINE TREE WITH A HANDSOME HEAD AND STORMY GRAY EYES DEEPLY SET UNDER A SERIOUS BROW",
+   "source_utts": [
+    "237-134500-0031",
+    "237-126133-0003",
+    "237-134493-0005"
+   ],
+   "duration_s": 28.415
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "237-134500-0004",
+   "path": "data/processed/owners/ls-237/held_237-134500-0004.wav",
+   "text": "THAT INVITATION DECIDED HER",
+   "duration_s": 2.181
+  },
+  {
+   "utt_id": "237-134500-0012",
+   "path": "data/processed/owners/ls-237/held_237-134500-0012.wav",
+   "text": "IN A FEW MOMENTS HE HEARD THE CHERRIES DROPPING SMARTLY INTO THE PAIL AND HE BEGAN TO SWING HIS SCYTHE WITH THAT LONG EVEN STROKE THAT FEW AMERICAN BOYS EVER LEARN",
+   "duration_s": 10.935
+  },
+  {
+   "utt_id": "237-134500-0036",
+   "path": "data/processed/owners/ls-237/held_237-134500-0036.wav",
+   "text": "I CAN'T PLAY WITH YOU LIKE A LITTLE BOY ANY MORE HE SAID SLOWLY THAT'S WHAT YOU MISS MARIE",
+   "duration_s": 6.524
+  },
+  {
+   "utt_id": "237-126133-0022",
+   "path": "data/processed/owners/ls-237/held_237-126133-0022.wav",
+   "text": "I DIDN'T HAVE ANY FEARS IF I WORKED IT RIGHTLY SAID THE OLD GENTLEMAN COMPLACENTLY",
+   "duration_s": 4.964
+  },
+  {
+   "utt_id": "237-134500-0026",
+   "path": "data/processed/owners/ls-237/held_237-134500-0026.wav",
+   "text": "SURELY YOU ARE NOT THINKING OF GOING OFF THERE",
+   "duration_s": 3.028
+  },
+  {
+   "utt_id": "237-126133-0023",
+   "path": "data/processed/owners/ls-237/held_237-126133-0023.wav",
+   "text": "HE CRIED IN HIGH DUDGEON JUST AS IF HE OWNED THE WHOLE OF THE PEPPERS AND COULD DISPOSE OF THEM ALL TO SUIT HIS FANCY",
+   "duration_s": 6.675
+  },
+  {
+   "utt_id": "237-126133-0013",
+   "path": "data/processed/owners/ls-237/held_237-126133-0013.wav",
+   "text": "I KNOW GASPED POLLY CONTROLLING HER SOBS I WON'T ONLY I CAN'T THANK YOU",
+   "duration_s": 6.803
+  },
+  {
+   "utt_id": "237-134500-0016",
+   "path": "data/processed/owners/ls-237/held_237-134500-0016.wav",
+   "text": "I DON'T KNOW ALL OF THEM BUT I KNOW LINDENS ARE",
+   "duration_s": 3.052
+  },
+  {
+   "utt_id": "237-134500-0037",
+   "path": "data/processed/owners/ls-237/held_237-134500-0037.wav",
+   "text": "BUT EMIL IF I UNDERSTAND THEN ALL OUR GOOD TIMES ARE OVER WE CAN NEVER DO NICE THINGS TOGETHER ANY MORE",
+   "duration_s": 7.105
+  },
+  {
+   "utt_id": "237-134500-0040",
+   "path": "data/processed/owners/ls-237/held_237-134500-0040.wav",
+   "text": "I PRAY FOR YOU BUT THAT'S NOT THE SAME AS IF YOU PRAYED YOURSELF",
+   "duration_s": 4.03
+  },
+  {
+   "utt_id": "237-126133-0019",
+   "path": "data/processed/owners/ls-237/held_237-126133-0019.wav",
+   "text": "DEAR ME EJACULATED THE OLD GENTLEMAN IN THE UTMOST AMAZEMENT AND SUCH A TIME AS I'VE HAD TO GET HER HERE TOO",
+   "duration_s": 7.076
+  },
+  {
+   "utt_id": "237-134500-0032",
+   "path": "data/processed/owners/ls-237/held_237-134500-0032.wav",
+   "text": "I GET TIRED OF SEEING MEN AND HORSES GOING UP AND DOWN UP AND DOWN",
+   "duration_s": 4.916
+  },
+  {
+   "utt_id": "237-126133-0002",
+   "path": "data/processed/owners/ls-237/held_237-126133-0002.wav",
+   "text": "THEN DEAR SAID MISSUS WHITNEY YOU MUST BE KINDER TO HER THAN EVER THINK WHAT IT WOULD BE FOR ONE OF YOU TO BE AWAY FROM HOME EVEN AMONG FRIENDS",
+   "duration_s": 8.92
+  },
+  {
+   "utt_id": "237-134500-0000",
+   "path": "data/processed/owners/ls-237/held_237-134500-0000.wav",
+   "text": "FRANK READ ENGLISH SLOWLY AND THE MORE HE READ ABOUT THIS DIVORCE CASE THE ANGRIER HE GREW",
+   "duration_s": 6.13
+  },
+  {
+   "utt_id": "237-134493-0016",
+   "path": "data/processed/owners/ls-237/held_237-134493-0016.wav",
+   "text": "ON EITHER SIDE OF THE ROAD FOR A MILE BEFORE YOU REACHED THE FOOT OF THE HILL STOOD TALL OSAGE ORANGE HEDGES THEIR GLOSSY GREEN MARKING OFF THE YELLOW FIELDS",
+   "duration_s": 10.085
+  },
+  {
+   "utt_id": "237-134500-0024",
+   "path": "data/processed/owners/ls-237/held_237-134500-0024.wav",
+   "text": "I LIKE TO TALK TO CARL ABOUT NEW YORK AND WHAT A FELLOW CAN DO THERE",
+   "duration_s": 4.404
+  },
+  {
+   "utt_id": "237-134493-0004",
+   "path": "data/processed/owners/ls-237/held_237-134493-0004.wav",
+   "text": "THE AIR AND THE EARTH ARE CURIOUSLY MATED AND INTERMINGLED AS IF THE ONE WERE THE BREATH OF THE OTHER",
+   "duration_s": 6.825
+  },
+  {
+   "utt_id": "237-134500-0021",
+   "path": "data/processed/owners/ls-237/held_237-134500-0021.wav",
+   "text": "OH EVER SO MUCH ONLY HE SEEMS KIND OF STAID AND SCHOOL TEACHERY",
+   "duration_s": 4.98
+  },
+  {
+   "utt_id": "237-134500-0018",
+   "path": "data/processed/owners/ls-237/held_237-134500-0018.wav",
+   "text": "HE REACHED UP AMONG THE BRANCHES AND BEGAN TO PICK THE SWEET INSIPID FRUIT LONG IVORY COLORED BERRIES TIPPED WITH FAINT PINK LIKE WHITE CORAL THAT FALL TO THE GROUND UNHEEDED ALL SUMMER THROUGH",
+   "duration_s": 12.845
+  },
+  {
+   "utt_id": "237-134500-0033",
+   "path": "data/processed/owners/ls-237/held_237-134500-0033.wav",
+   "text": "I WISH YOU WEREN'T SO RESTLESS AND DIDN'T GET SO WORKED UP OVER THINGS SHE SAID SADLY",
+   "duration_s": 6.338
+  },
+  {
+   "utt_id": "237-134500-0022",
+   "path": "data/processed/owners/ls-237/held_237-134500-0022.wav",
+   "text": "WHEN SHE USED TO TELL ME ABOUT HIM I ALWAYS WONDERED WHETHER SHE WASN'T A LITTLE IN LOVE WITH HIM",
+   "duration_s": 5.14
+  },
+  {
+   "utt_id": "237-134500-0029",
+   "path": "data/processed/owners/ls-237/held_237-134500-0029.wav",
+   "text": "I DON'T WANT TO STAND AROUND AND LOOK ON",
+   "duration_s": 2.065
+  },
+  {
+   "utt_id": "237-134493-0018",
+   "path": "data/processed/owners/ls-237/held_237-134493-0018.wav",
+   "text": "THERE IS EVEN A WHITE ROW OF BEEHIVES IN THE ORCHARD UNDER THE WALNUT TREES",
+   "duration_s": 4.79
+  },
+  {
+   "utt_id": "237-126133-0025",
+   "path": "data/processed/owners/ls-237/held_237-126133-0025.wav",
+   "text": "AT LAST HE CAME OUT OF THEM AND WIPED HIS FACE VIGOROUSLY",
+   "duration_s": 3.755
+  },
+  {
+   "utt_id": "237-126133-0000",
+   "path": "data/processed/owners/ls-237/held_237-126133-0000.wav",
+   "text": "HERE SHE WOULD STAY COMFORTED AND SOOTHED AMONG THE LOVELY PLANTS AND RICH EXOTICS REJOICING THE HEART OF OLD TURNER THE GARDENER WHO SINCE POLLY'S FIRST RAPTUROUS ENTRANCE HAD TAKEN HER INTO HIS GOOD GRACES FOR ALL TIME",
+   "duration_s": 13.29
+  },
+  {
+   "utt_id": "237-126133-0008",
+   "path": "data/processed/owners/ls-237/held_237-126133-0008.wav",
+   "text": "ASKED PHRONSIE WITH HER LITTLE FACE CLOSE TO POLLY'S OWN",
+   "duration_s": 3.865
+  },
+  {
+   "utt_id": "237-134493-0006",
+   "path": "data/processed/owners/ls-237/held_237-134493-0006.wav",
+   "text": "THAT'S NOT MUCH OF A JOB FOR AN ATHLETE HERE I'VE BEEN TO TOWN AND BACK",
+   "duration_s": 4.395
+  },
+  {
+   "utt_id": "237-126133-0012",
+   "path": "data/processed/owners/ls-237/held_237-126133-0012.wav",
+   "text": "THERE THERE HE SAID SOOTHINGLY PATTING HER BROWN FUZZY HEAD",
+   "duration_s": 4.45
+  },
+  {
+   "utt_id": "237-126133-0001",
+   "path": "data/processed/owners/ls-237/held_237-126133-0001.wav",
+   "text": "EVERY CHANCE SHE COULD STEAL AFTER PRACTICE HOURS WERE OVER AND AFTER THE CLAMOROUS DEMANDS OF THE BOYS UPON HER TIME WERE FULLY SATISFIED WAS SEIZED TO FLY ON THE WINGS OF THE WIND TO THE FLOWERS",
+   "duration_s": 11.921
+  },
+  {
+   "utt_id": "237-134493-0002",
+   "path": "data/processed/owners/ls-237/held_237-134493-0002.wav",
+   "text": "FROM THE NORWEGIAN GRAVEYARD ONE LOOKS OUT OVER A VAST CHECKER BOARD MARKED OFF IN SQUARES OF WHEAT AND CORN LIGHT AND DARK DARK AND LIGHT",
+   "duration_s": 11.284
+  },
+  {
+   "utt_id": "237-134493-0014",
+   "path": "data/processed/owners/ls-237/held_237-134493-0014.wav",
+   "text": "THEY THINK YOU'RE PROUD BECAUSE YOU'VE BEEN AWAY TO SCHOOL OR SOMETHING",
+   "duration_s": 3.7
+  },
+  {
+   "utt_id": "237-134500-0011",
+   "path": "data/processed/owners/ls-237/held_237-134500-0011.wav",
+   "text": "AREN'T YOU SPLASHED LOOK AT THE SPIDER WEBS ALL OVER THE GRASS",
+   "duration_s": 3.35
+  },
+  {
+   "utt_id": "237-126133-0007",
+   "path": "data/processed/owners/ls-237/held_237-126133-0007.wav",
+   "text": "BUT POLLY COULDN'T SPEAK AND IF JASPER HADN'T CAUGHT HER JUST IN TIME SHE WOULD HAVE TUMBLED OVER BACKWARD FROM THE STOOL PHRONSIE AND ALL",
+   "duration_s": 8.552
+  },
+  {
+   "utt_id": "237-134493-0012",
+   "path": "data/processed/owners/ls-237/held_237-134493-0012.wav",
+   "text": "I GET WET TO MY KNEES WHEN I GO DOWN TO PICK CHERRIES",
+   "duration_s": 3.66
+  },
+  {
+   "utt_id": "237-134500-0025",
+   "path": "data/processed/owners/ls-237/held_237-134500-0025.wav",
+   "text": "OH EMIL",
+   "duration_s": 1.522
+  },
+  {
+   "utt_id": "237-126133-0024",
+   "path": "data/processed/owners/ls-237/held_237-126133-0024.wav",
+   "text": "AND THE OLD GENTLEMAN WAS SO DELIGHTED WITH HIS SUCCESS THAT HE HAD TO BURST OUT INTO A SERIES OF SHORT HAPPY BITS OF LAUGHTER THAT OCCUPIED QUITE A SPACE OF TIME",
+   "duration_s": 9.621
+  },
+  {
+   "utt_id": "237-134500-0038",
+   "path": "data/processed/owners/ls-237/held_237-134500-0038.wav",
+   "text": "AND ANYHOW THERE'S NOTHING TO UNDERSTAND",
+   "duration_s": 2.435
+  },
+  {
+   "utt_id": "237-126133-0018",
+   "path": "data/processed/owners/ls-237/held_237-126133-0018.wav",
+   "text": "DON'T MIND IT POLLY WHISPERED JASPER TWASN'T HER FAULT",
+   "duration_s": 4.095
+  },
+  {
+   "utt_id": "237-134500-0002",
+   "path": "data/processed/owners/ls-237/held_237-134500-0002.wav",
+   "text": "A BRISK WIND HAD COME UP AND WAS DRIVING PUFFY WHITE CLOUDS ACROSS THE SKY",
+   "duration_s": 5.07
+  },
+  {
+   "utt_id": "237-126133-0017",
+   "path": "data/processed/owners/ls-237/held_237-126133-0017.wav",
+   "text": "THERE JAP YOU'VE CAUGHT IT LAUGHED PERCY WHILE THE OTHERS SCREAMED AT THE SIGHT OF JASPER'S FACE",
+   "duration_s": 6.166
+  },
+  {
+   "utt_id": "237-134500-0039",
+   "path": "data/processed/owners/ls-237/held_237-134500-0039.wav",
+   "text": "THAT WON'T LAST IT WILL GO AWAY AND THINGS WILL BE JUST AS THEY USED TO",
+   "duration_s": 4.63
+  },
+  {
+   "utt_id": "237-134493-0015",
+   "path": "data/processed/owners/ls-237/held_237-134493-0015.wav",
+   "text": "THERE WAS SOMETHING INDIVIDUAL ABOUT THE GREAT FARM A MOST UNUSUAL TRIMNESS AND CARE FOR DETAIL",
+   "duration_s": 6.55
+  },
+  {
+   "utt_id": "237-134493-0008",
+   "path": "data/processed/owners/ls-237/held_237-134493-0008.wav",
+   "text": "SHE GATHERED UP HER REINS",
+   "duration_s": 2.305
+  },
+  {
+   "utt_id": "237-134493-0010",
+   "path": "data/processed/owners/ls-237/held_237-134493-0010.wav",
+   "text": "I NEVER SEE LOU'S SCYTHE OVER HERE",
+   "duration_s": 2.868
+  },
+  {
+   "utt_id": "237-126133-0014",
+   "path": "data/processed/owners/ls-237/held_237-126133-0014.wav",
+   "text": "ASKED PHRONSIE IN INTENSE INTEREST SLIPPING DOWN OUT OF POLLY'S ARMS AND CROWDING UP CLOSE TO JASPER'S SIDE",
+   "duration_s": 6.79
+  },
+  {
+   "utt_id": "237-134500-0006",
+   "path": "data/processed/owners/ls-237/held_237-134500-0006.wav",
+   "text": "JUST SMELL THE WILD ROSES THEY ARE ALWAYS SO SPICY AFTER A RAIN",
+   "duration_s": 4.225
+  },
+  {
+   "utt_id": "237-134500-0001",
+   "path": "data/processed/owners/ls-237/held_237-134500-0001.wav",
+   "text": "MARIE SIGHED",
+   "duration_s": 1.734
+  },
+  {
+   "utt_id": "237-134500-0035",
+   "path": "data/processed/owners/ls-237/held_237-134500-0035.wav",
+   "text": "AND YOU NEVER USED TO BE CROSS TO ME",
+   "duration_s": 2.548
+  },
+  {
+   "utt_id": "237-134500-0009",
+   "path": "data/processed/owners/ls-237/held_237-134500-0009.wav",
+   "text": "I SUPPOSE THAT'S THE WET SEASON TOO THEN",
+   "duration_s": 2.22
+  },
+  {
+   "utt_id": "237-134500-0005",
+   "path": "data/processed/owners/ls-237/held_237-134500-0005.wav",
+   "text": "OH BUT I'M GLAD TO GET THIS PLACE MOWED",
+   "duration_s": 2.39
+  },
+  {
+   "utt_id": "237-134493-0003",
+   "path": "data/processed/owners/ls-237/held_237-134493-0003.wav",
+   "text": "FROM THE GRAVEYARD GATE ONE CAN COUNT A DOZEN GAYLY PAINTED FARMHOUSES THE GILDED WEATHER VANES ON THE BIG RED BARNS WINK AT EACH OTHER ACROSS THE GREEN AND BROWN AND YELLOW FIELDS",
+   "duration_s": 12.753
+  },
+  {
+   "utt_id": "237-134500-0027",
+   "path": "data/processed/owners/ls-237/held_237-134500-0027.wav",
+   "text": "MARIE'S FACE FELL UNDER HIS BROODING GAZE",
+   "duration_s": 3.194
+  },
+  {
+   "utt_id": "237-134493-0000",
+   "path": "data/processed/owners/ls-237/held_237-134493-0000.wav",
+   "text": "IT IS SIXTEEN YEARS SINCE JOHN BERGSON DIED",
+   "duration_s": 4.029
+  },
+  {
+   "utt_id": "237-134500-0028",
+   "path": "data/processed/owners/ls-237/held_237-134500-0028.wav",
+   "text": "I'M SURE ALEXANDRA HOPES YOU WILL STAY ON HERE SHE MURMURED",
+   "duration_s": 4.525
+  },
+  {
+   "utt_id": "237-134493-0013",
+   "path": "data/processed/owners/ls-237/held_237-134493-0013.wav",
+   "text": "INDEED HE HAD LOOKED AWAY WITH THE PURPOSE OF NOT SEEING IT",
+   "duration_s": 4.09
+  },
+  {
+   "utt_id": "237-134493-0009",
+   "path": "data/processed/owners/ls-237/held_237-134493-0009.wav",
+   "text": "PLEASE WAIT FOR ME MARIE EMIL COAXED",
+   "duration_s": 2.975
+  },
+  {
+   "utt_id": "237-134493-0017",
+   "path": "data/processed/owners/ls-237/held_237-134493-0017.wav",
+   "text": "ANY ONE THEREABOUTS WOULD HAVE TOLD YOU THAT THIS WAS ONE OF THE RICHEST FARMS ON THE DIVIDE AND THAT THE FARMER WAS A WOMAN ALEXANDRA BERGSON",
+   "duration_s": 9.105
+  },
+  {
+   "utt_id": "237-134500-0010",
+   "path": "data/processed/owners/ls-237/held_237-134500-0010.wav",
+   "text": "IT'S EXCITING TO SEE EVERYTHING GROWING SO FAST AND TO GET THE GRASS CUT",
+   "duration_s": 3.995
+  },
+  {
+   "utt_id": "237-126133-0005",
+   "path": "data/processed/owners/ls-237/held_237-126133-0005.wav",
+   "text": "OH SHE'S ALWAYS AT THE PIANO SAID VAN SHE MUST BE THERE NOW SOMEWHERE AND THEN SOMEBODY LAUGHED",
+   "duration_s": 6.51
+  },
+  {
+   "utt_id": "237-126133-0016",
+   "path": "data/processed/owners/ls-237/held_237-126133-0016.wav",
+   "text": "OH NO JASPER I MUST GO BY MY VERY OWN SELF",
+   "duration_s": 4.116
+  }
+ ]
+}

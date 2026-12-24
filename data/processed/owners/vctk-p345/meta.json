@@ -1,0 +1,427 @@
+{
+ "owner_id": "vctk-p345",
+ "corpus": "vctk",
+ "speaker_id": "p345",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p345/enroll_gate.wav",
+   "text": "This is a very common type of bow, one showing mainly red and yellow, with little or no green or blue. Stock markets will be watching closely. There is no way to do this. We had a good time. Or is it? Sure, he is the best player in the world. I never want to have any children. Other forces were, however, at work. The sleeper was six hours late. The whole thing has been a fantastic experience.",
+   "source_utts": [
+    "p345_024",
+    "p345_335",
+    "p345_197",
+    "p345_356",
+    "p345_382",
+    "p345_289",
+    "p345_195",
+    "p345_169",
+    "p345_063",
+    "p345_279"
+   ],
+   "duration_s": 28.865
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p345/ref_3.wav",
+   "text": "The defender made an impressive debut.",
+   "source_utts": [
+    "p345_075"
+   ],
+   "duration_s": 2.667
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p345/ref_10.wav",
+   "text": "He would have loved it. The rainbow is a division of white light into many beautiful colors. I don't have any perspective on it. But who is the killer?",
+   "source_utts": [
+    "p345_079",
+    "p345_007",
+    "p345_141",
+    "p345_202"
+   ],
+   "duration_s": 9.931
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p345/ref_30.wav",
+   "text": "His words were not audible. That will be the case on Tuesday. I'd rather be singing Verdi. It's a lot of pressure on me. I'm very happy tonight. Our destiny is in our own hands. That is part of athletics. The shooting created panic in the street. It was still there last night. It is quite simple. Three hours later, the man was free. It may have been a cry for help. I can't describe it.",
+   "source_utts": [
+    "p345_148",
+    "p345_129",
+    "p345_038",
+    "p345_033",
+    "p345_337",
+    "p345_136",
+    "p345_066",
+    "p345_134",
+    "p345_399",
+    "p345_386",
+    "p345_352",
+    "p345_155",
+    "p345_241"
+   ],
+   "duration_s": 29.872
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p345_160",
+   "path": "data/processed/owners/vctk-p345/held_p345_160.wav",
+   "text": "And so they have.",
+   "duration_s": 1.868
+  },
+  {
+   "utt_id": "p345_313",
+   "path": "data/processed/owners/vctk-p345/held_p345_313.wav",
+   "text": "They were not missing much.",
+   "duration_s": 1.89
+  },
+  {
+   "utt_id": "p345_152",
+   "path": "data/processed/owners/vctk-p345/held_p345_152.wav",
+   "text": "I still think he will win.",
+   "duration_s": 2.042
+  },
+  {
+   "utt_id": "p345_278",
+   "path": "data/processed/owners/vctk-p345/held_p345_278.wav",
+   "text": "But that is about to change.",
+   "duration_s": 2.152
+  },
+  {
+   "utt_id": "p345_072",
+   "path": "data/processed/owners/vctk-p345/held_p345_072.wav",
+   "text": "Among them is his beloved teacher.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p345_286",
+   "path": "data/processed/owners/vctk-p345/held_p345_286.wav",
+   "text": "Why do you want to come to Edinburgh?",
+   "duration_s": 2.106
+  },
+  {
+   "utt_id": "p345_215",
+   "path": "data/processed/owners/vctk-p345/held_p345_215.wav",
+   "text": "At the time, he was a living legend.",
+   "duration_s": 2.818
+  },
+  {
+   "utt_id": "p345_354",
+   "path": "data/processed/owners/vctk-p345/held_p345_354.wav",
+   "text": "I've never felt affection for Emu.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p345_364",
+   "path": "data/processed/owners/vctk-p345/held_p345_364.wav",
+   "text": "The Government would be ready, they said.",
+   "duration_s": 2.616
+  },
+  {
+   "utt_id": "p345_042",
+   "path": "data/processed/owners/vctk-p345/held_p345_042.wav",
+   "text": "You can see how he made his money.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p345_056",
+   "path": "data/processed/owners/vctk-p345/held_p345_056.wav",
+   "text": "We expect them to deliver for us.",
+   "duration_s": 3.011
+  },
+  {
+   "utt_id": "p345_093",
+   "path": "data/processed/owners/vctk-p345/held_p345_093.wav",
+   "text": "It's about time something was done about equipment.",
+   "duration_s": 3.113
+  },
+  {
+   "utt_id": "p345_267",
+   "path": "data/processed/owners/vctk-p345/held_p345_267.wav",
+   "text": "Her presence was almost everywhere.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p345_020",
+   "path": "data/processed/owners/vctk-p345/held_p345_020.wav",
+   "text": "Many complicated ideas about the rainbow have been formed.",
+   "duration_s": 3.784
+  },
+  {
+   "utt_id": "p345_229",
+   "path": "data/processed/owners/vctk-p345/held_p345_229.wav",
+   "text": "It will be all about the Olympics.",
+   "duration_s": 2.226
+  },
+  {
+   "utt_id": "p345_123",
+   "path": "data/processed/owners/vctk-p345/held_p345_123.wav",
+   "text": "At the moment, the success in Germany is good.",
+   "duration_s": 3.048
+  },
+  {
+   "utt_id": "p345_096",
+   "path": "data/processed/owners/vctk-p345/held_p345_096.wav",
+   "text": "You can't go on forever.",
+   "duration_s": 1.913
+  },
+  {
+   "utt_id": "p345_299",
+   "path": "data/processed/owners/vctk-p345/held_p345_299.wav",
+   "text": "I was a local hero.",
+   "duration_s": 1.912
+  },
+  {
+   "utt_id": "p345_358",
+   "path": "data/processed/owners/vctk-p345/held_p345_358.wav",
+   "text": "This was a good performance.",
+   "duration_s": 2.644
+  },
+  {
+   "utt_id": "p345_244",
+   "path": "data/processed/owners/vctk-p345/held_p345_244.wav",
+   "text": "I get on him, he gets on me.",
+   "duration_s": 2.055
+  },
+  {
+   "utt_id": "p345_080",
+   "path": "data/processed/owners/vctk-p345/held_p345_080.wav",
+   "text": "We should be capable of managing it, though.",
+   "duration_s": 2.688
+  },
+  {
+   "utt_id": "p345_390",
+   "path": "data/processed/owners/vctk-p345/held_p345_390.wav",
+   "text": "His instructions were clear.",
+   "duration_s": 2.091
+  },
+  {
+   "utt_id": "p345_261",
+   "path": "data/processed/owners/vctk-p345/held_p345_261.wav",
+   "text": "Fatherhood is important to Tony Blair.",
+   "duration_s": 2.796
+  },
+  {
+   "utt_id": "p345_031",
+   "path": "data/processed/owners/vctk-p345/held_p345_031.wav",
+   "text": "It's an amazing landscape!",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p345_151",
+   "path": "data/processed/owners/vctk-p345/held_p345_151.wav",
+   "text": "It was even worse than at home.",
+   "duration_s": 2.169
+  },
+  {
+   "utt_id": "p345_145",
+   "path": "data/processed/owners/vctk-p345/held_p345_145.wav",
+   "text": "His name has not been released.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p345_316",
+   "path": "data/processed/owners/vctk-p345/held_p345_316.wav",
+   "text": "The record companies have gone through the floor.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p345_146",
+   "path": "data/processed/owners/vctk-p345/held_p345_146.wav",
+   "text": "For some, it was more painful than others.",
+   "duration_s": 2.733
+  },
+  {
+   "utt_id": "p345_153",
+   "path": "data/processed/owners/vctk-p345/held_p345_153.wav",
+   "text": "But they cannot go on ignoring the truth.",
+   "duration_s": 2.252
+  },
+  {
+   "utt_id": "p345_074",
+   "path": "data/processed/owners/vctk-p345/held_p345_074.wav",
+   "text": "How do we get more people in?",
+   "duration_s": 2.242
+  },
+  {
+   "utt_id": "p345_098",
+   "path": "data/processed/owners/vctk-p345/held_p345_098.wav",
+   "text": "However, his involvement was instant.",
+   "duration_s": 2.458
+  },
+  {
+   "utt_id": "p345_005",
+   "path": "data/processed/owners/vctk-p345/held_p345_005.wav",
+   "text": "She can scoop these things into three red bags, and we will go meet her Wednesday at the train station.",
+   "duration_s": 6.471
+  },
+  {
+   "utt_id": "p345_051",
+   "path": "data/processed/owners/vctk-p345/held_p345_051.wav",
+   "text": "It was time to act.",
+   "duration_s": 2.088
+  },
+  {
+   "utt_id": "p345_113",
+   "path": "data/processed/owners/vctk-p345/held_p345_113.wav",
+   "text": "I have been thinking about that this week.",
+   "duration_s": 2.381
+  },
+  {
+   "utt_id": "p345_017",
+   "path": "data/processed/owners/vctk-p345/held_p345_017.wav",
+   "text": "Others have tried to explain the phenomenon physically.",
+   "duration_s": 3.472
+  },
+  {
+   "utt_id": "p345_092",
+   "path": "data/processed/owners/vctk-p345/held_p345_092.wav",
+   "text": "They don't work anymore anyway.",
+   "duration_s": 2.02
+  },
+  {
+   "utt_id": "p345_087",
+   "path": "data/processed/owners/vctk-p345/held_p345_087.wav",
+   "text": "They should come clean.",
+   "duration_s": 1.763
+  },
+  {
+   "utt_id": "p345_372",
+   "path": "data/processed/owners/vctk-p345/held_p345_372.wav",
+   "text": "People can really get themselves in a mess.",
+   "duration_s": 2.621
+  },
+  {
+   "utt_id": "p345_321",
+   "path": "data/processed/owners/vctk-p345/held_p345_321.wav",
+   "text": "They were the best team, but unlucky in the end.",
+   "duration_s": 1.725
+  },
+  {
+   "utt_id": "p345_283",
+   "path": "data/processed/owners/vctk-p345/held_p345_283.wav",
+   "text": "The only problem was, they were on himself.",
+   "duration_s": 2.634
+  },
+  {
+   "utt_id": "p345_327",
+   "path": "data/processed/owners/vctk-p345/held_p345_327.wav",
+   "text": "Her body was found on Monday morning.",
+   "duration_s": 2.419
+  },
+  {
+   "utt_id": "p345_165",
+   "path": "data/processed/owners/vctk-p345/held_p345_165.wav",
+   "text": "We don't have a solution to the problem.",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p345_064",
+   "path": "data/processed/owners/vctk-p345/held_p345_064.wav",
+   "text": "There will be no threat to the game.",
+   "duration_s": 2.284
+  },
+  {
+   "utt_id": "p345_293",
+   "path": "data/processed/owners/vctk-p345/held_p345_293.wav",
+   "text": "Somebody has to speak up for common sense.",
+   "duration_s": 2.712
+  },
+  {
+   "utt_id": "p345_309",
+   "path": "data/processed/owners/vctk-p345/held_p345_309.wav",
+   "text": "A counter reaction was.",
+   "duration_s": 2.054
+  },
+  {
+   "utt_id": "p345_162",
+   "path": "data/processed/owners/vctk-p345/held_p345_162.wav",
+   "text": "I suggest a new plan.",
+   "duration_s": 1.959
+  },
+  {
+   "utt_id": "p345_143",
+   "path": "data/processed/owners/vctk-p345/held_p345_143.wav",
+   "text": "Scotland, is an increasing concern for young people.",
+   "duration_s": 3.075
+  },
+  {
+   "utt_id": "p345_206",
+   "path": "data/processed/owners/vctk-p345/held_p345_206.wav",
+   "text": "Then another one came.",
+   "duration_s": 1.992
+  },
+  {
+   "utt_id": "p345_176",
+   "path": "data/processed/owners/vctk-p345/held_p345_176.wav",
+   "text": "Directing, if you like.",
+   "duration_s": 1.9
+  },
+  {
+   "utt_id": "p345_009",
+   "path": "data/processed/owners/vctk-p345/held_p345_009.wav",
+   "text": "There is , according to legend, a boiling pot of gold at one end.",
+   "duration_s": 4.392
+  },
+  {
+   "utt_id": "p345_239",
+   "path": "data/processed/owners/vctk-p345/held_p345_239.wav",
+   "text": "Three weeks later, he resigned.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p345_371",
+   "path": "data/processed/owners/vctk-p345/held_p345_371.wav",
+   "text": "I couldn't put my finger on it.",
+   "duration_s": 1.965
+  },
+  {
+   "utt_id": "p345_288",
+   "path": "data/processed/owners/vctk-p345/held_p345_288.wav",
+   "text": "My wife is coming over at the weekend.",
+   "duration_s": 2.446
+  },
+  {
+   "utt_id": "p345_154",
+   "path": "data/processed/owners/vctk-p345/held_p345_154.wav",
+   "text": "Normally it would be four minutes.",
+   "duration_s": 2.155
+  },
+  {
+   "utt_id": "p345_251",
+   "path": "data/processed/owners/vctk-p345/held_p345_251.wav",
+   "text": "We were extremely arrogant.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p345_034",
+   "path": "data/processed/owners/vctk-p345/held_p345_034.wav",
+   "text": "We had to laugh.",
+   "duration_s": 1.832
+  },
+  {
+   "utt_id": "p345_125",
+   "path": "data/processed/owners/vctk-p345/held_p345_125.wav",
+   "text": "Our intentions are real.",
+   "duration_s": 2.056
+  },
+  {
+   "utt_id": "p345_343",
+   "path": "data/processed/owners/vctk-p345/held_p345_343.wav",
+   "text": "No one would believe him.",
+   "duration_s": 1.96
+  },
+  {
+   "utt_id": "p345_375",
+   "path": "data/processed/owners/vctk-p345/held_p345_375.wav",
+   "text": "Suddenly, there was an audience.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p345_221",
+   "path": "data/processed/owners/vctk-p345/held_p345_221.wav",
+   "text": "It's the right thing.",
+   "duration_s": 1.864
+  }
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "owner_id": "ls-2830",
+ "corpus": "librispeech",
+ "speaker_id": "2830",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-2830/enroll_gate.wav",
+   "text": "SINCE CHRIST WAS GIVEN FOR OUR SINS IT STANDS TO REASON THAT THEY CANNOT BE PUT AWAY BY OUR OWN EFFORTS WHY DO THEY NOT INVADE THE CATHOLIC PROVINCES AND PREACH THEIR DOCTRINE TO GODLESS PRINCES BISHOPS AND DOCTORS AS WE HAVE DONE BY THE HELP OF GOD ALTHOUGH THE BRETHREN WITH ME ARE NOT APOSTLES LIKE MYSELF YET THEY ARE ALL OF ONE MIND WITH ME THINK WRITE AND TEACH AS I DO MOHAMMED ALSO SPEAKS HIGHLY OF CHRIST EXPERIENCE PROVES THIS",
+   "source_utts": [
+    "2830-3980-0066",
+    "2830-3980-0031",
+    "2830-3980-0029",
+    "2830-3980-0058",
+    "2830-3980-0043"
+   ],
+   "duration_s": 28.65
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-2830/ref_3.wav",
+   "text": "AND GOD THE FATHER WHO RAISED HIM FROM THE DEAD",
+   "source_utts": [
+    "2830-3980-0021"
+   ],
+   "duration_s": 2.91
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-2830/ref_10.wav",
+   "text": "THIS SENTENCE ALSO DEFINES OUR SINS AS GREAT SO GREAT IN FACT THAT THE WHOLE WORLD COULD NOT MAKE AMENDS FOR A SINGLE SIN VERSE TWO",
+   "source_utts": [
+    "2830-3980-0067",
+    "2830-3980-0026"
+   ],
+   "duration_s": 9.613
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-2830/ref_30.wav",
+   "text": "IN THIS WHOLE EPISTLE PAUL TREATS OF THE RESURRECTION OF CHRIST THEY DO NOT GO WHERE THE ENEMIES OF THE GOSPEL PREDOMINATE THEY GO WHERE THE CHRISTIANS ARE DO YOU SUPPOSE THAT GOD FOR THE SAKE OF A FEW LUTHERAN HERETICS WOULD DISOWN HIS ENTIRE CHURCH TO DO SO IS TO LOSE GOD ALTOGETHER BECAUSE GOD BECOMES INTOLERABLE WHEN WE SEEK TO MEASURE AND TO COMPREHEND HIS INFINITE MAJESTY AT THE SAME TIME PAUL CONFIRMS OUR CREED THAT CHRIST IS VERY GOD",
+   "source_utts": [
+    "2830-3980-0024",
+    "2830-3980-0030",
+    "2830-3980-0005",
+    "2830-3980-0047",
+    "2830-3980-0053"
+   ],
+   "duration_s": 28.983
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "2830-3980-0069",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0069.wav",
+   "text": "THE VICIOUS CHARACTER OF SIN IS BROUGHT OUT BY THE WORDS WHO GAVE HIMSELF FOR OUR SINS",
+   "duration_s": 5.479
+  },
+  {
+   "utt_id": "2830-3980-0055",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0055.wav",
+   "text": "TO BESTOW PEACE AND GRACE LIES IN THE PROVINCE OF GOD WHO ALONE CAN CREATE THESE BLESSINGS THE ANGELS CANNOT",
+   "duration_s": 7.227
+  },
+  {
+   "utt_id": "2830-3980-0052",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0052.wav",
+   "text": "WE ARE TO HEAR CHRIST WHO HAS BEEN APPOINTED BY THE FATHER AS OUR DIVINE TEACHER",
+   "duration_s": 4.804
+  },
+  {
+   "utt_id": "2830-3979-0011",
+   "path": "data/processed/owners/ls-2830/held_2830-3979-0011.wav",
+   "text": "THE LORD WHO HAS GIVEN US POWER TO TEACH AND TO HEAR LET HIM ALSO GIVE US THE POWER TO SERVE AND TO DO LUKE TWO",
+   "duration_s": 9.374
+  },
+  {
+   "utt_id": "2830-3980-0012",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0012.wav",
+   "text": "THE MOST THEY COULD CLAIM IS THAT THEY WERE SENT BY OTHERS",
+   "duration_s": 3.376
+  },
+  {
+   "utt_id": "2830-3980-0075",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0075.wav",
+   "text": "BUT THE REAL SIGNIFICANCE AND COMFORT OF THE WORDS FOR OUR SINS IS LOST UPON THEM",
+   "duration_s": 5.714
+  },
+  {
+   "utt_id": "2830-3979-0002",
+   "path": "data/processed/owners/ls-2830/held_2830-3979-0002.wav",
+   "text": "LET US BEGIN WITH THAT HIS COMMENTARY ON GALATIANS",
+   "duration_s": 4.315
+  },
+  {
+   "utt_id": "2830-3980-0041",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0041.wav",
+   "text": "GRACE INVOLVES THE REMISSION OF SINS PEACE AND A HAPPY CONSCIENCE",
+   "duration_s": 4.814
+  },
+  {
+   "utt_id": "2830-3980-0040",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0040.wav",
+   "text": "THE GREETING OF THE APOSTLE IS REFRESHING",
+   "duration_s": 2.544
+  },
+  {
+   "utt_id": "2830-3980-0054",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0054.wav",
+   "text": "THAT CHRIST IS VERY GOD IS APPARENT IN THAT PAUL ASCRIBES TO HIM DIVINE POWERS EQUALLY WITH THE FATHER AS FOR INSTANCE THE POWER TO DISPENSE GRACE AND PEACE",
+   "duration_s": 10.085
+  },
+  {
+   "utt_id": "2830-3980-0042",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0042.wav",
+   "text": "THE WORLD BRANDS THIS A PERNICIOUS DOCTRINE",
+   "duration_s": 2.912
+  },
+  {
+   "utt_id": "2830-3980-0020",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0020.wav",
+   "text": "THIS IS NO SINFUL PRIDE IT IS HOLY PRIDE",
+   "duration_s": 3.46
+  },
+  {
+   "utt_id": "2830-3979-0003",
+   "path": "data/processed/owners/ls-2830/held_2830-3979-0003.wav",
+   "text": "THE UNDERTAKING WHICH SEEMED SO ATTRACTIVE WHEN VIEWED AS A LITERARY TASK PROVED A MOST DIFFICULT ONE AND AT TIMES BECAME OPPRESSIVE",
+   "duration_s": 8.009
+  },
+  {
+   "utt_id": "2830-3979-0012",
+   "path": "data/processed/owners/ls-2830/held_2830-3979-0012.wav",
+   "text": "THE WORD OF OUR GOD SHALL STAND FOREVER",
+   "duration_s": 3.581
+  },
+  {
+   "utt_id": "2830-3980-0032",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0032.wav",
+   "text": "WE LOOK FOR THAT REWARD WHICH EYE HATH NOT SEEN NOR EAR HEARD NEITHER HATH ENTERED INTO THE HEART OF MAN",
+   "duration_s": 7.22
+  },
+  {
+   "utt_id": "2830-3980-0018",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0018.wav",
+   "text": "I DID NOT THEN REALIZE THE IMPORTANCE OF THE MINISTRY",
+   "duration_s": 3.42
+  },
+  {
+   "utt_id": "2830-3980-0073",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0073.wav",
+   "text": "THIS ATTITUDE SPRINGS FROM A FALSE CONCEPTION OF SIN THE CONCEPTION THAT SIN IS A SMALL MATTER EASILY TAKEN CARE OF BY GOOD WORKS THAT WE MUST PRESENT OURSELVES UNTO GOD WITH A GOOD CONSCIENCE THAT WE MUST FEEL NO SIN BEFORE WE MAY FEEL THAT CHRIST WAS GIVEN FOR OUR SINS",
+   "duration_s": 16.516
+  },
+  {
+   "utt_id": "2830-3980-0027",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0027.wav",
+   "text": "AND ALL THE BRETHREN WHICH ARE WITH ME",
+   "duration_s": 2.27
+  },
+  {
+   "utt_id": "2830-3980-0051",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0051.wav",
+   "text": "WHEN YOU ARGUE ABOUT THE NATURE OF GOD APART FROM THE QUESTION OF JUSTIFICATION YOU MAY BE AS PROFOUND AS YOU LIKE",
+   "duration_s": 6.364
+  },
+  {
+   "utt_id": "2830-3980-0016",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0016.wav",
+   "text": "IT SPOILS ONE'S BEST WORK",
+   "duration_s": 2.37
+  },
+  {
+   "utt_id": "2830-3980-0046",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0046.wav",
+   "text": "WAS IT NOT ENOUGH TO SAY FROM GOD THE FATHER",
+   "duration_s": 2.84
+  },
+  {
+   "utt_id": "2830-3980-0065",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0065.wav",
+   "text": "PAUL ANSWERS THE MAN WHO IS NAMED JESUS CHRIST AND THE SON OF GOD GAVE HIMSELF FOR OUR SINS",
+   "duration_s": 6.515
+  },
+  {
+   "utt_id": "2830-3980-0036",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0036.wav",
+   "text": "WHEREVER THE MEANS OF GRACE ARE FOUND THERE IS THE HOLY CHURCH EVEN THOUGH ANTICHRIST REIGNS THERE",
+   "duration_s": 5.689
+  },
+  {
+   "utt_id": "2830-3979-0007",
+   "path": "data/processed/owners/ls-2830/held_2830-3979-0007.wav",
+   "text": "MUCH LATER WHEN A FRIEND OF HIS WAS PREPARING AN EDITION OF ALL HIS LATIN WORKS HE REMARKED TO HIS HOME CIRCLE IF I HAD MY WAY ABOUT IT THEY WOULD REPUBLISH ONLY THOSE OF MY BOOKS WHICH HAVE DOCTRINE MY GALATIANS FOR INSTANCE",
+   "duration_s": 14.599
+  },
+  {
+   "utt_id": "2830-3980-0011",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0011.wav",
+   "text": "PAUL DECLARES THAT THE FALSE APOSTLES WERE CALLED OR SENT NEITHER BY MEN NOR BY MAN",
+   "duration_s": 5.513
+  },
+  {
+   "utt_id": "2830-3980-0025",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0025.wav",
+   "text": "BY HIS RESURRECTION CHRIST WON THE VICTORY OVER LAW SIN FLESH WORLD DEVIL DEATH HELL AND EVERY EVIL",
+   "duration_s": 8.795
+  },
+  {
+   "utt_id": "2830-3980-0061",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0061.wav",
+   "text": "NOT GOLD OR SILVER OR PASCHAL LAMBS OR AN ANGEL BUT HIMSELF WHAT FOR",
+   "duration_s": 7.12
+  },
+  {
+   "utt_id": "2830-3980-0010",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0010.wav",
+   "text": "EITHER HE CALLS MINISTERS THROUGH THE AGENCY OF MEN OR HE CALLS THEM DIRECTLY AS HE CALLED THE PROPHETS AND APOSTLES",
+   "duration_s": 6.525
+  },
+  {
+   "utt_id": "2830-3980-0060",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0060.wav",
+   "text": "HE NEVER LOSES SIGHT OF THE PURPOSE OF HIS EPISTLE",
+   "duration_s": 2.675
+  },
+  {
+   "utt_id": "2830-3980-0023",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0023.wav",
+   "text": "THESE PERVERTERS OF THE RIGHTEOUSNESS OF CHRIST RESIST THE FATHER AND THE SON AND THE WORKS OF THEM BOTH",
+   "duration_s": 6.148
+  },
+  {
+   "utt_id": "2830-3979-0000",
+   "path": "data/processed/owners/ls-2830/held_2830-3979-0000.wav",
+   "text": "WE WANT YOU TO HELP US PUBLISH SOME LEADING WORK OF LUTHER'S FOR THE GENERAL AMERICAN MARKET WILL YOU DO IT",
+   "duration_s": 6.12
+  },
+  {
+   "utt_id": "2830-3979-0004",
+   "path": "data/processed/owners/ls-2830/held_2830-3979-0004.wav",
+   "text": "IT WAS WRITTEN IN LATIN",
+   "duration_s": 1.933
+  },
+  {
+   "utt_id": "2830-3980-0063",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0063.wav",
+   "text": "UNDERSCORE THESE WORDS FOR THEY ARE FULL OF COMFORT FOR SORE CONSCIENCES",
+   "duration_s": 5.371
+  },
+  {
+   "utt_id": "2830-3980-0050",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0050.wav",
+   "text": "DID NOT CHRIST HIMSELF SAY I AM THE WAY AND THE TRUTH AND THE LIFE NO MAN COMETH UNTO THE FATHER BUT BY ME",
+   "duration_s": 7.399
+  },
+  {
+   "utt_id": "2830-3980-0062",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0062.wav",
+   "text": "NOT FOR A CROWN OR A KINGDOM OR OUR GOODNESS BUT FOR OUR SINS",
+   "duration_s": 5.364
+  },
+  {
+   "utt_id": "2830-3980-0015",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0015.wav",
+   "text": "FOR A PERSON TO POSSESS KNOWLEDGE IS NOT ENOUGH",
+   "duration_s": 2.685
+  },
+  {
+   "utt_id": "2830-3980-0076",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0076.wav",
+   "text": "ON THE OTHER HAND WE ARE NOT TO REGARD THEM AS SO TERRIBLE THAT WE MUST DESPAIR",
+   "duration_s": 4.81
+  },
+  {
+   "utt_id": "2830-3980-0070",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0070.wav",
+   "text": "BUT WE ARE CARELESS WE MAKE LIGHT OF SIN",
+   "duration_s": 3.59
+  },
+  {
+   "utt_id": "2830-3980-0017",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0017.wav",
+   "text": "WHEN I WAS A YOUNG MAN I THOUGHT PAUL WAS MAKING TOO MUCH OF HIS CALL",
+   "duration_s": 3.665
+  },
+  {
+   "utt_id": "2830-3979-0010",
+   "path": "data/processed/owners/ls-2830/held_2830-3979-0010.wav",
+   "text": "BUT THE ESSENCE OF LUTHER'S LECTURES IS THERE",
+   "duration_s": 3.284
+  },
+  {
+   "utt_id": "2830-3980-0007",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0007.wav",
+   "text": "AS THE AMBASSADOR OF A GOVERNMENT IS HONORED FOR HIS OFFICE AND NOT FOR HIS PRIVATE PERSON SO THE MINISTER OF CHRIST SHOULD EXALT HIS OFFICE IN ORDER TO GAIN AUTHORITY AMONG MEN",
+   "duration_s": 10.178
+  },
+  {
+   "utt_id": "2830-3980-0037",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0037.wav",
+   "text": "SO MUCH FOR THE TITLE OF THE EPISTLE NOW FOLLOWS THE GREETING OF THE APOSTLE VERSE THREE",
+   "duration_s": 6.42
+  },
+  {
+   "utt_id": "2830-3980-0006",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0006.wav",
+   "text": "AGAINST THESE BOASTING FALSE APOSTLES PAUL BOLDLY DEFENDS HIS APOSTOLIC AUTHORITY AND MINISTRY",
+   "duration_s": 6.334
+  },
+  {
+   "utt_id": "2830-3980-0019",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0019.wav",
+   "text": "I KNEW NOTHING OF THE DOCTRINE OF FAITH BECAUSE WE WERE TAUGHT SOPHISTRY INSTEAD OF CERTAINTY AND NOBODY UNDERSTOOD SPIRITUAL BOASTING",
+   "duration_s": 7.003
+  },
+  {
+   "utt_id": "2830-3980-0049",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0049.wav",
+   "text": "EMBRACE HIM AND FORGET ABOUT THE NATURE OF GOD",
+   "duration_s": 3.412
+  },
+  {
+   "utt_id": "2830-3980-0034",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0034.wav",
+   "text": "THESE MEANS CANNOT BE CONTAMINATED",
+   "duration_s": 2.766
+  },
+  {
+   "utt_id": "2830-3980-0001",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0001.wav",
+   "text": "THEY SAID TO THE GALATIANS YOU HAVE NO RIGHT TO THINK HIGHLY OF PAUL",
+   "duration_s": 3.945
+  },
+  {
+   "utt_id": "2830-3980-0033",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0033.wav",
+   "text": "NOT ALL THE GALATIANS HAD BECOME PERVERTED",
+   "duration_s": 2.602
+  },
+  {
+   "utt_id": "2830-3979-0005",
+   "path": "data/processed/owners/ls-2830/held_2830-3979-0005.wav",
+   "text": "THE WORK HAD TO BE CONDENSED",
+   "duration_s": 2.105
+  },
+  {
+   "utt_id": "2830-3980-0003",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0003.wav",
+   "text": "PAUL CAME LATER AND IS BENEATH US",
+   "duration_s": 2.48
+  },
+  {
+   "utt_id": "2830-3980-0048",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0048.wav",
+   "text": "HE CAME DOWN TO EARTH LIVED AMONG MEN SUFFERED WAS CRUCIFIED AND THEN HE DIED STANDING CLEARLY BEFORE US SO THAT OUR HEARTS AND EYES MAY FASTEN UPON HIM",
+   "duration_s": 10.44
+  },
+  {
+   "utt_id": "2830-3980-0000",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0000.wav",
+   "text": "IN EVERY WAY THEY SOUGHT TO UNDERMINE THE AUTHORITY OF SAINT PAUL",
+   "duration_s": 3.654
+  },
+  {
+   "utt_id": "2830-3979-0008",
+   "path": "data/processed/owners/ls-2830/held_2830-3979-0008.wav",
+   "text": "IN OTHER WORDS THESE THREE MEN TOOK DOWN THE LECTURES WHICH LUTHER ADDRESSED TO HIS STUDENTS IN THE COURSE OF GALATIANS AND ROERER PREPARED THE MANUSCRIPT FOR THE PRINTER",
+   "duration_s": 9.332
+  },
+  {
+   "utt_id": "2830-3980-0056",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0056.wav",
+   "text": "OTHERWISE PAUL SHOULD HAVE WRITTEN GRACE FROM GOD THE FATHER AND PEACE FROM OUR LORD JESUS CHRIST",
+   "duration_s": 5.35
+  },
+  {
+   "utt_id": "2830-3980-0022",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0022.wav",
+   "text": "THE CLAUSE SEEMS SUPERFLUOUS ON FIRST SIGHT",
+   "duration_s": 3.194
+  },
+  {
+   "utt_id": "2830-3980-0009",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0009.wav",
+   "text": "PAUL AN APOSTLE NOT OF MEN ET CETERA",
+   "duration_s": 3.885
+  },
+  {
+   "utt_id": "2830-3980-0057",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0057.wav",
+   "text": "THE ARIANS TOOK CHRIST FOR A NOBLE AND PERFECT CREATURE SUPERIOR EVEN TO THE ANGELS BECAUSE BY HIM GOD CREATED HEAVEN AND EARTH",
+   "duration_s": 7.93
+  },
+  {
+   "utt_id": "2830-3980-0008",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0008.wav",
+   "text": "PAUL TAKES PRIDE IN HIS MINISTRY NOT TO HIS OWN PRAISE BUT TO THE PRAISE OF GOD",
+   "duration_s": 4.84
+  },
+  {
+   "utt_id": "2830-3980-0039",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0039.wav",
+   "text": "THE TERMS OF GRACE AND PEACE ARE COMMON TERMS WITH PAUL AND ARE NOW PRETTY WELL UNDERSTOOD",
+   "duration_s": 4.959
+  },
+  {
+   "utt_id": "2830-3980-0035",
+   "path": "data/processed/owners/ls-2830/held_2830-3980-0035.wav",
+   "text": "THEY REMAIN DIVINE REGARDLESS OF MEN'S OPINION",
+   "duration_s": 3.323
+  }
+ ]
+}

@@ -1,0 +1,423 @@
+{
+ "owner_id": "vctk-p298",
+ "corpus": "vctk",
+ "speaker_id": "p298",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p298/enroll_gate.wav",
+   "text": "She was shouting my baby, my baby. It is always the same, isn't it? The Devil is the creator of weapons. That was moving the goalposts. There was a battle there. So too Eriksson, as yet unbeaten on his travels with England. Most of them were one-year conscripts. And who were they anyway, beforehand? They were on holiday in Egypt. He also has a Scottish grandfather.",
+   "source_utts": [
+    "p298_158",
+    "p298_151",
+    "p298_294",
+    "p298_311",
+    "p298_372",
+    "p298_381",
+    "p298_206",
+    "p298_280",
+    "p298_358",
+    "p298_369"
+   ],
+   "duration_s": 28.54
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p298/ref_3.wav",
+   "text": "They have a very good method of working.",
+   "source_utts": [
+    "p298_258"
+   ],
+   "duration_s": 2.6
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p298/ref_10.wav",
+   "text": "He had taken everything from me. The woman is basically off her head. Otherwise it could have secured a cinema release. When a man looks for",
+   "source_utts": [
+    "p298_210",
+    "p298_396",
+    "p298_137",
+    "p298_011"
+   ],
+   "duration_s": 9.878
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p298/ref_30.wav",
+   "text": "We have our supporters and our enemies. He wins the match with a passionate, committed, almost demented, display. The Olympic committee should be ashamed of themselves. Council officials are involved, along with the transport industry. I saw them not long after it happened. For one thing, he was growing far too quickly. And that was the adults. Above all the aggression must be stopped. She goes to the opening of an envelope.",
+   "source_utts": [
+    "p298_221",
+    "p298_209",
+    "p298_401",
+    "p298_119",
+    "p298_050",
+    "p298_041",
+    "p298_295",
+    "p298_130",
+    "p298_075"
+   ],
+   "duration_s": 29.272
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p298_386",
+   "path": "data/processed/owners/vctk-p298/held_p298_386.wav",
+   "text": "This is a long-term discussion paper.",
+   "duration_s": 2.737
+  },
+  {
+   "utt_id": "p298_398",
+   "path": "data/processed/owners/vctk-p298/held_p298_398.wav",
+   "text": "Western countries condemned the conduct of the poll.",
+   "duration_s": 3.528
+  },
+  {
+   "utt_id": "p298_357",
+   "path": "data/processed/owners/vctk-p298/held_p298_357.wav",
+   "text": "I would urge the Government to think again.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p298_173",
+   "path": "data/processed/owners/vctk-p298/held_p298_173.wav",
+   "text": "We are all family men with children.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p298_176",
+   "path": "data/processed/owners/vctk-p298/held_p298_176.wav",
+   "text": "A wide range of restrictions are in place.",
+   "duration_s": 3.048
+  },
+  {
+   "utt_id": "p298_332",
+   "path": "data/processed/owners/vctk-p298/held_p298_332.wav",
+   "text": "I have a theory.",
+   "duration_s": 1.768
+  },
+  {
+   "utt_id": "p298_229",
+   "path": "data/processed/owners/vctk-p298/held_p298_229.wav",
+   "text": "But there has never been the time, she said.",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p298_255",
+   "path": "data/processed/owners/vctk-p298/held_p298_255.wav",
+   "text": "We have reacted well to each other.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p298_195",
+   "path": "data/processed/owners/vctk-p298/held_p298_195.wav",
+   "text": "Meanwhile, the action is spreading to Eastern Europe.",
+   "duration_s": 3.4
+  },
+  {
+   "utt_id": "p298_389",
+   "path": "data/processed/owners/vctk-p298/held_p298_389.wav",
+   "text": "Both agreed on the success of the event.",
+   "duration_s": 2.952
+  },
+  {
+   "utt_id": "p298_129",
+   "path": "data/processed/owners/vctk-p298/held_p298_129.wav",
+   "text": "We have great team spirit.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p298_089",
+   "path": "data/processed/owners/vctk-p298/held_p298_089.wav",
+   "text": "It was his twenty-first birthday on Monday.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p298_116",
+   "path": "data/processed/owners/vctk-p298/held_p298_116.wav",
+   "text": "Lately, that market has come under pressure.",
+   "duration_s": 3.112
+  },
+  {
+   "utt_id": "p298_232",
+   "path": "data/processed/owners/vctk-p298/held_p298_232.wav",
+   "text": "The merger was welcomed by Tony Blair.",
+   "duration_s": 2.694
+  },
+  {
+   "utt_id": "p298_058",
+   "path": "data/processed/owners/vctk-p298/held_p298_058.wav",
+   "text": "In essence, the teaching profession has a choice.",
+   "duration_s": 3.304
+  },
+  {
+   "utt_id": "p298_098",
+   "path": "data/processed/owners/vctk-p298/held_p298_098.wav",
+   "text": "She is on a life support machine.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p298_150",
+   "path": "data/processed/owners/vctk-p298/held_p298_150.wav",
+   "text": "It was fit for royalty.",
+   "duration_s": 2.216
+  },
+  {
+   "utt_id": "p298_208",
+   "path": "data/processed/owners/vctk-p298/held_p298_208.wav",
+   "text": "I don't honestly know how to describe it.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p298_253",
+   "path": "data/processed/owners/vctk-p298/held_p298_253.wav",
+   "text": "Both will be heard at Glasgow Sheriff Court.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p298_097",
+   "path": "data/processed/owners/vctk-p298/held_p298_097.wav",
+   "text": "I've done it almost like a variety show.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p298_106",
+   "path": "data/processed/owners/vctk-p298/held_p298_106.wav",
+   "text": "The luxury has been well used.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p298_218",
+   "path": "data/processed/owners/vctk-p298/held_p298_218.wav",
+   "text": "We didn't know if people would turn up.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p298_024",
+   "path": "data/processed/owners/vctk-p298/held_p298_024.wav",
+   "text": "This is a very common type of bow, one showing mainly red and yellow, with little or no green or blue.",
+   "duration_s": 5.832
+  },
+  {
+   "utt_id": "p298_092",
+   "path": "data/processed/owners/vctk-p298/held_p298_092.wav",
+   "text": "These things are important for clubs like ourselves.",
+   "duration_s": 3.464
+  },
+  {
+   "utt_id": "p298_313",
+   "path": "data/processed/owners/vctk-p298/held_p298_313.wav",
+   "text": "Rapid revision was required.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p298_281",
+   "path": "data/processed/owners/vctk-p298/held_p298_281.wav",
+   "text": "What is the Working Families Tax Credit?",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p298_141",
+   "path": "data/processed/owners/vctk-p298/held_p298_141.wav",
+   "text": "It's a bit like a bereavement.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p298_202",
+   "path": "data/processed/owners/vctk-p298/held_p298_202.wav",
+   "text": "I am not a happy man.",
+   "duration_s": 2.152
+  },
+  {
+   "utt_id": "p298_003",
+   "path": "data/processed/owners/vctk-p298/held_p298_003.wav",
+   "text": "Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+   "duration_s": 6.504
+  },
+  {
+   "utt_id": "p298_115",
+   "path": "data/processed/owners/vctk-p298/held_p298_115.wav",
+   "text": "I'd like to take the plunge.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p298_304",
+   "path": "data/processed/owners/vctk-p298/held_p298_304.wav",
+   "text": "Andrew McLellan is no exception.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p298_040",
+   "path": "data/processed/owners/vctk-p298/held_p298_040.wav",
+   "text": "I let go the telephone and ran.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p298_348",
+   "path": "data/processed/owners/vctk-p298/held_p298_348.wav",
+   "text": "I can appear to be nice and lovely.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p298_147",
+   "path": "data/processed/owners/vctk-p298/held_p298_147.wav",
+   "text": "I always knew she was funny.",
+   "duration_s": 2.088
+  },
+  {
+   "utt_id": "p298_188",
+   "path": "data/processed/owners/vctk-p298/held_p298_188.wav",
+   "text": "Glasgow then took control.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p298_272",
+   "path": "data/processed/owners/vctk-p298/held_p298_272.wav",
+   "text": "Sergio was talking his chances down yesterday.",
+   "duration_s": 3.208
+  },
+  {
+   "utt_id": "p298_327",
+   "path": "data/processed/owners/vctk-p298/held_p298_327.wav",
+   "text": "They will want to watch a winning team.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p298_076",
+   "path": "data/processed/owners/vctk-p298/held_p298_076.wav",
+   "text": "It will be very useful for us.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p298_045",
+   "path": "data/processed/owners/vctk-p298/held_p298_045.wav",
+   "text": "Our dispute is with the company, not with the travelling public.",
+   "duration_s": 3.784
+  },
+  {
+   "utt_id": "p298_314",
+   "path": "data/processed/owners/vctk-p298/held_p298_314.wav",
+   "text": "What if the confession is, after all, a fake?",
+   "duration_s": 3.624
+  },
+  {
+   "utt_id": "p298_066",
+   "path": "data/processed/owners/vctk-p298/held_p298_066.wav",
+   "text": "Who, then, is going to be captain of Europe?",
+   "duration_s": 3.048
+  },
+  {
+   "utt_id": "p298_035",
+   "path": "data/processed/owners/vctk-p298/held_p298_035.wav",
+   "text": "They are interior designers and architects.",
+   "duration_s": 3.176
+  },
+  {
+   "utt_id": "p298_266",
+   "path": "data/processed/owners/vctk-p298/held_p298_266.wav",
+   "text": "There is no such thing.",
+   "duration_s": 2.024
+  },
+  {
+   "utt_id": "p298_016",
+   "path": "data/processed/owners/vctk-p298/held_p298_016.wav",
+   "text": "The Norsemen considered the rainbow as a bridge over which the gods passed from earth to their home in the sky.",
+   "duration_s": 6.12
+  },
+  {
+   "utt_id": "p298_177",
+   "path": "data/processed/owners/vctk-p298/held_p298_177.wav",
+   "text": "There was pressure from elsewhere too.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p298_167",
+   "path": "data/processed/owners/vctk-p298/held_p298_167.wav",
+   "text": "What, they maybe have three Scottish players?",
+   "duration_s": 3.4
+  },
+  {
+   "utt_id": "p298_239",
+   "path": "data/processed/owners/vctk-p298/held_p298_239.wav",
+   "text": "I think in three dimensions.",
+   "duration_s": 2.092
+  },
+  {
+   "utt_id": "p298_013",
+   "path": "data/processed/owners/vctk-p298/held_p298_013.wav",
+   "text": "Some have accepted it as a miracle without physical explanation.",
+   "duration_s": 3.848
+  },
+  {
+   "utt_id": "p298_156",
+   "path": "data/processed/owners/vctk-p298/held_p298_156.wav",
+   "text": "Equity declined to comment.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p298_083",
+   "path": "data/processed/owners/vctk-p298/held_p298_083.wav",
+   "text": "His parenthood is called into question.",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p298_174",
+   "path": "data/processed/owners/vctk-p298/held_p298_174.wav",
+   "text": "I think we showed that after half time.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p298_256",
+   "path": "data/processed/owners/vctk-p298/held_p298_256.wav",
+   "text": "Partly, but only partly, this is their own fault.",
+   "duration_s": 3.991
+  },
+  {
+   "utt_id": "p298_082",
+   "path": "data/processed/owners/vctk-p298/held_p298_082.wav",
+   "text": "Disruption will be kept to a minimum.",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p298_033",
+   "path": "data/processed/owners/vctk-p298/held_p298_033.wav",
+   "text": "I think they should have more respect.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p298_257",
+   "path": "data/processed/owners/vctk-p298/held_p298_257.wav",
+   "text": "They seem to be backing off from that.",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p298_289",
+   "path": "data/processed/owners/vctk-p298/held_p298_289.wav",
+   "text": "Mr Blair was in Washington a week later.",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p298_091",
+   "path": "data/processed/owners/vctk-p298/held_p298_091.wav",
+   "text": "There were unconfirmed reports that it was cannabis.",
+   "duration_s": 3.272
+  },
+  {
+   "utt_id": "p298_367",
+   "path": "data/processed/owners/vctk-p298/held_p298_367.wav",
+   "text": "And a film maker was born.",
+   "duration_s": 2.083
+  },
+  {
+   "utt_id": "p298_203",
+   "path": "data/processed/owners/vctk-p298/held_p298_203.wav",
+   "text": "You can be sure we will have problems.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p298_069",
+   "path": "data/processed/owners/vctk-p298/held_p298_069.wav",
+   "text": "Manager Neil Cooper revealed yesterday.",
+   "duration_s": 2.92
+  }
+ ]
+}

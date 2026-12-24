@@ -1,0 +1,10 @@
+vctk-p298-p00__30  owner=vctk-p298  ref=30s  text: this is a long term discussion paper
+ls-1995-p03__3  owner=ls-1995  ref=3s  text: the conversation seemed to be that most individuals needed to
+ls-2086-T3-02-a__3  owner=ls-2086  ref=3s  text: Order a smart watch online for 5000 rupees.
+vctk-p281-p20__3  owner=vctk-p281  ref=3s  text: wilson will tell the truth
+vctk-p302-p23__10  owner=vctk-p302  ref=10s  text: it's my favourite place to hang out
+vctk-p308-p09__10  owner=vctk-p308  ref=10s  text: millions of british jobs depend on europe
+ls-3570-p23__10  owner=ls-3570  ref=10s  text: reserved for the use of the superior class
+ls-7021-T1-01-a__30  owner=ls-7021  ref=30s  text: Can you tell me the time right now?
+ls-1221-p19__3  owner=ls-1221  ref=3s  text: elf in the flight
+vctk-p279-p05__30  owner=vctk-p279  ref=30s  text: downing street will make the second

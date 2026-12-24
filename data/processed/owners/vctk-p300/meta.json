@@ -1,0 +1,421 @@
+{
+ "owner_id": "vctk-p300",
+ "corpus": "vctk",
+ "speaker_id": "p300",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p300/enroll_gate.wav",
+   "text": "She has seen, or heard, it all. English is the language of pop music. Headteachers want their pupils to conform. It was between myself, the management, and the team. We were very happy with our results, which were excellent. My husband was born in Zimbabwe. Does a firefighter have to be killed? There is great relief at this point. This is the way things should be handled.",
+   "source_utts": [
+    "p300_349",
+    "p300_346",
+    "p300_145",
+    "p300_030",
+    "p300_375",
+    "p300_374",
+    "p300_129",
+    "p300_112",
+    "p300_070"
+   ],
+   "duration_s": 29.24
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p300/ref_3.wav",
+   "text": "After that he became more romantic.",
+   "source_utts": [
+    "p300_296"
+   ],
+   "duration_s": 2.952
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p300/ref_10.wav",
+   "text": "There has been no cover-up - just the opposite in fact. Since then, my life has been turned upside down. We must move on.",
+   "source_utts": [
+    "p300_333",
+    "p300_144",
+    "p300_078"
+   ],
+   "duration_s": 9.668
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p300/ref_30.wav",
+   "text": "This is a huge boost for my confidence. This was extremely foolish behaviour on your part. The FBI could become involved. It is also central to the unfolding drama. Sussex Police refused to give any further details. I enjoy playing with both of them. Where is the anthrax? I am totally horrified by the sentence. Off-duty nurses were called in at Ayr.",
+   "source_utts": [
+    "p300_237",
+    "p300_181",
+    "p300_196",
+    "p300_049",
+    "p300_158",
+    "p300_317",
+    "p300_102",
+    "p300_251",
+    "p300_378"
+   ],
+   "duration_s": 29.04
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p300_249",
+   "path": "data/processed/owners/vctk-p300/held_p300_249.wav",
+   "text": "He claimed his insurance company contested the damages, not the restaurant.",
+   "duration_s": 4.904
+  },
+  {
+   "utt_id": "p300_016",
+   "path": "data/processed/owners/vctk-p300/held_p300_016.wav",
+   "text": "The Norsemen considered the rainbow as a bridge over which the gods passed from earth to their home in the sky.",
+   "duration_s": 7.112
+  },
+  {
+   "utt_id": "p300_343",
+   "path": "data/processed/owners/vctk-p300/held_p300_343.wav",
+   "text": "Does it work, is it safe, and is it right?",
+   "duration_s": 3.496
+  },
+  {
+   "utt_id": "p300_057",
+   "path": "data/processed/owners/vctk-p300/held_p300_057.wav",
+   "text": "England and Wales are likely to pull out.",
+   "duration_s": 3.144
+  },
+  {
+   "utt_id": "p300_007",
+   "path": "data/processed/owners/vctk-p300/held_p300_007.wav",
+   "text": "The rainbow is a division of white light into many beautiful colors.",
+   "duration_s": 4.648
+  },
+  {
+   "utt_id": "p300_173",
+   "path": "data/processed/owners/vctk-p300/held_p300_173.wav",
+   "text": "It has been recorded twice.",
+   "duration_s": 2.424
+  },
+  {
+   "utt_id": "p300_073",
+   "path": "data/processed/owners/vctk-p300/held_p300_073.wav",
+   "text": "The Prime Minister was very honest and sincere.",
+   "duration_s": 3.4
+  },
+  {
+   "utt_id": "p300_069",
+   "path": "data/processed/owners/vctk-p300/held_p300_069.wav",
+   "text": "Therefore, it isn't getting the respect it deserves.",
+   "duration_s": 3.528
+  },
+  {
+   "utt_id": "p300_312",
+   "path": "data/processed/owners/vctk-p300/held_p300_312.wav",
+   "text": "The Allies intend to maintain the average.",
+   "duration_s": 3.336
+  },
+  {
+   "utt_id": "p300_178",
+   "path": "data/processed/owners/vctk-p300/held_p300_178.wav",
+   "text": "It's a commission, and it's for work, a year's work.",
+   "duration_s": 3.816
+  },
+  {
+   "utt_id": "p300_077",
+   "path": "data/processed/owners/vctk-p300/held_p300_077.wav",
+   "text": "You'd think there was a match on today.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p300_327",
+   "path": "data/processed/owners/vctk-p300/held_p300_327.wav",
+   "text": "It may also be her last.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p300_110",
+   "path": "data/processed/owners/vctk-p300/held_p300_110.wav",
+   "text": "I am prepared to step down.",
+   "duration_s": 2.408
+  },
+  {
+   "utt_id": "p300_089",
+   "path": "data/processed/owners/vctk-p300/held_p300_089.wav",
+   "text": "We defended well, but couldn't do much in attack.",
+   "duration_s": 3.464
+  },
+  {
+   "utt_id": "p300_277",
+   "path": "data/processed/owners/vctk-p300/held_p300_277.wav",
+   "text": "Tourism continues to struggle.",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p300_017",
+   "path": "data/processed/owners/vctk-p300/held_p300_017.wav",
+   "text": "Others have tried to explain the phenomenon physically.",
+   "duration_s": 3.528
+  },
+  {
+   "utt_id": "p300_156",
+   "path": "data/processed/owners/vctk-p300/held_p300_156.wav",
+   "text": "This is a foolish idea.",
+   "duration_s": 2.297
+  },
+  {
+   "utt_id": "p300_206",
+   "path": "data/processed/owners/vctk-p300/held_p300_206.wav",
+   "text": "It is turning that way all across Europe.",
+   "duration_s": 3.24
+  },
+  {
+   "utt_id": "p300_195",
+   "path": "data/processed/owners/vctk-p300/held_p300_195.wav",
+   "text": "I would like Glasgow.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p300_001",
+   "path": "data/processed/owners/vctk-p300/held_p300_001.wav",
+   "text": "Please call Stella.",
+   "duration_s": 2.072
+  },
+  {
+   "utt_id": "p300_157",
+   "path": "data/processed/owners/vctk-p300/held_p300_157.wav",
+   "text": "You might even have seen him.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p300_036",
+   "path": "data/processed/owners/vctk-p300/held_p300_036.wav",
+   "text": "He said he now intends to fly today.",
+   "duration_s": 3.08
+  },
+  {
+   "utt_id": "p300_381",
+   "path": "data/processed/owners/vctk-p300/held_p300_381.wav",
+   "text": "Who is going to pay their wages?",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p300_345",
+   "path": "data/processed/owners/vctk-p300/held_p300_345.wav",
+   "text": "So we shall remain vigilant, and keep the pressure on him.",
+   "duration_s": 3.752
+  },
+  {
+   "utt_id": "p300_088",
+   "path": "data/processed/owners/vctk-p300/held_p300_088.wav",
+   "text": "They had to be cut from the wreckage.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p300_373",
+   "path": "data/processed/owners/vctk-p300/held_p300_373.wav",
+   "text": "I will never get over his death.",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p300_160",
+   "path": "data/processed/owners/vctk-p300/held_p300_160.wav",
+   "text": "She collapsed and died a day later.",
+   "duration_s": 3.4
+  },
+  {
+   "utt_id": "p300_118",
+   "path": "data/processed/owners/vctk-p300/held_p300_118.wav",
+   "text": "Few other services in Scotland are affected, the spokesman said.",
+   "duration_s": 4.424
+  },
+  {
+   "utt_id": "p300_355",
+   "path": "data/processed/owners/vctk-p300/held_p300_355.wav",
+   "text": "I didn't even have the first idea.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p300_153",
+   "path": "data/processed/owners/vctk-p300/held_p300_153.wav",
+   "text": "We need some confidence to get a win.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p300_364",
+   "path": "data/processed/owners/vctk-p300/held_p300_364.wav",
+   "text": "It's an hour of the same response.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p300_192",
+   "path": "data/processed/owners/vctk-p300/held_p300_192.wav",
+   "text": "These elements are not in the book.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p300_180",
+   "path": "data/processed/owners/vctk-p300/held_p300_180.wav",
+   "text": "You will never forget the clutching horror.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p300_321",
+   "path": "data/processed/owners/vctk-p300/held_p300_321.wav",
+   "text": "I got a yellow card.",
+   "duration_s": 2.088
+  },
+  {
+   "utt_id": "p300_354",
+   "path": "data/processed/owners/vctk-p300/held_p300_354.wav",
+   "text": "You can leave him, knowing the job will be done.",
+   "duration_s": 2.984
+  },
+  {
+   "utt_id": "p300_062",
+   "path": "data/processed/owners/vctk-p300/held_p300_062.wav",
+   "text": "This, he told the committee, was not forthcoming.",
+   "duration_s": 3.432
+  },
+  {
+   "utt_id": "p300_301",
+   "path": "data/processed/owners/vctk-p300/held_p300_301.wav",
+   "text": "He was then replaced by Ross.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p300_318",
+   "path": "data/processed/owners/vctk-p300/held_p300_318.wav",
+   "text": "Too often it is not.",
+   "duration_s": 2.216
+  },
+  {
+   "utt_id": "p300_128",
+   "path": "data/processed/owners/vctk-p300/held_p300_128.wav",
+   "text": "She says the royal family get on well.",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p300_351",
+   "path": "data/processed/owners/vctk-p300/held_p300_351.wav",
+   "text": "This time, however, there is a new venue.",
+   "duration_s": 3.144
+  },
+  {
+   "utt_id": "p300_008",
+   "path": "data/processed/owners/vctk-p300/held_p300_008.wav",
+   "text": "These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon.",
+   "duration_s": 7.816
+  },
+  {
+   "utt_id": "p300_015",
+   "path": "data/processed/owners/vctk-p300/held_p300_015.wav",
+   "text": "The Greeks used to imagine that it was a sign from the gods to foretell war on heavy rain.",
+   "duration_s": 6.184
+  },
+  {
+   "utt_id": "p300_076",
+   "path": "data/processed/owners/vctk-p300/held_p300_076.wav",
+   "text": "Henman is taking nothing for granted.",
+   "duration_s": 2.92
+  },
+  {
+   "utt_id": "p300_080",
+   "path": "data/processed/owners/vctk-p300/held_p300_080.wav",
+   "text": "The table was compiled by the Daily Telegraph.",
+   "duration_s": 4.232
+  },
+  {
+   "utt_id": "p300_269",
+   "path": "data/processed/owners/vctk-p300/held_p300_269.wav",
+   "text": "THE best marriages are made in heaven.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p300_037",
+   "path": "data/processed/owners/vctk-p300/held_p300_037.wav",
+   "text": "This means that our programme is quite unusual.",
+   "duration_s": 3.528
+  },
+  {
+   "utt_id": "p300_109",
+   "path": "data/processed/owners/vctk-p300/held_p300_109.wav",
+   "text": "There are some new buildings in there.",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p300_372",
+   "path": "data/processed/owners/vctk-p300/held_p300_372.wav",
+   "text": "If he saw somebody in trouble, he would try to help.",
+   "duration_s": 3.464
+  },
+  {
+   "utt_id": "p300_391",
+   "path": "data/processed/owners/vctk-p300/held_p300_391.wav",
+   "text": "Form and structure are his music.",
+   "duration_s": 2.888
+  },
+  {
+   "utt_id": "p300_188",
+   "path": "data/processed/owners/vctk-p300/held_p300_188.wav",
+   "text": "The fate of large numbers remains unknown.",
+   "duration_s": 3.304
+  },
+  {
+   "utt_id": "p300_034",
+   "path": "data/processed/owners/vctk-p300/held_p300_034.wav",
+   "text": "Blood samples have been taken.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p300_065",
+   "path": "data/processed/owners/vctk-p300/held_p300_065.wav",
+   "text": "His rival's are spoken with elan.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p300_002",
+   "path": "data/processed/owners/vctk-p300/held_p300_002.wav",
+   "text": "Ask her to bring these things with her from the store.",
+   "duration_s": 3.752
+  },
+  {
+   "utt_id": "p300_072",
+   "path": "data/processed/owners/vctk-p300/held_p300_072.wav",
+   "text": "In the past few years, they have started to fight back.",
+   "duration_s": 3.528
+  },
+  {
+   "utt_id": "p300_305",
+   "path": "data/processed/owners/vctk-p300/held_p300_305.wav",
+   "text": "People can get them if they want.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p300_081",
+   "path": "data/processed/owners/vctk-p300/held_p300_081.wav",
+   "text": "His options are severely limited.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p300_226",
+   "path": "data/processed/owners/vctk-p300/held_p300_226.wav",
+   "text": "I found a fault and it worked at it.",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p300_340",
+   "path": "data/processed/owners/vctk-p300/held_p300_340.wav",
+   "text": "Well, was it?",
+   "duration_s": 1.864
+  },
+  {
+   "utt_id": "p300_075",
+   "path": "data/processed/owners/vctk-p300/held_p300_075.wav",
+   "text": "She opens tonight in Glasgow, at the King's Theatre.",
+   "duration_s": 3.624
+  },
+  {
+   "utt_id": "p300_304",
+   "path": "data/processed/owners/vctk-p300/held_p300_304.wav",
+   "text": "We've always had three options, and none of them are perfect.",
+   "duration_s": 4.2
+  }
+ ]
+}

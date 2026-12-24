@@ -1,0 +1,328 @@
+{
+ "owner_id": "ls-174",
+ "corpus": "librispeech",
+ "speaker_id": "174",
+ "split": "dev",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-174/enroll_gate.wav",
+   "text": "SHE WAS DESTROYED NOT MERELY BY THE UNCONSIDERED UNDISCIPLINED PASSIONS OF HER HUSBAND AND HER LOVER BUT BY THE VAST TRADITION THAT SUSTAINS AND ENFORCES THE SUBJUGATION OF HER SEX WORSE AND WORSE HE IS EVEN PRESUMED TO BE THE CAPTIVE'S SWEETHEART WHO WHEEDLES THE FLOWER THE RING AND THE PRISON KEY OUT OF THE STRICT VIRGINS FOR HIS OWN PURPOSES AND FLIES WITH HER AT LAST IN HIS SHALLOP ACROSS THE SEA TO LIVE WITH HER HAPPILY EVER AFTER",
+   "source_utts": [
+    "174-84280-0015",
+    "174-50561-0001"
+   ],
+   "duration_s": 29.446
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-174/ref_3.wav",
+   "text": "WHAT ALTERNATIVE WAS THERE FOR HER",
+   "source_utts": [
+    "174-84280-0014"
+   ],
+   "duration_s": 2.902
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-174/ref_10.wav",
+   "text": "BUT THIS IS A FALLACY THE HEART OF THAT EX CONVICT WAS FULL OF VIRGINITY THE LADIES and already",
+   "source_utts": [
+    "174-50561-0002",
+    "174-168635-0001",
+    "174-50561-0014",
+    "174-84280-0004"
+   ],
+   "duration_s": 9.859
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-174/ref_30.wav",
+   "text": "HE PROTECTED HER AND SHE STRENGTHENED HIM THE MAN NO LONGER PRODUCED ON HER THE EFFECT OF BEING OLD OR POOR SHE THOUGHT JEAN VALJEAN HANDSOME JUST AS SHE THOUGHT THE HOVEL PRETTY HE WAS THAT CHILD'S STAY AND SHE WAS HIS PROP BUT NOW IT DOESN'T SEEM TO MATTER VERY MUCH O IF YOU PLAY US A ROUNDEL SINGER HOW CAN THAT HARM THE EMPEROR'S DAUGHTER THE EMPEROR'S DAUGHTER",
+   "source_utts": [
+    "174-168635-0021",
+    "174-168635-0007",
+    "174-168635-0022",
+    "174-84280-0011",
+    "174-50561-0006",
+    "174-50561-0004"
+   ],
+   "duration_s": 29.613
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "174-50561-0008",
+   "path": "data/processed/owners/ls-174/held_174-50561-0008.wav",
+   "text": "BUT IF I PLAY YOU A ROUNDEL LADY GET ME A GIFT FROM THE EMPEROR'S DAUGHTER HER FINGER RING FOR MY FINGER BRING THOUGH SHE'S PLEDGED A THOUSAND LEAGUES OVER THE WATER LADY LADY MY FAIR LADY O MY ROSE WHITE LADY",
+   "duration_s": 16.232
+  },
+  {
+   "utt_id": "174-50561-0016",
+   "path": "data/processed/owners/ls-174/held_174-50561-0016.wav",
+   "text": "ONCE MORE THE SINGER PLAYS AND THE LADIES DANCE BUT ONE BY ONE THEY FALL ASLEEP TO THE DROWSY MUSIC AND THEN THE SINGER STEPS INTO THE RING AND UNLOCKS THE TOWER AND KISSES THE EMPEROR'S DAUGHTER",
+   "duration_s": 13.379
+  },
+  {
+   "utt_id": "174-168635-0009",
+   "path": "data/processed/owners/ls-174/held_174-168635-0009.wav",
+   "text": "TO MEET WAS TO FIND EACH OTHER",
+   "duration_s": 3.144
+  },
+  {
+   "utt_id": "174-168635-0013",
+   "path": "data/processed/owners/ls-174/held_174-168635-0013.wav",
+   "text": "WEEK FOLLOWED WEEK THESE TWO BEINGS LED A HAPPY LIFE IN THAT HOVEL",
+   "duration_s": 5.794
+  },
+  {
+   "utt_id": "174-84280-0010",
+   "path": "data/processed/owners/ls-174/held_174-84280-0010.wav",
+   "text": "IF WE HAD BEEN BROTHER AND SISTER INDEED THERE WAS NOTHING",
+   "duration_s": 4.36
+  },
+  {
+   "utt_id": "174-168635-0004",
+   "path": "data/processed/owners/ls-174/held_174-168635-0004.wav",
+   "text": "ONLY AS HE WAS FIVE AND FIFTY AND COSETTE EIGHT YEARS OF AGE ALL THAT MIGHT HAVE BEEN LOVE IN THE WHOLE COURSE OF HIS LIFE FLOWED TOGETHER INTO A SORT OF INEFFABLE LIGHT",
+   "duration_s": 12.68
+  },
+  {
+   "utt_id": "174-168635-0018",
+   "path": "data/processed/owners/ls-174/held_174-168635-0018.wav",
+   "text": "HE HAD RETURNED TO PRISON THIS TIME FOR HAVING DONE RIGHT HE HAD QUAFFED FRESH BITTERNESS DISGUST AND LASSITUDE WERE OVERPOWERING HIM EVEN THE MEMORY OF THE BISHOP PROBABLY SUFFERED A TEMPORARY ECLIPSE THOUGH SURE TO REAPPEAR LATER ON LUMINOUS AND TRIUMPHANT BUT AFTER ALL THAT SACRED MEMORY WAS GROWING DIM",
+   "duration_s": 27.034
+  },
+  {
+   "utt_id": "174-84280-0012",
+   "path": "data/processed/owners/ls-174/held_174-84280-0012.wav",
+   "text": "AND IT IS UPON THIS EFFECT OF SWEET AND BEAUTIFUL POSSIBILITIES CAUGHT IN THE NET OF ANIMAL JEALOUSIES AND THOUGHTLESS MOTIVES AND ANCIENT RIGID INSTITUTIONS THAT I WOULD END THIS WRITING",
+   "duration_s": 14.354
+  },
+  {
+   "utt_id": "174-84280-0000",
+   "path": "data/processed/owners/ls-174/held_174-84280-0000.wav",
+   "text": "HOW WE MUST SIMPLIFY",
+   "duration_s": 2.228
+  },
+  {
+   "utt_id": "174-168635-0005",
+   "path": "data/processed/owners/ls-174/held_174-168635-0005.wav",
+   "text": "COSETTE ON HER SIDE HAD ALSO UNKNOWN TO HERSELF BECOME ANOTHER BEING POOR LITTLE THING",
+   "duration_s": 7.822
+  },
+  {
+   "utt_id": "174-84280-0013",
+   "path": "data/processed/owners/ls-174/held_174-84280-0013.wav",
+   "text": "IN MARY IT SEEMS TO ME I FOUND BOTH WOMANHOOD AND FELLOWSHIP I FOUND WHAT MANY HAVE DREAMT OF LOVE AND FRIENDSHIP FREELY GIVEN AND I COULD DO NOTHING BUT CLUTCH AT HER TO MAKE HER MY POSSESSION",
+   "duration_s": 16.752
+  },
+  {
+   "utt_id": "174-84280-0003",
+   "path": "data/processed/owners/ls-174/held_174-84280-0003.wav",
+   "text": "WE RANGE WIDER LAST LONGER AND ESCAPE MORE AND MORE FROM INTENSITY TOWARDS UNDERSTANDING",
+   "duration_s": 7.369
+  },
+  {
+   "utt_id": "174-168635-0012",
+   "path": "data/processed/owners/ls-174/held_174-168635-0012.wav",
+   "text": "HE HAD PAID HER SIX MONTHS IN ADVANCE AND HAD COMMISSIONED THE OLD WOMAN TO FURNISH THE CHAMBER AND DRESSING ROOM AS WE HAVE SEEN",
+   "duration_s": 8.284
+  },
+  {
+   "utt_id": "174-84280-0005",
+   "path": "data/processed/owners/ls-174/held_174-84280-0005.wav",
+   "text": "FOR A TIME THE DEATH OF MARY OBSCURED HER LIFE FOR ME BUT NOW HER LIVING PRESENCE IS MORE IN MY MIND AGAIN",
+   "duration_s": 8.47
+  },
+  {
+   "utt_id": "174-168635-0016",
+   "path": "data/processed/owners/ls-174/held_174-168635-0016.wav",
+   "text": "HE PASSED HOURS IN WATCHING HER DRESSING AND UNDRESSING HER DOLL AND IN LISTENING TO HER PRATTLE",
+   "duration_s": 6.952
+  },
+  {
+   "utt_id": "174-168635-0008",
+   "path": "data/processed/owners/ls-174/held_174-168635-0008.wav",
+   "text": "NATURE A DIFFERENCE OF FIFTY YEARS HAD SET A PROFOUND GULF BETWEEN JEAN VALJEAN AND COSETTE DESTINY FILLED IN THIS GULF",
+   "duration_s": 10.152
+  },
+  {
+   "utt_id": "174-168635-0015",
+   "path": "data/processed/owners/ls-174/held_174-168635-0015.wav",
+   "text": "AND THEN HE TALKED OF HER MOTHER AND HE MADE HER PRAY",
+   "duration_s": 4.082
+  },
+  {
+   "utt_id": "174-50561-0013",
+   "path": "data/processed/owners/ls-174/held_174-50561-0013.wav",
+   "text": "I'LL PLAY FOR YOU NOW NEATH THE APPLE BOUGH AND YOU SHALL DREAM ON THE LAWN SO SHADY LADY LADY MY FAIR LADY O MY APPLE GOLD LADY",
+   "duration_s": 10.612
+  },
+  {
+   "utt_id": "174-84280-0009",
+   "path": "data/processed/owners/ls-174/held_174-84280-0009.wav",
+   "text": "WE NEVER PLANNED TO MEET AND WHEN WE MET",
+   "duration_s": 3.1
+  },
+  {
+   "utt_id": "174-84280-0007",
+   "path": "data/processed/owners/ls-174/held_174-84280-0007.wav",
+   "text": "I BECAME GROTESQUELY ANXIOUS TO ASSURE HIM THAT INDEED SHE AND I HAD BEEN AS THEY SAY INNOCENT THROUGHOUT OUR LAST DAY TOGETHER",
+   "duration_s": 9.622
+  },
+  {
+   "utt_id": "174-50561-0017",
+   "path": "data/processed/owners/ls-174/held_174-50561-0017.wav",
+   "text": "I DON'T KNOW WHAT BECOMES OF THE LADIES",
+   "duration_s": 2.813
+  },
+  {
+   "utt_id": "174-50561-0003",
+   "path": "data/processed/owners/ls-174/held_174-50561-0003.wav",
+   "text": "THE WANDERING SINGER APPROACHES THEM WITH HIS LUTE",
+   "duration_s": 3.316
+  },
+  {
+   "utt_id": "174-168635-0011",
+   "path": "data/processed/owners/ls-174/held_174-168635-0011.wav",
+   "text": "MOREOVER JEAN VALJEAN HAD CHOSEN HIS REFUGE WELL",
+   "duration_s": 4.569
+  },
+  {
+   "utt_id": "174-50561-0007",
+   "path": "data/processed/owners/ls-174/held_174-50561-0007.wav",
+   "text": "SHE WOULD NOT SPEAK THOUGH WE DANCED A WEEK WITH HER THOUGHTS A THOUSAND LEAGUES OVER THE WATER SINGER SINGER WANDERING SINGER O MY HONEY SWEET SINGER",
+   "duration_s": 10.836
+  },
+  {
+   "utt_id": "174-84280-0008",
+   "path": "data/processed/owners/ls-174/held_174-84280-0008.wav",
+   "text": "YOU WERE WRONG IN ALL THAT I SAID SHE KEPT HER FAITH WITH YOU",
+   "duration_s": 4.444
+  },
+  {
+   "utt_id": "174-50561-0000",
+   "path": "data/processed/owners/ls-174/held_174-50561-0000.wav",
+   "text": "FORGOTTEN TOO THE NAME OF GILLIAN THE LOVELY CAPTIVE",
+   "duration_s": 3.912
+  },
+  {
+   "utt_id": "174-50561-0011",
+   "path": "data/processed/owners/ls-174/held_174-50561-0011.wav",
+   "text": "THE LADIES IN YELLOW DRESSES STAND AGAIN IN A RING ABOUT THE EMPEROR'S DAUGHTER AND ARE FOR THE LAST TIME ACCOSTED BY THE SINGER WITH HIS LUTE",
+   "duration_s": 9.412
+  },
+  {
+   "utt_id": "174-50561-0009",
+   "path": "data/processed/owners/ls-174/held_174-50561-0009.wav",
+   "text": "THE WANDERING SINGER",
+   "duration_s": 1.964
+  },
+  {
+   "utt_id": "174-84280-0001",
+   "path": "data/processed/owners/ls-174/held_174-84280-0001.wav",
+   "text": "IT SEEMS TO ME MORE AND MORE AS I LIVE LONGER THAT MOST POETRY AND MOST LITERATURE AND PARTICULARLY THE LITERATURE OF THE PAST IS DISCORDANT WITH THE VASTNESS AND VARIETY THE RESERVES AND RESOURCES AND RECUPERATIONS OF LIFE AS WE LIVE IT TO DAY",
+   "duration_s": 18.254
+  },
+  {
+   "utt_id": "174-168635-0014",
+   "path": "data/processed/owners/ls-174/held_174-168635-0014.wav",
+   "text": "COSETTE WAS NO LONGER IN RAGS SHE WAS IN MOURNING",
+   "duration_s": 4.717
+  },
+  {
+   "utt_id": "174-168635-0017",
+   "path": "data/processed/owners/ls-174/held_174-168635-0017.wav",
+   "text": "THE BEST OF US ARE NOT EXEMPT FROM EGOTISTICAL THOUGHTS",
+   "duration_s": 4.424
+  },
+  {
+   "utt_id": "174-84280-0006",
+   "path": "data/processed/owners/ls-174/held_174-84280-0006.wav",
+   "text": "IT WAS THAT IDEA OF WASTE THAT DOMINATED MY MIND IN A STRANGE INTERVIEW I HAD WITH JUSTIN",
+   "duration_s": 6.954
+  },
+  {
+   "utt_id": "174-84280-0002",
+   "path": "data/processed/owners/ls-174/held_174-84280-0002.wav",
+   "text": "IT IS THE EXPRESSION OF LIFE UNDER CRUDER AND MORE RIGID CONDITIONS THAN OURS LIVED BY PEOPLE WHO LOVED AND HATED MORE NAIVELY AGED SOONER AND DIED YOUNGER THAN WE DO",
+   "duration_s": 12.124
+  },
+  {
+   "utt_id": "174-50561-0012",
+   "path": "data/processed/owners/ls-174/held_174-50561-0012.wav",
+   "text": "THE WANDERING SINGER",
+   "duration_s": 1.96
+  },
+  {
+   "utt_id": "174-168635-0006",
+   "path": "data/processed/owners/ls-174/held_174-168635-0006.wav",
+   "text": "SHE FELT THAT WHICH SHE HAD NEVER FELT BEFORE A SENSATION OF EXPANSION",
+   "duration_s": 6.43
+  },
+  {
+   "utt_id": "174-168635-0003",
+   "path": "data/processed/owners/ls-174/held_174-168635-0003.wav",
+   "text": "HE SUFFERED ALL THE PANGS OF A MOTHER AND HE KNEW NOT WHAT IT MEANT FOR THAT GREAT AND SINGULAR MOVEMENT OF A HEART WHICH BEGINS TO LOVE IS A VERY OBSCURE AND A VERY SWEET THING",
+   "duration_s": 13.072
+  },
+  {
+   "utt_id": "174-50561-0015",
+   "path": "data/processed/owners/ls-174/held_174-50561-0015.wav",
+   "text": "NOW YOU MAY PLAY A SERENA SINGER A DREAM OF NIGHT FOR AN APPLE GOLD LADY FOR THE FRUIT IS NOW ON THE APPLE BOUGH AND THE MOON IS UP AND THE LAWN IS SHADY SINGER SINGER WANDERING SINGER O MY HONEY SWEET SINGER",
+   "duration_s": 16.68
+  },
+  {
+   "utt_id": "174-50561-0018",
+   "path": "data/processed/owners/ls-174/held_174-50561-0018.wav",
+   "text": "BED TIME CHILDREN",
+   "duration_s": 1.948
+  },
+  {
+   "utt_id": "174-168635-0002",
+   "path": "data/processed/owners/ls-174/held_174-168635-0002.wav",
+   "text": "HIS SISTER AND HIS SISTER'S CHILDREN HAD LEFT HIM ONLY A VAGUE AND FAR OFF MEMORY WHICH HAD FINALLY ALMOST COMPLETELY VANISHED HE HAD MADE EVERY EFFORT TO FIND THEM AND NOT HAVING BEEN ABLE TO FIND THEM HE HAD FORGOTTEN THEM",
+   "duration_s": 15.784
+  },
+  {
+   "utt_id": "174-50561-0019",
+   "path": "data/processed/owners/ls-174/held_174-50561-0019.wav",
+   "text": "YOU SEE THE TREATMENT IS A TRIFLE FANCIFUL",
+   "duration_s": 4.216
+  },
+  {
+   "utt_id": "174-168635-0019",
+   "path": "data/processed/owners/ls-174/held_174-168635-0019.wav",
+   "text": "WHO KNOWS WHETHER JEAN VALJEAN HAD NOT BEEN ON THE EVE OF GROWING DISCOURAGED AND OF FALLING ONCE MORE",
+   "duration_s": 7.924
+  },
+  {
+   "utt_id": "174-50561-0005",
+   "path": "data/processed/owners/ls-174/held_174-50561-0005.wav",
+   "text": "LADY LADY MY ROSE WHITE LADY BUT WILL YOU NOT HEAR A ROUNDEL LADY",
+   "duration_s": 5.629
+  },
+  {
+   "utt_id": "174-50561-0010",
+   "path": "data/processed/owners/ls-174/held_174-50561-0010.wav",
+   "text": "BUT I DID ONCE HAVE THE LUCK TO HEAR AND SEE THE LADY PLAYED IN ENTIRETY THE CHILDREN HAD BEEN GRANTED LEAVE TO PLAY JUST ONE MORE GAME BEFORE BED TIME AND OF COURSE THEY CHOSE THE LONGEST AND PLAYED IT WITHOUT MISSING A SYLLABLE",
+   "duration_s": 14.834
+  },
+  {
+   "utt_id": "174-168635-0000",
+   "path": "data/processed/owners/ls-174/held_174-168635-0000.wav",
+   "text": "HE HAD NEVER BEEN FATHER LOVER HUSBAND FRIEND",
+   "duration_s": 4.486
+  },
+  {
+   "utt_id": "174-168635-0010",
+   "path": "data/processed/owners/ls-174/held_174-168635-0010.wav",
+   "text": "WHEN THESE TWO SOULS PERCEIVED EACH OTHER THEY RECOGNIZED EACH OTHER AS NECESSARY TO EACH OTHER AND EMBRACED EACH OTHER CLOSELY",
+   "duration_s": 9.984
+  },
+  {
+   "utt_id": "174-168635-0020",
+   "path": "data/processed/owners/ls-174/held_174-168635-0020.wav",
+   "text": "ALAS HE WALKED WITH NO LESS INDECISION THAN COSETTE",
+   "duration_s": 4.544
+  }
+ ]
+}

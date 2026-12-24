@@ -1,0 +1,425 @@
+{
+ "owner_id": "vctk-p260",
+ "corpus": "vctk",
+ "speaker_id": "p260",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p260/enroll_gate.wav",
+   "text": "I've been in two finals, and I've got a medal. He added that public transport improvements must also be maintained. Among them are many criminals. The letters are going out today. She has fallen in love with Scotland, however. It plans to return to this field. It's that kind of place. There is no excuse. I was at the British Olympic Medical Centre, on Friday. I might come back. It's a question of creating a future awareness. We are on a four-year mission.",
+   "source_utts": [
+    "p260_173",
+    "p260_291",
+    "p260_045",
+    "p260_312",
+    "p260_269",
+    "p260_130",
+    "p260_062",
+    "p260_229",
+    "p260_236",
+    "p260_209",
+    "p260_217",
+    "p260_153"
+   ],
+   "duration_s": 29.587
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p260/ref_3.wav",
+   "text": "I did not see any reason to change the captain.",
+   "source_utts": [
+    "p260_114"
+   ],
+   "duration_s": 2.709
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p260/ref_10.wav",
+   "text": "I am not interested in the money, it is the principle. Over time, with patience and precision, the terrorists will be pursued. We're in shock.",
+   "source_utts": [
+    "p260_028",
+    "p260_065",
+    "p260_266"
+   ],
+   "duration_s": 9.161
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p260/ref_30.wav",
+   "text": "Naturally enough, the letter in question was an E. Many complicated ideas about the rainbow have been formed. Dancing was her life. Our objective is to tackle poverty. It's not ideal. It is not either national standards or local control. They tried to deny it. However, he will have his work cut out defending his title. I should think so, too. Labour's Scottish general secretary Alex Rowley was delighted yesterday.",
+   "source_utts": [
+    "p260_212",
+    "p260_020",
+    "p260_041",
+    "p260_267",
+    "p260_206",
+    "p260_172",
+    "p260_101",
+    "p260_270",
+    "p260_243",
+    "p260_337"
+   ],
+   "duration_s": 29.514
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p260_058",
+   "path": "data/processed/owners/vctk-p260/held_p260_058.wav",
+   "text": "There's a danger.",
+   "duration_s": 1.407
+  },
+  {
+   "utt_id": "p260_256",
+   "path": "data/processed/owners/vctk-p260/held_p260_256.wav",
+   "text": "They must play for each other.",
+   "duration_s": 1.905
+  },
+  {
+   "utt_id": "p260_287",
+   "path": "data/processed/owners/vctk-p260/held_p260_287.wav",
+   "text": "Bombing slaughter rejected",
+   "duration_s": 2.07
+  },
+  {
+   "utt_id": "p260_299",
+   "path": "data/processed/owners/vctk-p260/held_p260_299.wav",
+   "text": "I was the sheep.",
+   "duration_s": 1.365
+  },
+  {
+   "utt_id": "p260_245",
+   "path": "data/processed/owners/vctk-p260/held_p260_245.wav",
+   "text": "There's the mix.",
+   "duration_s": 1.329
+  },
+  {
+   "utt_id": "p260_186",
+   "path": "data/processed/owners/vctk-p260/held_p260_186.wav",
+   "text": "Peace was won.",
+   "duration_s": 1.344
+  },
+  {
+   "utt_id": "p260_246",
+   "path": "data/processed/owners/vctk-p260/held_p260_246.wav",
+   "text": "There will be widespread support on all sides.",
+   "duration_s": 2.828
+  },
+  {
+   "utt_id": "p260_254",
+   "path": "data/processed/owners/vctk-p260/held_p260_254.wav",
+   "text": "It is a mark of respect from the inmates.",
+   "duration_s": 2.538
+  },
+  {
+   "utt_id": "p260_051",
+   "path": "data/processed/owners/vctk-p260/held_p260_051.wav",
+   "text": "I was inspired by two things.",
+   "duration_s": 2.296
+  },
+  {
+   "utt_id": "p260_314",
+   "path": "data/processed/owners/vctk-p260/held_p260_314.wav",
+   "text": "The Government in Westminster is simply not prepared to save him.",
+   "duration_s": 3.35
+  },
+  {
+   "utt_id": "p260_285",
+   "path": "data/processed/owners/vctk-p260/held_p260_285.wav",
+   "text": "The condition of their adoption was that they should be kept together.",
+   "duration_s": 3.561
+  },
+  {
+   "utt_id": "p260_009",
+   "path": "data/processed/owners/vctk-p260/held_p260_009.wav",
+   "text": "There is , according to legend, a boiling pot of gold at one end.",
+   "duration_s": 4.159
+  },
+  {
+   "utt_id": "p260_272",
+   "path": "data/processed/owners/vctk-p260/held_p260_272.wav",
+   "text": "She looked so young.",
+   "duration_s": 1.711
+  },
+  {
+   "utt_id": "p260_308",
+   "path": "data/processed/owners/vctk-p260/held_p260_308.wav",
+   "text": "In performance, that quality can prove to be a challenge.",
+   "duration_s": 3.157
+  },
+  {
+   "utt_id": "p260_039",
+   "path": "data/processed/owners/vctk-p260/held_p260_039.wav",
+   "text": "However, they continued in their pursuit of victory.",
+   "duration_s": 3.182
+  },
+  {
+   "utt_id": "p260_211",
+   "path": "data/processed/owners/vctk-p260/held_p260_211.wav",
+   "text": "The council has proposed a temporary barrier to protect the monument.",
+   "duration_s": 4.046
+  },
+  {
+   "utt_id": "p260_278",
+   "path": "data/processed/owners/vctk-p260/held_p260_278.wav",
+   "text": "There was a final revealing detail about the broadcast.",
+   "duration_s": 3.017
+  },
+  {
+   "utt_id": "p260_069",
+   "path": "data/processed/owners/vctk-p260/held_p260_069.wav",
+   "text": "Charles Kennedy had an effective outing.",
+   "duration_s": 2.645
+  },
+  {
+   "utt_id": "p260_263",
+   "path": "data/processed/owners/vctk-p260/held_p260_263.wav",
+   "text": "I am pleased with the result, as it was a possible upset.",
+   "duration_s": 3.227
+  },
+  {
+   "utt_id": "p260_140",
+   "path": "data/processed/owners/vctk-p260/held_p260_140.wav",
+   "text": "The idea is simple.",
+   "duration_s": 1.566
+  },
+  {
+   "utt_id": "p260_307",
+   "path": "data/processed/owners/vctk-p260/held_p260_307.wav",
+   "text": "Work has started.",
+   "duration_s": 1.43
+  },
+  {
+   "utt_id": "p260_202",
+   "path": "data/processed/owners/vctk-p260/held_p260_202.wav",
+   "text": "I am delighted for Simon.",
+   "duration_s": 1.84
+  },
+  {
+   "utt_id": "p260_076",
+   "path": "data/processed/owners/vctk-p260/held_p260_076.wav",
+   "text": "The party is up for it.",
+   "duration_s": 1.667
+  },
+  {
+   "utt_id": "p260_353",
+   "path": "data/processed/owners/vctk-p260/held_p260_353.wav",
+   "text": "Eight months later, he was dead.",
+   "duration_s": 2.251
+  },
+  {
+   "utt_id": "p260_240",
+   "path": "data/processed/owners/vctk-p260/held_p260_240.wav",
+   "text": "It was a kind of contempt.",
+   "duration_s": 2.152
+  },
+  {
+   "utt_id": "p260_310",
+   "path": "data/processed/owners/vctk-p260/held_p260_310.wav",
+   "text": "You should be.",
+   "duration_s": 1.338
+  },
+  {
+   "utt_id": "p260_350",
+   "path": "data/processed/owners/vctk-p260/held_p260_350.wav",
+   "text": "A formal announcement is expected this morning at a news conference.",
+   "duration_s": 3.205
+  },
+  {
+   "utt_id": "p260_138",
+   "path": "data/processed/owners/vctk-p260/held_p260_138.wav",
+   "text": "It's hard to make these decisions at my age.",
+   "duration_s": 2.535
+  },
+  {
+   "utt_id": "p260_175",
+   "path": "data/processed/owners/vctk-p260/held_p260_175.wav",
+   "text": "Everyone can be bought.",
+   "duration_s": 1.752
+  },
+  {
+   "utt_id": "p260_280",
+   "path": "data/processed/owners/vctk-p260/held_p260_280.wav",
+   "text": "This time, for Rangers, it is certainly the latter.",
+   "duration_s": 3.752
+  },
+  {
+   "utt_id": "p260_011",
+   "path": "data/processed/owners/vctk-p260/held_p260_011.wav",
+   "text": "When a man looks for something beyond his reach, his friends say he is looking for the pot of gold at the end of the rainbow.",
+   "duration_s": 5.404
+  },
+  {
+   "utt_id": "p260_123",
+   "path": "data/processed/owners/vctk-p260/held_p260_123.wav",
+   "text": "There were no grounds for his action.",
+   "duration_s": 2.244
+  },
+  {
+   "utt_id": "p260_105",
+   "path": "data/processed/owners/vctk-p260/held_p260_105.wav",
+   "text": "Oil embargo endorsed.",
+   "duration_s": 1.98
+  },
+  {
+   "utt_id": "p260_199",
+   "path": "data/processed/owners/vctk-p260/held_p260_199.wav",
+   "text": "After that time, the market itself will set the prices.",
+   "duration_s": 3.131
+  },
+  {
+   "utt_id": "p260_251",
+   "path": "data/processed/owners/vctk-p260/held_p260_251.wav",
+   "text": "Chelsea was a great club.",
+   "duration_s": 1.822
+  },
+  {
+   "utt_id": "p260_311",
+   "path": "data/processed/owners/vctk-p260/held_p260_311.wav",
+   "text": "The minister is the engineer.",
+   "duration_s": 2.102
+  },
+  {
+   "utt_id": "p260_096",
+   "path": "data/processed/owners/vctk-p260/held_p260_096.wav",
+   "text": "We have always maintained that we would never abandon Scottish football.",
+   "duration_s": 3.803
+  },
+  {
+   "utt_id": "p260_098",
+   "path": "data/processed/owners/vctk-p260/held_p260_098.wav",
+   "text": "It is a love affair.",
+   "duration_s": 1.758
+  },
+  {
+   "utt_id": "p260_258",
+   "path": "data/processed/owners/vctk-p260/held_p260_258.wav",
+   "text": "There's not much money in cycling.",
+   "duration_s": 1.859
+  },
+  {
+   "utt_id": "p260_163",
+   "path": "data/processed/owners/vctk-p260/held_p260_163.wav",
+   "text": "Seven people were later detained by police.",
+   "duration_s": 2.718
+  },
+  {
+   "utt_id": "p260_017",
+   "path": "data/processed/owners/vctk-p260/held_p260_017.wav",
+   "text": "Others have tried to explain the phenomenon physically.",
+   "duration_s": 2.753
+  },
+  {
+   "utt_id": "p260_335",
+   "path": "data/processed/owners/vctk-p260/held_p260_335.wav",
+   "text": "On Thursday, Mr Blair will address the Institute of Public Policy Research.",
+   "duration_s": 4.765
+  },
+  {
+   "utt_id": "p260_184",
+   "path": "data/processed/owners/vctk-p260/held_p260_184.wav",
+   "text": "I think the Commission has been very, very slow to react.",
+   "duration_s": 3.385
+  },
+  {
+   "utt_id": "p260_219",
+   "path": "data/processed/owners/vctk-p260/held_p260_219.wav",
+   "text": "I didn't play too well in the third quarter.",
+   "duration_s": 2.437
+  },
+  {
+   "utt_id": "p260_034",
+   "path": "data/processed/owners/vctk-p260/held_p260_034.wav",
+   "text": "Mr Ferguson became a minister after seven years as a journalist.",
+   "duration_s": 3.918
+  },
+  {
+   "utt_id": "p260_145",
+   "path": "data/processed/owners/vctk-p260/held_p260_145.wav",
+   "text": "So I got a blood test.",
+   "duration_s": 2.038
+  },
+  {
+   "utt_id": "p260_023",
+   "path": "data/processed/owners/vctk-p260/held_p260_023.wav",
+   "text": "If the red of the second bow falls upon the green of the first, the result is to give a bow with an abnormally wide yellow band, since red and green light when mixed form yellow.",
+   "duration_s": 9.78
+  },
+  {
+   "utt_id": "p260_218",
+   "path": "data/processed/owners/vctk-p260/held_p260_218.wav",
+   "text": "It's not before time.",
+   "duration_s": 1.636
+  },
+  {
+   "utt_id": "p260_340",
+   "path": "data/processed/owners/vctk-p260/held_p260_340.wav",
+   "text": "In addition, certain areas are closed at certain times.",
+   "duration_s": 3.674
+  },
+  {
+   "utt_id": "p260_083",
+   "path": "data/processed/owners/vctk-p260/held_p260_083.wav",
+   "text": "By then, he was walking on water.",
+   "duration_s": 2.438
+  },
+  {
+   "utt_id": "p260_248",
+   "path": "data/processed/owners/vctk-p260/held_p260_248.wav",
+   "text": "He was my big brother, my father, my grandfather.",
+   "duration_s": 3.325
+  },
+  {
+   "utt_id": "p260_313",
+   "path": "data/processed/owners/vctk-p260/held_p260_313.wav",
+   "text": "We want to play at the worlds.",
+   "duration_s": 1.904
+  },
+  {
+   "utt_id": "p260_142",
+   "path": "data/processed/owners/vctk-p260/held_p260_142.wav",
+   "text": "He sets the nature of his Parliament in a simple, realistic context.",
+   "duration_s": 3.85
+  },
+  {
+   "utt_id": "p260_157",
+   "path": "data/processed/owners/vctk-p260/held_p260_157.wav",
+   "text": "He can do no wrong.",
+   "duration_s": 1.623
+  },
+  {
+   "utt_id": "p260_345",
+   "path": "data/processed/owners/vctk-p260/held_p260_345.wav",
+   "text": "I've got no secret.",
+   "duration_s": 1.445
+  },
+  {
+   "utt_id": "p260_282",
+   "path": "data/processed/owners/vctk-p260/held_p260_282.wav",
+   "text": "He will address the nation this evening.",
+   "duration_s": 2.178
+  },
+  {
+   "utt_id": "p260_007",
+   "path": "data/processed/owners/vctk-p260/held_p260_007.wav",
+   "text": "The rainbow is a division of white light into many beautiful colors.",
+   "duration_s": 3.661
+  },
+  {
+   "utt_id": "p260_063",
+   "path": "data/processed/owners/vctk-p260/held_p260_063.wav",
+   "text": "They are real.",
+   "duration_s": 1.215
+  },
+  {
+   "utt_id": "p260_200",
+   "path": "data/processed/owners/vctk-p260/held_p260_200.wav",
+   "text": "There was an e-mail.",
+   "duration_s": 1.704
+  },
+  {
+   "utt_id": "p260_232",
+   "path": "data/processed/owners/vctk-p260/held_p260_232.wav",
+   "text": "The Home Office would not release any further details about the group.",
+   "duration_s": 3.321
+  }
+ ]
+}

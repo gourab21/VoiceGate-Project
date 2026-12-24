@@ -1,0 +1,160 @@
+{
+ "aasist": {
+  "date": "2026-12-01",
+  "licence": "mit",
+  "path": "models/cm/aasist",
+  "present": true,
+  "repo": "https://github.com/clovaai/aasist.git",
+  "revision": "a04c9863f63d44471dde8a6abcb3b082b07cd1d1",
+  "size_bytes": 1282529
+ },
+ "asr": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "mit",
+  "path": "models/asr/faster-whisper-large-v3-turbo",
+  "present": true,
+  "repo": "deepdml/faster-whisper-large-v3-turbo-ct2",
+  "revision": "4df90f75321148c3a29a9e2351b7ddf8f5b115a8",
+  "size_bytes": 1621669956
+ },
+ "cosyvoice2": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "apache-2.0",
+  "path": "models/tts/cosyvoice2",
+  "present": true,
+  "repo": "FunAudioLLM/CosyVoice2-0.5B",
+  "revision": "eec1ae6c79877dbd9379285cf8789c9e0879293d",
+  "size_bytes": 4856505002
+ },
+ "ecapa": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "apache-2.0",
+  "path": "models/asv/ecapa",
+  "present": true,
+  "repo": "speechbrain/spkrec-ecapa-voxceleb",
+  "revision": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
+  "size_bytes": 89133738
+ },
+ "f5": {
+  "allow_patterns": [
+   "F5TTS_v1_Base/*"
+  ],
+  "date": "2026-12-01",
+  "licence": "cc-by-nc-4.0 (weights)",
+  "path": "models/tts/f5",
+  "present": true,
+  "repo": "SWivid/F5-TTS",
+  "revision": "84e5a410d9cead4de2f847e7c9369a6440bdfaca",
+  "size_bytes": 1348449561
+ },
+ "heldout": {
+  "allow_patterns": null,
+  "date": "2026-12-10",
+  "licence": "MIT",
+  "path": "models/tts/heldout",
+  "present": false,
+  "removed": true,
+  "repo": "ResembleAI/chatterbox",
+  "revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+  "size_bytes": null
+ },
+ "kokoro": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "apache-2.0",
+  "path": "models/agent_tts/kokoro",
+  "present": true,
+  "repo": "hexgrad/Kokoro-82M",
+  "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "size_bytes": 363323757
+ },
+ "llm_32b": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "apache-2.0",
+  "path": "models/llm/qwen3-32b-awq",
+  "present": false,
+  "removed": true,
+  "repo": "Qwen/Qwen3-32B-AWQ",
+  "revision": "0499c3ac83fdef8810b907a23894ba91e95eddd8",
+  "size_bytes": 19341525559
+ },
+ "llm_7b": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "apache-2.0",
+  "path": "models/llm/qwen2.5-7b-awq",
+  "present": false,
+  "removed": true,
+  "repo": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+  "revision": "b25037543e9394b818fdfca67ab2a00ecc7dd641",
+  "size_bytes": 5582400357
+ },
+ "llm_main": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "apache-2.0",
+  "path": "models/llm/qwen3-30b-a3b-awq",
+  "present": true,
+  "repo": "stelterlab/Qwen3-30B-A3B-Instruct-2507-AWQ",
+  "revision": "d1a5d0d183a72483152c37ebdb88d4a015a3c8ea",
+  "size_bytes": 16714389421
+ },
+ "omni": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "apache-2.0 (HF card says 'other'; verify)",
+  "path": "models/llm/qwen2.5-omni-7b",
+  "present": false,
+  "removed": "2026-12-01 after smoke test; re-fetch with scripts/download_models.py omni",
+  "repo": "Qwen/Qwen2.5-Omni-7B",
+  "revision": "ae9e1690543ffd5c0221dc27f79834d0294cba00",
+  "size_bytes": 22379297323
+ },
+ "vocos": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "mit",
+  "path": "models/tts/vocos",
+  "present": true,
+  "repo": "charactr/vocos-mel-24khz",
+  "revision": "0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21",
+  "size_bytes": 54369759
+ },
+ "wavlm_sv": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "mit (verify: no licence field on HF)",
+  "path": "models/asv/wavlm-sv",
+  "present": true,
+  "repo": "microsoft/wavlm-base-plus-sv",
+  "revision": "feb593a6c23c1cc3d9510425c29b0a14d2b07b1e",
+  "size_bytes": 404611134
+ },
+ "xlsr": {
+  "allow_patterns": [
+   "*.json",
+   "pytorch_model.bin"
+  ],
+  "date": "2026-12-01",
+  "licence": "apache-2.0",
+  "path": "models/cm/xlsr-300m",
+  "present": true,
+  "repo": "facebook/wav2vec2-xls-r-300m",
+  "revision": "1a640f32ac3e39899438a2931f9924c02f080a54",
+  "size_bytes": 1269738936
+ },
+ "xtts": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "CPML (non-commercial)",
+  "path": "models/tts/coqui/xtts_v2",
+  "present": true,
+  "repo": "coqui/XTTS-v2",
+  "revision": "6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+  "size_bytes": 2089347238
+ }
+}

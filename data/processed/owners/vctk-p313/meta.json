@@ -1,0 +1,423 @@
+{
+ "owner_id": "vctk-p313",
+ "corpus": "vctk",
+ "speaker_id": "p313",
+ "split": "dev",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p313/enroll_gate.wav",
+   "text": "We didn't get the supply to the forwards. I enjoy the creative process. We act because we must. It will be about commitment, not compliance. Any error is severely punished. I was chosen to do this. Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob. This process of attrition is expected to continue.",
+   "source_utts": [
+    "p313_118",
+    "p313_379",
+    "p313_116",
+    "p313_149",
+    "p313_178",
+    "p313_063",
+    "p313_003",
+    "p313_086"
+   ],
+   "duration_s": 28.438
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p313/ref_3.wav",
+   "text": "The picture is the same across Scotland.",
+   "source_utts": [
+    "p313_341"
+   ],
+   "duration_s": 2.792
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p313/ref_10.wav",
+   "text": "I was an athlete. Well, you can have a tree. He's very, very lucky to be alive. It's funny how it comes and goes.",
+   "source_utts": [
+    "p313_239",
+    "p313_361",
+    "p313_219",
+    "p313_284"
+   ],
+   "duration_s": 9.568
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p313/ref_30.wav",
+   "text": "Everyone's too upset to comment. The reason is partly because of tradition. He says it often enough. I find this ongoing debate is demeaning. Agents and coaches must be paid. Glasgow, however, did not get a mention. The referee had a shocking game. He did his best, but it wasn't good enough. So, it took me back to boarding school. It's always the same, isn't it? So she told him.",
+   "source_utts": [
+    "p313_331",
+    "p313_256",
+    "p313_398",
+    "p313_309",
+    "p313_164",
+    "p313_153",
+    "p313_324",
+    "p313_217",
+    "p313_267",
+    "p313_383",
+    "p313_205"
+   ],
+   "duration_s": 29.844
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p313_075",
+   "path": "data/processed/owners/vctk-p313/held_p313_075.wav",
+   "text": "I'm so worried about the roads.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p313_355",
+   "path": "data/processed/owners/vctk-p313/held_p313_355.wav",
+   "text": "Next league matches, Motherwell - Dundee United.",
+   "duration_s": 3.72
+  },
+  {
+   "utt_id": "p313_065",
+   "path": "data/processed/owners/vctk-p313/held_p313_065.wav",
+   "text": "The house was so well alight.",
+   "duration_s": 3.112
+  },
+  {
+   "utt_id": "p313_197",
+   "path": "data/processed/owners/vctk-p313/held_p313_197.wav",
+   "text": "They should feel ashamed.",
+   "duration_s": 2.088
+  },
+  {
+   "utt_id": "p313_089",
+   "path": "data/processed/owners/vctk-p313/held_p313_089.wav",
+   "text": "This gives us a lot of practice.",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p313_396",
+   "path": "data/processed/owners/vctk-p313/held_p313_396.wav",
+   "text": "Of course, it is a tough assignment.",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p313_300",
+   "path": "data/processed/owners/vctk-p313/held_p313_300.wav",
+   "text": "So what's the shape, and what's the detail?",
+   "duration_s": 2.952
+  },
+  {
+   "utt_id": "p313_109",
+   "path": "data/processed/owners/vctk-p313/held_p313_109.wav",
+   "text": "Nothing is being offered in exchange.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p313_407",
+   "path": "data/processed/owners/vctk-p313/held_p313_407.wav",
+   "text": "As, indeed, they would be.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p313_196",
+   "path": "data/processed/owners/vctk-p313/held_p313_196.wav",
+   "text": "After that, though, we're still waiting to see.",
+   "duration_s": 2.862
+  },
+  {
+   "utt_id": "p313_392",
+   "path": "data/processed/owners/vctk-p313/held_p313_392.wav",
+   "text": "We also enjoyed a lot of support.",
+   "duration_s": 2.617
+  },
+  {
+   "utt_id": "p313_022",
+   "path": "data/processed/owners/vctk-p313/held_p313_022.wav",
+   "text": "The actual primary rainbow observed is said to be the effect of a super-imposition of a number of bows.",
+   "duration_s": 6.344
+  },
+  {
+   "utt_id": "p313_136",
+   "path": "data/processed/owners/vctk-p313/held_p313_136.wav",
+   "text": "This week is a perfect example.",
+   "duration_s": 2.824
+  },
+  {
+   "utt_id": "p313_342",
+   "path": "data/processed/owners/vctk-p313/held_p313_342.wav",
+   "text": "When it comes down to it, this is a job.",
+   "duration_s": 2.391
+  },
+  {
+   "utt_id": "p313_242",
+   "path": "data/processed/owners/vctk-p313/held_p313_242.wav",
+   "text": "I tried to push him away.",
+   "duration_s": 2.088
+  },
+  {
+   "utt_id": "p313_010",
+   "path": "data/processed/owners/vctk-p313/held_p313_010.wav",
+   "text": "People look, but no one ever finds it.",
+   "duration_s": 3.112
+  },
+  {
+   "utt_id": "p313_013",
+   "path": "data/processed/owners/vctk-p313/held_p313_013.wav",
+   "text": "Some have accepted it as a miracle without physical explanation.",
+   "duration_s": 4.392
+  },
+  {
+   "utt_id": "p313_135",
+   "path": "data/processed/owners/vctk-p313/held_p313_135.wav",
+   "text": "I mean it happens.",
+   "duration_s": 1.992
+  },
+  {
+   "utt_id": "p313_418",
+   "path": "data/processed/owners/vctk-p313/held_p313_418.wav",
+   "text": "Would they work together again?",
+   "duration_s": 1.962
+  },
+  {
+   "utt_id": "p313_035",
+   "path": "data/processed/owners/vctk-p313/held_p313_035.wav",
+   "text": "We are doing very well as we are.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p313_146",
+   "path": "data/processed/owners/vctk-p313/held_p313_146.wav",
+   "text": "But the championship is not over yet.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p313_370",
+   "path": "data/processed/owners/vctk-p313/held_p313_370.wav",
+   "text": "The hearing was fair.",
+   "duration_s": 1.864
+  },
+  {
+   "utt_id": "p313_400",
+   "path": "data/processed/owners/vctk-p313/held_p313_400.wav",
+   "text": "His primary residence is Scotland.",
+   "duration_s": 3.112
+  },
+  {
+   "utt_id": "p313_040",
+   "path": "data/processed/owners/vctk-p313/held_p313_040.wav",
+   "text": "They hit me in the head.",
+   "duration_s": 1.96
+  },
+  {
+   "utt_id": "p313_007",
+   "path": "data/processed/owners/vctk-p313/held_p313_007.wav",
+   "text": "The rainbow is a division of white light into many beautiful colors.",
+   "duration_s": 4.776
+  },
+  {
+   "utt_id": "p313_240",
+   "path": "data/processed/owners/vctk-p313/held_p313_240.wav",
+   "text": "Life was like a timetable.",
+   "duration_s": 2.484
+  },
+  {
+   "utt_id": "p313_195",
+   "path": "data/processed/owners/vctk-p313/held_p313_195.wav",
+   "text": "They believed it worked.",
+   "duration_s": 1.928
+  },
+  {
+   "utt_id": "p313_064",
+   "path": "data/processed/owners/vctk-p313/held_p313_064.wav",
+   "text": "I learned a lot from that.",
+   "duration_s": 2.184
+  },
+  {
+   "utt_id": "p313_194",
+   "path": "data/processed/owners/vctk-p313/held_p313_194.wav",
+   "text": "That will depend on the outcome of inquiries.",
+   "duration_s": 2.88
+  },
+  {
+   "utt_id": "p313_166",
+   "path": "data/processed/owners/vctk-p313/held_p313_166.wav",
+   "text": "Obviously, a lot has changed for me since then.",
+   "duration_s": 3.08
+  },
+  {
+   "utt_id": "p313_138",
+   "path": "data/processed/owners/vctk-p313/held_p313_138.wav",
+   "text": "Receiving this medal is an honour.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p313_032",
+   "path": "data/processed/owners/vctk-p313/held_p313_032.wav",
+   "text": "It was important to win the singles.",
+   "duration_s": 2.664
+  },
+  {
+   "utt_id": "p313_391",
+   "path": "data/processed/owners/vctk-p313/held_p313_391.wav",
+   "text": "There are a number of possible outcomes.",
+   "duration_s": 2.621
+  },
+  {
+   "utt_id": "p313_325",
+   "path": "data/processed/owners/vctk-p313/held_p313_325.wav",
+   "text": "Players are fighting to stay in the team.",
+   "duration_s": 2.664
+  },
+  {
+   "utt_id": "p313_328",
+   "path": "data/processed/owners/vctk-p313/held_p313_328.wav",
+   "text": "It went on to become an annual event.",
+   "duration_s": 2.664
+  },
+  {
+   "utt_id": "p313_345",
+   "path": "data/processed/owners/vctk-p313/held_p313_345.wav",
+   "text": "Staff have been informed.",
+   "duration_s": 2.12
+  },
+  {
+   "utt_id": "p313_129",
+   "path": "data/processed/owners/vctk-p313/held_p313_129.wav",
+   "text": "Raymond was always on the outside.",
+   "duration_s": 2.76
+  },
+  {
+   "utt_id": "p313_346",
+   "path": "data/processed/owners/vctk-p313/held_p313_346.wav",
+   "text": "My heart is not so sure.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p313_308",
+   "path": "data/processed/owners/vctk-p313/held_p313_308.wav",
+   "text": "It was a simple question.",
+   "duration_s": 2.056
+  },
+  {
+   "utt_id": "p313_376",
+   "path": "data/processed/owners/vctk-p313/held_p313_376.wav",
+   "text": "She died at her home.",
+   "duration_s": 1.992
+  },
+  {
+   "utt_id": "p313_144",
+   "path": "data/processed/owners/vctk-p313/held_p313_144.wav",
+   "text": "They played it like a cup final.",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p313_413",
+   "path": "data/processed/owners/vctk-p313/held_p313_413.wav",
+   "text": "Her grand-daughter was uninjured.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p313_344",
+   "path": "data/processed/owners/vctk-p313/held_p313_344.wav",
+   "text": "It's a question of perception.",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p313_006",
+   "path": "data/processed/owners/vctk-p313/held_p313_006.wav",
+   "text": "When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.",
+   "duration_s": 5.992
+  },
+  {
+   "utt_id": "p313_388",
+   "path": "data/processed/owners/vctk-p313/held_p313_388.wav",
+   "text": "I was released after six days.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p313_198",
+   "path": "data/processed/owners/vctk-p313/held_p313_198.wav",
+   "text": "This is a really serious issue.",
+   "duration_s": 2.209
+  },
+  {
+   "utt_id": "p313_018",
+   "path": "data/processed/owners/vctk-p313/held_p313_018.wav",
+   "text": "Aristotle thought the rainbow was caused by reflection of the sun's rays by the rain.",
+   "duration_s": 4.84
+  },
+  {
+   "utt_id": "p313_141",
+   "path": "data/processed/owners/vctk-p313/held_p313_141.wav",
+   "text": "That sort of thing is long gone.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p313_125",
+   "path": "data/processed/owners/vctk-p313/held_p313_125.wav",
+   "text": "I was a spectator, that is as far as it goes.",
+   "duration_s": 3.082
+  },
+  {
+   "utt_id": "p313_185",
+   "path": "data/processed/owners/vctk-p313/held_p313_185.wav",
+   "text": "The United Nations must act.",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p313_307",
+   "path": "data/processed/owners/vctk-p313/held_p313_307.wav",
+   "text": "I never had any confidence in it afterwards.",
+   "duration_s": 3.048
+  },
+  {
+   "utt_id": "p313_087",
+   "path": "data/processed/owners/vctk-p313/held_p313_087.wav",
+   "text": "Dunfermline deserved a goal for their hard work.",
+   "duration_s": 3.336
+  },
+  {
+   "utt_id": "p313_161",
+   "path": "data/processed/owners/vctk-p313/held_p313_161.wav",
+   "text": "I can make one further announcement.",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "p313_206",
+   "path": "data/processed/owners/vctk-p313/held_p313_206.wav",
+   "text": "A contractor was due to be appointed yesterday.",
+   "duration_s": 3.176
+  },
+  {
+   "utt_id": "p313_282",
+   "path": "data/processed/owners/vctk-p313/held_p313_282.wav",
+   "text": "I'm confident we can do that.",
+   "duration_s": 2.116
+  },
+  {
+   "utt_id": "p313_059",
+   "path": "data/processed/owners/vctk-p313/held_p313_059.wav",
+   "text": "It's back to how it used to be.",
+   "duration_s": 2.504
+  },
+  {
+   "utt_id": "p313_168",
+   "path": "data/processed/owners/vctk-p313/held_p313_168.wav",
+   "text": "This one is a special case.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p313_264",
+   "path": "data/processed/owners/vctk-p313/held_p313_264.wav",
+   "text": "We are playing them at their own game.",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "p313_114",
+   "path": "data/processed/owners/vctk-p313/held_p313_114.wav",
+   "text": "I was very fortunate.",
+   "duration_s": 2.152
+  },
+  {
+   "utt_id": "p313_310",
+   "path": "data/processed/owners/vctk-p313/held_p313_310.wav",
+   "text": "And we've beaten them before.",
+   "duration_s": 2.024
+  }
+ ]
+}

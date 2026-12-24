@@ -1,0 +1,42 @@
+{
+ "llm_main": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "apache-2.0",
+  "path": "models/llm/qwen3-30b-a3b-awq",
+  "present": true,
+  "repo": "stelterlab/Qwen3-30B-A3B-Instruct-2507-AWQ",
+  "revision": "d1a5d0d183a72483152c37ebdb88d4a015a3c8ea",
+  "size_bytes": 16714389421
+ },
+ "asr": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "mit",
+  "path": "models/asr/faster-whisper-large-v3-turbo",
+  "present": true,
+  "repo": "deepdml/faster-whisper-large-v3-turbo-ct2",
+  "revision": "4df90f75321148c3a29a9e2351b7ddf8f5b115a8",
+  "size_bytes": 1621669956
+ },
+ "ecapa": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "apache-2.0",
+  "path": "models/asv/ecapa",
+  "present": true,
+  "repo": "speechbrain/spkrec-ecapa-voxceleb",
+  "revision": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
+  "size_bytes": 89133738
+ },
+ "kokoro": {
+  "allow_patterns": null,
+  "date": "2026-12-01",
+  "licence": "apache-2.0",
+  "path": "models/agent_tts/kokoro",
+  "present": true,
+  "repo": "hexgrad/Kokoro-82M",
+  "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "size_bytes": 363323757
+ }
+}

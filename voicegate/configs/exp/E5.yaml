@@ -1,0 +1,5 @@
+experiment: E5
+split: test
+plan_run: E2_20261204-161542
+seed: 0
+cutoffs: [0.75, 1.0, 1.25, 1.5, 2.0, 3.0, 5.0]

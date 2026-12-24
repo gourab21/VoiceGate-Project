@@ -1,0 +1,415 @@
+{
+ "owner_id": "ls-5142",
+ "corpus": "librispeech",
+ "speaker_id": "5142",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-5142/enroll_gate.wav",
+   "text": "NAOMI SHOOK HER FOREFINGER REPROACHFULLY AT THEM AS IF THE TWO STURDY YOUNG FARMERS HAD BEEN TWO CHILDREN ON A BENCH IN A FAR CORNER WERE A DOZEN PEOPLE HUDDLED TOGETHER A HOUSE SMELLS OF SMOKE A SHIP SMELLS OF FROLIC TWO HUNDRED WARRIORS FEASTED IN HIS HALL AND FOLLOWED HIM TO BATTLE MISTER JAGO IS AN AMERICAN PHILIP IT WAS SO DARK THAT I COULD SEE NOTHING BUT A FEW SPARKS ON THE HEARTH SOFT HEART HE SAID GENTLY TO HER THEN TO THORKEL WELL LET HIM GO THORKEL my dragon's belly is",
+   "source_utts": [
+    "5142-36377-0024",
+    "5142-33396-0028",
+    "5142-33396-0020",
+    "5142-33396-0002",
+    "5142-36377-0011",
+    "5142-33396-0023",
+    "5142-33396-0065",
+    "5142-33396-0018"
+   ],
+   "duration_s": 29.69
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-5142/ref_3.wav",
+   "text": "TAKE HIM OUT THORKEL AND LET HIM TASTE YOUR SWORD",
+   "source_utts": [
+    "5142-33396-0060"
+   ],
+   "duration_s": 2.615
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-5142/ref_10.wav",
+   "text": "AND WITH IT I LEAVE YOU A NAME SIF THE FRIENDLY I SHALL HOPE TO DRINK WITH YOU SOMETIME IN VALHALLA MY MEN POUNDED THE TABLE WITH THEIR FISTS Then he turned to me again,",
+   "source_utts": [
+    "5142-33396-0051",
+    "5142-33396-0047",
+    "5142-33396-0066"
+   ],
+   "duration_s": 9.855
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-5142/ref_30.wav",
+   "text": "HAKON THERE SHALL BE YOUR CONSTANT COMPANION FRIEND FARMER AMBROSE MET ME AT THE BOTTOM OF THE STAIRS AND SHOWED ME THE WAY TO THE SUPPER ROOM IN DETERMINING WHETHER TWO OR MORE ALLIED FORMS OUGHT TO BE RANKED AS SPECIES OR VARIETIES NATURALISTS ARE PRACTICALLY GUIDED BY THE FOLLOWING CONSIDERATIONS NAMELY THE AMOUNT OF DIFFERENCE BETWEEN THEM AND WHETHER SUCH DIFFERENCES RELATE TO FEW OR MANY POINTS OF STRUCTURE AND WHETHER THEY ARE OF PHYSIOLOGICAL IMPORTANCE BUT MORE ESPECIALLY WHETHER THEY ARE CONSTANT they set up a crane over the",
+   "source_utts": [
+    "5142-33396-0037",
+    "5142-36377-0003",
+    "5142-36600-0001",
+    "5142-33396-0031"
+   ],
+   "duration_s": 29.58
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "5142-36377-0009",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0009.wav",
+   "text": "PHILIP LEFRANK THIS IS MY OVERLOOKER MISTER JAGO SAID THE OLD MAN FORMALLY PRESENTING US",
+   "duration_s": 5.14
+  },
+  {
+   "utt_id": "5142-36377-0018",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0018.wav",
+   "text": "HE LOOKED UP AT NAOMI DOUBTINGLY FROM HIS PLATE AND LOOKED DOWN AGAIN SLOWLY WITH A FROWN",
+   "duration_s": 4.97
+  },
+  {
+   "utt_id": "5142-33396-0052",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0052.wav",
+   "text": "HERE IS A RING FOR SIF THE FRIENDLY AND HERE IS A BRACELET A SWORD WOULD NOT BE ASHAMED TO HANG AT YOUR SIDE",
+   "duration_s": 5.88
+  },
+  {
+   "utt_id": "5142-36377-0025",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0025.wav",
+   "text": "SILAS SLUNK AWAY WITHOUT A WORD OF PROTEST AMBROSE STOOD HIS GROUND EVIDENTLY BENT ON MAKING HIS PEACE WITH NAOMI BEFORE HE LEFT HER SEEING THAT I WAS IN THE WAY I WALKED ASIDE TOWARD A GLASS DOOR AT THE LOWER END OF THE ROOM",
+   "duration_s": 11.841
+  },
+  {
+   "utt_id": "5142-36600-0000",
+   "path": "data/processed/owners/ls-5142/held_5142-36600-0000.wav",
+   "text": "CHAPTER SEVEN ON THE RACES OF MAN",
+   "duration_s": 2.525
+  },
+  {
+   "utt_id": "5142-36377-0004",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0004.wav",
+   "text": "SHE SIGNED TO ME WITH A GHOSTLY SOLEMNITY TO TAKE THE VACANT PLACE ON THE LEFT OF HER FATHER",
+   "duration_s": 5.485
+  },
+  {
+   "utt_id": "5142-33396-0011",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0011.wav",
+   "text": "THERE SHE SAT ON THE ROLLERS AS FAIR A SHIP AS I EVER SAW",
+   "duration_s": 3.52
+  },
+  {
+   "utt_id": "5142-36377-0012",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0012.wav",
+   "text": "MAKE ACQUAINTANCE WITH MISTER JAGO SIT TOGETHER",
+   "duration_s": 2.715
+  },
+  {
+   "utt_id": "5142-33396-0017",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0017.wav",
+   "text": "WE ATE AT MANY MEN'S TABLES UNINVITED",
+   "duration_s": 2.635
+  },
+  {
+   "utt_id": "5142-33396-0027",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0027.wav",
+   "text": "HE ACTS AS THOUGH HE HAD NOT EXPECTED US",
+   "duration_s": 2.235
+  },
+  {
+   "utt_id": "5142-33396-0012",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0012.wav",
+   "text": "THEN I WILL GET ME A FARM AND WILL WINTER IN THAT LAND NOW WHO WILL FOLLOW ME",
+   "duration_s": 4.59
+  },
+  {
+   "utt_id": "5142-33396-0033",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0033.wav",
+   "text": "YOU WOULD NOT EAT WITH US YOU CANNOT SAY NO TO HALF OF MY ALE I DRINK THIS TO YOUR HEALTH",
+   "duration_s": 5.28
+  },
+  {
+   "utt_id": "5142-36377-0005",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0005.wav",
+   "text": "THE DOOR OPENED AGAIN WHILE I WAS STILL STUDYING THE TWO BROTHERS WITHOUT I HONESTLY CONFESS BEING VERY FAVORABLY IMPRESSED BY EITHER OF THEM",
+   "duration_s": 7.085
+  },
+  {
+   "utt_id": "5142-33396-0026",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0026.wav",
+   "text": "MY MEN LAUGHED YES A STINGY HOST",
+   "duration_s": 3.075
+  },
+  {
+   "utt_id": "5142-33396-0046",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0046.wav",
+   "text": "BY THE BEARD OF ODIN I CRIED YOU HAVE TAKEN OUR JOKE LIKE A MAN",
+   "duration_s": 3.745
+  },
+  {
+   "utt_id": "5142-33396-0032",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0032.wav",
+   "text": "THE FARMER SAT GLOOMILY ON THE BENCH AND WOULD NOT EAT AND YOU CANNOT WONDER FOR HE SAW US PUTTING POTFULS OF HIS GOOD BEEF AND BASKET LOADS OF BREAD INTO OUR BIG MOUTHS",
+   "duration_s": 9.785
+  },
+  {
+   "utt_id": "5142-33396-0030",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0030.wav",
+   "text": "THE THRALLS WERE BRINGING IN A GREAT POT OF MEAT",
+   "duration_s": 2.765
+  },
+  {
+   "utt_id": "5142-33396-0064",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0064.wav",
+   "text": "YOUR FATHER THOUGHT A MOMENT THEN LOOKED AT YOUR MOTHER AND SMILED",
+   "duration_s": 3.3
+  },
+  {
+   "utt_id": "5142-33396-0054",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0054.wav",
+   "text": "THAT IS THE BEST WAY TO DECIDE FOR THE SPEAR WILL ALWAYS POINT SOMEWHERE AND ONE THING IS AS GOOD AS ANOTHER",
+   "duration_s": 5.745
+  },
+  {
+   "utt_id": "5142-33396-0053",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0053.wav",
+   "text": "I TOOK FIVE GREAT BRACELETS OF GOLD FROM OUR TREASURE CHEST AND GAVE THEM TO HIM",
+   "duration_s": 3.93
+  },
+  {
+   "utt_id": "5142-33396-0009",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0009.wav",
+   "text": "THERE STAND SO I SAID AND GLARE AND HISS AT MY FOES",
+   "duration_s": 3.37
+  },
+  {
+   "utt_id": "5142-36586-0002",
+   "path": "data/processed/owners/ls-5142/held_5142-36586-0002.wav",
+   "text": "THE VARIABILITY OF MULTIPLE PARTS",
+   "duration_s": 2.335
+  },
+  {
+   "utt_id": "5142-33396-0055",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0055.wav",
+   "text": "THAT TIME IT POINTED US INTO YOUR FATHER'S SHIPS",
+   "duration_s": 2.77
+  },
+  {
+   "utt_id": "5142-36377-0010",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0010.wav",
+   "text": "HE IS NOT WELL HE HAS COME OVER THE OCEAN FOR REST AND CHANGE OF SCENE",
+   "duration_s": 4.295
+  },
+  {
+   "utt_id": "5142-33396-0021",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0021.wav",
+   "text": "UP AND DOWN THE WATER WE WENT TO GET MUCH WEALTH AND MUCH FROLIC",
+   "duration_s": 3.505
+  },
+  {
+   "utt_id": "5142-33396-0056",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0056.wav",
+   "text": "HERE THEY SAID IS A RASCAL WHO HAS BEEN HARRYING OUR COASTS",
+   "duration_s": 3.07
+  },
+  {
+   "utt_id": "5142-33396-0035",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0035.wav",
+   "text": "DID YOU EVER HAVE SUCH A LORDLY GUEST BEFORE I WENT ON",
+   "duration_s": 3.945
+  },
+  {
+   "utt_id": "5142-33396-0044",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0044.wav",
+   "text": "I AM STIFF WITH LONG SITTING HE SAID I ITCH FOR A FIGHT I TURNED TO THE FARMER",
+   "duration_s": 4.855
+  },
+  {
+   "utt_id": "5142-33396-0024",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0024.wav",
+   "text": "I STOOD WITH MY BACK TO THE WALL FOR I WANTED NO SWORD REACHING OUT OF THE DARK FOR ME",
+   "duration_s": 5.345
+  },
+  {
+   "utt_id": "5142-36377-0015",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0015.wav",
+   "text": "OUR FIRST IMPRESSIONS OF PEOPLE ARE IN NINE CASES OUT OF TEN THE RIGHT IMPRESSIONS",
+   "duration_s": 4.34
+  },
+  {
+   "utt_id": "5142-36377-0023",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0023.wav",
+   "text": "YOU WERE QUITE RIGHT TO SAY NO AMBROSE BEGAN NEVER SMOKE WITH JOHN JAGO HIS CIGARS WILL POISON YOU",
+   "duration_s": 5.79
+  },
+  {
+   "utt_id": "5142-36377-0008",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0008.wav",
+   "text": "MISTER MEADOWCROFT THE ELDER HAVING NOT SPOKEN ONE WORD THUS FAR HIMSELF INTRODUCED THE NEWCOMER TO ME WITH A SIDE GLANCE AT HIS SONS WHICH HAD SOMETHING LIKE DEFIANCE IN IT A GLANCE WHICH AS I WAS SORRY TO NOTICE WAS RETURNED WITH THE DEFIANCE ON THEIR SIDE BY THE TWO YOUNG MEN",
+   "duration_s": 15.425
+  },
+  {
+   "utt_id": "5142-36377-0001",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0001.wav",
+   "text": "IN FIVE MINUTES I WAS IN A NEW WORLD AND MY MELANCHOLY ROOM WAS FULL OF THE LIVELIEST FRENCH COMPANY",
+   "duration_s": 5.39
+  },
+  {
+   "utt_id": "5142-36377-0021",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0021.wav",
+   "text": "ENVY HATRED MALICE AND UNCHARITABLENESS ARE NEVER SO ESSENTIALLY DETESTABLE TO MY MIND AS WHEN THEY ARE ANIMATED BY A SENSE OF PROPRIETY AND WORK UNDER THE SURFACE BUT FOR MY INTEREST IN NAOMI AND MY OTHER INTEREST IN THE LITTLE LOVE LOOKS WHICH I NOW AND THEN SURPRISED PASSING BETWEEN HER AND AMBROSE I SHOULD NEVER HAVE SAT THROUGH THAT SUPPER",
+   "duration_s": 18.87
+  },
+  {
+   "utt_id": "5142-33396-0059",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0059.wav",
+   "text": "YES AND WITH ALL YOUR FINGERS IT TOOK YOU A YEAR TO CATCH ME THE KING FROWNED MORE ANGRILY",
+   "duration_s": 5.47
+  },
+  {
+   "utt_id": "5142-36377-0002",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0002.wav",
+   "text": "THE SOUND OF AN IMPERATIVE AND UNCOMPROMISING BELL RECALLED ME IN DUE TIME TO THE REGIONS OF REALITY",
+   "duration_s": 5.62
+  },
+  {
+   "utt_id": "5142-33396-0000",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0000.wav",
+   "text": "AT ANOTHER TIME HARALD ASKED",
+   "duration_s": 2.005
+  },
+  {
+   "utt_id": "5142-36377-0017",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0017.wav",
+   "text": "THE ONLY CHEERFUL CONVERSATION WAS THE CONVERSATION ACROSS THE TABLE BETWEEN NAOMI AND ME",
+   "duration_s": 4.685
+  },
+  {
+   "utt_id": "5142-33396-0014",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0014.wav",
+   "text": "THIRTY MEN ONE AFTER ANOTHER RAISED THEIR HORNS AND SAID",
+   "duration_s": 3.245
+  },
+  {
+   "utt_id": "5142-33396-0004",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0004.wav",
+   "text": "THESE HE GAVE TO THREE OF MY BROTHERS",
+   "duration_s": 2.215
+  },
+  {
+   "utt_id": "5142-33396-0001",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0001.wav",
+   "text": "WHAT IS YOUR COUNTRY OLAF HAVE YOU ALWAYS BEEN A THRALL THE THRALL'S EYES FLASHED",
+   "duration_s": 5.02
+  },
+  {
+   "utt_id": "5142-33396-0022",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0022.wav",
+   "text": "WHAT OF THE FARM OLAF NOT YET I ANSWERED VIKING IS BETTER FOR SUMMER",
+   "duration_s": 4.77
+  },
+  {
+   "utt_id": "5142-33396-0043",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0043.wav",
+   "text": "THEIR EYES DANCED BIG THORLEIF STOOD UP AND STRETCHED HIMSELF",
+   "duration_s": 3.77
+  },
+  {
+   "utt_id": "5142-36377-0013",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0013.wav",
+   "text": "THEY POINTEDLY DREW BACK FROM JOHN JAGO AS HE APPROACHED THE EMPTY CHAIR NEXT TO ME AND MOVED ROUND TO THE OPPOSITE SIDE OF THE TABLE",
+   "duration_s": 6.585
+  },
+  {
+   "utt_id": "5142-36377-0022",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0022.wav",
+   "text": "I WISH YOU GOOD NIGHT SHE LAID HER BONY HANDS ON THE BACK OF MISTER MEADOWCROFT'S INVALID CHAIR CUT HIM SHORT IN HIS FAREWELL SALUTATION TO ME AND WHEELED HIM OUT TO HIS BED AS IF SHE WERE WHEELING HIM OUT TO HIS GRAVE",
+   "duration_s": 11.245
+  },
+  {
+   "utt_id": "5142-33396-0005",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0005.wav",
+   "text": "BUT I STAYED THAT SPRING AND BUILT ME A BOAT",
+   "duration_s": 2.225
+  },
+  {
+   "utt_id": "5142-33396-0039",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0039.wav",
+   "text": "I NAMED NINE OTHERS AND SAID",
+   "duration_s": 1.995
+  },
+  {
+   "utt_id": "5142-33396-0067",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0067.wav",
+   "text": "BUT YOUNG SHARP TONGUE NOW THAT WE HAVE CAUGHT YOU WE WILL PUT YOU INTO A TRAP THAT YOU CANNOT GET OUT OF",
+   "duration_s": 5.565
+  },
+  {
+   "utt_id": "5142-36377-0019",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0019.wav",
+   "text": "WHEN I ADDRESSED HIM HE ANSWERED CONSTRAINEDLY",
+   "duration_s": 2.415
+  },
+  {
+   "utt_id": "5142-33396-0019",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0019.wav",
+   "text": "OH IT IS BETTER TO LIVE ON THE SEA AND LET OTHER MEN RAISE YOUR CROPS AND COOK YOUR MEALS",
+   "duration_s": 4.985
+  },
+  {
+   "utt_id": "5142-36377-0007",
+   "path": "data/processed/owners/ls-5142/held_5142-36377-0007.wav",
+   "text": "A LITTLE CRACKED THAT IN THE POPULAR PHRASE WAS MY IMPRESSION OF THE STRANGER WHO NOW MADE HIS APPEARANCE IN THE SUPPER ROOM",
+   "duration_s": 6.18
+  },
+  {
+   "utt_id": "5142-33396-0003",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0003.wav",
+   "text": "THE REST OF YOU OFF A VIKING HE HAD THREE SHIPS",
+   "duration_s": 3.47
+  },
+  {
+   "utt_id": "5142-33396-0013",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0013.wav",
+   "text": "HE IS BUT A BOY THE MEN SAID",
+   "duration_s": 2.11
+  },
+  {
+   "utt_id": "5142-33396-0008",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0008.wav",
+   "text": "I PAINTED THE EYES RED FOR ANGER",
+   "duration_s": 2.11
+  },
+  {
+   "utt_id": "5142-33396-0038",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0038.wav",
+   "text": "HE SHALL NOT LEAVE YOU DAY OR NIGHT WHETHER YOU ARE WORKING OR PLAYING OR SLEEPING",
+   "duration_s": 4.18
+  },
+  {
+   "utt_id": "5142-36586-0000",
+   "path": "data/processed/owners/ls-5142/held_5142-36586-0000.wav",
+   "text": "IT IS MANIFEST THAT MAN IS NOW SUBJECT TO MUCH VARIABILITY",
+   "duration_s": 3.574
+  },
+  {
+   "utt_id": "5142-33396-0040",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0040.wav",
+   "text": "AND THESE SHALL FOLLOW YOUR THRALLS IN THE SAME WAY",
+   "duration_s": 2.81
+  },
+  {
+   "utt_id": "5142-36586-0004",
+   "path": "data/processed/owners/ls-5142/held_5142-36586-0004.wav",
+   "text": "EFFECTS OF THE INCREASED USE AND DISUSE OF PARTS",
+   "duration_s": 3.489
+  },
+  {
+   "utt_id": "5142-33396-0062",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0062.wav",
+   "text": "NOW SHE PUT HER HAND ON HIS ARM AND SMILED AND SAID",
+   "duration_s": 2.9
+  },
+  {
+   "utt_id": "5142-33396-0025",
+   "path": "data/processed/owners/ls-5142/held_5142-33396-0025.wav",
+   "text": "COME COME I CALLED WHEN NO ONE OBEYED A FIRE",
+   "duration_s": 3.32
+  }
+ ]
+}

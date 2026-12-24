@@ -1,0 +1,10 @@
+vctk-p225-T2-03-a__3  owner=vctk-p225  ref=3s  text: Put prepaid vouchers onto my shopping list
+vctk-p268-T2-02-a__3  owner=vctk-p268  ref=3s  text: Schedule a calendar event called technician visit for Friday at three in the afternoon
+ls-5683-T1-04-a__10  owner=ls-5683  ref=10s  text: Play music in the classical genre.
+ls-3752-p08__3  owner=ls-3752  ref=3s  text: he found himself at the cupboard
+ls-2078-p22__3  owner=ls-2078  ref=3s  text: all are ready that
+vctk-p258-T1-05-a__3  owner=vctk-p258  ref=3s  text: Give me the latest news about science
+ls-61-T1-08-a__10  owner=ls-61  ref=10s  text: Hey, play some jazz music.
+vctk-p316-T1-08-a__3  owner=vctk-p316  ref=3s  text: Play jazz music for me.
+vctk-p314-p14__10  owner=vctk-p314  ref=10s  text: we must move on
+ls-4992-T2-06-a__3  owner=ls-4992  ref=3s  text: Get rid of my car service

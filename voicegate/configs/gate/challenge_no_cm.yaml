@@ -1,0 +1,3 @@
+gate: challenge_no_cm
+description: challenge with ASV and content only (CM features removed from the full fusion)
+drop_features: [cm_cmd, cm_resp]

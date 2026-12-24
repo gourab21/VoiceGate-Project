@@ -1,0 +1,411 @@
+{
+ "owner_id": "ls-251",
+ "corpus": "librispeech",
+ "speaker_id": "251",
+ "split": "dev",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-251/enroll_gate.wav",
+   "text": "NOW IT WAS BURNED AWAY AT BOTH SIDES AND LAY STILL HOT ALONG THE EDGES ON THE FLOOR OF THE BIG OFFICE ROOM IN FRONT ALL DISCARDED PORTIONS OF THE HUMAN BODY STILL REMAIN PART OF IT ATTACHED TO IT BY INTANGIBLE CONNECTIONS I TELL YOU IT IS NOT POISON SHE CRIED WITH A LONG STAINED FINGERNAIL HE MAPPED THE CONSTELLATIONS ON THE MARBLE TILED FLOOR HIS FRIEND'S EYELIDS FLICKERED",
+   "source_utts": [
+    "251-136532-0011",
+    "251-118436-0011",
+    "251-118436-0001",
+    "251-118436-0008",
+    "251-137823-0012"
+   ],
+   "duration_s": 28.845
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-251/ref_3.wav",
+   "text": "SEND MY SOUL CLEAN TO ASURA",
+   "source_utts": [
+    "251-118436-0023"
+   ],
+   "duration_s": 2.77
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-251/ref_10.wav",
+   "text": "THE SLANT OF THE MOON PRESAGED EVIL FOR THE KING OF VENDHYA THE STARS ARE IN TURMOIL THE SERPENT IN THE HOUSE OF THE ELEPHANT For minutes,",
+   "source_utts": [
+    "251-118436-0009",
+    "251-137823-0007"
+   ],
+   "duration_s": 9.975
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-251/ref_30.wav",
+   "text": "ELECTRONIC EQUIPMENT CASCADED FROM THE WALL SHELVES AND A HEAVY DUTY CHAIN HOIST CAME LOOSE FROM ITS OVERHEAD TRACK PLUNGING TO THE FLOOR WITH A TERRIFYING CRASH THE ORGANIZATION OF A SOCIETY OF MARTIAN ARCHAEOLOGY WITH ANTHONY LATTIMER PH D THE LOGICAL CANDIDATE FOR THE CHAIR AN INSTANT LATER IT CRASHED OVER PINNING MARK FABER BENEATH IT THERE WAS THE OLD IMPERIOUS NOTE IN HIS FAILING WHISPER",
+   "source_utts": [
+    "251-137823-0004",
+    "251-136532-0023",
+    "251-137823-0005",
+    "251-118436-0021"
+   ],
+   "duration_s": 29.135
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "251-137823-0009",
+   "path": "data/processed/owners/ls-251/held_251-137823-0009.wav",
+   "text": "TOM'S EYES FOCUSED IN HORROR ON THE WRECKAGE ENVELOPED BY STILL BILLOWING DUST",
+   "duration_s": 5.835
+  },
+  {
+   "utt_id": "251-137823-0018",
+   "path": "data/processed/owners/ls-251/held_251-137823-0018.wav",
+   "text": "WITHIN MINUTES TOM WAS IN CHARGE OF CLEARING AWAY RUBBLE AND EXTRICATING ANYONE WHO MIGHT BE TRAPPED INSIDE THE BUILDINGS",
+   "duration_s": 7.505
+  },
+  {
+   "utt_id": "251-136532-0021",
+   "path": "data/processed/owners/ls-251/held_251-136532-0021.wav",
+   "text": "SO I BELIEVE I SHALL GO BACK AT LEAST FOR A WHILE AND SEE WHAT I CAN DO",
+   "duration_s": 6.516
+  },
+  {
+   "utt_id": "251-137823-0020",
+   "path": "data/processed/owners/ls-251/held_251-137823-0020.wav",
+   "text": "THE TWO GIRLS WERE AS MUCH UPSET AS TOM'S MOTHER TOM LAUGHED",
+   "duration_s": 5.425
+  },
+  {
+   "utt_id": "251-137823-0001",
+   "path": "data/processed/owners/ls-251/held_251-137823-0001.wav",
+   "text": "INSIDE A SECRET ROCKET TELEMETERING DEVICE WAS MOUNTED ON ITS TEST STAND",
+   "duration_s": 5.46
+  },
+  {
+   "utt_id": "251-137823-0010",
+   "path": "data/processed/owners/ls-251/held_251-137823-0010.wav",
+   "text": "THE SKY WAS VISIBLE THROUGH SEVERAL GAPING HOLES IN THE ROOF WHICH WAS SAGGING DANGEROUSLY ON ITS SUPPORTING TRUSSES",
+   "duration_s": 7.955
+  },
+  {
+   "utt_id": "251-118436-0007",
+   "path": "data/processed/owners/ls-251/held_251-118436-0007.wav",
+   "text": "NOT UNTIL THE HEAVENS WERE IN THE PROPER ORDER COULD THEY PERFORM THIS NECROMANCY",
+   "duration_s": 5.45
+  },
+  {
+   "utt_id": "251-118436-0002",
+   "path": "data/processed/owners/ls-251/held_251-118436-0002.wav",
+   "text": "SINCE HIS BIRTH HE HAS BEEN GUARDED SO CLOSELY THAT THE CLEVEREST POISONERS OF THE EAST COULD NOT REACH HIM",
+   "duration_s": 6.965
+  },
+  {
+   "utt_id": "251-118436-0004",
+   "path": "data/processed/owners/ls-251/held_251-118436-0004.wav",
+   "text": "A LOW CONFUSED MOAN WANED FROM HIS MOUTH",
+   "duration_s": 3.325
+  },
+  {
+   "utt_id": "251-136532-0012",
+   "path": "data/processed/owners/ls-251/held_251-136532-0012.wav",
+   "text": "A FLOODLIGHT WAS ON IN THE ROOM INSIDE AND LATTIMER WAS GOING AROUND LOOKING AT THINGS WHILE A SPACE FORCE OFFICER STOOD BY THE DOOR",
+   "duration_s": 8.79
+  },
+  {
+   "utt_id": "251-136532-0004",
+   "path": "data/processed/owners/ls-251/held_251-136532-0004.wav",
+   "text": "THEY HAD FOUR OR FIVE SPECIES OF WHAT MIGHT LOOSELY BE CALLED BIRDS AND SOMETHING THAT COULD EASILY BE CLASSED AS A REPTILE AND A CARNIVOROUS MAMMAL THE SIZE OF A CAT WITH BIRDLIKE CLAWS AND A HERBIVORE ALMOST IDENTICAL WITH THE PIGLIKE THING IN THE BIG DARFHULVA MURAL AND ANOTHER LIKE A GAZELLE WITH A SINGLE HORN IN THE MIDDLE OF ITS FOREHEAD",
+   "duration_s": 24.724
+  },
+  {
+   "utt_id": "251-118436-0019",
+   "path": "data/processed/owners/ls-251/held_251-118436-0019.wav",
+   "text": "THERE THEY STROVE TO BREAK THE SILVER CORD OF LIFE AND THRUST MY SOUL INTO THE BODY OF A FOUL NIGHT WEIRD THEIR SORCERY SUMMONED UP FROM HELL AH",
+   "duration_s": 11.475
+  },
+  {
+   "utt_id": "251-136532-0007",
+   "path": "data/processed/owners/ls-251/held_251-136532-0007.wav",
+   "text": "IT WAS LOCKED FROM THE INSIDE AND WE HAD TO BURN IT DOWN WITH A TORCH THAT'S WHERE THEY ARE",
+   "duration_s": 5.605
+  },
+  {
+   "utt_id": "251-118436-0016",
+   "path": "data/processed/owners/ls-251/held_251-118436-0016.wav",
+   "text": "THEY CLUSTER AROUND ME THEIR HANDS ARE TALONED THEIR EYES ARE RED LIKE FLAME BURNING IN DARKNESS",
+   "duration_s": 8.97
+  },
+  {
+   "utt_id": "251-136532-0014",
+   "path": "data/processed/owners/ls-251/held_251-136532-0014.wav",
+   "text": "YES CHARCOAL",
+   "duration_s": 2.221
+  },
+  {
+   "utt_id": "251-136532-0018",
+   "path": "data/processed/owners/ls-251/held_251-136532-0018.wav",
+   "text": "WITHOUT QUESTION HE HAD BECOME OVERNIGHT THE MOST WIDELY KNOWN ARCHAEOLOGIST IN HISTORY",
+   "duration_s": 6.875
+  },
+  {
+   "utt_id": "251-118436-0012",
+   "path": "data/processed/owners/ls-251/held_251-118436-0012.wav",
+   "text": "BUT AT THE URGENT ENTREATY OF THE PRINCESS OF KHOSALA WHO LOVED BHUNDA CHAND VAINLY HE GAVE HER A LOCK OF HIS LONG BLACK HAIR AS A TOKEN OF REMEMBRANCE",
+   "duration_s": 10.965
+  },
+  {
+   "utt_id": "251-118436-0014",
+   "path": "data/processed/owners/ls-251/held_251-118436-0014.wav",
+   "text": "ON THE DAIS UNDER THE GOLDEN DOME THE KING CRIED OUT AGAIN RACKED BY AWFUL PAROXYSMS",
+   "duration_s": 6.609
+  },
+  {
+   "utt_id": "251-136532-0005",
+   "path": "data/processed/owners/ls-251/held_251-136532-0005.wav",
+   "text": "THE DAILY NEWSCASTS FROM TERRA SHOWED A CORRESPONDING SHIFT IN INTEREST AT HOME",
+   "duration_s": 5.679
+  },
+  {
+   "utt_id": "251-137823-0003",
+   "path": "data/processed/owners/ls-251/held_251-137823-0003.wav",
+   "text": "ANOTHER ENGINEER RUSHED TOWARD THE DOOR TO SEE WHAT WAS HAPPENING OUTSIDE",
+   "duration_s": 4.4
+  },
+  {
+   "utt_id": "251-118436-0022",
+   "path": "data/processed/owners/ls-251/held_251-118436-0022.wav",
+   "text": "YOU HAVE NEVER DISOBEYED ME OBEY MY LAST COMMAND",
+   "duration_s": 4.528
+  },
+  {
+   "utt_id": "251-137823-0000",
+   "path": "data/processed/owners/ls-251/held_251-137823-0000.wav",
+   "text": "I'LL BE GLAD TO TRY SIR HE REPLIED",
+   "duration_s": 3.423
+  },
+  {
+   "utt_id": "251-137823-0006",
+   "path": "data/processed/owners/ls-251/held_251-137823-0006.wav",
+   "text": "BUD THREW UP HIS ARMS TO PROTECT HIMSELF BUT TOO LATE",
+   "duration_s": 3.931
+  },
+  {
+   "utt_id": "251-136532-0000",
+   "path": "data/processed/owners/ls-251/held_251-136532-0000.wav",
+   "text": "THEY ALSO FOUND A MARTIAN CALENDAR THE YEAR HAD BEEN DIVIDED INTO TEN MORE OR LESS EQUAL MONTHS AND ONE OF THEM HAD BEEN DOMA",
+   "duration_s": 9.81
+  },
+  {
+   "utt_id": "251-136532-0001",
+   "path": "data/processed/owners/ls-251/held_251-136532-0001.wav",
+   "text": "BILL CHANDLER THE ZOOLOGIST HAD BEEN GOING DEEPER AND DEEPER INTO THE OLD SEA BOTTOM OF SYRTIS",
+   "duration_s": 6.779
+  },
+  {
+   "utt_id": "251-137823-0026",
+   "path": "data/processed/owners/ls-251/held_251-137823-0026.wav",
+   "text": "MISTER SWIFT'S EYES TWINKLED",
+   "duration_s": 2.709
+  },
+  {
+   "utt_id": "251-137823-0014",
+   "path": "data/processed/owners/ls-251/held_251-137823-0014.wav",
+   "text": "THEY PICKED THEIR WAY THROUGH THE WRECKAGE AND EMERGED ON A SCENE OF FRIGHTFUL DESTRUCTION",
+   "duration_s": 4.98
+  },
+  {
+   "utt_id": "251-137823-0022",
+   "path": "data/processed/owners/ls-251/held_251-137823-0022.wav",
+   "text": "HE SMILED GUILTILY AS HE ADDED BUT I MUST ADMIT I WAS MORE THAN A LITTLE CONCERNED MYSELF",
+   "duration_s": 7.156
+  },
+  {
+   "utt_id": "251-118436-0015",
+   "path": "data/processed/owners/ls-251/held_251-118436-0015.wav",
+   "text": "THEY SEEK TO SNAP THE SILVER CORD THAT BINDS ME TO MY DYING BODY",
+   "duration_s": 5.304
+  },
+  {
+   "utt_id": "251-118436-0010",
+   "path": "data/processed/owners/ls-251/held_251-118436-0010.wav",
+   "text": "POINT OF CONTACT INQUIRED THE OTHER",
+   "duration_s": 3.11
+  },
+  {
+   "utt_id": "251-137823-0021",
+   "path": "data/processed/owners/ls-251/held_251-137823-0021.wav",
+   "text": "MISTER SWIFT CAME INTO THE LIVING ROOM JUST THEN AND TOLD TOM HOW WORRIED MISSUS SWIFT AND SANDY HAD BEEN",
+   "duration_s": 6.76
+  },
+  {
+   "utt_id": "251-136532-0010",
+   "path": "data/processed/owners/ls-251/held_251-136532-0010.wav",
+   "text": "MARTHA REMEMBERED THE CLOSED DOOR ON THE FIRST SURVEY THEY HADN'T ATTEMPTED OPENING IT",
+   "duration_s": 6.516
+  },
+  {
+   "utt_id": "251-118436-0006",
+   "path": "data/processed/owners/ls-251/held_251-118436-0006.wav",
+   "text": "THIS MAN WAS CLAD IN A BROWN CAMEL HAIR ROBE AND SANDALS AND A GREEN TURBAN WAS ON HIS HEAD",
+   "duration_s": 6.921
+  },
+  {
+   "utt_id": "251-136532-0009",
+   "path": "data/processed/owners/ls-251/held_251-136532-0009.wav",
+   "text": "WELL OF COURSE THEY'RE DEAD WHAT A QUESTION",
+   "duration_s": 3.625
+  },
+  {
+   "utt_id": "251-137823-0025",
+   "path": "data/processed/owners/ls-251/held_251-137823-0025.wav",
+   "text": "MALE OR FEMALE HUMAN OR ANIMAL",
+   "duration_s": 3.66
+  },
+  {
+   "utt_id": "251-136532-0002",
+   "path": "data/processed/owners/ls-251/held_251-136532-0002.wav",
+   "text": "THAT TOOK THE CENTER OF INTEREST AWAY FROM ARCHAEOLOGY AND STARTED A NEW BURST OF ACTIVITY",
+   "duration_s": 6.472
+  },
+  {
+   "utt_id": "251-118436-0017",
+   "path": "data/processed/owners/ls-251/held_251-118436-0017.wav",
+   "text": "THEIR FINGERS SEAR ME LIKE FIRE",
+   "duration_s": 2.885
+  },
+  {
+   "utt_id": "251-136532-0013",
+   "path": "data/processed/owners/ls-251/held_251-136532-0013.wav",
+   "text": "MASS SUICIDE THAT'S WHAT IT WAS NOTICE WHAT'S IN THE CORNERS",
+   "duration_s": 4.68
+  },
+  {
+   "utt_id": "251-136532-0019",
+   "path": "data/processed/owners/ls-251/held_251-136532-0019.wav",
+   "text": "NOT THAT I'M INTERESTED IN ALL THIS FOR MYSELF HE DISCLAIMED AFTER LISTENING TO THE TELECAST FROM TERRA TWO DAYS AFTER HIS DISCOVERY",
+   "duration_s": 9.345
+  },
+  {
+   "utt_id": "251-137823-0017",
+   "path": "data/processed/owners/ls-251/held_251-137823-0017.wav",
+   "text": "ANYHOW WE WANT TO HELP GOT A JOB FOR US",
+   "duration_s": 3.855
+  },
+  {
+   "utt_id": "251-118436-0020",
+   "path": "data/processed/owners/ls-251/held_251-118436-0020.wav",
+   "text": "YOUR CRY AND THE GRIP OF YOUR FINGERS BROUGHT ME BACK BUT I AM GOING FAST",
+   "duration_s": 5.555
+  },
+  {
+   "utt_id": "251-136532-0022",
+   "path": "data/processed/owners/ls-251/held_251-136532-0022.wav",
+   "text": "LECTURES",
+   "duration_s": 1.459
+  },
+  {
+   "utt_id": "251-118436-0005",
+   "path": "data/processed/owners/ls-251/held_251-118436-0005.wav",
+   "text": "THE MAN SHRUGGED HIS BROAD SHOULDERS AND TURNED BACK INTO THE ARABESQUE CHAMBER",
+   "duration_s": 5.234
+  },
+  {
+   "utt_id": "251-118436-0018",
+   "path": "data/processed/owners/ls-251/held_251-118436-0018.wav",
+   "text": "I KNOW NOW WHAT BRINGS ME TO THE PYRE",
+   "duration_s": 2.83
+  },
+  {
+   "utt_id": "251-136532-0016",
+   "path": "data/processed/owners/ls-251/held_251-136532-0016.wav",
+   "text": "THE TERRAN PUBLIC WANTED TO HEAR ABOUT MARTIANS AND IF LIVE MARTIANS COULDN'T BE FOUND A ROOM FULL OF DEAD ONES WAS THE NEXT BEST THING",
+   "duration_s": 9.255
+  },
+  {
+   "utt_id": "251-118436-0003",
+   "path": "data/processed/owners/ls-251/held_251-118436-0003.wav",
+   "text": "AS YOU WELL KNOW THERE ARE TEN MEN AND TEN WOMEN WHOSE SOLE DUTY IS TO TASTE HIS FOOD AND WINE AND FIFTY ARMED WARRIORS GUARD HIS CHAMBER AS THEY GUARD IT NOW",
+   "duration_s": 11.02
+  },
+  {
+   "utt_id": "251-136532-0020",
+   "path": "data/processed/owners/ls-251/held_251-136532-0020.wav",
+   "text": "BRING IT TO THE PUBLIC ATTENTION DRAMATIZE IT",
+   "duration_s": 2.975
+  },
+  {
+   "utt_id": "251-137823-0019",
+   "path": "data/processed/owners/ls-251/held_251-137823-0019.wav",
+   "text": "THE TELEPHONE LINE WAS SOON REPAIRED AND A STEADY STREAM OF RESCUE VEHICLES BEGAN ARRIVING FROM HARKNESS FIRE TRUCKS THREE AMBULANCES AND PRIVATE CARS DRIVEN BY VOLUNTEERS",
+   "duration_s": 12.2
+  },
+  {
+   "utt_id": "251-136532-0008",
+   "path": "data/processed/owners/ls-251/held_251-136532-0008.wav",
+   "text": "GLORIA STANDISH WHO HAD DROPPED IN FOR LUNCH WAS ON THE MEZZANINE FAIRLY SCREAMING INTO A RADIOPHONE EXTENSION DOZEN AND A HALF OF THEM",
+   "duration_s": 9.746
+  },
+  {
+   "utt_id": "251-136532-0015",
+   "path": "data/processed/owners/ls-251/held_251-136532-0015.wav",
+   "text": "SO THEY JUST CAME IN HERE AND LIT THE CHARCOAL AND SAT DRINKING TOGETHER TILL THEY ALL FELL ASLEEP",
+   "duration_s": 7.63
+  },
+  {
+   "utt_id": "251-136532-0003",
+   "path": "data/processed/owners/ls-251/held_251-136532-0003.wav",
+   "text": "THE CIVILIAN SPECIALISTS IN OTHER FIELDS AND THE SPACE FORCE PEOPLE WHO HAD BEEN HOLDING TAPE LINES AND MAKING SKETCHES AND SNAPPING CAMERAS WERE ALL FLYING TO LOWER SYRTIS TO FIND OUT HOW MUCH OXYGEN THERE WAS AND WHAT KIND OF LIFE IT SUPPORTED",
+   "duration_s": 16.316
+  },
+  {
+   "utt_id": "251-136532-0017",
+   "path": "data/processed/owners/ls-251/held_251-136532-0017.wav",
+   "text": "TONY LATTIMER THE DISCOVERER WAS BEGINNING TO CASH IN ON HIS ATTENTIONS TO GLORIA AND HIS INGRATIATION WITH SID HE WAS ALWAYS EITHER MAKING VOICE AND IMAGE TALKS FOR TELECAST OR LISTENING TO THE NEWS FROM THE HOME PLANET",
+   "duration_s": 15.365
+  },
+  {
+   "utt_id": "251-137823-0015",
+   "path": "data/processed/owners/ls-251/held_251-137823-0015.wav",
+   "text": "LET'S SEE ABOUT GETTING HELP FOR MISTER FABER",
+   "duration_s": 2.612
+  },
+  {
+   "utt_id": "251-137823-0011",
+   "path": "data/processed/owners/ls-251/held_251-137823-0011.wav",
+   "text": "THE YOUNG INVENTOR HAD JUST NOTICED HIS FRIEND LYING PINNED BENEATH A HEAVY BEAM NEARBY",
+   "duration_s": 5.655
+  },
+  {
+   "utt_id": "251-137823-0008",
+   "path": "data/processed/owners/ls-251/held_251-137823-0008.wav",
+   "text": "THEN TOM WHO HAD BEEN STUNNED BY SOME FALLING DEBRIS RAISED HIMSELF TO A SITTING POSITION",
+   "duration_s": 6.525
+  },
+  {
+   "utt_id": "251-136532-0006",
+   "path": "data/processed/owners/ls-251/held_251-136532-0006.wav",
+   "text": "TONY'S FOUND THE MARTIANS",
+   "duration_s": 2.565
+  },
+  {
+   "utt_id": "251-137823-0002",
+   "path": "data/processed/owners/ls-251/held_251-137823-0002.wav",
+   "text": "THIS ISN'T PART OF YOUR TESTING ROUTINE IS IT",
+   "duration_s": 3.124
+  },
+  {
+   "utt_id": "251-118436-0013",
+   "path": "data/processed/owners/ls-251/held_251-118436-0013.wav",
+   "text": "BY WHICH A SOUL IS DRAWN FROM ITS BODY AND ACROSS GULFS OF ECHOING SPACE RETURNED THE MAN ON THE MAT",
+   "duration_s": 8.213
+  },
+  {
+   "utt_id": "251-137823-0023",
+   "path": "data/processed/owners/ls-251/held_251-137823-0023.wav",
+   "text": "HE'S A GREAT SCIENTIST",
+   "duration_s": 2.324
+  },
+  {
+   "utt_id": "251-137823-0016",
+   "path": "data/processed/owners/ls-251/held_251-137823-0016.wav",
+   "text": "AND THE ONLY TRUCK WE HAD AVAILABLE WAS IN THAT BURNING SHED THE SUPERINTENDENT ADDED BITTERLY",
+   "duration_s": 6.726
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+experiment: E2                 # plan only, for the held-out cloner A-HO (Chatterbox); gating is offline (E3 code)
+split: test
+manifest: manifest_heldout.csv
+gates: [none]
+cloners: [heldout]
+clip_lens: [10]
+concurrency: 16
+limit: 0
+asv_key: snorm

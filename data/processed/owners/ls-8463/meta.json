@@ -1,0 +1,407 @@
+{
+ "owner_id": "ls-8463",
+ "corpus": "librispeech",
+ "speaker_id": "8463",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-8463/enroll_gate.wav",
+   "text": "WE'LL BE QUITE COMFORTABLE HERE I TOLD CONSEIL THIS COMPULSION LEADS NEMO INTO UGLY CONTRADICTIONS HE'S A FIGHTER FOR FREEDOM YET ALL WHO BOARD HIS SHIP ARE IMPRISONED THERE FOR GOOD HE WORKS TO SAVE LIVES BOTH HUMAN AND ANIMAL YET HE HIMSELF CREATES A HOLOCAUST HE DETESTS IMPERIALISM YET HE LAYS PERSONAL CLAIM TO THE SOUTH POLE YOU SEE MY FRIEND IT'S AN ISSUE OF THE MONSTER THE NOTORIOUS NARWHALE",
+   "source_utts": [
+    "8463-294828-0034",
+    "8463-294825-0009",
+    "8463-294828-0023"
+   ],
+   "duration_s": 28.479
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-8463/ref_3.wav",
+   "text": "IT'S ALMOST BEYOND CONJECTURE",
+   "source_utts": [
+    "8463-294825-0000"
+   ],
+   "duration_s": 2.695
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-8463/ref_10.wav",
+   "text": "HE WAS A FANATIC ON FORMALITY AND HE ONLY ADDRESSED ME IN THE THIRD PERSON TO THE POINT WHERE IT GOT TIRESOME BUT NOW NOTHING COULD HOLD ME BACK",
+   "source_utts": [
+    "8463-294828-0013",
+    "8463-294828-0004"
+   ],
+   "duration_s": 9.69
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-8463/ref_30.wav",
+   "text": "A FEW YEARS BACK ONE OF THEIR SLAVES A COACHMAN WAS KEPT ON THE COACH BOX ONE COLD NIGHT WHEN THEY WERE OUT AT A BALL UNTIL HE BECAME ALMOST FROZEN TO DEATH IN FACT HE DID DIE IN THE INFIRMARY FROM THE EFFECTS OF THE FROST ABOUT ONE WEEK AFTERWARDS FROM THE MANNER IN WHICH HE EXPRESSED HIMSELF WITH REGARD TO ROBERT HOLLAN NO MAN IN THE WHOLE RANGE OF HIS RECOLLECTIONS WILL BE LONGER REMEMBERED THAN HE HIS ENTHRALMENT WHILE UNDER HOLLAN WILL HARDLY EVER BE FORGOTTEN",
+   "source_utts": [
+    "8463-287645-0005",
+    "8463-287645-0002"
+   ],
+   "duration_s": 29.033
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "8463-294828-0024",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0024.wav",
+   "text": "WE DON'T KNOW WHERE IT WILL TAKE US",
+   "duration_s": 1.975
+  },
+  {
+   "utt_id": "8463-287645-0013",
+   "path": "data/processed/owners/ls-8463/held_8463-287645-0013.wav",
+   "text": "AS TO HIS AGE AND ALSO THE NAME OF HIS MASTER JACOB'S STATEMENT VARIED SOMEWHAT FROM THE ADVERTISEMENT",
+   "duration_s": 6.665
+  },
+  {
+   "utt_id": "8463-294828-0019",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0019.wav",
+   "text": "ANYHOW WE'LL LEAVE INSTRUCTIONS TO SHIP THE WHOLE MENAGERIE TO FRANCE",
+   "duration_s": 4.53
+  },
+  {
+   "utt_id": "8463-294828-0009",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0009.wav",
+   "text": "NOT ONCE DID HE COMMENT ON THE LENGTH OR THE HARDSHIPS OF A JOURNEY",
+   "duration_s": 4.17
+  },
+  {
+   "utt_id": "8463-294828-0036",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0036.wav",
+   "text": "THE WHARVES OF BROOKLYN AND EVERY PART OF NEW YORK BORDERING THE EAST RIVER WERE CROWDED WITH CURIOSITY SEEKERS",
+   "duration_s": 6.877
+  },
+  {
+   "utt_id": "8463-287645-0012",
+   "path": "data/processed/owners/ls-8463/held_8463-287645-0012.wav",
+   "text": "SUBSTANTIALLY THIS WAS JACOB'S UNVARNISHED DESCRIPTION OF HIS MASTER AND MISTRESS",
+   "duration_s": 5.425
+  },
+  {
+   "utt_id": "8463-294828-0021",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0021.wav",
+   "text": "A ROUTE SLIGHTLY LESS DIRECT THAT'S ALL",
+   "duration_s": 2.735
+  },
+  {
+   "utt_id": "8463-294828-0007",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0007.wav",
+   "text": "CLASSIFYING WAS EVERYTHING TO HIM SO HE KNEW NOTHING ELSE WELL VERSED IN THE THEORY OF CLASSIFICATION HE WAS POORLY VERSED IN ITS PRACTICAL APPLICATION AND I DOUBT THAT HE COULD TELL A SPERM WHALE FROM A BALEEN WHALE",
+   "duration_s": 12.96
+  },
+  {
+   "utt_id": "8463-294825-0008",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0008.wav",
+   "text": "BUT MUCH OF THE NOVEL'S BROODING POWER COMES FROM CAPTAIN NEMO",
+   "duration_s": 3.872
+  },
+  {
+   "utt_id": "8463-294828-0011",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0011.wav",
+   "text": "HE WENT HERE THERE AND EVERYWHERE IN PERFECT CONTENTMENT",
+   "duration_s": 3.91
+  },
+  {
+   "utt_id": "8463-294828-0038",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0038.wav",
+   "text": "THOUSANDS OF HANDKERCHIEFS WERE WAVING ABOVE THESE TIGHTLY PACKED MASSES HAILING THE ABRAHAM LINCOLN UNTIL IT REACHED THE WATERS OF THE HUDSON RIVER AT THE TIP OF THE LONG PENINSULA THAT FORMS NEW YORK CITY",
+   "duration_s": 13.14
+  },
+  {
+   "utt_id": "8463-294825-0014",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0014.wav",
+   "text": "FATHOM SIX FEET",
+   "duration_s": 2.403
+  },
+  {
+   "utt_id": "8463-294828-0020",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0020.wav",
+   "text": "YES WE ARE CERTAINLY I REPLIED EVASIVELY BUT AFTER WE MAKE A DETOUR",
+   "duration_s": 5.839
+  },
+  {
+   "utt_id": "8463-294828-0016",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0016.wav",
+   "text": "DID MASTER SUMMON ME HE SAID ENTERING",
+   "duration_s": 3.295
+  },
+  {
+   "utt_id": "8463-294828-0017",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0017.wav",
+   "text": "PACK AS MUCH INTO MY TRUNK AS YOU CAN MY TRAVELING KIT MY SUITS SHIRTS AND SOCKS DON'T BOTHER COUNTING JUST SQUEEZE IT ALL IN AND HURRY",
+   "duration_s": 9.3
+  },
+  {
+   "utt_id": "8463-294828-0018",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0018.wav",
+   "text": "WE'LL DEAL WITH THEM LATER WHAT",
+   "duration_s": 2.945
+  },
+  {
+   "utt_id": "8463-294828-0025",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0025.wav",
+   "text": "BUT WE'RE GOING JUST THE SAME",
+   "duration_s": 1.99
+  },
+  {
+   "utt_id": "8463-294828-0031",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0031.wav",
+   "text": "ONE OF THE SAILORS LED ME TO THE AFTERDECK WHERE I STOOD IN THE PRESENCE OF A SMART LOOKING OFFICER WHO EXTENDED HIS HAND TO ME",
+   "duration_s": 7.765
+  },
+  {
+   "utt_id": "8463-287645-0003",
+   "path": "data/processed/owners/ls-8463/held_8463-287645-0003.wav",
+   "text": "OF THIS PARTY EDWARD A BOY OF SEVENTEEN CALLED FORTH MUCH SYMPATHY HE TOO WAS CLAIMED BY HOLLAN",
+   "duration_s": 7.893
+  },
+  {
+   "utt_id": "8463-294828-0032",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0032.wav",
+   "text": "IN PERSON WELCOME ABOARD PROFESSOR YOUR CABIN IS WAITING FOR YOU",
+   "duration_s": 4.395
+  },
+  {
+   "utt_id": "8463-294825-0007",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0007.wav",
+   "text": "EVEN THE SUPPORTING CAST IS SHREWDLY DRAWN PROFESSOR ARONNAX THE CAREER SCIENTIST CAUGHT IN AN ETHICAL CONFLICT CONSEIL THE COMPULSIVE CLASSIFIER WHO SUPPLIES HUMOROUS TAG LINES FOR VERNE'S FAST FACTS THE HARPOONER NED LAND A CREATURE OF CONSTANT APPETITES MAN AS HEROIC ANIMAL",
+   "duration_s": 21.05
+  },
+  {
+   "utt_id": "8463-294828-0014",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0014.wav",
+   "text": "THERE WAS GOOD REASON TO STOP AND THINK EVEN FOR THE WORLD'S MOST EMOTIONLESS MAN",
+   "duration_s": 5.725
+  },
+  {
+   "utt_id": "8463-294828-0003",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0003.wav",
+   "text": "I WANTED NOTHING MORE THAN TO SEE MY COUNTRY AGAIN MY FRIENDS MY MODEST QUARTERS BY THE BOTANICAL GARDENS MY DEARLY BELOVED COLLECTIONS",
+   "duration_s": 9.34
+  },
+  {
+   "utt_id": "8463-294825-0006",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0006.wav",
+   "text": "HIS SPECIFICATIONS FOR AN OPEN SEA SUBMARINE AND A SELF CONTAINED DIVING SUIT WERE DECADES BEFORE THEIR TIME YET MODERN TECHNOLOGY BEARS THEM OUT TRIUMPHANTLY",
+   "duration_s": 11.135
+  },
+  {
+   "utt_id": "8463-294825-0011",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0011.wav",
+   "text": "HE'S SWIFTLY PUNISHED",
+   "duration_s": 2.18
+  },
+  {
+   "utt_id": "8463-294825-0016",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0016.wav",
+   "text": "MILLIGRAM ROUGHLY ONE TWENTY EIGHT THOUSAND OF AN OUNCE",
+   "duration_s": 4.475
+  },
+  {
+   "utt_id": "8463-294828-0015",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0015.wav",
+   "text": "CONSEIL I CALLED A THIRD TIME CONSEIL APPEARED",
+   "duration_s": 4.772
+  },
+  {
+   "utt_id": "8463-294828-0008",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0008.wav",
+   "text": "AND YET WHAT A FINE GALLANT LAD",
+   "duration_s": 2.65
+  },
+  {
+   "utt_id": "8463-294828-0002",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0002.wav",
+   "text": "EVEN SO I HAD JUST RETURNED FROM AN ARDUOUS JOURNEY EXHAUSTED AND BADLY NEEDING A REST",
+   "duration_s": 6.19
+  },
+  {
+   "utt_id": "8463-287645-0014",
+   "path": "data/processed/owners/ls-8463/held_8463-287645-0014.wav",
+   "text": "OF STARTING I DIDN'T KNOW THE WAY TO COME",
+   "duration_s": 3.02
+  },
+  {
+   "utt_id": "8463-294828-0037",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0037.wav",
+   "text": "DEPARTING FROM FIVE HUNDRED THOUSAND THROATS THREE CHEERS BURST FORTH IN SUCCESSION",
+   "duration_s": 5.37
+  },
+  {
+   "utt_id": "8463-294825-0019",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0019.wav",
+   "text": "MILLIMETER ROUGHLY ONE TWENTY FIFTH OF AN INCH",
+   "duration_s": 3.39
+  },
+  {
+   "utt_id": "8463-294825-0017",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0017.wav",
+   "text": "LITER ROUGHLY ONE QUART",
+   "duration_s": 2.35
+  },
+  {
+   "utt_id": "8463-287645-0007",
+   "path": "data/processed/owners/ls-8463/held_8463-287645-0007.wav",
+   "text": "ANOTHER CASE SAID JOHN WESLEY WAS A LITTLE GIRL HALF GROWN WHO WAS WASHING WINDOWS UP STAIRS ONE DAY AND UNLUCKILY FELL ASLEEP IN THE WINDOW AND IN THIS POSITION WAS FOUND BY HER MISTRESS IN A RAGE THE MISTRESS HIT HER A HEAVY SLAP KNOCKED HER OUT OF THE WINDOW AND SHE FELL TO THE PAVEMENT AND DIED IN A FEW HOURS FROM THE EFFECTS THEREOF",
+   "duration_s": 21.5
+  },
+  {
+   "utt_id": "8463-294828-0000",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0000.wav",
+   "text": "CHAPTER THREE AS MASTER WISHES",
+   "duration_s": 3.615
+  },
+  {
+   "utt_id": "8463-287645-0009",
+   "path": "data/processed/owners/ls-8463/held_8463-287645-0009.wav",
+   "text": "I NEVER KNEW OF BUT ONE MAN WHO COULD EVER PLEASE HIM",
+   "duration_s": 3.71
+  },
+  {
+   "utt_id": "8463-294828-0005",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0005.wav",
+   "text": "CONSEIL WAS MY MANSERVANT",
+   "duration_s": 2.44
+  },
+  {
+   "utt_id": "8463-294825-0010",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0010.wav",
+   "text": "AND IN THIS LAST ACTION HE FALLS INTO THE CLASSIC SIN OF PRIDE",
+   "duration_s": 4.58
+  },
+  {
+   "utt_id": "8463-287645-0010",
+   "path": "data/processed/owners/ls-8463/held_8463-287645-0010.wav",
+   "text": "HE WORKED ME VERY HARD HE WANTED TO BE BEATING ME ALL THE TIME",
+   "duration_s": 4.325
+  },
+  {
+   "utt_id": "8463-294828-0001",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0001.wav",
+   "text": "THREE SECONDS BEFORE THE ARRIVAL OF J B HOBSON'S LETTER I NO MORE DREAMED OF CHASING THE UNICORN THAN OF TRYING FOR THE NORTHWEST PASSAGE",
+   "duration_s": 9.05
+  },
+  {
+   "utt_id": "8463-294828-0033",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0033.wav",
+   "text": "I WAS WELL SATISFIED WITH MY CABIN WHICH WAS LOCATED IN THE STERN AND OPENED INTO THE OFFICERS MESS",
+   "duration_s": 6.365
+  },
+  {
+   "utt_id": "8463-287645-0008",
+   "path": "data/processed/owners/ls-8463/held_8463-287645-0008.wav",
+   "text": "AS USUAL NOTHING WAS DONE IN THE WAY OF PUNISHMENT",
+   "duration_s": 3.325
+  },
+  {
+   "utt_id": "8463-294828-0030",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0030.wav",
+   "text": "I ASKED FOR COMMANDER FARRAGUT",
+   "duration_s": 2.695
+  },
+  {
+   "utt_id": "8463-294825-0013",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0013.wav",
+   "text": "FOR MANY THEN THIS BOOK HAS BEEN A SOURCE OF FASCINATION SURELY ONE OF THE MOST INFLUENTIAL NOVELS EVER WRITTEN AN INSPIRATION FOR SUCH SCIENTISTS AND DISCOVERERS AS ENGINEER SIMON LAKE OCEANOGRAPHER WILLIAM BEEBE POLAR TRAVELER SIR ERNEST SHACKLETON",
+   "duration_s": 17.64
+  },
+  {
+   "utt_id": "8463-294828-0006",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0006.wav",
+   "text": "FROM RUBBING SHOULDERS WITH SCIENTISTS IN OUR LITTLE UNIVERSE BY THE BOTANICAL GARDENS THE BOY HAD COME TO KNOW A THING OR TWO",
+   "duration_s": 7.32
+  },
+  {
+   "utt_id": "8463-287645-0004",
+   "path": "data/processed/owners/ls-8463/held_8463-287645-0004.wav",
+   "text": "JOHN WESLEY COMBASH JACOB TAYLOR AND THOMAS EDWARD SKINNER",
+   "duration_s": 6.1
+  },
+  {
+   "utt_id": "8463-287645-0000",
+   "path": "data/processed/owners/ls-8463/held_8463-287645-0000.wav",
+   "text": "THIS WAS WHAT DID THE MISCHIEF SO FAR AS THE RUNNING AWAY WAS CONCERNED",
+   "duration_s": 4.73
+  },
+  {
+   "utt_id": "8463-294828-0012",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0012.wav",
+   "text": "PLEASE FORGIVE ME FOR THIS UNDERHANDED WAY OF ADMITTING I HAD TURNED FORTY",
+   "duration_s": 4.905
+  },
+  {
+   "utt_id": "8463-294828-0035",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0035.wav",
+   "text": "AND SO IF I'D BEEN DELAYED BY A QUARTER OF AN HOUR OR EVEN LESS THE FRIGATE WOULD HAVE GONE WITHOUT ME AND I WOULD HAVE MISSED OUT ON THIS UNEARTHLY EXTRAORDINARY AND INCONCEIVABLE EXPEDITION WHOSE TRUE STORY MIGHT WELL MEET WITH SOME SKEPTICISM",
+   "duration_s": 14.955
+  },
+  {
+   "utt_id": "8463-294825-0002",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0002.wav",
+   "text": "FIRST AS A PARIS STOCKBROKER LATER AS A CELEBRATED AUTHOR AND YACHTSMAN HE WENT ON FREQUENT VOYAGES TO BRITAIN AMERICA THE MEDITERRANEAN",
+   "duration_s": 10.56
+  },
+  {
+   "utt_id": "8463-294825-0001",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0001.wav",
+   "text": "THIS REALITY BEGINS TO EXPLAIN THE DARK POWER AND OTHERWORLDLY FASCINATION OF TWENTY THOUSAND LEAGUES UNDER THE SEAS",
+   "duration_s": 7.805
+  },
+  {
+   "utt_id": "8463-294825-0003",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0003.wav",
+   "text": "NEMO BUILDS A FABULOUS FUTURISTIC SUBMARINE THE NAUTILUS THEN CONDUCTS AN UNDERWATER CAMPAIGN OF VENGEANCE AGAINST HIS IMPERIALIST OPPRESSOR",
+   "duration_s": 9.935
+  },
+  {
+   "utt_id": "8463-294825-0015",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0015.wav",
+   "text": "GRAM ROUGHLY ONE TWENTY EIGHTH OF AN OUNCE",
+   "duration_s": 3.25
+  },
+  {
+   "utt_id": "8463-294825-0018",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0018.wav",
+   "text": "METER ROUGHLY ONE YARD THREE INCHES",
+   "duration_s": 2.935
+  },
+  {
+   "utt_id": "8463-294828-0027",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0027.wav",
+   "text": "I LEFT INSTRUCTIONS FOR SHIPPING MY CONTAINERS OF STUFFED ANIMALS AND DRIED PLANTS TO PARIS FRANCE",
+   "duration_s": 5.98
+  },
+  {
+   "utt_id": "8463-294828-0026",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0026.wav",
+   "text": "WE HAVE A COMMANDER WHO'S GAME FOR ANYTHING",
+   "duration_s": 2.745
+  },
+  {
+   "utt_id": "8463-287645-0006",
+   "path": "data/processed/owners/ls-8463/held_8463-287645-0006.wav",
+   "text": "THE DOCTOR WHO ATTENDED THE INJURED CREATURE IN THIS CASE WAS SIMPLY TOLD THAT SHE SLIPPED AND FELL DOWN STAIRS AS SHE WAS COMING DOWN",
+   "duration_s": 7.71
+  },
+  {
+   "utt_id": "8463-294825-0004",
+   "path": "data/processed/owners/ls-8463/held_8463-294825-0004.wav",
+   "text": "IN ALL THE NOVEL HAD A DIFFICULT GESTATION",
+   "duration_s": 3.68
+  },
+  {
+   "utt_id": "8463-294828-0010",
+   "path": "data/processed/owners/ls-8463/held_8463-294828-0010.wav",
+   "text": "NEVER DID HE OBJECT TO BUCKLING UP HIS SUITCASE FOR ANY COUNTRY WHATEVER CHINA OR THE CONGO NO MATTER HOW FAR OFF IT WAS",
+   "duration_s": 8.34
+  },
+  {
+   "utt_id": "8463-287645-0001",
+   "path": "data/processed/owners/ls-8463/held_8463-287645-0001.wav",
+   "text": "IT IS HARDLY NECESSARY TO SAY MORE OF THEM HERE",
+   "duration_s": 3.54
+  }
+ ]
+}

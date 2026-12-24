@@ -1,0 +1,415 @@
+{
+ "owner_id": "ls-61",
+ "corpus": "librispeech",
+ "speaker_id": "61",
+ "split": "test",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-61/enroll_gate.wav",
+   "text": "SHAME ON YOU CITIZENS CRIED HE I BLUSH FOR MY FELLOWS OF NOTTINGHAM NO THANKS I AM GLAD TO GIVE YOU SUCH EASY HAPPINESS IF FOR A WHIM YOU BEGGAR YOURSELF I CANNOT STAY YOU HE FELT FOR AND FOUND THE WIZARD'S BLACK CLOTH THE SQUIRE WAS QUITE OUT OF BREATH A MONTFICHET A MONTFICHET GAMEWELL TO THE RESCUE CRIED HE WAVING THE LANTHORN BEFORE HIM TO MAKE SURE THAT THESE WERE NO GHOSTS IN FRONT OF HIM SO I DID PUSH THIS FELLOW",
+   "source_utts": [
+    "61-70968-0020",
+    "61-70968-0060",
+    "61-70970-0003",
+    "61-70968-0032",
+    "61-70968-0034",
+    "61-70970-0031",
+    "61-70968-0018"
+   ],
+   "duration_s": 29.625
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-61/ref_3.wav",
+   "text": "REST AND BE STILL UNTIL I WARN YOU",
+   "source_utts": [
+    "61-70970-0017"
+   ],
+   "duration_s": 2.55
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-61/ref_10.wav",
+   "text": "COME TO ME MEN HERE HERE HE RAISED HIS VOICE STILL LOUDER A GOLDEN FORTUNE AND A HAPPY LIFE WILL YOU FORGIVE ME NOW",
+   "source_utts": [
+    "61-70968-0025",
+    "61-70968-0002",
+    "61-70968-0058"
+   ],
+   "duration_s": 9.5
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-61/ref_30.wav",
+   "text": "THERE BEFELL AN ANXIOUS INTERVIEW MISTRESS FITZOOTH ARGUING FOR AND AGAINST THE SQUIRE'S PROJECT IN A BREATH BUT TAKE IT WHILST I LIVE AND WEAR MONTFICHET'S SHIELD IN THE DAYS WHEN MY EYES CAN BE REJOICED BY SO BRAVE A SIGHT FOR YOU WILL NE'ER DISGRACE OUR SCUTCHEON I WARRANT ME THE HOURS PASSED WEARILY BY AND MOVEMENT COULD YET BE HEARD ABOUT THE HALL YOUNG FITZOOTH HAD BEEN COMMANDED TO HIS MOTHER'S CHAMBER SO SOON AS HE HAD COME OUT FROM HIS CONVERSE WITH THE SQUIRE Silence, you knave,",
+   "source_utts": [
+    "61-70970-0001",
+    "61-70970-0004",
+    "61-70970-0018",
+    "61-70970-0000",
+    "61-70968-0031"
+   ],
+   "duration_s": 29.691
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "61-70968-0029",
+   "path": "data/processed/owners/ls-61/held_61-70968-0029.wav",
+   "text": "THE SQUIRE HELPED TO THRUST THEM ALL IN AND ENTERED SWIFTLY HIMSELF",
+   "duration_s": 3.495
+  },
+  {
+   "utt_id": "61-70968-0046",
+   "path": "data/processed/owners/ls-61/held_61-70968-0046.wav",
+   "text": "NOTTINGHAM CASTLE WAS REACHED AND ADMITTANCE WAS DEMANDED",
+   "duration_s": 3.55
+  },
+  {
+   "utt_id": "61-70968-0061",
+   "path": "data/processed/owners/ls-61/held_61-70968-0061.wav",
+   "text": "YOU ARE A WORTHY LEECH WILL PRESENTLY WHISPERED ROBIN THE WINE HAS WORKED A MARVEL",
+   "duration_s": 5.454
+  },
+  {
+   "utt_id": "61-70968-0028",
+   "path": "data/processed/owners/ls-61/held_61-70968-0028.wav",
+   "text": "THE HEAD AND CHIEF OF THE RIOT THE NOTTINGHAM APPRENTICE WITH CLENCHED FISTS THREATENED MONTFICHET",
+   "duration_s": 5.355
+  },
+  {
+   "utt_id": "61-70970-0015",
+   "path": "data/processed/owners/ls-61/held_61-70970-0015.wav",
+   "text": "WILL CRIED HE SOFTLY AND STUTELEY WHO HAD CHOSEN HIS COUCH ACROSS THE DOOR OF HIS YOUNG MASTER'S CHAMBER SPRANG UP AT ONCE IN ANSWER",
+   "duration_s": 8.415
+  },
+  {
+   "utt_id": "61-70968-0045",
+   "path": "data/processed/owners/ls-61/held_61-70968-0045.wav",
+   "text": "PRAY FOLLOW US WITH MINE AND MY LORD SHERIFF'S MEN",
+   "duration_s": 3.475
+  },
+  {
+   "utt_id": "61-70968-0042",
+   "path": "data/processed/owners/ls-61/held_61-70968-0042.wav",
+   "text": "MONTFICHET CALLED OUT FOR ROBIN TO GIVE HIM AN ARM",
+   "duration_s": 2.785
+  },
+  {
+   "utt_id": "61-70968-0009",
+   "path": "data/processed/owners/ls-61/held_61-70968-0009.wav",
+   "text": "LIKE AS NOT YOUNG MASTER THOUGH I AM AN OLD MAN",
+   "duration_s": 4.434
+  },
+  {
+   "utt_id": "61-70970-0010",
+   "path": "data/processed/owners/ls-61/held_61-70970-0010.wav",
+   "text": "DISMISS YOUR SQUIRE ROBIN AND BID ME GOOD E E N",
+   "duration_s": 3.045
+  },
+  {
+   "utt_id": "61-70968-0000",
+   "path": "data/processed/owners/ls-61/held_61-70968-0000.wav",
+   "text": "HE BEGAN A CONFUSED COMPLAINT AGAINST THE WIZARD WHO HAD VANISHED BEHIND THE CURTAIN ON THE LEFT",
+   "duration_s": 4.905
+  },
+  {
+   "utt_id": "61-70968-0036",
+   "path": "data/processed/owners/ls-61/held_61-70968-0036.wav",
+   "text": "GEORGE MONTFICHET WILL NEVER FORGET THIS DAY",
+   "duration_s": 2.935
+  },
+  {
+   "utt_id": "61-70970-0035",
+   "path": "data/processed/owners/ls-61/held_61-70970-0035.wav",
+   "text": "WARRENTON SPOKE THUS WITH SIGNIFICANCE TO SHOW ROBIN THAT HE WAS NOT TO THINK GEOFFREY'S CLAIMS TO THE ESTATE WOULD BE PASSED BY",
+   "duration_s": 7.329
+  },
+  {
+   "utt_id": "61-70968-0047",
+   "path": "data/processed/owners/ls-61/held_61-70968-0047.wav",
+   "text": "MASTER MONCEUX THE SHERIFF OF NOTTINGHAM WAS MIGHTILY PUT ABOUT WHEN TOLD OF THE RIOTING",
+   "duration_s": 4.775
+  },
+  {
+   "utt_id": "61-70968-0030",
+   "path": "data/processed/owners/ls-61/held_61-70968-0030.wav",
+   "text": "NOW BE SILENT ON YOUR LIVES HE BEGAN BUT THE CAPTURED APPRENTICE SET UP AN INSTANT SHOUT",
+   "duration_s": 5.685
+  },
+  {
+   "utt_id": "61-70970-0016",
+   "path": "data/processed/owners/ls-61/held_61-70970-0016.wav",
+   "text": "WE WILL GO OUT TOGETHER TO THE BOWER THERE IS A WAY DOWN TO THE COURT FROM MY WINDOW",
+   "duration_s": 4.37
+  },
+  {
+   "utt_id": "61-70970-0038",
+   "path": "data/processed/owners/ls-61/held_61-70970-0038.wav",
+   "text": "THE OLD SERVANT TOLD HIM QUIETLY AS THEY CREPT BACK TO GAMEWELL THAT THIS PASSAGE WAY LED FROM THE HUT IN THE PLEASANCE TO SHERWOOD AND THAT GEOFFREY FOR THE TIME WAS HIDING WITH THE OUTLAWS IN THE FOREST",
+   "duration_s": 10.4
+  },
+  {
+   "utt_id": "61-70968-0043",
+   "path": "data/processed/owners/ls-61/held_61-70968-0043.wav",
+   "text": "FRIENDS SAID MONTFICHET FAINTLY TO THE WRESTLERS BEAR US ESCORT SO FAR AS THE SHERIFF'S HOUSE",
+   "duration_s": 6.691
+  },
+  {
+   "utt_id": "61-70970-0005",
+   "path": "data/processed/owners/ls-61/held_61-70970-0005.wav",
+   "text": "THE LAD HAD CHECKED HIM THEN",
+   "duration_s": 2.02
+  },
+  {
+   "utt_id": "61-70968-0027",
+   "path": "data/processed/owners/ls-61/held_61-70968-0027.wav",
+   "text": "ROBIN AND THE LITTLE TUMBLER BETWEEN THEM TRIED TO FORCE THE SQUIRE TO STAND BACK AND VERY VALIANTLY DID THESE TWO COMPORT THEMSELVES",
+   "duration_s": 6.87
+  },
+  {
+   "utt_id": "61-70968-0012",
+   "path": "data/processed/owners/ls-61/held_61-70968-0012.wav",
+   "text": "CRIES OF A NOTTINGHAM A NOTTINGHAM",
+   "duration_s": 2.61
+  },
+  {
+   "utt_id": "61-70970-0022",
+   "path": "data/processed/owners/ls-61/held_61-70970-0022.wav",
+   "text": "ROBIN ENTERED THE HUT DRAGGING THE UNWILLING ESQUIRE AFTER HIM",
+   "duration_s": 3.97
+  },
+  {
+   "utt_id": "61-70968-0049",
+   "path": "data/processed/owners/ls-61/held_61-70968-0049.wav",
+   "text": "HAVE YOUR WILL CHILD IF THE BOY ALSO WILLS IT MONTFICHET ANSWERED FEELING TOO ILL TO OPPOSE ANYTHING VERY STRONGLY JUST THEN",
+   "duration_s": 8.142
+  },
+  {
+   "utt_id": "61-70968-0024",
+   "path": "data/processed/owners/ls-61/held_61-70968-0024.wav",
+   "text": "SPOKE THE SQUIRE LOSING ALL PATIENCE AND IT WAS TO YOU THAT I GAVE ANOTHER PURSE IN CONSOLATION",
+   "duration_s": 6.025
+  },
+  {
+   "utt_id": "61-70970-0027",
+   "path": "data/processed/owners/ls-61/held_61-70970-0027.wav",
+   "text": "ROBIN CAREFULLY DESCENDED THE LADDER AND FOUND HIMSELF SOON UPON FIRM ROCKY GROUND",
+   "duration_s": 5.08
+  },
+  {
+   "utt_id": "61-70968-0015",
+   "path": "data/processed/owners/ls-61/held_61-70968-0015.wav",
+   "text": "NAY WE REFUSED THEIR REQUEST MOST POLITELY MOST NOBLE SAID THE LITTLE STROLLER",
+   "duration_s": 5.375
+  },
+  {
+   "utt_id": "61-70970-0021",
+   "path": "data/processed/owners/ls-61/held_61-70970-0021.wav",
+   "text": "THEY THEN RENEWED THEIR JOURNEY AND UNDER THE BETTER LIGHT MADE A SAFE CROSSING OF THE STABLE ROOFS",
+   "duration_s": 5.405
+  },
+  {
+   "utt_id": "61-70970-0011",
+   "path": "data/processed/owners/ls-61/held_61-70970-0011.wav",
+   "text": "AS ANY IN ENGLAND I WOULD SAY SAID GAMEWELL PROUDLY THAT IS IN HIS DAY",
+   "duration_s": 6.031
+  },
+  {
+   "utt_id": "61-70970-0002",
+   "path": "data/processed/owners/ls-61/held_61-70970-0002.wav",
+   "text": "MOST OF ALL ROBIN THOUGHT OF HIS FATHER WHAT WOULD HE COUNSEL",
+   "duration_s": 4.121
+  },
+  {
+   "utt_id": "61-70968-0054",
+   "path": "data/processed/owners/ls-61/held_61-70968-0054.wav",
+   "text": "MISTRESS FITZOOTH HAD BEEN CARRIED OFF BY THE SHERIFF'S DAUGHTER AND HER MAIDS AS SOON AS THEY HAD ENTERED THE HOUSE SO THAT ROBIN ALONE HAD THE CARE OF MONTFICHET",
+   "duration_s": 7.784
+  },
+  {
+   "utt_id": "61-70970-0040",
+   "path": "data/processed/owners/ls-61/held_61-70970-0040.wav",
+   "text": "THEY REGAINED THEIR APARTMENT APPARENTLY WITHOUT DISTURBING THE HOUSEHOLD OF GAMEWELL",
+   "duration_s": 4.165
+  },
+  {
+   "utt_id": "61-70968-0006",
+   "path": "data/processed/owners/ls-61/held_61-70968-0006.wav",
+   "text": "BUT THEN THE PICTURE WAS GONE AS QUICKLY AS IT CAME",
+   "duration_s": 2.935
+  },
+  {
+   "utt_id": "61-70970-0034",
+   "path": "data/processed/owners/ls-61/held_61-70970-0034.wav",
+   "text": "NAY NAY LORDING ANSWERED WARRENTON WITH A HALF LAUGH",
+   "duration_s": 4.485
+  },
+  {
+   "utt_id": "61-70968-0044",
+   "path": "data/processed/owners/ls-61/held_61-70968-0044.wav",
+   "text": "IT WILL NOT BE SAFE FOR YOU TO STAY HERE NOW",
+   "duration_s": 2.77
+  },
+  {
+   "utt_id": "61-70968-0039",
+   "path": "data/processed/owners/ls-61/held_61-70968-0039.wav",
+   "text": "AND MINE IS WILL STUTELEY SHALL WE BE COMRADES",
+   "duration_s": 3.805
+  },
+  {
+   "utt_id": "61-70968-0005",
+   "path": "data/processed/owners/ls-61/held_61-70968-0005.wav",
+   "text": "THIS WAS SO SWEET A LADY SIR AND IN SOME MANNER I DO THINK SHE DIED",
+   "duration_s": 5.026
+  },
+  {
+   "utt_id": "61-70968-0007",
+   "path": "data/processed/owners/ls-61/held_61-70968-0007.wav",
+   "text": "SISTER NELL DO YOU HEAR THESE MARVELS",
+   "duration_s": 3.55
+  },
+  {
+   "utt_id": "61-70968-0056",
+   "path": "data/processed/owners/ls-61/held_61-70968-0056.wav",
+   "text": "THE WINE DID CERTAINLY BRING BACK THE COLOR TO THE SQUIRE'S CHEEKS",
+   "duration_s": 3.565
+  },
+  {
+   "utt_id": "61-70968-0050",
+   "path": "data/processed/owners/ls-61/held_61-70968-0050.wav",
+   "text": "HE MADE AN EFFORT TO HIDE HIS CONDITION FROM THEM ALL AND ROBIN FELT HIS FINGERS TIGHTEN UPON HIS ARM",
+   "duration_s": 5.58
+  },
+  {
+   "utt_id": "61-70968-0014",
+   "path": "data/processed/owners/ls-61/held_61-70968-0014.wav",
+   "text": "WHAT IS THE TUMULT AND RIOTING CRIED OUT THE SQUIRE AUTHORITATIVELY AND HE BLEW TWICE ON A SILVER WHISTLE WHICH HUNG AT HIS BELT",
+   "duration_s": 7.485
+  },
+  {
+   "utt_id": "61-70968-0016",
+   "path": "data/processed/owners/ls-61/held_61-70968-0016.wav",
+   "text": "AND THEN THEY BECAME VEXED AND WOULD HAVE SNATCHED YOUR PURSE FROM US",
+   "duration_s": 3.72
+  },
+  {
+   "utt_id": "61-70970-0009",
+   "path": "data/processed/owners/ls-61/held_61-70970-0009.wav",
+   "text": "TIS LATE AND I GO MYSELF WITHIN A SHORT SPACE",
+   "duration_s": 3.405
+  },
+  {
+   "utt_id": "61-70968-0019",
+   "path": "data/processed/owners/ls-61/held_61-70968-0019.wav",
+   "text": "IT IS ENOUGH SAID GEORGE GAMEWELL SHARPLY AND HE TURNED UPON THE CROWD",
+   "duration_s": 5.431
+  },
+  {
+   "utt_id": "61-70970-0007",
+   "path": "data/processed/owners/ls-61/held_61-70970-0007.wav",
+   "text": "HE WAS IN DEEP CONVERSE WITH THE CLERK AND ENTERED THE HALL HOLDING HIM BY THE ARM",
+   "duration_s": 4.473
+  },
+  {
+   "utt_id": "61-70968-0040",
+   "path": "data/processed/owners/ls-61/held_61-70968-0040.wav",
+   "text": "RIGHT WILLINGLY FOR BETWEEN US WE HAVE WON THE BATTLE ANSWERED ROBIN",
+   "duration_s": 3.938
+  },
+  {
+   "utt_id": "61-70970-0028",
+   "path": "data/processed/owners/ls-61/held_61-70970-0028.wav",
+   "text": "STUTELEY WAS BY HIS SIDE IN A FLASH AND THEN THEY BOTH BEGAN FEELING ABOUT THEM TO ASCERTAIN THE SHAPE AND CHARACTER OF THIS VAULT",
+   "duration_s": 6.55
+  },
+  {
+   "utt_id": "61-70968-0011",
+   "path": "data/processed/owners/ls-61/held_61-70968-0011.wav",
+   "text": "HE GAVE WAY TO THE OTHERS VERY READILY AND RETREATED UNPERCEIVED BY THE SQUIRE AND MISTRESS FITZOOTH TO THE REAR OF THE TENT",
+   "duration_s": 6.375
+  },
+  {
+   "utt_id": "61-70968-0052",
+   "path": "data/processed/owners/ls-61/held_61-70968-0052.wav",
+   "text": "BUT WHO IS THIS FELLOW PLUCKING AT YOUR SLEEVE",
+   "duration_s": 2.65
+  },
+  {
+   "utt_id": "61-70968-0008",
+   "path": "data/processed/owners/ls-61/held_61-70968-0008.wav",
+   "text": "TAKE YOUR PLACE AND LET US SEE WHAT THE CRYSTAL CAN SHOW TO YOU",
+   "duration_s": 3.535
+  },
+  {
+   "utt_id": "61-70970-0030",
+   "path": "data/processed/owners/ls-61/held_61-70970-0030.wav",
+   "text": "SAVE ME MASTERS BUT YOU STARTLED ME RARELY",
+   "duration_s": 3.24
+  },
+  {
+   "utt_id": "61-70970-0024",
+   "path": "data/processed/owners/ls-61/held_61-70970-0024.wav",
+   "text": "THEY MOVED THEREAFTER CAUTIOUSLY ABOUT THE HUT GROPING BEFORE AND ABOUT THEM TO FIND SOMETHING TO SHOW THAT WARRENTON HAD FULFILLED HIS MISSION",
+   "duration_s": 7.235
+  },
+  {
+   "utt_id": "61-70968-0037",
+   "path": "data/processed/owners/ls-61/held_61-70968-0037.wav",
+   "text": "WHAT IS YOUR NAME LORDING ASKED THE LITTLE STROLLER PRESENTLY",
+   "duration_s": 4.239
+  },
+  {
+   "utt_id": "61-70968-0013",
+   "path": "data/processed/owners/ls-61/held_61-70968-0013.wav",
+   "text": "BEFORE THEM FLED THE STROLLER AND HIS THREE SONS CAPLESS AND TERRIFIED",
+   "duration_s": 4.438
+  },
+  {
+   "utt_id": "61-70970-0012",
+   "path": "data/processed/owners/ls-61/held_61-70970-0012.wav",
+   "text": "YET HE WILL TEACH YOU A FEW TRICKS WHEN MORNING IS COME",
+   "duration_s": 3.135
+  },
+  {
+   "utt_id": "61-70970-0019",
+   "path": "data/processed/owners/ls-61/held_61-70970-0019.wav",
+   "text": "AT LAST ALL WAS QUIET AND BLACK IN THE COURTYARD OF GAMEWELL",
+   "duration_s": 3.78
+  },
+  {
+   "utt_id": "61-70970-0025",
+   "path": "data/processed/owners/ls-61/held_61-70970-0025.wav",
+   "text": "THEY WERE UPON THE VERGE OF AN OPEN TRAP IN THE FAR CORNER OF THE HUT AND STUTELEY HAD TRIPPED OVER THE EDGE OF THE REVERSED FLAP MOUTH OF THIS PIT",
+   "duration_s": 7.435
+  },
+  {
+   "utt_id": "61-70970-0026",
+   "path": "data/processed/owners/ls-61/held_61-70970-0026.wav",
+   "text": "FITZOOTH'S HAND RESTED AT LAST UPON THE TOP RUNG OF A LADDER AND SLOWLY THE TRUTH CAME TO HIM",
+   "duration_s": 5.431
+  },
+  {
+   "utt_id": "61-70968-0041",
+   "path": "data/processed/owners/ls-61/held_61-70968-0041.wav",
+   "text": "I LIKE YOU WILL YOU ARE THE SECOND WILL THAT I HAVE MET AND LIKED WITHIN TWO DAYS IS THERE A SIGN IN THAT",
+   "duration_s": 6.825
+  },
+  {
+   "utt_id": "61-70968-0004",
+   "path": "data/processed/owners/ls-61/held_61-70968-0004.wav",
+   "text": "ALSO THERE WAS A STRIPLING PAGE WHO TURNED INTO A MAID",
+   "duration_s": 3.885
+  },
+  {
+   "utt_id": "61-70968-0026",
+   "path": "data/processed/owners/ls-61/held_61-70968-0026.wav",
+   "text": "THE STROLLERS TOOK THEIR PART IN IT WITH HEARTY ZEST NOW THAT THEY HAD SOME CHANCE OF BEATING OFF THEIR FOES",
+   "duration_s": 4.92
+  },
+  {
+   "utt_id": "61-70968-0021",
+   "path": "data/processed/owners/ls-61/held_61-70968-0021.wav",
+   "text": "SURELY WE CAN SUBMIT WITH GOOD GRACE",
+   "duration_s": 2.69
+  }
+ ]
+}

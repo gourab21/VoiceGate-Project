@@ -1,0 +1,416 @@
+{
+ "owner_id": "ls-1580",
+ "corpus": "librispeech",
+ "speaker_id": "1580",
+ "split": "test",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/ls-1580/enroll_gate.wav",
+   "text": "I HAD ALWAYS KNOWN HIM TO BE RESTLESS IN HIS MANNER BUT ON THIS PARTICULAR OCCASION HE WAS IN SUCH A STATE OF UNCONTROLLABLE AGITATION THAT IT WAS CLEAR SOMETHING VERY UNUSUAL HAD OCCURRED HE IMPRESSED ME AS BEING A PERFECTLY HONEST MAN IF THIS MATTER IS NOT TO BECOME PUBLIC WE MUST GIVE OURSELVES CERTAIN POWERS AND RESOLVE OURSELVES INTO A SMALL PRIVATE COURT MARTIAL A SUDDEN IMPULSE CAME OVER HIM TO ENTER AND SEE IF THEY WERE INDEED THE PROOFS NOW MISTER SOAMES AT YOUR DISPOSAL",
+   "source_utts": [
+    "1580-141083-0001",
+    "1580-141084-0015",
+    "1580-141084-0026",
+    "1580-141084-0042",
+    "1580-141083-0018"
+   ],
+   "duration_s": 28.979
+  },
+  "ref_3": {
+   "path": "data/processed/owners/ls-1580/ref_3.wav",
+   "text": "IF MISTER SOAMES SAW THEM THE GAME WAS UP",
+   "source_utts": [
+    "1580-141084-0050"
+   ],
+   "duration_s": 2.78
+  },
+  "ref_10": {
+   "path": "data/processed/owners/ls-1580/ref_10.wav",
+   "text": "WHAT COULD HE DO HE CAUGHT UP EVERYTHING WHICH WOULD BETRAY HIM AND HE RUSHED INTO YOUR BEDROOM TO CONCEAL HIMSELF ABOVE WERE THREE STUDENTS ONE ON EACH STORY I cannot allow the",
+   "source_utts": [
+    "1580-141083-0037",
+    "1580-141083-0019",
+    "1580-141084-0008"
+   ],
+   "duration_s": 9.775
+  },
+  "ref_30": {
+   "path": "data/processed/owners/ls-1580/ref_30.wav",
+   "text": "YOU HAVEN'T SEEN ANY OF THEM NO SIR IT WAS THE INDIAN WHOSE DARK SILHOUETTE APPEARED SUDDENLY UPON HIS BLIND TO MORROW IS THE EXAMINATION I GAVE HIM A LITTLE BRANDY AND LEFT HIM COLLAPSED IN A CHAIR WHILE I MADE A MOST CAREFUL EXAMINATION OF THE ROOM WATSON I HAVE ALWAYS DONE YOU AN INJUSTICE THERE ARE OTHERS WHY BANNISTER THE SERVANT WHAT'S HIS GAME IN THE MATTER HAVE I TOLD THE TRUTH MISTER GILCHRIST HE PUT HIS SHOES ON THE TABLE",
+   "source_utts": [
+    "1580-141083-0053",
+    "1580-141084-0000",
+    "1580-141084-0007",
+    "1580-141083-0010",
+    "1580-141083-0032",
+    "1580-141084-0014",
+    "1580-141084-0046",
+    "1580-141084-0043"
+   ],
+   "duration_s": 29.484
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "1580-141083-0026",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0026.wav",
+   "text": "AS A MATTER OF FACT HE COULD NOT SAID SOAMES FOR I ENTERED BY THE SIDE DOOR",
+   "duration_s": 4.699
+  },
+  {
+   "utt_id": "1580-141083-0045",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0045.wav",
+   "text": "HE WAS STILL SUFFERING FROM THIS SUDDEN DISTURBANCE OF THE QUIET ROUTINE OF HIS LIFE",
+   "duration_s": 4.36
+  },
+  {
+   "utt_id": "1580-141084-0003",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0003.wav",
+   "text": "NO NAMES PLEASE SAID HOLMES AS WE KNOCKED AT GILCHRIST'S DOOR",
+   "duration_s": 4.056
+  },
+  {
+   "utt_id": "1580-141083-0012",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0012.wav",
+   "text": "NOT ONLY THIS BUT ON THE TABLE I FOUND A SMALL BALL OF BLACK DOUGH OR CLAY WITH SPECKS OF SOMETHING WHICH LOOKS LIKE SAWDUST IN IT",
+   "duration_s": 7.065
+  },
+  {
+   "utt_id": "1580-141084-0034",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0034.wav",
+   "text": "WELL WELL DON'T TROUBLE TO ANSWER LISTEN AND SEE THAT I DO YOU NO INJUSTICE",
+   "duration_s": 4.49
+  },
+  {
+   "utt_id": "1580-141083-0028",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0028.wav",
+   "text": "THEN HE TOSSED IT DOWN AND SEIZED THE NEXT",
+   "duration_s": 2.585
+  },
+  {
+   "utt_id": "1580-141083-0011",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0011.wav",
+   "text": "A BROKEN TIP OF LEAD WAS LYING THERE ALSO",
+   "duration_s": 2.825
+  },
+  {
+   "utt_id": "1580-141083-0023",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0023.wav",
+   "text": "ONE COULD HARDLY HOPE FOR ANY UPON SO DRY A DAY",
+   "duration_s": 3.33
+  },
+  {
+   "utt_id": "1580-141084-0025",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0025.wav",
+   "text": "YOU KNOW HIM I THINK SO",
+   "duration_s": 2.375
+  },
+  {
+   "utt_id": "1580-141083-0052",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0052.wav",
+   "text": "OH I WOULD NOT VENTURE TO SAY SIR",
+   "duration_s": 3.45
+  },
+  {
+   "utt_id": "1580-141083-0015",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0015.wav",
+   "text": "DID ANYONE KNOW THAT THESE PROOFS WOULD BE THERE NO ONE SAVE THE PRINTER",
+   "duration_s": 4.973
+  },
+  {
+   "utt_id": "1580-141083-0043",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0043.wav",
+   "text": "THE TOP FLOOR BELONGS TO MILES MC LAREN",
+   "duration_s": 2.728
+  },
+  {
+   "utt_id": "1580-141084-0037",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0037.wav",
+   "text": "WHEN I APPROACHED YOUR ROOM I EXAMINED THE WINDOW",
+   "duration_s": 2.965
+  },
+  {
+   "utt_id": "1580-141083-0034",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0034.wav",
+   "text": "AS HOLMES DREW THE CURTAIN I WAS AWARE FROM SOME LITTLE RIGIDITY AND ALERTNESS OF HIS ATTITUDE THAT HE WAS PREPARED FOR AN EMERGENCY",
+   "duration_s": 6.99
+  },
+  {
+   "utt_id": "1580-141083-0030",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0030.wav",
+   "text": "MISTER SOAMES WAS SOMEWHAT OVERWHELMED BY THIS FLOOD OF INFORMATION",
+   "duration_s": 3.48
+  },
+  {
+   "utt_id": "1580-141084-0030",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0030.wav",
+   "text": "JUST CLOSE THE DOOR SAID HOLMES",
+   "duration_s": 2.145
+  },
+  {
+   "utt_id": "1580-141084-0005",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0005.wav",
+   "text": "THAT IS VERY IMPORTANT SAID HOLMES",
+   "duration_s": 2.471
+  },
+  {
+   "utt_id": "1580-141083-0046",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0046.wav",
+   "text": "BUT I HAVE OCCASIONALLY DONE THE SAME THING AT OTHER TIMES",
+   "duration_s": 3.53
+  },
+  {
+   "utt_id": "1580-141083-0029",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0029.wav",
+   "text": "HE WAS IN THE MIDST OF THAT WHEN YOUR RETURN CAUSED HIM TO MAKE A VERY HURRIED RETREAT VERY HURRIED SINCE HE HAD NOT TIME TO REPLACE THE PAPERS WHICH WOULD TELL YOU THAT HE HAD BEEN THERE",
+   "duration_s": 10.055
+  },
+  {
+   "utt_id": "1580-141083-0000",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0000.wav",
+   "text": "I WILL ENDEAVOUR IN MY STATEMENT TO AVOID SUCH TERMS AS WOULD SERVE TO LIMIT THE EVENTS TO ANY PARTICULAR PLACE OR GIVE A CLUE AS TO THE PEOPLE CONCERNED",
+   "duration_s": 8.928
+  },
+  {
+   "utt_id": "1580-141084-0044",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0044.wav",
+   "text": "GLOVES SAID THE YOUNG MAN",
+   "duration_s": 2.895
+  },
+  {
+   "utt_id": "1580-141083-0009",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0009.wav",
+   "text": "THE ALTERNATIVE WAS THAT SOMEONE PASSING HAD OBSERVED THE KEY IN THE DOOR HAD KNOWN THAT I WAS OUT AND HAD ENTERED TO LOOK AT THE PAPERS",
+   "duration_s": 7.04
+  },
+  {
+   "utt_id": "1580-141083-0003",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0003.wav",
+   "text": "WITHOUT HIS SCRAPBOOKS HIS CHEMICALS AND HIS HOMELY UNTIDINESS HE WAS AN UNCOMFORTABLE MAN",
+   "duration_s": 6.55
+  },
+  {
+   "utt_id": "1580-141084-0023",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0023.wav",
+   "text": "IN A FEW HOURS THE EXAMINATION WOULD COMMENCE AND HE WAS STILL IN THE DILEMMA BETWEEN MAKING THE FACTS PUBLIC AND ALLOWING THE CULPRIT TO COMPETE FOR THE VALUABLE SCHOLARSHIP",
+   "duration_s": 8.735
+  },
+  {
+   "utt_id": "1580-141084-0016",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0016.wav",
+   "text": "MY FRIEND DID NOT APPEAR TO BE DEPRESSED BY HIS FAILURE BUT SHRUGGED HIS SHOULDERS IN HALF HUMOROUS RESIGNATION",
+   "duration_s": 5.96
+  },
+  {
+   "utt_id": "1580-141083-0016",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0016.wav",
+   "text": "I WAS IN SUCH A HURRY TO COME TO YOU YOU LEFT YOUR DOOR OPEN",
+   "duration_s": 4.255
+  },
+  {
+   "utt_id": "1580-141084-0048",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0048.wav",
+   "text": "IT WILL BE CLEAR TO YOU FROM WHAT I HAVE SAID THAT ONLY YOU COULD HAVE LET THIS YOUNG MAN OUT SINCE YOU WERE LEFT IN THE ROOM AND MUST HAVE LOCKED THE DOOR WHEN YOU WENT OUT",
+   "duration_s": 9.265
+  },
+  {
+   "utt_id": "1580-141083-0047",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0047.wav",
+   "text": "DID YOU LOOK AT THESE PAPERS ON THE TABLE",
+   "duration_s": 2.529
+  },
+  {
+   "utt_id": "1580-141083-0042",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0042.wav",
+   "text": "MY SCHOLAR HAS BEEN LEFT VERY POOR BUT HE IS HARD WORKING AND INDUSTRIOUS HE WILL DO WELL",
+   "duration_s": 5.865
+  },
+  {
+   "utt_id": "1580-141084-0027",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0027.wav",
+   "text": "NO SIR CERTAINLY NOT",
+   "duration_s": 3.36
+  },
+  {
+   "utt_id": "1580-141083-0033",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0033.wav",
+   "text": "I WAS HOPING THAT IF THE PAPER ON WHICH HE WROTE WAS THIN SOME TRACE OF IT MIGHT COME THROUGH UPON THIS POLISHED SURFACE NO I SEE NOTHING",
+   "duration_s": 7.45
+  },
+  {
+   "utt_id": "1580-141084-0018",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0018.wav",
+   "text": "I THINK SO YOU HAVE FORMED A CONCLUSION",
+   "duration_s": 3.345
+  },
+  {
+   "utt_id": "1580-141083-0038",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0038.wav",
+   "text": "I UNDERSTAND YOU TO SAY THAT THERE ARE THREE STUDENTS WHO USE THIS STAIR AND ARE IN THE HABIT OF PASSING YOUR DOOR YES THERE ARE",
+   "duration_s": 7.535
+  },
+  {
+   "utt_id": "1580-141083-0031",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0031.wav",
+   "text": "HOLMES HELD OUT A SMALL CHIP WITH THE LETTERS N N AND A SPACE OF CLEAR WOOD AFTER THEM YOU SEE",
+   "duration_s": 6.25
+  },
+  {
+   "utt_id": "1580-141084-0035",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0035.wav",
+   "text": "HE COULD EXAMINE THE PAPERS IN HIS OWN OFFICE",
+   "duration_s": 2.63
+  },
+  {
+   "utt_id": "1580-141083-0035",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0035.wav",
+   "text": "HOLMES TURNED AWAY AND STOOPED SUDDENLY TO THE FLOOR HALLOA WHAT'S THIS",
+   "duration_s": 4.98
+  },
+  {
+   "utt_id": "1580-141083-0021",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0021.wav",
+   "text": "THERE IS NO OPENING EXCEPT THE ONE PANE SAID OUR LEARNED GUIDE",
+   "duration_s": 3.7
+  },
+  {
+   "utt_id": "1580-141083-0022",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0022.wav",
+   "text": "I AM AFRAID THERE ARE NO SIGNS HERE SAID HE",
+   "duration_s": 3.219
+  },
+  {
+   "utt_id": "1580-141083-0049",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0049.wav",
+   "text": "ANYONE IN THE ROOM COULD GET OUT YES SIR",
+   "duration_s": 3.845
+  },
+  {
+   "utt_id": "1580-141084-0041",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0041.wav",
+   "text": "NO HARM WOULD HAVE BEEN DONE HAD IT NOT BEEN THAT AS HE PASSED YOUR DOOR HE PERCEIVED THE KEY WHICH HAD BEEN LEFT BY THE CARELESSNESS OF YOUR SERVANT",
+   "duration_s": 7.99
+  },
+  {
+   "utt_id": "1580-141084-0012",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0012.wav",
+   "text": "THE FOUL MOUTHED FELLOW AT THE TOP",
+   "duration_s": 2.485
+  },
+  {
+   "utt_id": "1580-141084-0029",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0029.wav",
+   "text": "HIS TROUBLED BLUE EYES GLANCED AT EACH OF US AND FINALLY RESTED WITH AN EXPRESSION OF BLANK DISMAY UPON BANNISTER IN THE FARTHER CORNER",
+   "duration_s": 8.075
+  },
+  {
+   "utt_id": "1580-141084-0036",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0036.wav",
+   "text": "THE INDIAN I ALSO THOUGHT NOTHING OF",
+   "duration_s": 2.475
+  },
+  {
+   "utt_id": "1580-141084-0039",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0039.wav",
+   "text": "I ENTERED AND I TOOK YOU INTO MY CONFIDENCE AS TO THE SUGGESTIONS OF THE SIDE TABLE",
+   "duration_s": 4.885
+  },
+  {
+   "utt_id": "1580-141083-0017",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0017.wav",
+   "text": "SO IT SEEMS TO ME",
+   "duration_s": 2.236
+  },
+  {
+   "utt_id": "1580-141084-0006",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0006.wav",
+   "text": "YOU DON'T SEEM TO REALIZE THE POSITION",
+   "duration_s": 2.135
+  },
+  {
+   "utt_id": "1580-141083-0044",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0044.wav",
+   "text": "I DARE NOT GO SO FAR AS THAT BUT OF THE THREE HE IS PERHAPS THE LEAST UNLIKELY",
+   "duration_s": 5.493
+  },
+  {
+   "utt_id": "1580-141084-0047",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0047.wav",
+   "text": "I HAVE A LETTER HERE MISTER SOAMES WHICH I WROTE TO YOU EARLY THIS MORNING IN THE MIDDLE OF A RESTLESS NIGHT",
+   "duration_s": 5.25
+  },
+  {
+   "utt_id": "1580-141083-0051",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0051.wav",
+   "text": "ONLY FOR A MINUTE OR SO",
+   "duration_s": 1.98
+  },
+  {
+   "utt_id": "1580-141084-0021",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0021.wav",
+   "text": "ON THE PALM WERE THREE LITTLE PYRAMIDS OF BLACK DOUGHY CLAY",
+   "duration_s": 4.01
+  },
+  {
+   "utt_id": "1580-141084-0033",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0033.wav",
+   "text": "COME COME SAID HOLMES KINDLY IT IS HUMAN TO ERR AND AT LEAST NO ONE CAN ACCUSE YOU OF BEING A CALLOUS CRIMINAL",
+   "duration_s": 6.988
+  },
+  {
+   "utt_id": "1580-141083-0014",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0014.wav",
+   "text": "TO THE BEST OF MY BELIEF THEY WERE ROLLED UP",
+   "duration_s": 2.779
+  },
+  {
+   "utt_id": "1580-141084-0010",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0010.wav",
+   "text": "I WILL TAKE THE BLACK CLAY WITH ME ALSO THE PENCIL CUTTINGS GOOD BYE",
+   "duration_s": 4.47
+  },
+  {
+   "utt_id": "1580-141083-0002",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0002.wav",
+   "text": "MY FRIEND'S TEMPER HAD NOT IMPROVED SINCE HE HAD BEEN DEPRIVED OF THE CONGENIAL SURROUNDINGS OF BAKER STREET",
+   "duration_s": 6.135
+  },
+  {
+   "utt_id": "1580-141084-0032",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0032.wav",
+   "text": "FOR A MOMENT GILCHRIST WITH UPRAISED HAND TRIED TO CONTROL HIS WRITHING FEATURES",
+   "duration_s": 4.983
+  },
+  {
+   "utt_id": "1580-141084-0020",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0020.wav",
+   "text": "LOOK AT THAT HE HELD OUT HIS HAND",
+   "duration_s": 2.86
+  },
+  {
+   "utt_id": "1580-141084-0004",
+   "path": "data/processed/owners/ls-1580/held_1580-141084-0004.wav",
+   "text": "OF COURSE HE DID NOT REALIZE THAT IT WAS I WHO WAS KNOCKING BUT NONE THE LESS HIS CONDUCT WAS VERY UNCOURTEOUS AND INDEED UNDER THE CIRCUMSTANCES RATHER SUSPICIOUS",
+   "duration_s": 9.005
+  },
+  {
+   "utt_id": "1580-141083-0006",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0006.wav",
+   "text": "THE ONLY DUPLICATE WHICH EXISTED SO FAR AS I KNEW WAS THAT WHICH BELONGED TO MY SERVANT BANNISTER A MAN WHO HAS LOOKED AFTER MY ROOM FOR TEN YEARS AND WHOSE HONESTY IS ABSOLUTELY ABOVE SUSPICION",
+   "duration_s": 10.85
+  },
+  {
+   "utt_id": "1580-141083-0039",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0039.wav",
+   "text": "AND THEY ARE ALL IN FOR THIS EXAMINATION YES",
+   "duration_s": 3.725
+  },
+  {
+   "utt_id": "1580-141083-0025",
+   "path": "data/processed/owners/ls-1580/held_1580-141083-0025.wav",
+   "text": "THE MAN ENTERED AND TOOK THE PAPERS SHEET BY SHEET FROM THE CENTRAL TABLE",
+   "duration_s": 3.905
+  }
+ ]
+}

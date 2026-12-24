@@ -1,0 +1,423 @@
+{
+ "owner_id": "vctk-p263",
+ "corpus": "vctk",
+ "speaker_id": "p263",
+ "split": "dev",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p263/enroll_gate.wav",
+   "text": "Like the others, he was arrested. They had to learn to work from the consumer back. Legal opinion is that I may have a case. The investment will be in the food. The distinction is also supported by doctors. It is safe in our hands. It looked like a river. The Cabinet is split over the issue. Any success would have been an improvement. I could see his desire for the job in his eyes. He will need that machine.",
+   "source_utts": [
+    "p263_159",
+    "p263_315",
+    "p263_454",
+    "p263_105",
+    "p263_278",
+    "p263_230",
+    "p263_412",
+    "p263_407",
+    "p263_146",
+    "p263_135",
+    "p263_053"
+   ],
+   "duration_s": 29.864
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p263/ref_3.wav",
+   "text": "There is no mandate for a regime change.",
+   "source_utts": [
+    "p263_158"
+   ],
+   "duration_s": 2.666
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p263/ref_10.wav",
+   "text": "The announcement was made after inquiries from a national newspaper. Two years later, she was dead. Officers recovered a second body in the area.",
+   "source_utts": [
+    "p263_369",
+    "p263_206",
+    "p263_099"
+   ],
+   "duration_s": 9.969
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p263/ref_30.wav",
+   "text": "You have to rely on each other. I came home by ambulance. To the Hebrews it was a token that there would be no more universal floods. It was like a weekly wage. I was just happy to get my own goal. The confidence is low, but it is a difficult thing to understand. Waiting times for these services are too long. Nobody in Scotland has recognised the creative talent involved in this area. No decisions have been made in this respect.",
+   "source_utts": [
+    "p263_388",
+    "p263_214",
+    "p263_014",
+    "p263_384",
+    "p263_395",
+    "p263_216",
+    "p263_185",
+    "p263_166",
+    "p263_443"
+   ],
+   "duration_s": 28.615
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p263_380",
+   "path": "data/processed/owners/vctk-p263/held_p263_380.wav",
+   "text": "This view was echoed by the other Scottish analyst.",
+   "duration_s": 3.253
+  },
+  {
+   "utt_id": "p263_035",
+   "path": "data/processed/owners/vctk-p263/held_p263_035.wav",
+   "text": "I could not do it.",
+   "duration_s": 1.614
+  },
+  {
+   "utt_id": "p263_425",
+   "path": "data/processed/owners/vctk-p263/held_p263_425.wav",
+   "text": "The jury is expected to return a verdict in the case today.",
+   "duration_s": 3.669
+  },
+  {
+   "utt_id": "p263_042",
+   "path": "data/processed/owners/vctk-p263/held_p263_042.wav",
+   "text": "This work on a marketing strategy would be finished within two months.",
+   "duration_s": 4.234
+  },
+  {
+   "utt_id": "p263_281",
+   "path": "data/processed/owners/vctk-p263/held_p263_281.wav",
+   "text": "The work between the musicians and the fire is very important.",
+   "duration_s": 3.816
+  },
+  {
+   "utt_id": "p263_011",
+   "path": "data/processed/owners/vctk-p263/held_p263_011.wav",
+   "text": "When a man looks for something beyond his reach, his friends say he is looking for the pot of gold at the end of the rainbow.",
+   "duration_s": 6.116
+  },
+  {
+   "utt_id": "p263_273",
+   "path": "data/processed/owners/vctk-p263/held_p263_273.wav",
+   "text": "The advisers had some discussions but no conclusion was reached.",
+   "duration_s": 3.814
+  },
+  {
+   "utt_id": "p263_396",
+   "path": "data/processed/owners/vctk-p263/held_p263_396.wav",
+   "text": "He later became a respected High Court judge.",
+   "duration_s": 3.095
+  },
+  {
+   "utt_id": "p263_289",
+   "path": "data/processed/owners/vctk-p263/held_p263_289.wav",
+   "text": "He was also married with two children.",
+   "duration_s": 2.712
+  },
+  {
+   "utt_id": "p263_109",
+   "path": "data/processed/owners/vctk-p263/held_p263_109.wav",
+   "text": "You are like an animal.",
+   "duration_s": 1.599
+  },
+  {
+   "utt_id": "p263_225",
+   "path": "data/processed/owners/vctk-p263/held_p263_225.wav",
+   "text": "Bombing is the easy option.",
+   "duration_s": 2.08
+  },
+  {
+   "utt_id": "p263_231",
+   "path": "data/processed/owners/vctk-p263/held_p263_231.wav",
+   "text": "I'm just a regular person.",
+   "duration_s": 2.09
+  },
+  {
+   "utt_id": "p263_022",
+   "path": "data/processed/owners/vctk-p263/held_p263_022.wav",
+   "text": "The actual primary rainbow observed is said to be the effect of super-imposition of a number of bows.",
+   "duration_s": 5.775
+  },
+  {
+   "utt_id": "p263_187",
+   "path": "data/processed/owners/vctk-p263/held_p263_187.wav",
+   "text": "Our position remains the same.",
+   "duration_s": 2.242
+  },
+  {
+   "utt_id": "p263_452",
+   "path": "data/processed/owners/vctk-p263/held_p263_452.wav",
+   "text": "But we have built a platform for next season.",
+   "duration_s": 2.965
+  },
+  {
+   "utt_id": "p263_450",
+   "path": "data/processed/owners/vctk-p263/held_p263_450.wav",
+   "text": "He was convicted at Glasgow Sheriff Court.",
+   "duration_s": 2.969
+  },
+  {
+   "utt_id": "p263_324",
+   "path": "data/processed/owners/vctk-p263/held_p263_324.wav",
+   "text": "I could not have hoped to run at this level.",
+   "duration_s": 2.412
+  },
+  {
+   "utt_id": "p263_355",
+   "path": "data/processed/owners/vctk-p263/held_p263_355.wav",
+   "text": "However, there is an issue, isn't there?",
+   "duration_s": 2.453
+  },
+  {
+   "utt_id": "p263_326",
+   "path": "data/processed/owners/vctk-p263/held_p263_326.wav",
+   "text": "The following year was a miserable time for Mr Dewar.",
+   "duration_s": 3.126
+  },
+  {
+   "utt_id": "p263_184",
+   "path": "data/processed/owners/vctk-p263/held_p263_184.wav",
+   "text": "Last weekend in Germany, he missed the cut.",
+   "duration_s": 2.722
+  },
+  {
+   "utt_id": "p263_005",
+   "path": "data/processed/owners/vctk-p263/held_p263_005.wav",
+   "text": "She can scoop these things into three red bags, and we will go meet her Wednesday at the train station.",
+   "duration_s": 5.695
+  },
+  {
+   "utt_id": "p263_223",
+   "path": "data/processed/owners/vctk-p263/held_p263_223.wav",
+   "text": "A deadline is still essential.",
+   "duration_s": 2.254
+  },
+  {
+   "utt_id": "p263_032",
+   "path": "data/processed/owners/vctk-p263/held_p263_032.wav",
+   "text": "I am not interested in the money, it is the principle.",
+   "duration_s": 3.204
+  },
+  {
+   "utt_id": "p263_249",
+   "path": "data/processed/owners/vctk-p263/held_p263_249.wav",
+   "text": "He has run a hell of a race.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p263_122",
+   "path": "data/processed/owners/vctk-p263/held_p263_122.wav",
+   "text": "The problem was a social problem.",
+   "duration_s": 2.347
+  },
+  {
+   "utt_id": "p263_192",
+   "path": "data/processed/owners/vctk-p263/held_p263_192.wav",
+   "text": "It makes no influence on the public.",
+   "duration_s": 2.664
+  },
+  {
+   "utt_id": "p263_413",
+   "path": "data/processed/owners/vctk-p263/held_p263_413.wav",
+   "text": "The company hopes to repeat the process in France.",
+   "duration_s": 3.083
+  },
+  {
+   "utt_id": "p263_177",
+   "path": "data/processed/owners/vctk-p263/held_p263_177.wav",
+   "text": "The Internet is no substitute for customer service.",
+   "duration_s": 3.353
+  },
+  {
+   "utt_id": "p263_173",
+   "path": "data/processed/owners/vctk-p263/held_p263_173.wav",
+   "text": "It is an attitude of mind.",
+   "duration_s": 2.241
+  },
+  {
+   "utt_id": "p263_209",
+   "path": "data/processed/owners/vctk-p263/held_p263_209.wav",
+   "text": "However, this idea is never developed.",
+   "duration_s": 2.764
+  },
+  {
+   "utt_id": "p263_461",
+   "path": "data/processed/owners/vctk-p263/held_p263_461.wav",
+   "text": "The rest of the business is very robust.",
+   "duration_s": 2.676
+  },
+  {
+   "utt_id": "p263_181",
+   "path": "data/processed/owners/vctk-p263/held_p263_181.wav",
+   "text": "The decision was blamed on weak investment markets.",
+   "duration_s": 3.182
+  },
+  {
+   "utt_id": "p263_132",
+   "path": "data/processed/owners/vctk-p263/held_p263_132.wav",
+   "text": "I told him I was a long time ago.",
+   "duration_s": 2.52
+  },
+  {
+   "utt_id": "p263_472",
+   "path": "data/processed/owners/vctk-p263/held_p263_472.wav",
+   "text": "It's just a place to open it.",
+   "duration_s": 2.36
+  },
+  {
+   "utt_id": "p263_175",
+   "path": "data/processed/owners/vctk-p263/held_p263_175.wav",
+   "text": "Eight months later, he was dead.",
+   "duration_s": 2.336
+  },
+  {
+   "utt_id": "p263_156",
+   "path": "data/processed/owners/vctk-p263/held_p263_156.wav",
+   "text": "Five minutes later, the home team were back in front.",
+   "duration_s": 3.042
+  },
+  {
+   "utt_id": "p263_298",
+   "path": "data/processed/owners/vctk-p263/held_p263_298.wav",
+   "text": "Its body language is all wrong.",
+   "duration_s": 2.664
+  },
+  {
+   "utt_id": "p263_113",
+   "path": "data/processed/owners/vctk-p263/held_p263_113.wav",
+   "text": "It should be a great game, though.",
+   "duration_s": 2.166
+  },
+  {
+   "utt_id": "p263_345",
+   "path": "data/processed/owners/vctk-p263/held_p263_345.wav",
+   "text": "Tourists are only concerned with the quality of their experience.",
+   "duration_s": 3.629
+  },
+  {
+   "utt_id": "p263_300",
+   "path": "data/processed/owners/vctk-p263/held_p263_300.wav",
+   "text": "The record companies have gone through the floor.",
+   "duration_s": 2.952
+  },
+  {
+   "utt_id": "p263_283",
+   "path": "data/processed/owners/vctk-p263/held_p263_283.wav",
+   "text": "They can leave at any time.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p263_081",
+   "path": "data/processed/owners/vctk-p263/held_p263_081.wav",
+   "text": "Are you from the rugby?",
+   "duration_s": 2.07
+  },
+  {
+   "utt_id": "p263_359",
+   "path": "data/processed/owners/vctk-p263/held_p263_359.wav",
+   "text": "There is a good example in this city.",
+   "duration_s": 2.468
+  },
+  {
+   "utt_id": "p263_079",
+   "path": "data/processed/owners/vctk-p263/held_p263_079.wav",
+   "text": "So what is the campaign about?",
+   "duration_s": 2.205
+  },
+  {
+   "utt_id": "p263_137",
+   "path": "data/processed/owners/vctk-p263/held_p263_137.wav",
+   "text": "It is just a tax on employment.",
+   "duration_s": 2.608
+  },
+  {
+   "utt_id": "p263_241",
+   "path": "data/processed/owners/vctk-p263/held_p263_241.wav",
+   "text": "It is perfectly evident that the time for an inquiry will come.",
+   "duration_s": 3.808
+  },
+  {
+   "utt_id": "p263_418",
+   "path": "data/processed/owners/vctk-p263/held_p263_418.wav",
+   "text": "I had a tie in my hand.",
+   "duration_s": 2.083
+  },
+  {
+   "utt_id": "p263_104",
+   "path": "data/processed/owners/vctk-p263/held_p263_104.wav",
+   "text": "A progress report will be published in October.",
+   "duration_s": 3.106
+  },
+  {
+   "utt_id": "p263_040",
+   "path": "data/processed/owners/vctk-p263/held_p263_040.wav",
+   "text": "At this stage, we think the air campaign is enough.",
+   "duration_s": 3.031
+  },
+  {
+   "utt_id": "p263_232",
+   "path": "data/processed/owners/vctk-p263/held_p263_232.wav",
+   "text": "I am considered a teenager.",
+   "duration_s": 2.41
+  },
+  {
+   "utt_id": "p263_138",
+   "path": "data/processed/owners/vctk-p263/held_p263_138.wav",
+   "text": "The move has provoked a mixed response.",
+   "duration_s": 2.744
+  },
+  {
+   "utt_id": "p263_374",
+   "path": "data/processed/owners/vctk-p263/held_p263_374.wav",
+   "text": "However, the appeal judges rejected the argument.",
+   "duration_s": 3.084
+  },
+  {
+   "utt_id": "p263_400",
+   "path": "data/processed/owners/vctk-p263/held_p263_400.wav",
+   "text": "They have put in a lot of time and effort.",
+   "duration_s": 2.594
+  },
+  {
+   "utt_id": "p263_309",
+   "path": "data/processed/owners/vctk-p263/held_p263_309.wav",
+   "text": "I intended to look for another club on loan.",
+   "duration_s": 2.903
+  },
+  {
+   "utt_id": "p263_420",
+   "path": "data/processed/owners/vctk-p263/held_p263_420.wav",
+   "text": "Such an attack is bizarre.",
+   "duration_s": 2.116
+  },
+  {
+   "utt_id": "p263_421",
+   "path": "data/processed/owners/vctk-p263/held_p263_421.wav",
+   "text": "Today, the story is different.",
+   "duration_s": 2.122
+  },
+  {
+   "utt_id": "p263_291",
+   "path": "data/processed/owners/vctk-p263/held_p263_291.wav",
+   "text": "I was first in the door.",
+   "duration_s": 1.984
+  },
+  {
+   "utt_id": "p263_171",
+   "path": "data/processed/owners/vctk-p263/held_p263_171.wav",
+   "text": "Hopefully, we can learn from our mistakes.",
+   "duration_s": 2.527
+  },
+  {
+   "utt_id": "p263_043",
+   "path": "data/processed/owners/vctk-p263/held_p263_043.wav",
+   "text": "She is believed to be in South Africa.",
+   "duration_s": 2.524
+  },
+  {
+   "utt_id": "p263_310",
+   "path": "data/processed/owners/vctk-p263/held_p263_310.wav",
+   "text": "However, a ruling will not come before next week.",
+   "duration_s": 3.157
+  }
+ ]
+}

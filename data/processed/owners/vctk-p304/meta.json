@@ -1,0 +1,426 @@
+{
+ "owner_id": "vctk-p304",
+ "corpus": "vctk",
+ "speaker_id": "p304",
+ "split": "dev",
+ "gender": "M",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p304/enroll_gate.wav",
+   "text": "But, of course, it isn't. It was a policy they were against. It is too early to say. That is why this action has been taken. It would then be up to the judge. He is married, with two children. Did you see that? I have a theory. However, they will only be found in the wild. But let's not go down that road. I think it is wide open. We will meet again.",
+   "source_utts": [
+    "p304_076",
+    "p304_260",
+    "p304_314",
+    "p304_339",
+    "p304_270",
+    "p304_306",
+    "p304_188",
+    "p304_086",
+    "p304_041",
+    "p304_388",
+    "p304_322",
+    "p304_111"
+   ],
+   "duration_s": 29.803
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p304/ref_3.wav",
+   "text": "They do not work for Glasgow City Council.",
+   "source_utts": [
+    "p304_160"
+   ],
+   "duration_s": 2.92
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p304/ref_10.wav",
+   "text": "It is a potential factor. I really couldn't believe it had actually happened. I haven't had a lesson in four years. They have the cash",
+   "source_utts": [
+    "p304_311",
+    "p304_165",
+    "p304_285",
+    "p304_251"
+   ],
+   "duration_s": 9.818
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p304/ref_30.wav",
+   "text": "The likelihood is that it will be negative. They don't know how to do it. Scottish rugby has given me everything. Throughout the centuries people have explained the rainbow in various ways. Our strategy is straightforward. Scottish sport was not mentioned. Well it had to be something, that's for sure. Offered the gold medal, he declined. But we have to plan for the future. It was an ambush.",
+   "source_utts": [
+    "p304_030",
+    "p304_062",
+    "p304_032",
+    "p304_012",
+    "p304_331",
+    "p304_044",
+    "p304_172",
+    "p304_237",
+    "p304_139",
+    "p304_042"
+   ],
+   "duration_s": 29.754
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p304_420",
+   "path": "data/processed/owners/vctk-p304/held_p304_420.wav",
+   "text": "That, though, was then.",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p304_399",
+   "path": "data/processed/owners/vctk-p304/held_p304_399.wav",
+   "text": "It seems a waste of talents.",
+   "duration_s": 2.433
+  },
+  {
+   "utt_id": "p304_176",
+   "path": "data/processed/owners/vctk-p304/held_p304_176.wav",
+   "text": "The result today is an impasse.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p304_080",
+   "path": "data/processed/owners/vctk-p304/held_p304_080.wav",
+   "text": "It is bad news for us and England.",
+   "duration_s": 2.888
+  },
+  {
+   "utt_id": "p304_052",
+   "path": "data/processed/owners/vctk-p304/held_p304_052.wav",
+   "text": "She was only doing her job.",
+   "duration_s": 2.408
+  },
+  {
+   "utt_id": "p304_219",
+   "path": "data/processed/owners/vctk-p304/held_p304_219.wav",
+   "text": "It isn't a happy memory.",
+   "duration_s": 2.248
+  },
+  {
+   "utt_id": "p304_143",
+   "path": "data/processed/owners/vctk-p304/held_p304_143.wav",
+   "text": "I feel very sad and extremely cut up.",
+   "duration_s": 3.048
+  },
+  {
+   "utt_id": "p304_092",
+   "path": "data/processed/owners/vctk-p304/held_p304_092.wav",
+   "text": "It was one he was born to play.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p304_338",
+   "path": "data/processed/owners/vctk-p304/held_p304_338.wav",
+   "text": "It really was my favourite.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p304_116",
+   "path": "data/processed/owners/vctk-p304/held_p304_116.wav",
+   "text": "Among them are many criminals.",
+   "duration_s": 2.347
+  },
+  {
+   "utt_id": "p304_373",
+   "path": "data/processed/owners/vctk-p304/held_p304_373.wav",
+   "text": "I'm just a piece in the jigsaw.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p304_291",
+   "path": "data/processed/owners/vctk-p304/held_p304_291.wav",
+   "text": "You are not going in blind.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p304_349",
+   "path": "data/processed/owners/vctk-p304/held_p304_349.wav",
+   "text": "That is a lot of writing.",
+   "duration_s": 2.216
+  },
+  {
+   "utt_id": "p304_346",
+   "path": "data/processed/owners/vctk-p304/held_p304_346.wav",
+   "text": "I would like to stay with Rangers.",
+   "duration_s": 2.364
+  },
+  {
+   "utt_id": "p304_389",
+   "path": "data/processed/owners/vctk-p304/held_p304_389.wav",
+   "text": "It is not attempting to offer a solution.",
+   "duration_s": 2.984
+  },
+  {
+   "utt_id": "p304_203",
+   "path": "data/processed/owners/vctk-p304/held_p304_203.wav",
+   "text": "They will want to perform well.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p304_232",
+   "path": "data/processed/owners/vctk-p304/held_p304_232.wav",
+   "text": "The truth is, it is somewhere in the middle.",
+   "duration_s": 2.924
+  },
+  {
+   "utt_id": "p304_039",
+   "path": "data/processed/owners/vctk-p304/held_p304_039.wav",
+   "text": "The butcher is very good.",
+   "duration_s": 2.376
+  },
+  {
+   "utt_id": "p304_364",
+   "path": "data/processed/owners/vctk-p304/held_p304_364.wav",
+   "text": "That's how she wants to remember him.",
+   "duration_s": 2.427
+  },
+  {
+   "utt_id": "p304_239",
+   "path": "data/processed/owners/vctk-p304/held_p304_239.wav",
+   "text": "He is a joy to watch.",
+   "duration_s": 1.976
+  },
+  {
+   "utt_id": "p304_164",
+   "path": "data/processed/owners/vctk-p304/held_p304_164.wav",
+   "text": "And there is no cause for it.",
+   "duration_s": 2.408
+  },
+  {
+   "utt_id": "p304_068",
+   "path": "data/processed/owners/vctk-p304/held_p304_068.wav",
+   "text": "Clearly, audiences are unsettled.",
+   "duration_s": 3.016
+  },
+  {
+   "utt_id": "p304_417",
+   "path": "data/processed/owners/vctk-p304/held_p304_417.wav",
+   "text": "I would think they are just behind them.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p304_161",
+   "path": "data/processed/owners/vctk-p304/held_p304_161.wav",
+   "text": "I have worked with him on projects.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p304_341",
+   "path": "data/processed/owners/vctk-p304/held_p304_341.wav",
+   "text": "There were many positives for this club.",
+   "duration_s": 2.804
+  },
+  {
+   "utt_id": "p304_004",
+   "path": "data/processed/owners/vctk-p304/held_p304_004.wav",
+   "text": "We also need a small plastic snake and a big toy frog for the kids.",
+   "duration_s": 5.16
+  },
+  {
+   "utt_id": "p304_317",
+   "path": "data/processed/owners/vctk-p304/held_p304_317.wav",
+   "text": "Everyone is taking a breath and waiting.",
+   "duration_s": 2.888
+  },
+  {
+   "utt_id": "p304_381",
+   "path": "data/processed/owners/vctk-p304/held_p304_381.wav",
+   "text": "She failed to win any of them.",
+   "duration_s": 2.344
+  },
+  {
+   "utt_id": "p304_193",
+   "path": "data/processed/owners/vctk-p304/held_p304_193.wav",
+   "text": "Then they were awarded a penalty.",
+   "duration_s": 2.632
+  },
+  {
+   "utt_id": "p304_190",
+   "path": "data/processed/owners/vctk-p304/held_p304_190.wav",
+   "text": "I saw the whole thing.",
+   "duration_s": 2.024
+  },
+  {
+   "utt_id": "p304_345",
+   "path": "data/processed/owners/vctk-p304/held_p304_345.wav",
+   "text": "Things start to talk to each other.",
+   "duration_s": 2.536
+  },
+  {
+   "utt_id": "p304_199",
+   "path": "data/processed/owners/vctk-p304/held_p304_199.wav",
+   "text": "That would be unlawful.",
+   "duration_s": 2.056
+  },
+  {
+   "utt_id": "p304_240",
+   "path": "data/processed/owners/vctk-p304/held_p304_240.wav",
+   "text": "They also have good neighbours.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p304_253",
+   "path": "data/processed/owners/vctk-p304/held_p304_253.wav",
+   "text": "He wouldn't have played in all three.",
+   "duration_s": 2.311
+  },
+  {
+   "utt_id": "p304_230",
+   "path": "data/processed/owners/vctk-p304/held_p304_230.wav",
+   "text": "That could run into millions.",
+   "duration_s": 2.107
+  },
+  {
+   "utt_id": "p304_156",
+   "path": "data/processed/owners/vctk-p304/held_p304_156.wav",
+   "text": "The tournament has now been cancelled.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p304_126",
+   "path": "data/processed/owners/vctk-p304/held_p304_126.wav",
+   "text": "We are going to have a parade.",
+   "duration_s": 2.2
+  },
+  {
+   "utt_id": "p304_243",
+   "path": "data/processed/owners/vctk-p304/held_p304_243.wav",
+   "text": "There is no pressure from anyone now.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p304_354",
+   "path": "data/processed/owners/vctk-p304/held_p304_354.wav",
+   "text": "For next season, we have time to restructure.",
+   "duration_s": 3.144
+  },
+  {
+   "utt_id": "p304_105",
+   "path": "data/processed/owners/vctk-p304/held_p304_105.wav",
+   "text": "He did not know his daughter.",
+   "duration_s": 2.28
+  },
+  {
+   "utt_id": "p304_217",
+   "path": "data/processed/owners/vctk-p304/held_p304_217.wav",
+   "text": "Such actions are rarely popular.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p304_386",
+   "path": "data/processed/owners/vctk-p304/held_p304_386.wav",
+   "text": "Many other areas are coming up.",
+   "duration_s": 2.568
+  },
+  {
+   "utt_id": "p304_401",
+   "path": "data/processed/owners/vctk-p304/held_p304_401.wav",
+   "text": "We need to tighten up.",
+   "duration_s": 1.96
+  },
+  {
+   "utt_id": "p304_371",
+   "path": "data/processed/owners/vctk-p304/held_p304_371.wav",
+   "text": "If you can make it there, you can make it anywhere.",
+   "duration_s": 3.304
+  },
+  {
+   "utt_id": "p304_033",
+   "path": "data/processed/owners/vctk-p304/held_p304_033.wav",
+   "text": "They agree to meet.",
+   "duration_s": 2.024
+  },
+  {
+   "utt_id": "p304_061",
+   "path": "data/processed/owners/vctk-p304/held_p304_061.wav",
+   "text": "Trading Places was too obvious.",
+   "duration_s": 2.6
+  },
+  {
+   "utt_id": "p304_312",
+   "path": "data/processed/owners/vctk-p304/held_p304_312.wav",
+   "text": "The working families tax credit is far better.",
+   "duration_s": 2.886
+  },
+  {
+   "utt_id": "p304_413",
+   "path": "data/processed/owners/vctk-p304/held_p304_413.wav",
+   "text": "Which is worse?",
+   "duration_s": 1.704
+  },
+  {
+   "utt_id": "p304_409",
+   "path": "data/processed/owners/vctk-p304/held_p304_409.wav",
+   "text": "We are not too surprised.",
+   "duration_s": 2.108
+  },
+  {
+   "utt_id": "p304_247",
+   "path": "data/processed/owners/vctk-p304/held_p304_247.wav",
+   "text": "I've enjoyed the whole experience.",
+   "duration_s": 2.472
+  },
+  {
+   "utt_id": "p304_095",
+   "path": "data/processed/owners/vctk-p304/held_p304_095.wav",
+   "text": "I am about protecting the state pension.",
+   "duration_s": 2.863
+  },
+  {
+   "utt_id": "p304_003",
+   "path": "data/processed/owners/vctk-p304/held_p304_003.wav",
+   "text": "Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+   "duration_s": 7.272
+  },
+  {
+   "utt_id": "p304_214",
+   "path": "data/processed/owners/vctk-p304/held_p304_214.wav",
+   "text": "I have learned from him.",
+   "duration_s": 2.056
+  },
+  {
+   "utt_id": "p304_398",
+   "path": "data/processed/owners/vctk-p304/held_p304_398.wav",
+   "text": "It would have been a very explosive issue.",
+   "duration_s": 2.856
+  },
+  {
+   "utt_id": "p304_289",
+   "path": "data/processed/owners/vctk-p304/held_p304_289.wav",
+   "text": "What are the barriers?",
+   "duration_s": 1.992
+  },
+  {
+   "utt_id": "p304_415",
+   "path": "data/processed/owners/vctk-p304/held_p304_415.wav",
+   "text": "Parliament was evenly divided on the issue.",
+   "duration_s": 3.112
+  },
+  {
+   "utt_id": "p304_353",
+   "path": "data/processed/owners/vctk-p304/held_p304_353.wav",
+   "text": "My life is in the ballet.",
+   "duration_s": 2.216
+  },
+  {
+   "utt_id": "p304_099",
+   "path": "data/processed/owners/vctk-p304/held_p304_099.wav",
+   "text": "I live on the streets of Glasgow.",
+   "duration_s": 2.411
+  },
+  {
+   "utt_id": "p304_108",
+   "path": "data/processed/owners/vctk-p304/held_p304_108.wav",
+   "text": "Nine other passengers were treated at the scene.",
+   "duration_s": 3.048
+  },
+  {
+   "utt_id": "p304_202",
+   "path": "data/processed/owners/vctk-p304/held_p304_202.wav",
+   "text": "That is no use.",
+   "duration_s": 1.96
+  }
+ ]
+}

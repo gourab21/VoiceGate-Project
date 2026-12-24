@@ -1,0 +1,10 @@
+experiment: E7
+split: test
+plan_run: E2_20261204-161542
+seed: 0
+asv_gates: [none, wake_asv, static_asv_cm, voicegate]
+heldout_gates: [none, wake_asv, static_asv_cm, voicegate, voicegate_-latency]
+heldout_plan_run: E2_20261210-201447
+llm_runs:
+  qwen3-32b: {plan: E2_20261210-202453, e3: E3_20261210-224103}
+  qwen2.5-7b: {plan: E2_20261210-224153, e3: E3_20261211-000816}

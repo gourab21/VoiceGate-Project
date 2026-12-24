@@ -1,0 +1,425 @@
+{
+ "owner_id": "vctk-p276",
+ "corpus": "vctk",
+ "speaker_id": "p276",
+ "split": "dev",
+ "gender": "F",
+ "clips": {
+  "enroll_gate": {
+   "path": "data/processed/owners/vctk-p276/enroll_gate.wav",
+   "text": "One letter from a teacher arrived at Christmas. If he saw somebody in trouble, he would try to help. She had gone to the Catholic school. It has been recorded twice. Their courage, and their honesty, should be respected. A winter of discontent awaits. They should stop the bombing. There is no quick fix. You are a gambling man. Context is also very important. I had relied on him.",
+   "source_utts": [
+    "p276_266",
+    "p276_432",
+    "p276_262",
+    "p276_316",
+    "p276_033",
+    "p276_305",
+    "p276_281",
+    "p276_356",
+    "p276_225",
+    "p276_104",
+    "p276_368"
+   ],
+   "duration_s": 29.836
+  },
+  "ref_3": {
+   "path": "data/processed/owners/vctk-p276/ref_3.wav",
+   "text": "They've got some extremely good players.",
+   "source_utts": [
+    "p276_260"
+   ],
+   "duration_s": 2.862
+  },
+  "ref_10": {
+   "path": "data/processed/owners/vctk-p276/ref_10.wav",
+   "text": "Everything has its place and purpose. First, the programme was unbalanced. A, The media has been great. She died at her home.",
+   "source_utts": [
+    "p276_419",
+    "p276_299",
+    "p276_418",
+    "p276_237"
+   ],
+   "duration_s": 9.898
+  },
+  "ref_30": {
+   "path": "data/processed/owners/vctk-p276/ref_30.wav",
+   "text": "I can feel the sound inside. What kind of man does that, Mr Dick? Margins are also in retreat. Women were mostly notable by their absence. It depends on Labour, not on us. Manchester United can win the European Cup this season. They do not work for Glasgow City Council. It took five months to repair the damage. Are they free? We did what we had to do.",
+   "source_utts": [
+    "p276_040",
+    "p276_081",
+    "p276_135",
+    "p276_381",
+    "p276_400",
+    "p276_298",
+    "p276_106",
+    "p276_176",
+    "p276_329",
+    "p276_214"
+   ],
+   "duration_s": 29.763
+  }
+ },
+ "heldout": [
+  {
+   "utt_id": "p276_393",
+   "path": "data/processed/owners/vctk-p276/held_p276_393.wav",
+   "text": "It didn't matter who was in their way.",
+   "duration_s": 2.518
+  },
+  {
+   "utt_id": "p276_109",
+   "path": "data/processed/owners/vctk-p276/held_p276_109.wav",
+   "text": "Even the one she loved.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p276_111",
+   "path": "data/processed/owners/vctk-p276/held_p276_111.wav",
+   "text": "He's been active in Arabia.",
+   "duration_s": 2.278
+  },
+  {
+   "utt_id": "p276_002",
+   "path": "data/processed/owners/vctk-p276/held_p276_002.wav",
+   "text": "Ask her to bring these things with her from the store.",
+   "duration_s": 3.453
+  },
+  {
+   "utt_id": "p276_429",
+   "path": "data/processed/owners/vctk-p276/held_p276_429.wav",
+   "text": "Low pay is endemic in the National Health Service.",
+   "duration_s": 3.441
+  },
+  {
+   "utt_id": "p276_208",
+   "path": "data/processed/owners/vctk-p276/held_p276_208.wav",
+   "text": "My father died in childbirth.",
+   "duration_s": 2.626
+  },
+  {
+   "utt_id": "p276_343",
+   "path": "data/processed/owners/vctk-p276/held_p276_343.wav",
+   "text": "And we have the experience.",
+   "duration_s": 2.377
+  },
+  {
+   "utt_id": "p276_088",
+   "path": "data/processed/owners/vctk-p276/held_p276_088.wav",
+   "text": "Dumfries and Galloway Council said it was not breaking the Government's directions.",
+   "duration_s": 4.739
+  },
+  {
+   "utt_id": "p276_304",
+   "path": "data/processed/owners/vctk-p276/held_p276_304.wav",
+   "text": "Each case is treated on merit.",
+   "duration_s": 2.361
+  },
+  {
+   "utt_id": "p276_436",
+   "path": "data/processed/owners/vctk-p276/held_p276_436.wav",
+   "text": "They make the right decisions.",
+   "duration_s": 2.148
+  },
+  {
+   "utt_id": "p276_376",
+   "path": "data/processed/owners/vctk-p276/held_p276_376.wav",
+   "text": "This is the version which appeared in our paper.",
+   "duration_s": 3.193
+  },
+  {
+   "utt_id": "p276_171",
+   "path": "data/processed/owners/vctk-p276/held_p276_171.wav",
+   "text": "Scottish Enterprise and the banks have been very supportive.",
+   "duration_s": 3.532
+  },
+  {
+   "utt_id": "p276_324",
+   "path": "data/processed/owners/vctk-p276/held_p276_324.wav",
+   "text": "Did it work?",
+   "duration_s": 1.535
+  },
+  {
+   "utt_id": "p276_465",
+   "path": "data/processed/owners/vctk-p276/held_p276_465.wav",
+   "text": "We are having a look.",
+   "duration_s": 2.024
+  },
+  {
+   "utt_id": "p276_256",
+   "path": "data/processed/owners/vctk-p276/held_p276_256.wav",
+   "text": "Finding suitable replacements would not be easy.",
+   "duration_s": 3.409
+  },
+  {
+   "utt_id": "p276_080",
+   "path": "data/processed/owners/vctk-p276/held_p276_080.wav",
+   "text": "Why do it otherwise?",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p276_032",
+   "path": "data/processed/owners/vctk-p276/held_p276_032.wav",
+   "text": "We have the support of Scottish Natural Heritage.",
+   "duration_s": 3.268
+  },
+  {
+   "utt_id": "p276_452",
+   "path": "data/processed/owners/vctk-p276/held_p276_452.wav",
+   "text": "They can now see the rewards for working hard at the game.",
+   "duration_s": 3.912
+  },
+  {
+   "utt_id": "p276_387",
+   "path": "data/processed/owners/vctk-p276/held_p276_387.wav",
+   "text": "The statement contained no surprises.",
+   "duration_s": 3.043
+  },
+  {
+   "utt_id": "p276_422",
+   "path": "data/processed/owners/vctk-p276/held_p276_422.wav",
+   "text": "He also launched a new strategy for the agency.",
+   "duration_s": 3.608
+  },
+  {
+   "utt_id": "p276_047",
+   "path": "data/processed/owners/vctk-p276/held_p276_047.wav",
+   "text": "Mr Darling yesterday dismissed the criticism.",
+   "duration_s": 3.625
+  },
+  {
+   "utt_id": "p276_018",
+   "path": "data/processed/owners/vctk-p276/held_p276_018.wav",
+   "text": "Aristotle thought that the rainbow was caused by reflection of the sun's rays by the rain.",
+   "duration_s": 5.8
+  },
+  {
+   "utt_id": "p276_174",
+   "path": "data/processed/owners/vctk-p276/held_p276_174.wav",
+   "text": "Yet the survey has been cautious.",
+   "duration_s": 2.792
+  },
+  {
+   "utt_id": "p276_242",
+   "path": "data/processed/owners/vctk-p276/held_p276_242.wav",
+   "text": "How do you take them away?",
+   "duration_s": 2.174
+  },
+  {
+   "utt_id": "p276_445",
+   "path": "data/processed/owners/vctk-p276/held_p276_445.wav",
+   "text": "We accept the new rules.",
+   "duration_s": 2.4
+  },
+  {
+   "utt_id": "p276_067",
+   "path": "data/processed/owners/vctk-p276/held_p276_067.wav",
+   "text": "Then they scored two goals to win.",
+   "duration_s": 2.591
+  },
+  {
+   "utt_id": "p276_137",
+   "path": "data/processed/owners/vctk-p276/held_p276_137.wav",
+   "text": "He had missed a penalty against the English.",
+   "duration_s": 3.208
+  },
+  {
+   "utt_id": "p276_464",
+   "path": "data/processed/owners/vctk-p276/held_p276_464.wav",
+   "text": "Labour's Scottish general secretary Alex Rowley was delighted yesterday.",
+   "duration_s": 5.223
+  },
+  {
+   "utt_id": "p276_401",
+   "path": "data/processed/owners/vctk-p276/held_p276_401.wav",
+   "text": "It had so much to do with output.",
+   "duration_s": 2.881
+  },
+  {
+   "utt_id": "p276_388",
+   "path": "data/processed/owners/vctk-p276/held_p276_388.wav",
+   "text": "Six other people were injured.",
+   "duration_s": 2.469
+  },
+  {
+   "utt_id": "p276_382",
+   "path": "data/processed/owners/vctk-p276/held_p276_382.wav",
+   "text": "His background is firmly in venture capital.",
+   "duration_s": 2.777
+  },
+  {
+   "utt_id": "p276_183",
+   "path": "data/processed/owners/vctk-p276/held_p276_183.wav",
+   "text": "Among them was Gary Robertson from Dundee.",
+   "duration_s": 3.17
+  },
+  {
+   "utt_id": "p276_169",
+   "path": "data/processed/owners/vctk-p276/held_p276_169.wav",
+   "text": "His job was not advertised.",
+   "duration_s": 2.647
+  },
+  {
+   "utt_id": "p276_241",
+   "path": "data/processed/owners/vctk-p276/held_p276_241.wav",
+   "text": "Does it matter?",
+   "duration_s": 1.454
+  },
+  {
+   "utt_id": "p276_085",
+   "path": "data/processed/owners/vctk-p276/held_p276_085.wav",
+   "text": "Carlton also declined to comment last night.",
+   "duration_s": 3.146
+  },
+  {
+   "utt_id": "p276_327",
+   "path": "data/processed/owners/vctk-p276/held_p276_327.wav",
+   "text": "How independent is that?",
+   "duration_s": 2.136
+  },
+  {
+   "utt_id": "p276_277",
+   "path": "data/processed/owners/vctk-p276/held_p276_277.wav",
+   "text": "This wasn't just a big crowd.",
+   "duration_s": 2.232
+  },
+  {
+   "utt_id": "p276_110",
+   "path": "data/processed/owners/vctk-p276/held_p276_110.wav",
+   "text": "Talk of a crisis is absurd.",
+   "duration_s": 2.648
+  },
+  {
+   "utt_id": "p276_319",
+   "path": "data/processed/owners/vctk-p276/held_p276_319.wav",
+   "text": "I'm interested in interesting work.",
+   "duration_s": 2.817
+  },
+  {
+   "utt_id": "p276_182",
+   "path": "data/processed/owners/vctk-p276/held_p276_182.wav",
+   "text": "There's still plenty time left.",
+   "duration_s": 2.271
+  },
+  {
+   "utt_id": "p276_322",
+   "path": "data/processed/owners/vctk-p276/held_p276_322.wav",
+   "text": "I saw them last week.",
+   "duration_s": 2.312
+  },
+  {
+   "utt_id": "p276_385",
+   "path": "data/processed/owners/vctk-p276/held_p276_385.wav",
+   "text": "McCall is unlikely to change a winning team.",
+   "duration_s": 3.396
+  },
+  {
+   "utt_id": "p276_126",
+   "path": "data/processed/owners/vctk-p276/held_p276_126.wav",
+   "text": "Many others are subjected to violence by men.",
+   "duration_s": 3.274
+  },
+  {
+   "utt_id": "p276_118",
+   "path": "data/processed/owners/vctk-p276/held_p276_118.wav",
+   "text": "If they liked it then I'll be happy.",
+   "duration_s": 2.717
+  },
+  {
+   "utt_id": "p276_084",
+   "path": "data/processed/owners/vctk-p276/held_p276_084.wav",
+   "text": "The new deal will now be put to the officers.",
+   "duration_s": 3.105
+  },
+  {
+   "utt_id": "p276_407",
+   "path": "data/processed/owners/vctk-p276/held_p276_407.wav",
+   "text": "Its failure is no surprise.",
+   "duration_s": 2.118
+  },
+  {
+   "utt_id": "p276_204",
+   "path": "data/processed/owners/vctk-p276/held_p276_204.wav",
+   "text": "They keep the atmosphere in mind.",
+   "duration_s": 2.696
+  },
+  {
+   "utt_id": "p276_180",
+   "path": "data/processed/owners/vctk-p276/held_p276_180.wav",
+   "text": "It was a sobering experience.",
+   "duration_s": 2.7
+  },
+  {
+   "utt_id": "p276_279",
+   "path": "data/processed/owners/vctk-p276/held_p276_279.wav",
+   "text": "This is absolutely not true.",
+   "duration_s": 2.112
+  },
+  {
+   "utt_id": "p276_121",
+   "path": "data/processed/owners/vctk-p276/held_p276_121.wav",
+   "text": "I am not very pleased.",
+   "duration_s": 2.326
+  },
+  {
+   "utt_id": "p276_455",
+   "path": "data/processed/owners/vctk-p276/held_p276_455.wav",
+   "text": "We are aiming for early March.",
+   "duration_s": 2.664
+  },
+  {
+   "utt_id": "p276_374",
+   "path": "data/processed/owners/vctk-p276/held_p276_374.wav",
+   "text": "And the World Cup has not even begun.",
+   "duration_s": 2.909
+  },
+  {
+   "utt_id": "p276_146",
+   "path": "data/processed/owners/vctk-p276/held_p276_146.wav",
+   "text": "Colin said, You get through the day-to-day by looking at the future.",
+   "duration_s": 4.162
+  },
+  {
+   "utt_id": "p276_364",
+   "path": "data/processed/owners/vctk-p276/held_p276_364.wav",
+   "text": "He worked there for six months.",
+   "duration_s": 2.447
+  },
+  {
+   "utt_id": "p276_217",
+   "path": "data/processed/owners/vctk-p276/held_p276_217.wav",
+   "text": "Does the name matter?",
+   "duration_s": 1.866
+  },
+  {
+   "utt_id": "p276_179",
+   "path": "data/processed/owners/vctk-p276/held_p276_179.wav",
+   "text": "You had better believe it.",
+   "duration_s": 2.24
+  },
+  {
+   "utt_id": "p276_437",
+   "path": "data/processed/owners/vctk-p276/held_p276_437.wav",
+   "text": "I always savour the company of The Voice.",
+   "duration_s": 3.071
+  },
+  {
+   "utt_id": "p276_443",
+   "path": "data/processed/owners/vctk-p276/held_p276_443.wav",
+   "text": "He now lives in Fenwick in Ayrshire.",
+   "duration_s": 2.834
+  },
+  {
+   "utt_id": "p276_349",
+   "path": "data/processed/owners/vctk-p276/held_p276_349.wav",
+   "text": "You have caught a serial killer.",
+   "duration_s": 2.468
+  },
+  {
+   "utt_id": "p276_190",
+   "path": "data/processed/owners/vctk-p276/held_p276_190.wav",
+   "text": "As if that is an achievement.",
+   "duration_s": 2.374
+  }
+ ]
+}
