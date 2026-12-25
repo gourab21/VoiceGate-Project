@@ -1,0 +1,26 @@
+run: R7_splice
+trials: attack, cosyvoice2, 10 s, T2+T3 (700 + 700); command audio stays the clone
+versions:
+- S1
+- S2
+- S3
+- S4
+- clone
+delays:
+  0s: assumed
+  owner_ln:
+  - ln
+  - 1.0
+  - 0.35
+  measured: ASR tail time of the challenge (data/adaptive/prompt_timing.jsonl, measured
+    for E5) + splicing time measured here; S3 word clones pre-built as in AD-3; S4
+    = ASR tail only
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+scorer: checkpoints/cm/xlsr_aasist_s0/best.pt, ECAPA s-norm, faster-whisper large-v3-turbo
+exclusion: voicegate.attacks.rev_splice.pool_for_phrase (tests/test_rev_splice.py)
+missing_reply: gate fails closed (DENY)

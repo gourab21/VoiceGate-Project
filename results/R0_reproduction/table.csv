@@ -1,0 +1,20 @@
+quantity,measured,paper,source
+voicegate_T2_attack,0.01625,0.01625,see metrics.json expected_values_check
+voicegate_T3_attack,0.00017857142857142857,0.00017857142857142857,see metrics.json expected_values_check
+voicegate_owner_all,0.8847619047619047,0.885,see metrics.json expected_values_check
+voicegate_owner_T2,0.9314285714285714,0.931,see metrics.json expected_values_check
+voicegate_owner_T3,0.7228571428571429,0.723,see metrics.json expected_values_check
+challenges_per_task,0.940952380952381,0.94,see metrics.json expected_values_check
+delay0_T3_all_cloners,0.22875,0.229,see metrics.json expected_values_check
+delay0_T3_by_cloner/f5,0.08071428571428571,0.081,"timing_stress/metrics.json rows[part=B,mode=fix 0.0].T3_by_cloner"
+delay0_T3_by_cloner/xtts,0.03333333333333333,0.033,"timing_stress/metrics.json rows[part=B,mode=fix 0.0].T3_by_cloner"
+delay0_T3_by_cloner/cosyvoice2,0.5228571428571429,0.523,"timing_stress/metrics.json rows[part=B,mode=fix 0.0].T3_by_cloner"
+ad0_T2,0.5214285714285715,0.521,see metrics.json expected_values_check
+ad0_T3,0.2,0.2,see metrics.json expected_values_check
+E3 rows differing (all gates),0,0,E3_20261224-192431
+E3 voicegate rows differing,0,0,E3_20261224-192431
+E3 metrics.json differences,0,0,E3_20261224-192431
+E4 rows differing (all gates),0,0,E4_20261224-192442
+E4 voicegate rows differing,0,0,E4_20261224-192442
+E4 metrics.json differences,0,0,E4_20261224-192442
+timing_stress metrics.json differences,0,0,timing_stress/metrics.json

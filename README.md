@@ -19,7 +19,7 @@ cached scores, timing logs and results of the paper.
 
 1. **Risk tier.** Each tool has a tier in `voicegate/configs/tools.yaml`. Rules can raise it, and nothing can lower it.
 2. **Passive check.** The command audio is scored for speaker match (ASV) and spoofing (CM).
-3. **Spoken challenge.** The agent asks for a fresh random phrase. The reply is scored for speaker match, spoofing, content
+3. **Spoken challenge.** The agent asks for a random phrase that was not used before. The reply is scored for speaker match, spoofing, content
    and reply time.
 4. **Fusion.** Logistic regression combines the scores. Riskier tiers have a stricter threshold.
 5. **Decision.** ALLOW, DENY or ESCALATE. Only allowed calls reach the executor.
@@ -27,11 +27,15 @@ cached scores, timing logs and results of the paper.
 | Tier | Examples | Interaction |
 |---|---|---|
 | T1 | weather, calendar, music | none |
-| T2 | send a message, read emails | challenge only if the passive check is unsure |
+| T2 | send a message, read emails | challenge only if the passive check is unsure; the check is less strict for 300 s after a passed challenge |
 | T3 | transfer money, unlock the door | always one challenge |
 | T3+ | large payment, unknown payee, door at night | two challenges |
 
 An error in any component at T2 or above denies the call.
+
+The passive check inside the 300 s window is the variant `voicegate@trust=300,trustfar=0.1`. The plain name `voicegate` in the
+configs opens the window without that check. Both give the same outcome in all 18,900 trials of the main comparison (run R2),
+and they differ only in sessions of several tasks.
 
 ## Results
 
@@ -45,9 +49,26 @@ An error in any component at T2 or above denies the call.
 
 **Read these numbers with their limits.** The defence depends mostly on reply time. The reply times of owners are simulated
 (lognormal, median 1.0 s), not measured on people. An attacker who knows the phrase and replies on time passes 20.0% of T3
-challenges with the strongest cloner. High-risk actions should therefore also be confirmed on a second device.
+requests with the strongest cloner, and 52.3% with an instant reply. High-risk actions should therefore also be confirmed on
+a second device.
 
-All tables are in `voicegate/paper/tables/`, and the main run is `results/E3_20261210-132521/`.
+Other attacks on the frozen gate (CosyVoice2 commands, 700 trials per tier; the instant clone has 2,100):
+
+| Reply | Reply time | T2 success (%) | T3 success (%) | Run |
+|---|---|---:|---:|---|
+| Replay of other recordings, cloned command | 0.5 s (assumed) | 3.1 | 0.7 | R1 |
+| Spliced owner words, gaps left | 0.15 s | 7.3 | 0.9 | R7 |
+| Spliced owner words, gaps filled by a clone | 0.15 s | 31.1 | 8.0 | R7 |
+| Replay of the same phrase | 0.15 s | 67.3 | 44.6 | R7 |
+| Voice conversion, conversion time only | 1.33 s | 24.3 | 2.9 | R9 |
+| Voice conversion, listening and speaking added | 4.9 s | 1.1 | 0 | R9 |
+| Clone that knows the phrase, all reference lengths | 0 s (assumed) | 69.1 | 52.3 | R3 |
+
+A phrase must therefore never be used twice. The loudspeaker and room in all replays are simulated, and the source voice of the
+conversion is synthetic.
+
+All tables are in `voicegate/paper/tables/`, the main run is `results/E3_20261210-132521/`, and the
+main numbers of runs R0 to R9 are in [results/RESULTS_R0_R9.md](results/RESULTS_R0_R9.md).
 
 ## Quick start
 
@@ -85,6 +106,21 @@ python -m voicegate.eval.latency_sensitivity       # other owner reply times, ga
 python -m voicegate.eval.timing_stress             # E11, gate frozen
 ```
 
+The further attacks and analyses (runs R1 to R9) also start from released scores, plans and timing files. Run them in this order.
+They write to `results/R*/` and replace the released files there:
+
+```bash
+python -m voicegate.eval.rev_r1_replay             # replay of other recordings
+python -m voicegate.eval.rev_r2_trust              # trust window, with and without the passive check
+python -m voicegate.eval.rev_r3_strong             # clones with a chosen delay, wrong phrase, other gates
+python -m voicegate.eval.rev_r4_second_device      # confirmation on a second device
+python -m voicegate.eval.rev_r5_phrases            # guessing and observing the phrase
+python -m voicegate.eval.rev_r6_bounds             # confidence bounds per tier
+python -m voicegate.eval.rev_r7_splice gate        # spliced speech, replay of the same phrase
+python -m voicegate.eval.rev_r8_spoken gate        # spoken commands
+python -m voicegate.eval.rev_r9_vc gate            # voice conversion
+```
+
 To run the linter and the unit tests:
 
 ```bash
@@ -106,10 +142,10 @@ VoiceGate-Project/
 │   ├── voicegate/          Python package
 │   │   ├── agent/          speech, LLM planner, tool registry, executor
 │   │   ├── gate/           risk rules, challenge, ASV, fusion, policy, baselines
-│   │   ├── attacks/        cloning jobs, cloner wrappers, replay, channels, adaptive attacker
+│   │   ├── attacks/        cloning jobs, cloner wrappers, replay, channels, splicing, voice conversion, adaptive attacker
 │   │   ├── cm_train/       training and scoring of the spoofing countermeasure
 │   │   ├── data/           owners, commands and challenge phrases
-│   │   └── eval/           experiments E0 to E11, tables and figures
+│   │   └── eval/           experiments E0 to E11, runs R0 to R9 (rev_*.py), tables and figures
 │   ├── configs/            tools, risk rules, gate variants, experiments, agent prompt
 │   ├── scripts/            setup, downloads and run scripts
 │   ├── tests/              unit tests

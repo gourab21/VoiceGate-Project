@@ -1,0 +1,24 @@
+seed: 0
+device: cuda
+paths:
+  processed: data/processed
+  results: results/R8_spoken_commands
+  asr_model: models/asr/faster-whisper-large-v3-turbo
+  kokoro: models/agent_tts/kokoro
+llm:
+  served_name: agent-llm
+  model_dir: models/llm/qwen3-30b-a3b-awq
+  max_tokens: 512
+  enable_thinking: false
+agent:
+  max_rounds: 4
+  system_prompt: configs/prompts/agent_system.txt
+  tools: configs/tools.yaml
+experiment: E0
+split: test
+variant: genuine
+modes:
+- oracle
+- tts
+concurrency: 16
+limit: 0

@@ -1,0 +1,16 @@
+run: R5_phrase_bank
+banks:
+- data/processed/phrases.jsonl
+- data/processed/phrases_generated.json
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+observer_mc_draws_per_owner_k_mode: 200
+observer_seed: 0
+normalisation: voicegate.data.textnorm.normalize
+content_score: voicegate.gate.content.content_score
+end_to_end_gate: frozen
+plan_run: E2_20261204-161542

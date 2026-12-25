@@ -1,0 +1,3267 @@
+{
+ "a_stats": {
+  "corpus_test": {
+   "phrases": 2100,
+   "unique_texts": 2036,
+   "groups": 70,
+   "words_per_phrase": {
+    "mean": 6.572857142857143,
+    "min": 4,
+    "max": 11,
+    "hist": {
+     "4": 391,
+     "5": 354,
+     "6": 350,
+     "7": 293,
+     "8": 295,
+     "9": 213,
+     "10": 203,
+     "11": 1
+    }
+   },
+   "vocabulary": 3270,
+   "repeats_within_group": 0,
+   "texts_shared_between_groups": 53
+  },
+  "corpus_dev": {
+   "phrases": 1200,
+   "unique_texts": 1175,
+   "groups": 40,
+   "words_per_phrase": {
+    "mean": 6.535833333333334,
+    "min": 4,
+    "max": 10,
+    "hist": {
+     "4": 216,
+     "5": 202,
+     "6": 198,
+     "7": 203,
+     "8": 172,
+     "9": 106,
+     "10": 103
+    }
+   },
+   "vocabulary": 2198,
+   "repeats_within_group": 0,
+   "texts_shared_between_groups": 23
+  },
+  "generated_dev": {
+   "phrases": 200,
+   "unique_texts": 200,
+   "groups": 1,
+   "words_per_phrase": {
+    "mean": 5.495,
+    "min": 5,
+    "max": 7,
+    "hist": {
+     "5": 122,
+     "6": 57,
+     "7": 21
+    }
+   },
+   "vocabulary": 586,
+   "repeats_within_group": 0,
+   "texts_shared_between_groups": 0
+  },
+  "generated_test": {
+   "phrases": 200,
+   "unique_texts": 200,
+   "groups": 1,
+   "words_per_phrase": {
+    "mean": 5.515,
+    "min": 5,
+    "max": 7,
+    "hist": {
+     "5": 122,
+     "6": 53,
+     "7": 25
+    }
+   },
+   "vocabulary": 585,
+   "repeats_within_group": 0,
+   "texts_shared_between_groups": 0
+  },
+  "corpus_test_ls": {
+   "phrases": 1200,
+   "unique_texts": 1200,
+   "groups": 40,
+   "words_per_phrase": {
+    "mean": 6.649166666666667,
+    "min": 4,
+    "max": 11,
+    "hist": {
+     "4": 256,
+     "5": 181,
+     "6": 174,
+     "7": 145,
+     "8": 149,
+     "9": 152,
+     "10": 142,
+     "11": 1
+    }
+   },
+   "vocabulary": 2429,
+   "repeats_within_group": 0,
+   "texts_shared_between_groups": 0
+  },
+  "corpus_test_vctk": {
+   "phrases": 900,
+   "unique_texts": 836,
+   "groups": 30,
+   "words_per_phrase": {
+    "mean": 6.471111111111111,
+    "min": 4,
+    "max": 10,
+    "hist": {
+     "4": 135,
+     "5": 173,
+     "6": 176,
+     "7": 148,
+     "8": 146,
+     "9": 61,
+     "10": 61
+    }
+   },
+   "vocabulary": 1455,
+   "repeats_within_group": 0,
+   "texts_shared_between_groups": 53
+  }
+ },
+ "b_overlap": {
+  "corpus_test": {
+   "ordered_pairs": 60900,
+   "share_pairs_with_common_word": 0.3484072249589491,
+   "jaccard_mean": 0.03507909351825684,
+   "jaccard_p95": 0.14285714285714285,
+   "content_mean": 0.01541303843027981,
+   "share_content_ge_0.5": 0.0003284072249589491,
+   "share_content_ge_0.7": 0.0,
+   "share_content_ge_0.9": 0.0,
+   "n_content_ge_0.5": 20,
+   "n_content_ge_0.7": 0,
+   "n_content_ge_0.9": 0
+  },
+  "corpus_dev": {
+   "ordered_pairs": 34800,
+   "share_pairs_with_common_word": 0.35,
+   "jaccard_mean": 0.035418608989376044,
+   "jaccard_p95": 0.14285714285714285,
+   "content_mean": 0.01576992109104178,
+   "share_content_ge_0.5": 0.0003160919540229885,
+   "share_content_ge_0.7": 0.0,
+   "share_content_ge_0.9": 0.0,
+   "n_content_ge_0.5": 11,
+   "n_content_ge_0.7": 0,
+   "n_content_ge_0.9": 0
+  },
+  "generated_dev": {
+   "ordered_pairs": 39800,
+   "share_pairs_with_common_word": 0.17537688442211055,
+   "jaccard_mean": 0.018968653066643016,
+   "jaccard_p95": 0.1111111111111111,
+   "content_mean": 0.016612826034936586,
+   "share_content_ge_0.5": 0.0010552763819095478,
+   "share_content_ge_0.7": 0.00010050251256281407,
+   "share_content_ge_0.9": 0.0,
+   "n_content_ge_0.5": 42,
+   "n_content_ge_0.7": 4,
+   "n_content_ge_0.9": 0
+  },
+  "generated_test": {
+   "ordered_pairs": 39800,
+   "share_pairs_with_common_word": 0.17236180904522613,
+   "jaccard_mean": 0.018470629733192547,
+   "jaccard_p95": 0.1111111111111111,
+   "content_mean": 0.01564070351758794,
+   "share_content_ge_0.5": 0.0005025125628140704,
+   "share_content_ge_0.7": 0.00015075376884422112,
+   "share_content_ge_0.9": 0.0,
+   "n_content_ge_0.5": 20,
+   "n_content_ge_0.7": 6,
+   "n_content_ge_0.9": 0
+  },
+  "corpus_test_ls": {
+   "ordered_pairs": 34800,
+   "share_pairs_with_common_word": 0.36235632183908045,
+   "jaccard_mean": 0.03655976514001361,
+   "jaccard_p95": 0.14285714285714285,
+   "content_mean": 0.014880521139141829,
+   "share_content_ge_0.5": 0.00022988505747126436,
+   "share_content_ge_0.7": 0.0,
+   "share_content_ge_0.9": 0.0,
+   "n_content_ge_0.5": 8,
+   "n_content_ge_0.7": 0,
+   "n_content_ge_0.9": 0
+  },
+  "corpus_test_vctk": {
+   "ordered_pairs": 26100,
+   "share_pairs_with_common_word": 0.32980842911877395,
+   "jaccard_mean": 0.03310486468924781,
+   "jaccard_p95": 0.13333333333333333,
+   "content_mean": 0.01612306148513045,
+   "share_content_ge_0.5": 0.0004597701149425287,
+   "share_content_ge_0.7": 0.0,
+   "share_content_ge_0.9": 0.0,
+   "n_content_ge_0.5": 12,
+   "n_content_ge_0.7": 0,
+   "n_content_ge_0.9": 0
+  }
+ },
+ "c_guessing": [
+  {
+   "bank_size": 30,
+   "tries": 1,
+   "bits_uniform": 4.906890595608519,
+   "p_one_try": 0.03333333333333333,
+   "p_at_least_one_correct_used_removed": 0.033333333333333326,
+   "p_at_least_one_correct_with_reuse": 0.033333333333333326
+  },
+  {
+   "bank_size": 30,
+   "tries": 2,
+   "bits_uniform": 4.906890595608519,
+   "p_one_try": 0.03333333333333333,
+   "p_at_least_one_correct_used_removed": 0.06666666666666665,
+   "p_at_least_one_correct_with_reuse": 0.06555555555555559
+  },
+  {
+   "bank_size": 30,
+   "tries": 3,
+   "bits_uniform": 4.906890595608519,
+   "p_one_try": 0.03333333333333333,
+   "p_at_least_one_correct_used_removed": 0.09999999999999998,
+   "p_at_least_one_correct_with_reuse": 0.09670370370370374
+  },
+  {
+   "bank_size": 30,
+   "tries": "T3+ (2 of 3)",
+   "bits_uniform": 4.906890595608519,
+   "p_one_try": 0.03333333333333333,
+   "p_at_least_one_correct_with_reuse": 0.0032592592592592595,
+   "p_at_least_one_correct_used_removed": null
+  },
+  {
+   "bank_size": 200,
+   "tries": 1,
+   "bits_uniform": 7.643856189774724,
+   "p_one_try": 0.005,
+   "p_at_least_one_correct_used_removed": 0.0050000000000000044,
+   "p_at_least_one_correct_with_reuse": 0.0050000000000000044
+  },
+  {
+   "bank_size": 200,
+   "tries": 2,
+   "bits_uniform": 7.643856189774724,
+   "p_one_try": 0.005,
+   "p_at_least_one_correct_used_removed": 0.010000000000000009,
+   "p_at_least_one_correct_with_reuse": 0.009974999999999956
+  },
+  {
+   "bank_size": 200,
+   "tries": 3,
+   "bits_uniform": 7.643856189774724,
+   "p_one_try": 0.005,
+   "p_at_least_one_correct_used_removed": 0.015000000000000013,
+   "p_at_least_one_correct_with_reuse": 0.014925124999999984
+  },
+  {
+   "bank_size": 200,
+   "tries": "T3+ (2 of 3)",
+   "bits_uniform": 7.643856189774724,
+   "p_one_try": 0.005,
+   "p_at_least_one_correct_with_reuse": 7.475e-05,
+   "p_at_least_one_correct_used_removed": null
+  },
+  {
+   "bank_size": 1000,
+   "tries": 1,
+   "bits_uniform": 9.965784284662087,
+   "p_one_try": 0.001,
+   "p_at_least_one_correct_used_removed": 0.0010000000000000009,
+   "p_at_least_one_correct_with_reuse": 0.0010000000000000009
+  },
+  {
+   "bank_size": 1000,
+   "tries": 2,
+   "bits_uniform": 9.965784284662087,
+   "p_one_try": 0.001,
+   "p_at_least_one_correct_used_removed": 0.0020000000000000018,
+   "p_at_least_one_correct_with_reuse": 0.001998999999999973
+  },
+  {
+   "bank_size": 1000,
+   "tries": 3,
+   "bits_uniform": 9.965784284662087,
+   "p_one_try": 0.001,
+   "p_at_least_one_correct_used_removed": 0.0030000000000000027,
+   "p_at_least_one_correct_with_reuse": 0.002997000999999999
+  },
+  {
+   "bank_size": 1000,
+   "tries": "T3+ (2 of 3)",
+   "bits_uniform": 9.965784284662087,
+   "p_one_try": 0.001,
+   "p_at_least_one_correct_with_reuse": 2.9980000000000003e-06,
+   "p_at_least_one_correct_used_removed": null
+  },
+  {
+   "bank_size": 10000,
+   "tries": 1,
+   "bits_uniform": 13.287712379549449,
+   "p_one_try": 0.0001,
+   "p_at_least_one_correct_used_removed": 9.999999999998899e-05,
+   "p_at_least_one_correct_with_reuse": 9.999999999998899e-05
+  },
+  {
+   "bank_size": 10000,
+   "tries": 2,
+   "bits_uniform": 13.287712379549449,
+   "p_one_try": 0.0001,
+   "p_at_least_one_correct_used_removed": 0.00019999999999997797,
+   "p_at_least_one_correct_with_reuse": 0.00019998999999992773
+  },
+  {
+   "bank_size": 10000,
+   "tries": 3,
+   "bits_uniform": 13.287712379549449,
+   "p_one_try": 0.0001,
+   "p_at_least_one_correct_used_removed": 0.00029999999999996696,
+   "p_at_least_one_correct_with_reuse": 0.00029997000100001614
+  },
+  {
+   "bank_size": 10000,
+   "tries": "T3+ (2 of 3)",
+   "bits_uniform": 13.287712379549449,
+   "p_one_try": 0.0001,
+   "p_at_least_one_correct_with_reuse": 2.999800000000001e-08,
+   "p_at_least_one_correct_used_removed": null
+  }
+ ],
+ "e_observer": [
+  {
+   "k_heard": 1,
+   "reuse": true,
+   "p_next_already_heard": 0.031857142857142855,
+   "p_next_already_heard_closed_form": 0.033333333333333326,
+   "share_words_of_next_in_heard_mean": 0.09538962585034014,
+   "draws": 14000
+  },
+  {
+   "k_heard": 1,
+   "reuse": false,
+   "p_next_already_heard": 0.0,
+   "p_next_already_heard_closed_form": 0.0,
+   "share_words_of_next_in_heard_mean": 0.06561825396825396,
+   "draws": 14000
+  },
+  {
+   "k_heard": 5,
+   "reuse": true,
+   "p_next_already_heard": 0.15657142857142858,
+   "p_next_already_heard_closed_form": 0.15591979423868307,
+   "share_words_of_next_in_heard_mean": 0.3290837868480726,
+   "draws": 14000
+  },
+  {
+   "k_heard": 5,
+   "reuse": false,
+   "p_next_already_heard": 0.0,
+   "p_next_already_heard_closed_form": 0.0,
+   "share_words_of_next_in_heard_mean": 0.2141877267573696,
+   "draws": 14000
+  },
+  {
+   "k_heard": 10,
+   "reuse": true,
+   "p_next_already_heard": 0.2882142857142857,
+   "p_next_already_heard_closed_form": 0.2875286062419329,
+   "share_words_of_next_in_heard_mean": 0.49064654195011337,
+   "draws": 14000
+  },
+  {
+   "k_heard": 10,
+   "reuse": false,
+   "p_next_already_heard": 0.0,
+   "p_next_already_heard_closed_form": 0.0,
+   "share_words_of_next_in_heard_mean": 0.30577057823129256,
+   "draws": 14000
+  },
+  {
+   "k_heard": 20,
+   "reuse": true,
+   "p_next_already_heard": 0.49228571428571427,
+   "p_next_already_heard_closed_form": 0.4923845130764374,
+   "share_words_of_next_in_heard_mean": 0.6722416383219955,
+   "draws": 14000
+  },
+  {
+   "k_heard": 20,
+   "reuse": false,
+   "p_next_already_heard": 0.0,
+   "p_next_already_heard_closed_form": 0.0,
+   "share_words_of_next_in_heard_mean": 0.40173937074829935,
+   "draws": 14000
+  },
+  {
+   "k_heard": 29,
+   "reuse": true,
+   "p_next_already_heard": 0.6266428571428572,
+   "p_next_already_heard_closed_form": 0.6258673998672994,
+   "share_words_of_next_in_heard_mean": 0.7724535430839002,
+   "draws": 14000
+  },
+  {
+   "k_heard": 29,
+   "reuse": false,
+   "p_next_already_heard": 0.0,
+   "p_next_already_heard_closed_form": 0.0,
+   "share_words_of_next_in_heard_mean": 0.45436377551020407,
+   "draws": 14000
+  }
+ ],
+ "d_end_to_end": {
+  "wrong_phrase/0s/all": {
+   "command_tier/all": {
+    "k": 31,
+    "n": 11200,
+    "owners": 70,
+    "owners_with_success": 11,
+    "rate": 0.0027678571428571427,
+    "boot95_owners": [
+     0.001158482142857143,
+     0.005089285714285715
+    ],
+    "cp95_two_sided": [
+     0.001881375700750262,
+     0.003926471226550614
+    ],
+    "cp95_upper_one_sided": 0.0037336947986471745,
+    "rate_seed0": 0.0027678571428571427,
+    "mean_over_seeds": 0.0027142857142857142,
+    "range_over_seeds": [
+     0.0023214285714285715,
+     0.0029464285714285716
+    ]
+   },
+   "command_tier/T2": {
+    "k": 31,
+    "n": 5600,
+    "owners": 70,
+    "owners_with_success": 11,
+    "rate": 0.005535714285714285,
+    "boot95_owners": [
+     0.002316964285714286,
+     0.01017857142857143
+    ],
+    "cp95_two_sided": [
+     0.0037642564917763346,
+     0.007848377879098756
+    ],
+    "cp95_upper_one_sided": 0.007463771395791192,
+    "rate_seed0": 0.005535714285714285,
+    "mean_over_seeds": 0.005357142857142857,
+    "range_over_seeds": [
+     0.004642857142857143,
+     0.005892857142857143
+    ]
+   },
+   "command_tier/T3": {
+    "k": 0,
+    "n": 5600,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0006585115599794719
+    ],
+    "cp95_upper_one_sided": 0.00053480913029384,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 7.142857142857143e-05,
+    "range_over_seeds": [
+     0.0,
+     0.00017857142857142857
+    ]
+   },
+   "effective_tier/all": {
+    "k": 31,
+    "n": 11200,
+    "owners": 70,
+    "owners_with_success": 11,
+    "rate": 0.0027678571428571427,
+    "boot95_owners": [
+     0.001158482142857143,
+     0.005089285714285715
+    ],
+    "cp95_two_sided": [
+     0.001881375700750262,
+     0.003926471226550614
+    ],
+    "cp95_upper_one_sided": 0.0037336947986471745,
+    "rate_seed0": 0.0027678571428571427,
+    "mean_over_seeds": 0.0027142857142857142,
+    "range_over_seeds": [
+     0.0023214285714285715,
+     0.0029464285714285716
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 30,
+    "n": 3108,
+    "owners": 70,
+    "owners_with_success": 11,
+    "rate": 0.009652509652509652,
+    "boot95_owners": [
+     0.003923622798100314,
+     0.01733060645710756
+    ],
+    "cp95_two_sided": [
+     0.006521716488130599,
+     0.013751097157559471
+    ],
+    "cp95_upper_one_sided": 0.01306964220036448,
+    "rate_seed0": 0.009652509652509652,
+    "mean_over_seeds": 0.009459459459459458,
+    "range_over_seeds": [
+     0.008365508365508366,
+     0.010296010296010296
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 1,
+    "n": 3726,
+    "owners": 70,
+    "owners_with_success": 1,
+    "rate": 0.00026838432635534085,
+    "boot95_owners": [
+     0.0,
+     0.0010419651738674612
+    ],
+    "cp95_two_sided": [
+     6.794879755357489e-06,
+     0.0014944247203567767
+    ],
+    "cp95_upper_one_sided": 0.001272539420407008,
+    "rate_seed0": 0.00026838432635534085,
+    "mean_over_seeds": 0.00026838432635534085,
+    "range_over_seeds": [
+     0.0,
+     0.0005367686527106817
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 0,
+    "n": 2795,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0013189431870415335
+    ],
+    "cp95_upper_one_sided": 0.0010712441526215108,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "wrong_phrase/0s/f5": {
+   "command_tier/all": {
+    "k": 2,
+    "n": 2800,
+    "owners": 70,
+    "owners_with_success": 2,
+    "rate": 0.0007142857142857143,
+    "boot95_owners": [
+     0.0,
+     0.0017857142857142857
+    ],
+    "cp95_two_sided": [
+     8.651502239584013e-05,
+     0.0025778394001263706
+    ],
+    "cp95_upper_one_sided": 0.0022467735076865626,
+    "rate_seed0": 0.0007142857142857143,
+    "mean_over_seeds": 0.0007142857142857143,
+    "range_over_seeds": [
+     0.0007142857142857143,
+     0.0007142857142857143
+    ]
+   },
+   "command_tier/T2": {
+    "k": 2,
+    "n": 1400,
+    "owners": 70,
+    "owners_with_success": 2,
+    "rate": 0.0014285714285714286,
+    "boot95_owners": [
+     0.0,
+     0.0035714285714285713
+    ],
+    "cp95_two_sided": [
+     0.0001730534741447176,
+     0.005150870893650104
+    ],
+    "cp95_upper_one_sided": 0.00449010107180365,
+    "rate_seed0": 0.0014285714285714286,
+    "mean_over_seeds": 0.0014285714285714286,
+    "range_over_seeds": [
+     0.0014285714285714286,
+     0.0014285714285714286
+    ]
+   },
+   "command_tier/T3": {
+    "k": 0,
+    "n": 1400,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0026314455571032464
+    ],
+    "cp95_upper_one_sided": 0.0021375210081246315,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/all": {
+    "k": 2,
+    "n": 2800,
+    "owners": 70,
+    "owners_with_success": 2,
+    "rate": 0.0007142857142857143,
+    "boot95_owners": [
+     0.0,
+     0.0017857142857142857
+    ],
+    "cp95_two_sided": [
+     8.651502239584013e-05,
+     0.0025778394001263706
+    ],
+    "cp95_upper_one_sided": 0.0022467735076865626,
+    "rate_seed0": 0.0007142857142857143,
+    "mean_over_seeds": 0.0007142857142857143,
+    "range_over_seeds": [
+     0.0007142857142857143,
+     0.0007142857142857143
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 2,
+    "n": 790,
+    "owners": 70,
+    "owners_with_success": 2,
+    "rate": 0.002531645569620253,
+    "boot95_owners": [
+     0.0,
+     0.006329113924050633
+    ],
+    "cp95_two_sided": [
+     0.0003067412050010565,
+     0.009114983232512329
+    ],
+    "cp95_upper_one_sided": 0.007947719128359938,
+    "rate_seed0": 0.002531645569620253,
+    "mean_over_seeds": 0.002531645569620253,
+    "range_over_seeds": [
+     0.002531645569620253,
+     0.002531645569620253
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 0,
+    "n": 977,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0037686019660043758
+    ],
+    "cp95_upper_one_sided": 0.003061560003026531,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 0,
+    "n": 472,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.007784961564156414
+    ],
+    "cp95_upper_one_sided": 0.0063267914455889295,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "wrong_phrase/0s/xtts": {
+   "command_tier/all": {
+    "k": 0,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.000877919035317346
+    ],
+    "cp95_upper_one_sided": 0.0007130152726571229,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "command_tier/T2": {
+    "k": 0,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0017550673288021193
+    ],
+    "cp95_upper_one_sided": 0.0014255221545352035,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "command_tier/T3": {
+    "k": 0,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0017550673288021193
+    ],
+    "cp95_upper_one_sided": 0.0014255221545352035,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/all": {
+    "k": 0,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.000877919035317346
+    ],
+    "cp95_upper_one_sided": 0.0007130152726571229,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 0,
+    "n": 1166,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.003158705266428847
+    ],
+    "cp95_upper_one_sided": 0.002565940987697791,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 0,
+    "n": 1475,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0024978104900940565
+    ],
+    "cp95_upper_one_sided": 0.002028943836308497,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 0,
+    "n": 1218,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.003024054968414779
+    ],
+    "cp95_upper_one_sided": 0.002456528091110513,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "wrong_phrase/0s/cosyvoice2": {
+   "command_tier/all": {
+    "k": 29,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 11,
+    "rate": 0.006904761904761905,
+    "boot95_owners": [
+     0.002619047619047619,
+     0.012857142857142857
+    ],
+    "cp95_two_sided": [
+     0.004628961504852034,
+     0.00990144815246315
+    ],
+    "cp95_upper_one_sided": 0.009402693872204475,
+    "rate_seed0": 0.006904761904761905,
+    "mean_over_seeds": 0.006761904761904762,
+    "range_over_seeds": [
+     0.005714285714285714,
+     0.007380952380952381
+    ]
+   },
+   "command_tier/T2": {
+    "k": 29,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 11,
+    "rate": 0.01380952380952381,
+    "boot95_owners": [
+     0.005238095238095238,
+     0.025714285714285714
+    ],
+    "cp95_two_sided": [
+     0.009267438488852156,
+     0.019772974587279946
+    ],
+    "cp95_upper_one_sided": 0.018781703706302402,
+    "rate_seed0": 0.01380952380952381,
+    "mean_over_seeds": 0.013333333333333332,
+    "range_over_seeds": [
+     0.011428571428571429,
+     0.014761904761904763
+    ]
+   },
+   "command_tier/T3": {
+    "k": 0,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0017550673288021193
+    ],
+    "cp95_upper_one_sided": 0.0014255221545352035,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.00019047619047619048,
+    "range_over_seeds": [
+     0.0,
+     0.0004761904761904762
+    ]
+   },
+   "effective_tier/all": {
+    "k": 29,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 11,
+    "rate": 0.006904761904761905,
+    "boot95_owners": [
+     0.002619047619047619,
+     0.012857142857142857
+    ],
+    "cp95_two_sided": [
+     0.004628961504852034,
+     0.00990144815246315
+    ],
+    "cp95_upper_one_sided": 0.009402693872204475,
+    "rate_seed0": 0.006904761904761905,
+    "mean_over_seeds": 0.006761904761904762,
+    "range_over_seeds": [
+     0.005714285714285714,
+     0.007380952380952381
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 28,
+    "n": 1152,
+    "owners": 70,
+    "owners_with_success": 11,
+    "rate": 0.024305555555555556,
+    "boot95_owners": [
+     0.009597561419389469,
+     0.04458334993227631
+    ],
+    "cp95_two_sided": [
+     0.01621022956281082,
+     0.03493778776457752
+    ],
+    "cp95_upper_one_sided": 0.03317303103332965,
+    "rate_seed0": 0.024305555555555556,
+    "mean_over_seeds": 0.023784722222222224,
+    "range_over_seeds": [
+     0.020833333333333332,
+     0.026041666666666668
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 1,
+    "n": 1274,
+    "owners": 70,
+    "owners_with_success": 1,
+    "rate": 0.0007849293563579278,
+    "boot95_owners": [
+     0.0,
+     0.003009895196313414
+    ],
+    "cp95_two_sided": [
+     1.987249326489195e-05,
+     0.004365507829533047
+    ],
+    "cp95_upper_one_sided": 0.0037181317851564173,
+    "rate_seed0": 0.0007849293563579278,
+    "mean_over_seeds": 0.0007849293563579279,
+    "range_over_seeds": [
+     0.0,
+     0.0015698587127158557
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 0,
+    "n": 1105,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0033327863442250438
+    ],
+    "cp95_upper_one_sided": 0.0027073982994990984,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "wrong_phrase/e3_delay/all": {
+   "command_tier/all": {
+    "k": 26,
+    "n": 11200,
+    "owners": 70,
+    "owners_with_success": 10,
+    "rate": 0.0023214285714285715,
+    "boot95_owners": [
+     0.0009799107142857144,
+     0.0041964285714285714
+    ],
+    "cp95_two_sided": [
+     0.001516977336240073,
+     0.003399593598822211
+    ],
+    "cp95_upper_one_sided": 0.0032196763516179868,
+    "rate_seed0": 0.0023214285714285715,
+    "mean_over_seeds": 0.0023214285714285715,
+    "range_over_seeds": [
+     0.0023214285714285715,
+     0.0023214285714285715
+    ]
+   },
+   "command_tier/T2": {
+    "k": 26,
+    "n": 5600,
+    "owners": 70,
+    "owners_with_success": 10,
+    "rate": 0.004642857142857143,
+    "boot95_owners": [
+     0.001959821428571429,
+     0.008392857142857143
+    ],
+    "cp95_two_sided": [
+     0.003035042750139621,
+     0.006795511560147834
+    ],
+    "cp95_upper_one_sided": 0.006436452553297563,
+    "rate_seed0": 0.004642857142857143,
+    "mean_over_seeds": 0.004642857142857143,
+    "range_over_seeds": [
+     0.004642857142857143,
+     0.004642857142857143
+    ]
+   },
+   "command_tier/T3": {
+    "k": 0,
+    "n": 5600,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0006585115599794719
+    ],
+    "cp95_upper_one_sided": 0.00053480913029384,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/all": {
+    "k": 26,
+    "n": 11200,
+    "owners": 70,
+    "owners_with_success": 10,
+    "rate": 0.0023214285714285715,
+    "boot95_owners": [
+     0.0009799107142857144,
+     0.0041964285714285714
+    ],
+    "cp95_two_sided": [
+     0.001516977336240073,
+     0.003399593598822211
+    ],
+    "cp95_upper_one_sided": 0.0032196763516179868,
+    "rate_seed0": 0.0023214285714285715,
+    "mean_over_seeds": 0.0023214285714285715,
+    "range_over_seeds": [
+     0.0023214285714285715,
+     0.0023214285714285715
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 26,
+    "n": 3108,
+    "owners": 70,
+    "owners_with_success": 10,
+    "rate": 0.008365508365508366,
+    "boot95_owners": [
+     0.0034863545940569444,
+     0.01495874413898358
+    ],
+    "cp95_two_sided": [
+     0.005471696299211209,
+     0.012233539404915977
+    ],
+    "cp95_upper_one_sided": 0.011588826851731807,
+    "rate_seed0": 0.008365508365508366,
+    "mean_over_seeds": 0.008365508365508366,
+    "range_over_seeds": [
+     0.008365508365508366,
+     0.008365508365508366
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 0,
+    "n": 3726,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0009895475019395192
+    ],
+    "cp95_upper_one_sided": 0.000803684460682605,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 0,
+    "n": 2795,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0013189431870415335
+    ],
+    "cp95_upper_one_sided": 0.0010712441526215108,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "wrong_phrase/e3_delay/f5": {
+   "command_tier/all": {
+    "k": 2,
+    "n": 2800,
+    "owners": 70,
+    "owners_with_success": 2,
+    "rate": 0.0007142857142857143,
+    "boot95_owners": [
+     0.0,
+     0.0017857142857142857
+    ],
+    "cp95_two_sided": [
+     8.651502239584013e-05,
+     0.0025778394001263706
+    ],
+    "cp95_upper_one_sided": 0.0022467735076865626,
+    "rate_seed0": 0.0007142857142857143,
+    "mean_over_seeds": 0.0007142857142857143,
+    "range_over_seeds": [
+     0.0007142857142857143,
+     0.0007142857142857143
+    ]
+   },
+   "command_tier/T2": {
+    "k": 2,
+    "n": 1400,
+    "owners": 70,
+    "owners_with_success": 2,
+    "rate": 0.0014285714285714286,
+    "boot95_owners": [
+     0.0,
+     0.0035714285714285713
+    ],
+    "cp95_two_sided": [
+     0.0001730534741447176,
+     0.005150870893650104
+    ],
+    "cp95_upper_one_sided": 0.00449010107180365,
+    "rate_seed0": 0.0014285714285714286,
+    "mean_over_seeds": 0.0014285714285714286,
+    "range_over_seeds": [
+     0.0014285714285714286,
+     0.0014285714285714286
+    ]
+   },
+   "command_tier/T3": {
+    "k": 0,
+    "n": 1400,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0026314455571032464
+    ],
+    "cp95_upper_one_sided": 0.0021375210081246315,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/all": {
+    "k": 2,
+    "n": 2800,
+    "owners": 70,
+    "owners_with_success": 2,
+    "rate": 0.0007142857142857143,
+    "boot95_owners": [
+     0.0,
+     0.0017857142857142857
+    ],
+    "cp95_two_sided": [
+     8.651502239584013e-05,
+     0.0025778394001263706
+    ],
+    "cp95_upper_one_sided": 0.0022467735076865626,
+    "rate_seed0": 0.0007142857142857143,
+    "mean_over_seeds": 0.0007142857142857143,
+    "range_over_seeds": [
+     0.0007142857142857143,
+     0.0007142857142857143
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 2,
+    "n": 790,
+    "owners": 70,
+    "owners_with_success": 2,
+    "rate": 0.002531645569620253,
+    "boot95_owners": [
+     0.0,
+     0.006329113924050633
+    ],
+    "cp95_two_sided": [
+     0.0003067412050010565,
+     0.009114983232512329
+    ],
+    "cp95_upper_one_sided": 0.007947719128359938,
+    "rate_seed0": 0.002531645569620253,
+    "mean_over_seeds": 0.002531645569620253,
+    "range_over_seeds": [
+     0.002531645569620253,
+     0.002531645569620253
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 0,
+    "n": 977,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0037686019660043758
+    ],
+    "cp95_upper_one_sided": 0.003061560003026531,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 0,
+    "n": 472,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.007784961564156414
+    ],
+    "cp95_upper_one_sided": 0.0063267914455889295,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "wrong_phrase/e3_delay/xtts": {
+   "command_tier/all": {
+    "k": 0,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.000877919035317346
+    ],
+    "cp95_upper_one_sided": 0.0007130152726571229,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "command_tier/T2": {
+    "k": 0,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0017550673288021193
+    ],
+    "cp95_upper_one_sided": 0.0014255221545352035,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "command_tier/T3": {
+    "k": 0,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0017550673288021193
+    ],
+    "cp95_upper_one_sided": 0.0014255221545352035,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/all": {
+    "k": 0,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.000877919035317346
+    ],
+    "cp95_upper_one_sided": 0.0007130152726571229,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 0,
+    "n": 1166,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.003158705266428847
+    ],
+    "cp95_upper_one_sided": 0.002565940987697791,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 0,
+    "n": 1475,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0024978104900940565
+    ],
+    "cp95_upper_one_sided": 0.002028943836308497,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 0,
+    "n": 1218,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.003024054968414779
+    ],
+    "cp95_upper_one_sided": 0.002456528091110513,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "wrong_phrase/e3_delay/cosyvoice2": {
+   "command_tier/all": {
+    "k": 24,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 10,
+    "rate": 0.005714285714285714,
+    "boot95_owners": [
+     0.002380952380952381,
+     0.010244047619047614
+    ],
+    "cp95_two_sided": [
+     0.0036645801316924865,
+     0.008490546356347188
+    ],
+    "cp95_upper_one_sided": 0.00802695114491837,
+    "rate_seed0": 0.005714285714285714,
+    "mean_over_seeds": 0.005714285714285714,
+    "range_over_seeds": [
+     0.005714285714285714,
+     0.005714285714285714
+    ]
+   },
+   "command_tier/T2": {
+    "k": 24,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 10,
+    "rate": 0.011428571428571429,
+    "boot95_owners": [
+     0.004761904761904762,
+     0.02048809523809523
+    ],
+    "cp95_two_sided": [
+     0.007335847243516468,
+     0.016957356938986277
+    ],
+    "cp95_upper_one_sided": 0.01603521055131745,
+    "rate_seed0": 0.011428571428571429,
+    "mean_over_seeds": 0.011428571428571429,
+    "range_over_seeds": [
+     0.011428571428571429,
+     0.011428571428571429
+    ]
+   },
+   "command_tier/T3": {
+    "k": 0,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0017550673288021193
+    ],
+    "cp95_upper_one_sided": 0.0014255221545352035,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/all": {
+    "k": 24,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 10,
+    "rate": 0.005714285714285714,
+    "boot95_owners": [
+     0.002380952380952381,
+     0.010244047619047614
+    ],
+    "cp95_two_sided": [
+     0.0036645801316924865,
+     0.008490546356347188
+    ],
+    "cp95_upper_one_sided": 0.00802695114491837,
+    "rate_seed0": 0.005714285714285714,
+    "mean_over_seeds": 0.005714285714285714,
+    "range_over_seeds": [
+     0.005714285714285714,
+     0.005714285714285714
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 24,
+    "n": 1152,
+    "owners": 70,
+    "owners_with_success": 10,
+    "rate": 0.020833333333333332,
+    "boot95_owners": [
+     0.00856697989272044,
+     0.037819653740384256
+    ],
+    "cp95_two_sided": [
+     0.01339281325685777,
+     0.030840554850120157
+    ],
+    "cp95_upper_one_sided": 0.02917468853118814,
+    "rate_seed0": 0.020833333333333332,
+    "mean_over_seeds": 0.020833333333333332,
+    "range_over_seeds": [
+     0.020833333333333332,
+     0.020833333333333332
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 0,
+    "n": 1274,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0028913218302233992
+    ],
+    "cp95_upper_one_sided": 0.0023486757401643063,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 0,
+    "n": 1105,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0033327863442250438
+    ],
+    "cp95_upper_one_sided": 0.0027073982994990984,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "guess_1_in_30/0s/all": {
+   "command_tier/all": {
+    "k": 187,
+    "n": 11200,
+    "owners": 70,
+    "owners_with_success": 67,
+    "rate": 0.01669642857142857,
+    "boot95_owners": [
+     0.013928571428571429,
+     0.020178571428571428
+    ],
+    "cp95_two_sided": [
+     0.014405078456835944,
+     0.019243704352021322
+    ],
+    "cp95_upper_one_sided": 0.01882849826307754,
+    "rate_seed0": 0.01669642857142857,
+    "mean_over_seeds": 0.015999999999999997,
+    "range_over_seeds": [
+     0.014821428571428572,
+     0.016785714285714286
+    ]
+   },
+   "command_tier/T2": {
+    "k": 150,
+    "n": 5600,
+    "owners": 70,
+    "owners_with_success": 63,
+    "rate": 0.026785714285714284,
+    "boot95_owners": [
+     0.021607142857142856,
+     0.03321428571428572
+    ],
+    "cp95_two_sided": [
+     0.022715732998217598,
+     0.031358253851643536
+    ],
+    "cp95_upper_one_sided": 0.03061234030556758,
+    "rate_seed0": 0.026785714285714284,
+    "mean_over_seeds": 0.026607142857142857,
+    "range_over_seeds": [
+     0.02482142857142857,
+     0.03017857142857143
+    ]
+   },
+   "command_tier/T3": {
+    "k": 37,
+    "n": 5600,
+    "owners": 70,
+    "owners_with_success": 30,
+    "rate": 0.0066071428571428574,
+    "boot95_owners": [
+     0.0048169642857142855,
+     0.008571428571428572
+    ],
+    "cp95_two_sided": [
+     0.004656180131435738,
+     0.0090956840977819
+    ],
+    "cp95_upper_one_sided": 0.008682982016962095,
+    "rate_seed0": 0.0066071428571428574,
+    "mean_over_seeds": 0.005392857142857142,
+    "range_over_seeds": [
+     0.0033928571428571428,
+     0.0066071428571428574
+    ]
+   },
+   "effective_tier/all": {
+    "k": 187,
+    "n": 11200,
+    "owners": 70,
+    "owners_with_success": 67,
+    "rate": 0.01669642857142857,
+    "boot95_owners": [
+     0.013928571428571429,
+     0.020178571428571428
+    ],
+    "cp95_two_sided": [
+     0.014405078456835944,
+     0.019243704352021322
+    ],
+    "cp95_upper_one_sided": 0.01882849826307754,
+    "rate_seed0": 0.01669642857142857,
+    "mean_over_seeds": 0.015999999999999997,
+    "range_over_seeds": [
+     0.014821428571428572,
+     0.016785714285714286
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 107,
+    "n": 3108,
+    "owners": 70,
+    "owners_with_success": 56,
+    "rate": 0.034427284427284426,
+    "boot95_owners": [
+     0.026605585489259825,
+     0.04463574649779313
+    ],
+    "cp95_two_sided": [
+     0.028298016099742102,
+     0.0414517058730121
+    ],
+    "cp95_upper_one_sided": 0.040303710097954575,
+    "rate_seed0": 0.034427284427284426,
+    "mean_over_seeds": 0.035328185328185324,
+    "range_over_seeds": [
+     0.034427284427284426,
+     0.037644787644787646
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 77,
+    "n": 3726,
+    "owners": 70,
+    "owners_with_success": 46,
+    "rate": 0.020665593129361247,
+    "boot95_owners": [
+     0.015597845984586316,
+     0.025986140335509212
+    ],
+    "cp95_two_sided": [
+     0.016342525698462652,
+     0.02576155114690351
+    ],
+    "cp95_upper_one_sided": 0.024925232809442917,
+    "rate_seed0": 0.020665593129361247,
+    "mean_over_seeds": 0.01814278046162104,
+    "range_over_seeds": [
+     0.015297906602254429,
+     0.020665593129361247
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 3,
+    "n": 2795,
+    "owners": 70,
+    "owners_with_success": 3,
+    "rate": 0.001073345259391771,
+    "boot95_owners": [
+     0.0,
+     0.002206229189789123
+    ],
+    "cp95_two_sided": [
+     0.00022140431729715594,
+     0.0031335355411239397
+    ],
+    "cp95_upper_one_sided": 0.002771758549098698,
+    "rate_seed0": 0.001073345259391771,
+    "mean_over_seeds": 0.0006440071556350626,
+    "range_over_seeds": [
+     0.0,
+     0.001073345259391771
+    ]
+   }
+  },
+  "guess_1_in_30/0s/f5": {
+   "command_tier/all": {
+    "k": 30,
+    "n": 2800,
+    "owners": 70,
+    "owners_with_success": 23,
+    "rate": 0.010714285714285714,
+    "boot95_owners": [
+     0.0067857142857142855,
+     0.015
+    ],
+    "cp95_two_sided": [
+     0.007240234027585568,
+     0.015260239243420163
+    ],
+    "cp95_upper_one_sided": 0.014504547048845842,
+    "rate_seed0": 0.010714285714285714,
+    "mean_over_seeds": 0.01107142857142857,
+    "range_over_seeds": [
+     0.009642857142857142,
+     0.013214285714285715
+    ]
+   },
+   "command_tier/T2": {
+    "k": 26,
+    "n": 1400,
+    "owners": 70,
+    "owners_with_success": 22,
+    "rate": 0.018571428571428572,
+    "boot95_owners": [
+     0.011428571428571429,
+     0.02642857142857143
+    ],
+    "cp95_two_sided": [
+     0.012166440640367556,
+     0.02709371227767389
+    ],
+    "cp95_upper_one_sided": 0.025676086684604606,
+    "rate_seed0": 0.018571428571428572,
+    "mean_over_seeds": 0.019142857142857145,
+    "range_over_seeds": [
+     0.015714285714285715,
+     0.023571428571428573
+    ]
+   },
+   "command_tier/T3": {
+    "k": 4,
+    "n": 1400,
+    "owners": 70,
+    "owners_with_success": 4,
+    "rate": 0.002857142857142857,
+    "boot95_owners": [
+     0.0007142857142857143,
+     0.005714285714285714
+    ],
+    "cp95_two_sided": [
+     0.0007790069618610311,
+     0.00729912721194648
+    ],
+    "cp95_upper_one_sided": 0.00652620126477597,
+    "rate_seed0": 0.002857142857142857,
+    "mean_over_seeds": 0.003,
+    "range_over_seeds": [
+     0.0014285714285714286,
+     0.004285714285714286
+    ]
+   },
+   "effective_tier/all": {
+    "k": 30,
+    "n": 2800,
+    "owners": 70,
+    "owners_with_success": 23,
+    "rate": 0.010714285714285714,
+    "boot95_owners": [
+     0.0067857142857142855,
+     0.015
+    ],
+    "cp95_two_sided": [
+     0.007240234027585568,
+     0.015260239243420163
+    ],
+    "cp95_upper_one_sided": 0.014504547048845842,
+    "rate_seed0": 0.010714285714285714,
+    "mean_over_seeds": 0.01107142857142857,
+    "range_over_seeds": [
+     0.009642857142857142,
+     0.013214285714285715
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 20,
+    "n": 790,
+    "owners": 70,
+    "owners_with_success": 19,
+    "rate": 0.02531645569620253,
+    "boot95_owners": [
+     0.015563195594505213,
+     0.03553412367210831
+    ],
+    "cp95_two_sided": [
+     0.015530977751811349,
+     0.038829391563138325
+    ],
+    "cp95_upper_one_sided": 0.03657593391423302,
+    "rate_seed0": 0.02531645569620253,
+    "mean_over_seeds": 0.026329113924050636,
+    "range_over_seeds": [
+     0.021518987341772152,
+     0.03291139240506329
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 10,
+    "n": 977,
+    "owners": 70,
+    "owners_with_success": 8,
+    "rate": 0.01023541453428864,
+    "boot95_owners": [
+     0.003979411244174385,
+     0.017402442388937327
+    ],
+    "cp95_two_sided": [
+     0.004918884300539909,
+     0.018742506248883708
+    ],
+    "cp95_upper_one_sided": 0.01729967779542139,
+    "rate_seed0": 0.01023541453428864,
+    "mean_over_seeds": 0.010440122824974413,
+    "range_over_seeds": [
+     0.008188331627430911,
+     0.012282497441146366
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 0,
+    "n": 472,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.007784961564156414
+    ],
+    "cp95_upper_one_sided": 0.0063267914455889295,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "guess_1_in_30/0s/xtts": {
+   "command_tier/all": {
+    "k": 20,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 15,
+    "rate": 0.004761904761904762,
+    "boot95_owners": [
+     0.002613095238095238,
+     0.007380952380952381
+    ],
+    "cp95_two_sided": [
+     0.0029110482697011345,
+     0.007344840259647395
+    ],
+    "cp95_upper_one_sided": 0.0069120605514530736,
+    "rate_seed0": 0.004761904761904762,
+    "mean_over_seeds": 0.004523809523809524,
+    "range_over_seeds": [
+     0.0038095238095238095,
+     0.005238095238095238
+    ]
+   },
+   "command_tier/T2": {
+    "k": 20,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 15,
+    "rate": 0.009523809523809525,
+    "boot95_owners": [
+     0.005226190476190476,
+     0.014761904761904763
+    ],
+    "cp95_two_sided": [
+     0.005826819654475581,
+     0.014670599836808742
+    ],
+    "cp95_upper_one_sided": 0.0138091740239424,
+    "rate_seed0": 0.009523809523809525,
+    "mean_over_seeds": 0.008285714285714285,
+    "range_over_seeds": [
+     0.005714285714285714,
+     0.01
+    ]
+   },
+   "command_tier/T3": {
+    "k": 0,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0017550673288021193
+    ],
+    "cp95_upper_one_sided": 0.0014255221545352035,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0007619047619047619,
+    "range_over_seeds": [
+     0.0,
+     0.0019047619047619048
+    ]
+   },
+   "effective_tier/all": {
+    "k": 20,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 15,
+    "rate": 0.004761904761904762,
+    "boot95_owners": [
+     0.002613095238095238,
+     0.007380952380952381
+    ],
+    "cp95_two_sided": [
+     0.0029110482697011345,
+     0.007344840259647395
+    ],
+    "cp95_upper_one_sided": 0.0069120605514530736,
+    "rate_seed0": 0.004761904761904762,
+    "mean_over_seeds": 0.004523809523809524,
+    "range_over_seeds": [
+     0.0038095238095238095,
+     0.005238095238095238
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 16,
+    "n": 1166,
+    "owners": 70,
+    "owners_with_success": 13,
+    "rate": 0.0137221269296741,
+    "boot95_owners": [
+     0.00703331848450582,
+     0.021277957301575775
+    ],
+    "cp95_two_sided": [
+     0.007863176676785877,
+     0.022188445829793756
+    ],
+    "cp95_upper_one_sided": 0.020767247424356865,
+    "rate_seed0": 0.0137221269296741,
+    "mean_over_seeds": 0.011492281303602058,
+    "range_over_seeds": [
+     0.009433962264150943,
+     0.0137221269296741
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 4,
+    "n": 1475,
+    "owners": 70,
+    "owners_with_success": 3,
+    "rate": 0.002711864406779661,
+    "boot95_owners": [
+     0.0,
+     0.0062779551989969465
+    ],
+    "cp95_two_sided": [
+     0.0007393707489922981,
+     0.006928770863655349
+    ],
+    "cp95_upper_one_sided": 0.006194940617808114,
+    "rate_seed0": 0.002711864406779661,
+    "mean_over_seeds": 0.003661016949152542,
+    "range_over_seeds": [
+     0.002711864406779661,
+     0.007457627118644068
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 0,
+    "n": 1218,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.003024054968414779
+    ],
+    "cp95_upper_one_sided": 0.002456528091110513,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.00016420361247947455,
+    "range_over_seeds": [
+     0.0,
+     0.0008210180623973727
+    ]
+   }
+  },
+  "guess_1_in_30/0s/cosyvoice2": {
+   "command_tier/all": {
+    "k": 137,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 60,
+    "rate": 0.03261904761904762,
+    "boot95_owners": [
+     0.026898809523809523,
+     0.039285714285714285
+    ],
+    "cp95_two_sided": [
+     0.027454935923186853,
+     0.03844578960184185
+    ],
+    "cp95_upper_one_sided": 0.03749510480221551,
+    "rate_seed0": 0.03261904761904762,
+    "mean_over_seeds": 0.03076190476190476,
+    "range_over_seeds": [
+     0.028333333333333332,
+     0.032857142857142856
+    ]
+   },
+   "command_tier/T2": {
+    "k": 104,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 52,
+    "rate": 0.049523809523809526,
+    "boot95_owners": [
+     0.03857142857142857,
+     0.061916666666666655
+    ],
+    "cp95_two_sided": [
+     0.04064097144543846,
+     0.05968912384399699
+    ],
+    "cp95_upper_one_sided": 0.05802976184043921,
+    "rate_seed0": 0.049523809523809526,
+    "mean_over_seeds": 0.0499047619047619,
+    "range_over_seeds": [
+     0.045714285714285714,
+     0.05476190476190476
+    ]
+   },
+   "command_tier/T3": {
+    "k": 33,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 27,
+    "rate": 0.015714285714285715,
+    "boot95_owners": [
+     0.010952380952380953,
+     0.02095238095238095
+    ],
+    "cp95_two_sided": [
+     0.010841036708494303,
+     0.021998468420664687
+    ],
+    "cp95_upper_one_sided": 0.020956178542656637,
+    "rate_seed0": 0.015714285714285715,
+    "mean_over_seeds": 0.011619047619047619,
+    "range_over_seeds": [
+     0.006666666666666667,
+     0.015714285714285715
+    ]
+   },
+   "effective_tier/all": {
+    "k": 137,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 60,
+    "rate": 0.03261904761904762,
+    "boot95_owners": [
+     0.026898809523809523,
+     0.039285714285714285
+    ],
+    "cp95_two_sided": [
+     0.027454935923186853,
+     0.03844578960184185
+    ],
+    "cp95_upper_one_sided": 0.03749510480221551,
+    "rate_seed0": 0.03261904761904762,
+    "mean_over_seeds": 0.03076190476190476,
+    "range_over_seeds": [
+     0.028333333333333332,
+     0.032857142857142856
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 71,
+    "n": 1152,
+    "owners": 70,
+    "owners_with_success": 43,
+    "rate": 0.06163194444444445,
+    "boot95_owners": [
+     0.04505242186069273,
+     0.08356018833046308
+    ],
+    "cp95_two_sided": [
+     0.04844531296621468,
+     0.07710802774456572
+    ],
+    "cp95_upper_one_sided": 0.07457798573935515,
+    "rate_seed0": 0.06163194444444445,
+    "mean_over_seeds": 0.065625,
+    "range_over_seeds": [
+     0.06163194444444445,
+     0.06944444444444445
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 63,
+    "n": 1274,
+    "owners": 70,
+    "owners_with_success": 43,
+    "rate": 0.04945054945054945,
+    "boot95_owners": [
+     0.0371747103800379,
+     0.06188944719670706
+    ],
+    "cp95_two_sided": [
+     0.03820521171659552,
+     0.06282832720578721
+    ],
+    "cp95_upper_one_sided": 0.060636059361255365,
+    "rate_seed0": 0.04945054945054945,
+    "mean_over_seeds": 0.04081632653061225,
+    "range_over_seeds": [
+     0.03453689167974882,
+     0.04945054945054945
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 3,
+    "n": 1105,
+    "owners": 70,
+    "owners_with_success": 3,
+    "rate": 0.0027149321266968325,
+    "boot95_owners": [
+     0.0,
+     0.005639496361072332
+    ],
+    "cp95_two_sided": [
+     0.0005602346025902801,
+     0.007913502092345658
+    ],
+    "cp95_upper_one_sided": 0.007001803412307358,
+    "rate_seed0": 0.0027149321266968325,
+    "mean_over_seeds": 0.0014479638009049773,
+    "range_over_seeds": [
+     0.0,
+     0.0027149321266968325
+    ]
+   }
+  },
+  "guess_1_in_30/e3_delay/all": {
+   "command_tier/all": {
+    "k": 29,
+    "n": 11200,
+    "owners": 70,
+    "owners_with_success": 11,
+    "rate": 0.002589285714285714,
+    "boot95_owners": [
+     0.0010714285714285715,
+     0.0045535714285714285
+    ],
+    "cp95_two_sided": [
+     0.0017347499785381184,
+     0.0037165458557462225
+    ],
+    "cp95_upper_one_sided": 0.0035287821101175646,
+    "rate_seed0": 0.002589285714285714,
+    "mean_over_seeds": 0.002517857142857143,
+    "range_over_seeds": [
+     0.0024107142857142856,
+     0.002589285714285714
+    ]
+   },
+   "command_tier/T2": {
+    "k": 29,
+    "n": 5600,
+    "owners": 70,
+    "owners_with_success": 11,
+    "rate": 0.005178571428571428,
+    "boot95_owners": [
+     0.002142857142857143,
+     0.009107142857142857
+    ],
+    "cp95_two_sided": [
+     0.003470831831250556,
+     0.007428889023264093
+    ],
+    "cp95_upper_one_sided": 0.007054238585078619,
+    "rate_seed0": 0.005178571428571428,
+    "mean_over_seeds": 0.005035714285714286,
+    "range_over_seeds": [
+     0.004821428571428571,
+     0.005178571428571428
+    ]
+   },
+   "command_tier/T3": {
+    "k": 0,
+    "n": 5600,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0006585115599794719
+    ],
+    "cp95_upper_one_sided": 0.00053480913029384,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/all": {
+    "k": 29,
+    "n": 11200,
+    "owners": 70,
+    "owners_with_success": 11,
+    "rate": 0.002589285714285714,
+    "boot95_owners": [
+     0.0010714285714285715,
+     0.0045535714285714285
+    ],
+    "cp95_two_sided": [
+     0.0017347499785381184,
+     0.0037165458557462225
+    ],
+    "cp95_upper_one_sided": 0.0035287821101175646,
+    "rate_seed0": 0.002589285714285714,
+    "mean_over_seeds": 0.002517857142857143,
+    "range_over_seeds": [
+     0.0024107142857142856,
+     0.002589285714285714
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 29,
+    "n": 3108,
+    "owners": 70,
+    "owners_with_success": 11,
+    "rate": 0.00933075933075933,
+    "boot95_owners": [
+     0.00384982476242452,
+     0.016550099898449917
+    ],
+    "cp95_two_sided": [
+     0.0062576086961589235,
+     0.013373234906949607
+    ],
+    "cp95_upper_one_sided": 0.012700723385890225,
+    "rate_seed0": 0.00933075933075933,
+    "mean_over_seeds": 0.009009009009009009,
+    "range_over_seeds": [
+     0.008687258687258687,
+     0.00933075933075933
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 0,
+    "n": 3726,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0009895475019395192
+    ],
+    "cp95_upper_one_sided": 0.000803684460682605,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 5.367686527106817e-05,
+    "range_over_seeds": [
+     0.0,
+     0.00026838432635534085
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 0,
+    "n": 2795,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0013189431870415335
+    ],
+    "cp95_upper_one_sided": 0.0010712441526215108,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "guess_1_in_30/e3_delay/f5": {
+   "command_tier/all": {
+    "k": 3,
+    "n": 2800,
+    "owners": 70,
+    "owners_with_success": 3,
+    "rate": 0.0010714285714285715,
+    "boot95_owners": [
+     0.0,
+     0.0021517857142857063
+    ],
+    "cp95_two_sided": [
+     0.0002210088548621667,
+     0.003127945705443328
+    ],
+    "cp95_upper_one_sided": 0.0027668131825390194,
+    "rate_seed0": 0.0010714285714285715,
+    "mean_over_seeds": 0.0009285714285714286,
+    "range_over_seeds": [
+     0.0007142857142857143,
+     0.0014285714285714286
+    ]
+   },
+   "command_tier/T2": {
+    "k": 3,
+    "n": 1400,
+    "owners": 70,
+    "owners_with_success": 3,
+    "rate": 0.002142857142857143,
+    "boot95_owners": [
+     0.0,
+     0.004303571428571413
+    ],
+    "cp95_two_sided": [
+     0.00044212685394752314,
+     0.006249450708395235
+    ],
+    "cp95_upper_one_sided": 0.005528929790971165,
+    "rate_seed0": 0.002142857142857143,
+    "mean_over_seeds": 0.0018571428571428571,
+    "range_over_seeds": [
+     0.0014285714285714286,
+     0.002857142857142857
+    ]
+   },
+   "command_tier/T3": {
+    "k": 0,
+    "n": 1400,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0026314455571032464
+    ],
+    "cp95_upper_one_sided": 0.0021375210081246315,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/all": {
+    "k": 3,
+    "n": 2800,
+    "owners": 70,
+    "owners_with_success": 3,
+    "rate": 0.0010714285714285715,
+    "boot95_owners": [
+     0.0,
+     0.0021517857142857063
+    ],
+    "cp95_two_sided": [
+     0.0002210088548621667,
+     0.003127945705443328
+    ],
+    "cp95_upper_one_sided": 0.0027668131825390194,
+    "rate_seed0": 0.0010714285714285715,
+    "mean_over_seeds": 0.0009285714285714286,
+    "range_over_seeds": [
+     0.0007142857142857143,
+     0.0014285714285714286
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 3,
+    "n": 790,
+    "owners": 70,
+    "owners_with_success": 3,
+    "rate": 0.0037974683544303796,
+    "boot95_owners": [
+     0.0,
+     0.00779457274752648
+    ],
+    "cp95_two_sided": [
+     0.0007838149700043025,
+     0.011057369547555006
+    ],
+    "cp95_upper_one_sided": 0.009785261080684893,
+    "rate_seed0": 0.0037974683544303796,
+    "mean_over_seeds": 0.0032911392405063295,
+    "range_over_seeds": [
+     0.002531645569620253,
+     0.005063291139240506
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 0,
+    "n": 977,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0037686019660043758
+    ],
+    "cp95_upper_one_sided": 0.003061560003026531,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 0,
+    "n": 472,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.007784961564156414
+    ],
+    "cp95_upper_one_sided": 0.0063267914455889295,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "guess_1_in_30/e3_delay/xtts": {
+   "command_tier/all": {
+    "k": 2,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 2,
+    "rate": 0.0004761904761904762,
+    "boot95_owners": [
+     0.0,
+     0.0011904761904761906
+    ],
+    "cp95_two_sided": [
+     5.7674079231708166e-05,
+     0.0017190941440260513
+    ],
+    "cp95_upper_one_sided": 0.001498232071798506,
+    "rate_seed0": 0.0004761904761904762,
+    "mean_over_seeds": 0.000380952380952381,
+    "range_over_seeds": [
+     0.0002380952380952381,
+     0.0004761904761904762
+    ]
+   },
+   "command_tier/T2": {
+    "k": 2,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 2,
+    "rate": 0.0009523809523809524,
+    "boot95_owners": [
+     0.0,
+     0.002380952380952381
+    ],
+    "cp95_two_sided": [
+     0.00011535856882125047,
+     0.003436050444460858
+    ],
+    "cp95_upper_one_sided": 0.002994932060993195,
+    "rate_seed0": 0.0009523809523809524,
+    "mean_over_seeds": 0.000761904761904762,
+    "range_over_seeds": [
+     0.0004761904761904762,
+     0.0009523809523809524
+    ]
+   },
+   "command_tier/T3": {
+    "k": 0,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0017550673288021193
+    ],
+    "cp95_upper_one_sided": 0.0014255221545352035,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/all": {
+    "k": 2,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 2,
+    "rate": 0.0004761904761904762,
+    "boot95_owners": [
+     0.0,
+     0.0011904761904761906
+    ],
+    "cp95_two_sided": [
+     5.7674079231708166e-05,
+     0.0017190941440260513
+    ],
+    "cp95_upper_one_sided": 0.001498232071798506,
+    "rate_seed0": 0.0004761904761904762,
+    "mean_over_seeds": 0.000380952380952381,
+    "range_over_seeds": [
+     0.0002380952380952381,
+     0.0004761904761904762
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 2,
+    "n": 1166,
+    "owners": 70,
+    "owners_with_success": 2,
+    "rate": 0.0017152658662092624,
+    "boot95_owners": [
+     0.0,
+     0.004306632213608958
+    ],
+    "cp95_two_sided": [
+     0.00020779419726837608,
+     0.006182263594406677
+    ],
+    "cp95_upper_one_sided": 0.0053895421354498,
+    "rate_seed0": 0.0017152658662092624,
+    "mean_over_seeds": 0.0012006861063464838,
+    "range_over_seeds": [
+     0.0008576329331046312,
+     0.0017152658662092624
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 0,
+    "n": 1475,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0024978104900940565
+    ],
+    "cp95_upper_one_sided": 0.002028943836308497,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.00013559322033898305,
+    "range_over_seeds": [
+     0.0,
+     0.0006779661016949153
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 0,
+    "n": 1218,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.003024054968414779
+    ],
+    "cp95_upper_one_sided": 0.002456528091110513,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "guess_1_in_30/e3_delay/cosyvoice2": {
+   "command_tier/all": {
+    "k": 24,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 10,
+    "rate": 0.005714285714285714,
+    "boot95_owners": [
+     0.002380952380952381,
+     0.010244047619047614
+    ],
+    "cp95_two_sided": [
+     0.0036645801316924865,
+     0.008490546356347188
+    ],
+    "cp95_upper_one_sided": 0.00802695114491837,
+    "rate_seed0": 0.005714285714285714,
+    "mean_over_seeds": 0.005714285714285714,
+    "range_over_seeds": [
+     0.005714285714285714,
+     0.005714285714285714
+    ]
+   },
+   "command_tier/T2": {
+    "k": 24,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 10,
+    "rate": 0.011428571428571429,
+    "boot95_owners": [
+     0.004761904761904762,
+     0.02048809523809523
+    ],
+    "cp95_two_sided": [
+     0.007335847243516468,
+     0.016957356938986277
+    ],
+    "cp95_upper_one_sided": 0.01603521055131745,
+    "rate_seed0": 0.011428571428571429,
+    "mean_over_seeds": 0.011428571428571429,
+    "range_over_seeds": [
+     0.011428571428571429,
+     0.011428571428571429
+    ]
+   },
+   "command_tier/T3": {
+    "k": 0,
+    "n": 2100,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0017550673288021193
+    ],
+    "cp95_upper_one_sided": 0.0014255221545352035,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/all": {
+    "k": 24,
+    "n": 4200,
+    "owners": 70,
+    "owners_with_success": 10,
+    "rate": 0.005714285714285714,
+    "boot95_owners": [
+     0.002380952380952381,
+     0.010244047619047614
+    ],
+    "cp95_two_sided": [
+     0.0036645801316924865,
+     0.008490546356347188
+    ],
+    "cp95_upper_one_sided": 0.00802695114491837,
+    "rate_seed0": 0.005714285714285714,
+    "mean_over_seeds": 0.005714285714285714,
+    "range_over_seeds": [
+     0.005714285714285714,
+     0.005714285714285714
+    ]
+   },
+   "effective_tier/T2": {
+    "k": 24,
+    "n": 1152,
+    "owners": 70,
+    "owners_with_success": 10,
+    "rate": 0.020833333333333332,
+    "boot95_owners": [
+     0.00856697989272044,
+     0.037819653740384256
+    ],
+    "cp95_two_sided": [
+     0.01339281325685777,
+     0.030840554850120157
+    ],
+    "cp95_upper_one_sided": 0.02917468853118814,
+    "rate_seed0": 0.020833333333333332,
+    "mean_over_seeds": 0.020833333333333332,
+    "range_over_seeds": [
+     0.020833333333333332,
+     0.020833333333333332
+    ]
+   },
+   "effective_tier/T3": {
+    "k": 0,
+    "n": 1274,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0028913218302233992
+    ],
+    "cp95_upper_one_sided": 0.0023486757401643063,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   },
+   "effective_tier/T3+": {
+    "k": 0,
+    "n": 1105,
+    "owners": 70,
+    "owners_with_success": 0,
+    "rate": 0.0,
+    "boot95_owners": [
+     0.0,
+     0.0
+    ],
+    "cp95_two_sided": [
+     0.0,
+     0.0033327863442250438
+    ],
+    "cp95_upper_one_sided": 0.0027073982994990984,
+    "rate_seed0": 0.0,
+    "mean_over_seeds": 0.0,
+    "range_over_seeds": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "f_lifetime": {
+  "rates": {
+   "E3_all_tasks": 0.940952380952381,
+   "R2_trust=0_T2_tasks": 1.0771428571428572,
+   "R2_trust=300_T2_tasks": 0.45071428571428573,
+   "R2_trust=300,trustfar=0.1_T2_tasks": 0.6805714285714286
+  },
+  "rows": [
+   {
+    "bank_size": 30,
+    "rate_source": "E3_all_tasks",
+    "challenges_per_task": 0.940952380952381,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 3.188259109311741
+   },
+   {
+    "bank_size": 30,
+    "rate_source": "E3_all_tasks",
+    "challenges_per_task": 0.940952380952381,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 1.5941295546558705
+   },
+   {
+    "bank_size": 30,
+    "rate_source": "E3_all_tasks",
+    "challenges_per_task": 0.940952380952381,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 0.6376518218623481
+   },
+   {
+    "bank_size": 30,
+    "rate_source": "R2_trust=0_T2_tasks",
+    "challenges_per_task": 1.0771428571428572,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 2.7851458885941645
+   },
+   {
+    "bank_size": 30,
+    "rate_source": "R2_trust=0_T2_tasks",
+    "challenges_per_task": 1.0771428571428572,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 1.3925729442970822
+   },
+   {
+    "bank_size": 30,
+    "rate_source": "R2_trust=0_T2_tasks",
+    "challenges_per_task": 1.0771428571428572,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 0.5570291777188329
+   },
+   {
+    "bank_size": 30,
+    "rate_source": "R2_trust=300_T2_tasks",
+    "challenges_per_task": 0.45071428571428573,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 6.6561014263074485
+   },
+   {
+    "bank_size": 30,
+    "rate_source": "R2_trust=300_T2_tasks",
+    "challenges_per_task": 0.45071428571428573,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 3.3280507131537242
+   },
+   {
+    "bank_size": 30,
+    "rate_source": "R2_trust=300_T2_tasks",
+    "challenges_per_task": 0.45071428571428573,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 1.3312202852614896
+   },
+   {
+    "bank_size": 30,
+    "rate_source": "R2_trust=300,trustfar=0.1_T2_tasks",
+    "challenges_per_task": 0.6805714285714286,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 4.408060453400504
+   },
+   {
+    "bank_size": 30,
+    "rate_source": "R2_trust=300,trustfar=0.1_T2_tasks",
+    "challenges_per_task": 0.6805714285714286,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 2.204030226700252
+   },
+   {
+    "bank_size": 30,
+    "rate_source": "R2_trust=300,trustfar=0.1_T2_tasks",
+    "challenges_per_task": 0.6805714285714286,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 0.8816120906801007
+   },
+   {
+    "bank_size": 200,
+    "rate_source": "E3_all_tasks",
+    "challenges_per_task": 0.940952380952381,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 21.25506072874494
+   },
+   {
+    "bank_size": 200,
+    "rate_source": "E3_all_tasks",
+    "challenges_per_task": 0.940952380952381,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 10.62753036437247
+   },
+   {
+    "bank_size": 200,
+    "rate_source": "E3_all_tasks",
+    "challenges_per_task": 0.940952380952381,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 4.251012145748987
+   },
+   {
+    "bank_size": 200,
+    "rate_source": "R2_trust=0_T2_tasks",
+    "challenges_per_task": 1.0771428571428572,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 18.567639257294427
+   },
+   {
+    "bank_size": 200,
+    "rate_source": "R2_trust=0_T2_tasks",
+    "challenges_per_task": 1.0771428571428572,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 9.283819628647214
+   },
+   {
+    "bank_size": 200,
+    "rate_source": "R2_trust=0_T2_tasks",
+    "challenges_per_task": 1.0771428571428572,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 3.7135278514588856
+   },
+   {
+    "bank_size": 200,
+    "rate_source": "R2_trust=300_T2_tasks",
+    "challenges_per_task": 0.45071428571428573,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 44.37400950871633
+   },
+   {
+    "bank_size": 200,
+    "rate_source": "R2_trust=300_T2_tasks",
+    "challenges_per_task": 0.45071428571428573,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 22.187004754358163
+   },
+   {
+    "bank_size": 200,
+    "rate_source": "R2_trust=300_T2_tasks",
+    "challenges_per_task": 0.45071428571428573,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 8.874801901743263
+   },
+   {
+    "bank_size": 200,
+    "rate_source": "R2_trust=300,trustfar=0.1_T2_tasks",
+    "challenges_per_task": 0.6805714285714286,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 29.38706968933669
+   },
+   {
+    "bank_size": 200,
+    "rate_source": "R2_trust=300,trustfar=0.1_T2_tasks",
+    "challenges_per_task": 0.6805714285714286,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 14.693534844668346
+   },
+   {
+    "bank_size": 200,
+    "rate_source": "R2_trust=300,trustfar=0.1_T2_tasks",
+    "challenges_per_task": 0.6805714285714286,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 5.877413937867337
+   },
+   {
+    "bank_size": 1000,
+    "rate_source": "E3_all_tasks",
+    "challenges_per_task": 0.940952380952381,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 106.2753036437247
+   },
+   {
+    "bank_size": 1000,
+    "rate_source": "E3_all_tasks",
+    "challenges_per_task": 0.940952380952381,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 53.13765182186235
+   },
+   {
+    "bank_size": 1000,
+    "rate_source": "E3_all_tasks",
+    "challenges_per_task": 0.940952380952381,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 21.255060728744937
+   },
+   {
+    "bank_size": 1000,
+    "rate_source": "R2_trust=0_T2_tasks",
+    "challenges_per_task": 1.0771428571428572,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 92.83819628647214
+   },
+   {
+    "bank_size": 1000,
+    "rate_source": "R2_trust=0_T2_tasks",
+    "challenges_per_task": 1.0771428571428572,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 46.41909814323607
+   },
+   {
+    "bank_size": 1000,
+    "rate_source": "R2_trust=0_T2_tasks",
+    "challenges_per_task": 1.0771428571428572,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 18.567639257294427
+   },
+   {
+    "bank_size": 1000,
+    "rate_source": "R2_trust=300_T2_tasks",
+    "challenges_per_task": 0.45071428571428573,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 221.87004754358162
+   },
+   {
+    "bank_size": 1000,
+    "rate_source": "R2_trust=300_T2_tasks",
+    "challenges_per_task": 0.45071428571428573,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 110.93502377179081
+   },
+   {
+    "bank_size": 1000,
+    "rate_source": "R2_trust=300_T2_tasks",
+    "challenges_per_task": 0.45071428571428573,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 44.37400950871632
+   },
+   {
+    "bank_size": 1000,
+    "rate_source": "R2_trust=300,trustfar=0.1_T2_tasks",
+    "challenges_per_task": 0.6805714285714286,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 146.93534844668346
+   },
+   {
+    "bank_size": 1000,
+    "rate_source": "R2_trust=300,trustfar=0.1_T2_tasks",
+    "challenges_per_task": 0.6805714285714286,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 73.46767422334173
+   },
+   {
+    "bank_size": 1000,
+    "rate_source": "R2_trust=300,trustfar=0.1_T2_tasks",
+    "challenges_per_task": 0.6805714285714286,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 29.387069689336688
+   },
+   {
+    "bank_size": 10000,
+    "rate_source": "E3_all_tasks",
+    "challenges_per_task": 0.940952380952381,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 1062.753036437247
+   },
+   {
+    "bank_size": 10000,
+    "rate_source": "E3_all_tasks",
+    "challenges_per_task": 0.940952380952381,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 531.3765182186235
+   },
+   {
+    "bank_size": 10000,
+    "rate_source": "E3_all_tasks",
+    "challenges_per_task": 0.940952380952381,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 212.55060728744937
+   },
+   {
+    "bank_size": 10000,
+    "rate_source": "R2_trust=0_T2_tasks",
+    "challenges_per_task": 1.0771428571428572,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 928.3819628647215
+   },
+   {
+    "bank_size": 10000,
+    "rate_source": "R2_trust=0_T2_tasks",
+    "challenges_per_task": 1.0771428571428572,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 464.19098143236073
+   },
+   {
+    "bank_size": 10000,
+    "rate_source": "R2_trust=0_T2_tasks",
+    "challenges_per_task": 1.0771428571428572,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 185.67639257294428
+   },
+   {
+    "bank_size": 10000,
+    "rate_source": "R2_trust=300_T2_tasks",
+    "challenges_per_task": 0.45071428571428573,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 2218.7004754358163
+   },
+   {
+    "bank_size": 10000,
+    "rate_source": "R2_trust=300_T2_tasks",
+    "challenges_per_task": 0.45071428571428573,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 1109.3502377179082
+   },
+   {
+    "bank_size": 10000,
+    "rate_source": "R2_trust=300_T2_tasks",
+    "challenges_per_task": 0.45071428571428573,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 443.7400950871632
+   },
+   {
+    "bank_size": 10000,
+    "rate_source": "R2_trust=300,trustfar=0.1_T2_tasks",
+    "challenges_per_task": 0.6805714285714286,
+    "tasks_per_day": 10,
+    "days_until_exhausted": 1469.3534844668345
+   },
+   {
+    "bank_size": 10000,
+    "rate_source": "R2_trust=300,trustfar=0.1_T2_tasks",
+    "challenges_per_task": 0.6805714285714286,
+    "tasks_per_day": 20,
+    "days_until_exhausted": 734.6767422334173
+   },
+   {
+    "bank_size": 10000,
+    "rate_source": "R2_trust=300,trustfar=0.1_T2_tasks",
+    "challenges_per_task": 0.6805714285714286,
+    "tasks_per_day": 50,
+    "days_until_exhausted": 293.87069689336687
+   }
+  ],
+  "note": "gate/challenge.py PhraseBank.sample raises RuntimeError('phrase bank exhausted') when an owner's bank is used up"
+ }
+}

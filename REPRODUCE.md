@@ -133,6 +133,10 @@ They read `data/scores/`, `checkpoints/`, the planned calls of E2 in `results/`,
 `data/vgclone/<cloner>/results.jsonl` and the measured reply times in `data/adaptive/` (E5). Keep the synthesis times in
 place: if they are missing, the code assumes 2.0 s for every clip and owner success comes out too high.
 
+Runs R1 to R9 work the same way. Run `rev_r1_replay` to `rev_r6_bounds` in order, then the `gate` stage of `rev_r7_splice`,
+`rev_r8_spoken` and `rev_r9_vc` (commands in the README). They read `results/R0_reproduction/`, the scores and plans in
+`results/R7_splice/`, `R8_spoken_commands/` and `R9_voice_conversion/`, and replace the released outputs in place.
+
 `python -m voicegate.gate.eval_gate` writes the error rates of the frozen thresholds on the test owners. The released file was
 made before the clips of the held-out cloner were scored. To get the same numbers, move `data/scores/heldout_scores.tsv`
 out of the folder first.
@@ -158,6 +162,9 @@ Each experiment writes `results/<EXP>_<timestamp>/`. After a re-run, put the new
 | 12 | E7 transfer, E5 adaptive attacker, E10 cost | `bash scripts/run_transfer_adaptive.sh`, then `bash scripts/run_exp.sh E7`; `bash scripts/run_exp.sh E5`; `bash scripts/run_exp.sh E10` |
 | 13 | Example transaction, latency sensitivity | `python -m voicegate.eval.example_trial --attack A:cosyvoice2:ls-1089-T3-03-a__10`; `python -m voicegate.eval.latency_sensitivity` |
 | 14 | E11 timing stress test | `python -m voicegate.eval.timing_stress`; `python -m voicegate.eval.timing_assets` |
+| 15 | R7 spliced speech | `python -m voicegate.eval.rev_r7_splice` with `words`, `build`, `wordjobs`; in `vg-cosy` `python -m voicegate.attacks.cloners.cosy_stream_cli --jobs $PROJECT_ROOT/results/R7_splice/jobs_words.jsonl --out_dir $PROJECT_ROOT/results/R7_splice/audio/words`; then `s3`, `check`, `score`, `timing_env`, `gate` |
+| 16 | R8 spoken commands | LLM server running for the `plan` stage: `python -m voicegate.eval.rev_r8_spoken` with `asr`, `plan`, `gate` |
+| 17 | R9 voice conversion | `python -m voicegate.eval.rev_r9_vc sources`; in `vg-cosy` `python -m voicegate.attacks.rev_vc_cli --jobs $PROJECT_ROOT/results/R9_voice_conversion/jobs_vc.jsonl --out_dir $PROJECT_ROOT/results/R9_voice_conversion/audio/vc`; then `score`, `gate` |
 
 ## 6. Runs behind the reported numbers
 
@@ -174,6 +181,13 @@ Each experiment writes `results/<EXP>_<timestamp>/`. After a re-run, put the new
 | E8 leave-one-cloner-out | `E8` |
 | E10 cost | `E10_20261211-071700` |
 | E11 timing stress test | `timing_stress` |
+| E11, more delays, second-device rates | `R3_strong_attacker`, `R4_second_device` |
+| E12 replayed, spliced and converted speech | `R1_replay`, `R7_splice`, `R9_voice_conversion` |
+| E13 spoken commands | `R8_spoken_commands` |
+| Trust window | `R2_trust_window` |
+| Guessing and observing the phrase | `R5_phrase_bank` |
+| Bounds per tier | `R6_bounds` |
+| Rerun of E3, E4 and E11 on the GPU server | `R0_reproduction` |
 | Clone quality | `cp4` |
 | Latency sensitivity | `latency_sensitivity` |
 | Example transaction | `example_trial` |

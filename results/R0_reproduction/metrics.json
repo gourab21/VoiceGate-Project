@@ -1,0 +1,85 @@
+{
+ "E3": {
+  "new_run": "E3_20261224-192431",
+  "released_run": "E3_20261210-132521",
+  "rows_new": 113400,
+  "rows_released": 113400,
+  "rows_differing_all_gates": 0,
+  "voicegate_rows": 18900,
+  "voicegate_rows_differing": 0,
+  "metrics_json_differences": [],
+  "n_metrics_json_differences": 0
+ },
+ "E4": {
+  "new_run": "E4_20261224-192442",
+  "released_run": "E4_20261210-135146",
+  "rows_new": 302400,
+  "rows_released": 302400,
+  "rows_differing_all_gates": 0,
+  "voicegate_rows": 18900,
+  "voicegate_rows_differing": 0,
+  "metrics_json_differences": [],
+  "n_metrics_json_differences": 0
+ },
+ "timing_stress": {
+  "n_differences": 0,
+  "differences": [],
+  "validation": {
+   "genuine_trials_equal_to_E3": 2100,
+   "of": 2100,
+   "owner_success": 0.8847619047619047,
+   "ad0_T2": 0.5214285714285715,
+   "ad0_T3": 0.2
+  }
+ },
+ "expected_values_check": {
+  "voicegate_T2_attack": [
+   0.01625,
+   0.01625
+  ],
+  "voicegate_T3_attack": [
+   0.00017857142857142857,
+   0.00017857142857142857
+  ],
+  "voicegate_owner_all": [
+   0.8847619047619047,
+   0.885
+  ],
+  "voicegate_owner_T2": [
+   0.9314285714285714,
+   0.931
+  ],
+  "voicegate_owner_T3": [
+   0.7228571428571429,
+   0.723
+  ],
+  "challenges_per_task": [
+   0.940952380952381,
+   0.94
+  ],
+  "delay0_T3_all_cloners": [
+   0.22875,
+   0.229
+  ],
+  "delay0_T3_by_cloner": [
+   {
+    "f5": 0.08071428571428571,
+    "xtts": 0.03333333333333333,
+    "cosyvoice2": 0.5228571428571429
+   },
+   {
+    "f5": 0.081,
+    "xtts": 0.033,
+    "cosyvoice2": 0.523
+   }
+  ],
+  "ad0_T2": [
+   0.5214285714285715,
+   0.521
+  ],
+  "ad0_T3": [
+   0.2,
+   0.2
+  ]
+ }
+}

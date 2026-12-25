@@ -1,0 +1,45 @@
+run: R2_trust_window
+plan_run: E2_20261204-161542
+specs:
+- voicegate@trust=0
+- voicegate@trust=60
+- voicegate@trust=300
+- voicegate@trust=900
+- voicegate@trust=60,trustfar=0.3
+- voicegate@trust=60,trustfar=0.1
+- voicegate@trust=60,trustfar=0.03
+- voicegate@trust=60,trustfar=0.01
+- voicegate@trust=300,trustfar=0.3
+- voicegate@trust=300,trustfar=0.1
+- voicegate@trust=300,trustfar=0.03
+- voicegate@trust=300,trustfar=0.01
+- voicegate@trust=900,trustfar=0.3
+- voicegate@trust=900,trustfar=0.1
+- voicegate@trust=900,trustfar=0.03
+- voicegate@trust=900,trustfar=0.01
+gaps_s:
+- 30
+- 120
+- 600
+- 1800
+sessions_per_owner: 20
+tasks_per_session: 5
+mean_gap_s: 120.0
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+owners: 70
+random_stream: numpy default_rng([seed, crc32(owner)]) restarted for every (spec,
+  seed, owner); gate seeds crc32(trial_id+rep+task[+|seed<s>])
+attackers_in_window:
+  clone_e3: clone command, reply ASR + synthesis time
+  replay: replayed clip as command, replayed reply after 0.5 s
+  clone_0s: clone command, reply at 0 s
+owner_delay:
+- ln
+- 1.0
+- 0.35
+gate: Factory (dev fit, identical to E3/E4) with spec options

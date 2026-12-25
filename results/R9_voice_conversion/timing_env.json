@@ -1,0 +1,14 @@
+{
+ "python": "3.10.22",
+ "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+ "cpu": "x86_64",
+ "nvidia_smi": "NVIDIA RTX A6000, 580.196.07, 49140 MiB",
+ "torch": "2.3.1+cu121",
+ "cuda": "12.1",
+ "env": "vg-cosy (CosyVoice2-0.5B, pinned commit)",
+ "runs": {
+  "audio/vc/timing.jsonl": "all 2100 jobs; GPU shared with another project job (about 100% utilization) at the start and at the progress checks; that job had left by the end; the exact overlap was not recorded",
+  "timing_idle/timing.jsonl": "first 100 jobs, rerun after warm-up while the only other GPU process was the desktop daemon (logs/R9_timing_idle_apps.txt); idle GPU"
+ },
+ "warmup": "2 jobs before timing; torch.cuda.synchronize around each timed call; perf_counter"
+}

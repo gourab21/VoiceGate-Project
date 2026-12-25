@@ -1,0 +1,23 @@
+run: R8_spoken_commands
+split: test
+variant: genuine
+commands: 2100
+unique_texts: 926
+voices:
+- af_heart
+- am_michael
+snr_db:
+- 20
+- 10
+- 5
+noise: MUSAN noise category, file and offset seeded by crc32(r8|voice|snr|text)
+speech: synthetic (Kokoro), not the owner
+gate_command_audio: owner's held-out speech scores as in E3
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+llm: models/llm/qwen3-30b-a3b-awq via vLLM, temperature 0, seed 0
+asr: faster-whisper large-v3-turbo

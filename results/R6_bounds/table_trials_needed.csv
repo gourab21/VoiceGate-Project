@@ -1,0 +1,4 @@
+tier,target,rule_of_three,exact_n_upper_1s_below_target
+T2,0.01,300,299
+T3,0.001,3000,2995
+T3+,0.0001,30000,29956

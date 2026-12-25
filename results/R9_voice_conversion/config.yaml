@@ -1,0 +1,18 @@
+run: R9_voice_conversion
+trials: attack, cosyvoice2, 10 s, T2+T3; command audio stays the clone
+source: Kokoro af_heart (even index), am_michael (odd)
+prompt: attacks/adaptive.refs 10 s reference
+converter: CosyVoice2-0.5B inference_vc, pinned commit
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+delays:
+  0s: assumed
+  conversion_time: measured, streaming time to first chunk
+  owner_plus_conversion: simulated read delay (lognormal 1.0 s, 0.35) + source duration
+    (Kokoro length, stands in for the attacker's speaking time, assumed) + measured
+    conversion time
+missing_clip: 'no converted clip: reply raises, gate fails closed (policy.py)'

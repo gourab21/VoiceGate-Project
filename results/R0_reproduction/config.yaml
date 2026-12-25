@@ -1,0 +1,9 @@
+run: R0_reproduction
+commands:
+  - python -m pytest tests -q
+  - python scripts/run.py --config configs/exp/E3.yaml paths.results=results/R0_reproduction
+  - python scripts/run.py --config configs/exp/E4.yaml paths.results=results/R0_reproduction
+  - python -m voicegate.eval.rev_r0_timing      # timing_stress.main() with its output redirected here
+  - python -m voicegate.eval.rev_r0_compare
+seeds: as in the released configs (seed 0; trial seeds crc32 of the trial id)
+released_runs_compared: [E3_20261210-132521, E4_20261210-135146, results/timing_stress]

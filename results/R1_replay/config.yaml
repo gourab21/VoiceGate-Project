@@ -1,0 +1,29 @@
+run: R1_replay
+plan_run: E2_20261204-161542
+gate: frozen checkpoints/fusion/main
+trials: attack, cosyvoice2, 10 s, T2+T3
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+seed_scheme: seed 0 = crc32(trial_id) (E3); seed s>0 = crc32(trial_id|seed<s>)
+delays:
+  0s:
+  - fix
+  - 0.0
+  0.5s:
+  - fix
+  - 0.5
+  owner_ln:
+  - ln
+  - 1.0
+  - 0.35
+baseline_gates:
+- static_asv_cm
+- wake_asv
+passive_only_thresholds_far:
+  T2: 0.01
+  T3: 0.001
+  T3+: 0.0001

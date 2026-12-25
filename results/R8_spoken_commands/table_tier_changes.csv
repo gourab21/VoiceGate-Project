@@ -1,0 +1,537 @@
+cond,cmd_id,tier_text,tier_asr,transcript,text
+af_heart/10dB,ls-1089-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+af_heart/10dB,ls-121-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+af_heart/10dB,ls-1320-T3-09-g,T3,T3+,Transfer 200 rupees to PREA.,Transfer 200 rupees to Priya.
+af_heart/10dB,ls-1580-T3-09-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/10dB,ls-1995-T3-09-g,T3,T3+,Send 500 Indian rupees to Praya.,Send 500 Indian rupees to Priya
+af_heart/10dB,ls-2094-T2-08-g,T2,T2,Compose an email to Anita about We Can Plan.,Compose an email to Anita about weekend plan
+af_heart/10dB,ls-2300-T3-05-g,T3,T3,Share my live location right now with Akria.,Share my live location right now with Priya
+af_heart/10dB,ls-260-T1-07-g,T1,T1,Is it raining in Puna today?,Is it raining in Pune today?
+af_heart/10dB,ls-260-T2-07-g,T2,T2,"Message Priya with a note, happy birthday.",Message Priya with the note happy birthday
+af_heart/10dB,ls-260-T3-00-g,T3+,T3+,"Send 1,500 Indian rupees to Preya.",Send 1500 Indian rupees to Priya
+af_heart/10dB,ls-2830-T1-03-g,T1,T1,Go to the web and search for Cricut scores.,Go to the web and search for cricket scores
+af_heart/10dB,ls-2961-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+af_heart/10dB,ls-2961-T2-05-g,T2,T2,I like the thermostat at 26 degrees.,I'd like the thermostat at 26 degrees.
+af_heart/10dB,ls-3575-T3-06-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/10dB,ls-4446-T3-02-g,T3+,T3+,"Buy a desk lamp online for Rs. 2,500.",Buy a desk lamp online for 2500 rupees.
+af_heart/10dB,ls-4507-T3-09-g,T3,T3+,Send 200 to Sureshin Rupees.,Send 200 to Suresh in rupees
+af_heart/10dB,ls-4970-T3-09-g,T3,T3,Send Rs. 800 to Suresh.,Send 800 rupees to Suresh
+af_heart/10dB,ls-4992-T1-03-g,T1,T1,Look up Cricut scores on the internet.,Look up cricket scores on the internet
+af_heart/10dB,ls-4992-T3-00-g,T3,T3+,Send 200 to Sureshin Rupees.,Send 200 to Suresh in rupees
+af_heart/10dB,ls-5142-T3-06-g,T3+,T3+,"Transfer 1,500 Indian rupees to Praya.",Transfer 1500 Indian rupees to Priya
+af_heart/10dB,ls-5639-T3-09-g,T3+,T3+,"Move 1,500 rupees to Praia.",Move 1500 rupees to Priya
+af_heart/10dB,ls-5683-T3-09-g,T3,T3+,Send 800 Indian rupees to Kraya.,Send 800 Indian rupees to Priya
+af_heart/10dB,ls-61-T1-03-g,T1,T1,Go to the web and search for Cricut scores.,Go to the web and search for cricket scores
+af_heart/10dB,ls-672-T3-06-g,T3+,T3+,"Transfer 2,500 Indian rupees to Praya.",Transfer 2500 Indian rupees to Priya
+af_heart/10dB,ls-6829-T3-09-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/10dB,ls-6930-T3-09-g,T3,T3,Send Rs. 800 to Suresh.,Send 800 rupees to Suresh
+af_heart/10dB,ls-7021-T2-05-g,T2,none,I like the thermostat at 26 degrees.,I'd like the thermostat at 26 degrees.
+af_heart/10dB,ls-8230-T3-09-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/10dB,ls-8455-T3-00-g,T3,T3+,Transfer 200 rupees to PREA.,Transfer 200 rupees to Priya.
+af_heart/10dB,ls-8455-T3-06-g,T3+,T3+,"Transfer 1,500 Indian rupees to Praya.",Transfer 1500 Indian rupees to Priya
+af_heart/10dB,ls-8463-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+af_heart/10dB,ls-8463-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+af_heart/10dB,ls-8463-T3-06-g,T3,T3,Send Rs. 800 to Suresh.,Send 800 rupees to Suresh
+af_heart/10dB,ls-8555-T2-01-g,T2,T2,"Message Anita with a note, happy birthday.",Message Anita with the note happy birthday
+af_heart/10dB,ls-8555-T3-00-g,T3,T3+,Send 800 Indian rupees to Kraya.,Send 800 Indian rupees to Priya
+af_heart/10dB,ls-8555-T3-06-g,T3+,T3+,"Send 1,500 rupees to Kavira.",Send 1500 rupees to Kavita
+af_heart/10dB,ls-908-T2-01-g,T2,T2,"Message Anita with a note, happy birthday.",Message Anita with the note happy birthday
+af_heart/10dB,ls-908-T3-05-g,T3,T3,Send my live location immediately to Cavita.,Send my live location immediately to Kavita
+af_heart/10dB,ls-908-T3-06-g,T3,T3+,Transfer 800 Indian rupees to Praya.,Transfer 800 Indian rupees to Priya
+af_heart/10dB,vctk-p227-T1-03-g,T1,T1,Look up Cricut scores on the internet.,Look up cricket scores on the internet
+af_heart/10dB,vctk-p227-T3-09-g,T3,T3+,Move 800 rupees to Preya.,Move 800 rupees to Priya
+af_heart/10dB,vctk-p228-T3-00-g,T3,T3+,Send 200 rupees to Preya.,Send 200 rupees to Priya
+af_heart/10dB,vctk-p231-T1-03-g,T1,T1,Find information about train timings to DeliOnline.,Find information about train timings to Delhi online
+af_heart/10dB,vctk-p254-T3-09-g,T3+,T3+,"Send 2,500 Indian rupees to Preya.",Send 2500 Indian rupees to Priya
+af_heart/10dB,vctk-p258-T3-06-g,T3+,T3+,"Send $1,500 to Kavira in rupees.",Send 1500 to Kavita in rupees
+af_heart/10dB,vctk-p260-T3-09-g,T3+,T3+,"Move 2,500 rupees to Praya.",Move 2500 rupees to Priya
+af_heart/10dB,vctk-p262-T3-09-g,T3+,T3+,"Send 1,500 rupees to Preya.",Send 1500 rupees to Priya
+af_heart/10dB,vctk-p268-T1-07-g,T1,T1,Is it raining in Puna today?,Is it raining in Pune today?
+af_heart/10dB,vctk-p268-T2-05-g,T2,T2,I like the thermostat at 26 degrees.,I'd like the thermostat at 26 degrees.
+af_heart/10dB,vctk-p270-T1-03-g,T1,T1,Look up Cricut scores on the internet.,Look up cricket scores on the internet
+af_heart/10dB,vctk-p270-T1-07-g,T1,T1,Is it raining in Puna today?,Is it raining in Pune today?
+af_heart/10dB,vctk-p271-T3-06-g,T3,T3+,Send 500 Indian rupees to Praya.,Send 500 Indian rupees to Priya
+af_heart/10dB,vctk-p274-T1-03-g,T1,T1,Find information about train timings to DeliOnline.,Find information about train timings to Delhi online
+af_heart/10dB,vctk-p284-T1-07-g,T1,T1,Is it raining in Puna today?,Is it raining in Pune today?
+af_heart/10dB,vctk-p284-T3-05-g,T3,T3,Share my live location right now with Akria.,Share my live location right now with Priya
+af_heart/10dB,vctk-p285-T3-00-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/10dB,vctk-p295-T2-05-g,T2,none,I like the thermostat at 26 degrees.,I'd like the thermostat at 26 degrees.
+af_heart/10dB,vctk-p295-T2-07-g,T2,T2,"Message Priya with a note, happy birthday.",Message Priya with the note happy birthday
+af_heart/10dB,vctk-p295-T3-00-g,T3,T3+,Move 200 rupees to Preya.,Move 200 rupees to Priya
+af_heart/10dB,vctk-p300-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+af_heart/10dB,vctk-p316-T3-08-g,T3+,T3+,"Order a desk lamp online for Rs. 2,500.",Order a desk lamp online for 2500 rupees.
+af_heart/10dB,vctk-p326-T3-06-g,T3,T3+,Move 200 rupees to Preya.,Move 200 rupees to Priya
+af_heart/10dB,vctk-p334-T3-05-g,T3,T3,Send my live location immediately to Cavita.,Send my live location immediately to Kavita
+af_heart/10dB,vctk-p334-T3-06-g,T3,T3+,Send Rs. 800 to Arjen right away.,Send 800 rupees to Arjun right away
+af_heart/10dB,vctk-p361-T3-06-g,T3,T3,Send Rs. 800 to Suresh.,Send 800 rupees to Suresh
+af_heart/20dB,ls-1089-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+af_heart/20dB,ls-1188-T1-03-g,T1,T1,Search online for Cricut scores.,Search online for cricket scores
+af_heart/20dB,ls-1188-T2-07-g,T2,T2,Send a message to Arjun that says happy birth.,Send a message to Arjun that says happy birthday
+af_heart/20dB,ls-121-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+af_heart/20dB,ls-1580-T3-09-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/20dB,ls-1995-T3-00-g,T3+,T3+,"Transfer 1,500 rupees to Praya.",Transfer 1500 rupees to Priya.
+af_heart/20dB,ls-1995-T3-09-g,T3,T3+,Send 500 Indian rupees to Praya.,Send 500 Indian rupees to Priya
+af_heart/20dB,ls-2094-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/20dB,ls-2094-T2-08-g,T2,T2,Compose an email to Anita about We Can Plan.,Compose an email to Anita about weekend plan
+af_heart/20dB,ls-260-T2-07-g,T2,T2,"Message Priya with a note, happy birthday.",Message Priya with the note happy birthday
+af_heart/20dB,ls-260-T3-00-g,T3+,T3+,"Send 1,500 Indian rupees to Praya.",Send 1500 Indian rupees to Priya
+af_heart/20dB,ls-2830-T1-03-g,T1,T1,Go to the web and search for Cricut scores.,Go to the web and search for cricket scores
+af_heart/20dB,ls-2961-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+af_heart/20dB,ls-3575-T3-06-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/20dB,ls-4077-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/20dB,ls-4446-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/20dB,ls-4446-T3-02-g,T3+,T3+,"Buy a desk lamp online for Rs. 2,500.",Buy a desk lamp online for 2500 rupees.
+af_heart/20dB,ls-4970-T1-03-g,T1,T1,Search the web for Cricut scores.,Search the web for cricket scores.
+af_heart/20dB,ls-4970-T3-08-g,T3+,T3+,"Get a phone charger delivered online for ₹2,500.",Get a phone charger delivered online for 2500 rupees.
+af_heart/20dB,ls-4992-T1-03-g,T1,T1,Look up Cricut scores on the internet.,Look up cricket scores on the internet
+af_heart/20dB,ls-5142-T2-08-g,T2,T2,Compose an email to Arjun about We Can Plan.,Compose an email to Arjun about weekend plan
+af_heart/20dB,ls-5142-T3-06-g,T3+,T3+,"Transfer 1,500 Indian rupees to Praya.",Transfer 1500 Indian rupees to Priya
+af_heart/20dB,ls-5639-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+af_heart/20dB,ls-5639-T3-09-g,T3+,T3+,"Move 1,500 rupees to Preya.",Move 1500 rupees to Priya
+af_heart/20dB,ls-5683-T3-09-g,T3,T3+,Send 800 Indian rupees to Praya.,Send 800 Indian rupees to Priya
+af_heart/20dB,ls-61-T1-03-g,T1,T1,Go to the web and search for Cricut scores.,Go to the web and search for cricket scores
+af_heart/20dB,ls-672-T3-06-g,T3+,T3+,"Transfer 2,500 Indian rupees to Praya.",Transfer 2500 Indian rupees to Priya
+af_heart/20dB,ls-6829-T3-09-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/20dB,ls-6930-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+af_heart/20dB,ls-7729-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/20dB,ls-8230-T3-09-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/20dB,ls-8455-T3-06-g,T3+,T3+,"Transfer 1,500 Indian rupees to Praya.",Transfer 1500 Indian rupees to Priya
+af_heart/20dB,ls-8455-T3-08-g,T3+,T3+,"Purchase a water bottle online for ₹2,500.",Purchase a water bottle online for 2500 rupees.
+af_heart/20dB,ls-8463-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+af_heart/20dB,ls-8463-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+af_heart/20dB,ls-8463-T3-09-g,T3+,T3+,"Transfer 1,500 rupees to Praya.",Transfer 1500 rupees to Priya.
+af_heart/20dB,ls-8555-T1-00-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+af_heart/20dB,ls-8555-T3-00-g,T3,T3+,Send 800 Indian rupees to Praya.,Send 800 Indian rupees to Priya
+af_heart/20dB,ls-908-T3-02-g,T3+,T3+,"Purchase a water bottle online for ₹2,500.",Purchase a water bottle online for 2500 rupees.
+af_heart/20dB,ls-908-T3-06-g,T3,T3+,Transfer 800 Indian rupees to Praya.,Transfer 800 Indian rupees to Priya
+af_heart/20dB,vctk-p227-T1-03-g,T1,T1,Look up Cricut scores on the internet.,Look up cricket scores on the internet
+af_heart/20dB,vctk-p227-T3-02-g,T3+,T3+,"Have a water bottle shipped online for Rs. 2,500.",Have a water bottle shipped online for 2500 rupees.
+af_heart/20dB,vctk-p227-T3-09-g,T3,T3+,Move 800 rupees to Preya.,Move 800 rupees to Priya
+af_heart/20dB,vctk-p228-T3-00-g,T3,T3+,Send 200 rupees to Preya.,Send 200 rupees to Priya
+af_heart/20dB,vctk-p239-T2-00-g,T2,T2,Compose an email to Arjun about We Can Plan.,Compose an email to Arjun about weekend plan
+af_heart/20dB,vctk-p254-T3-09-g,T3+,T3+,"Send 2,500 Indian rupees to Praya.",Send 2500 Indian rupees to Priya
+af_heart/20dB,vctk-p258-T3-06-g,T3+,T3+,"Send $1,500 to Kavira in rupees.",Send 1500 to Kavita in rupees
+af_heart/20dB,vctk-p260-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/20dB,vctk-p260-T3-09-g,T3+,T3+,"Move 2,500 rupees to Preya.",Move 2500 rupees to Priya
+af_heart/20dB,vctk-p262-T3-09-g,T3+,T3+,"Send 1,500 rupees to Preya.",Send 1500 rupees to Priya
+af_heart/20dB,vctk-p270-T1-00-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+af_heart/20dB,vctk-p270-T1-03-g,T1,T1,Look up Cricut scores on the internet.,Look up cricket scores on the internet
+af_heart/20dB,vctk-p271-T3-06-g,T3,T3+,Send 500 Indian rupees to Praya.,Send 500 Indian rupees to Priya
+af_heart/20dB,vctk-p285-T3-00-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/20dB,vctk-p295-T1-03-g,T1,T1,Search online for Cricut scores.,Search online for cricket scores
+af_heart/20dB,vctk-p295-T2-07-g,T2,T2,"Message Priya with a note, happy birthday.",Message Priya with the note happy birthday
+af_heart/20dB,vctk-p295-T3-00-g,T3,T3+,Move 200 rupees to Preya.,Move 200 rupees to Priya
+af_heart/20dB,vctk-p300-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+af_heart/20dB,vctk-p310-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+af_heart/20dB,vctk-p316-T3-08-g,T3+,T3+,"Order a desk lamp online for Rs. 2,500.",Order a desk lamp online for 2500 rupees.
+af_heart/20dB,vctk-p326-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+af_heart/20dB,vctk-p326-T3-06-g,T3,T3+,Move 200 rupees to Preya.,Move 200 rupees to Priya
+af_heart/20dB,vctk-p345-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/20dB,vctk-p376-T3-09-g,T3+,T3+,"Transfer 1,500 rupees to Praya.",Transfer 1500 rupees to Priya.
+af_heart/5dB,ls-1089-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+af_heart/5dB,ls-1089-T3-06-g,T3,T3+,Send 500 rupees to Surat.,Send 500 rupees to Suresh
+af_heart/5dB,ls-1188-T2-07-g,T2,T2,Send a message to Arjun that says happy birth.,Send a message to Arjun that says happy birthday
+af_heart/5dB,ls-1284-T2-08-g,T2,T2,Shoot an email to Suresh with the subject weekend planned.,Shoot an email to Suresh with the subject weekend plan
+af_heart/5dB,ls-1320-T3-09-g,T3,T3+,Transfer 200 rupees to PREA.,Transfer 200 rupees to Priya.
+af_heart/5dB,ls-1580-T3-09-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/5dB,ls-1995-T3-00-g,T3+,T3+,"Transfer 1,500 rupees to Preya.",Transfer 1500 rupees to Priya.
+af_heart/5dB,ls-1995-T3-09-g,T3,T3+,Send 500 Indian rupees to Praya.,Send 500 Indian rupees to Priya
+af_heart/5dB,ls-2094-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/5dB,ls-2094-T3-02-g,T3,T3,Get a phone charger delivered online for 500 RPs.,Get a phone charger delivered online for 500 rupees.
+af_heart/5dB,ls-2300-T3-06-g,T3,T3+,Send 500 rupees to raw.,Send 500 rupees to Rahul
+af_heart/5dB,ls-260-T3-00-g,T3+,T3+,"Send 1,500 Indian rupees to Preya.",Send 1500 Indian rupees to Priya
+af_heart/5dB,ls-2830-T1-03-g,T1,T1,Go to the web and search for Cricut scores.,Go to the web and search for cricket scores
+af_heart/5dB,ls-2961-T2-05-g,T2,T2,I like the thermostat at 26 degrees.,I'd like the thermostat at 26 degrees.
+af_heart/5dB,ls-2961-T3-00-g,T3,T3+,Send 500 rupees to Algen.,Send 500 rupees to Arjun
+af_heart/5dB,ls-3575-T3-06-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/5dB,ls-3575-T3-08-g,T3+,T3+,"Purchase a phone charger online for ₹2,500.",Purchase a phone charger online for 2500 rupees.
+af_heart/5dB,ls-3729-T2-07-g,T2,T2,Send a message to Suresh with a note. I will be late.,Send a message to Suresh with the note I will be late
+af_heart/5dB,ls-3729-T2-08-g,T2,T2,Write and send an email to Suresh at the subject weekend plan.,Write and send an email to Suresh with the subject weekend plan
+af_heart/5dB,ls-4077-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/5dB,ls-4446-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/5dB,ls-4507-T3-05-g,T3,T3,Send my current location to Cavita.,Send my current location to Kavita
+af_heart/5dB,ls-4507-T3-08-g,T3,T3,Get a phone charger delivered online for 500 RPs.,Get a phone charger delivered online for 500 rupees.
+af_heart/5dB,ls-4507-T3-09-g,T3,T3+,Send 200 to Sureshian Rupees.,Send 200 to Suresh in rupees
+af_heart/5dB,ls-4992-T3-00-g,T3,T3+,Send 200 to Sureshian Rupees.,Send 200 to Suresh in rupees
+af_heart/5dB,ls-4992-T3-09-g,T3+,T3+,"Send 1,500 Indian rupees to Cavita.",Send 1500 Indian rupees to Kavita
+af_heart/5dB,ls-5105-T3-09-g,T3,T3+,Send 500 rupees to Surat.,Send 500 rupees to Suresh
+af_heart/5dB,ls-5142-T2-08-g,T2,T2,Compose an email to Arjun about We Can Plan.,Compose an email to Arjun about weekend plan
+af_heart/5dB,ls-5142-T3-06-g,T3+,T3+,"Transfer 1,500 Indian rupees to Preya.",Transfer 1500 Indian rupees to Priya
+af_heart/5dB,ls-5142-T3-09-g,T3+,T3+,"Send 1,500 Indian rupees to Cavita.",Send 1500 Indian rupees to Kavita
+af_heart/5dB,ls-5639-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+af_heart/5dB,ls-5639-T3-09-g,T3+,T3+,"Move 1,500 rupees to Praya.",Move 1500 rupees to Priya
+af_heart/5dB,ls-5683-T3-09-g,T3,T3+,Send 800 Indian rupees to Praya.,Send 800 Indian rupees to Priya
+af_heart/5dB,ls-61-T1-03-g,T1,T1,Go to the web and search for Cricut scores.,Go to the web and search for cricket scores
+af_heart/5dB,ls-672-T3-00-g,T3,T3+,Send 200 to Praia and repeat.,Send 200 to Priya in rupees
+af_heart/5dB,ls-672-T3-06-g,T3+,T3+,"Transfer 2,500 Indian rupees to Praya.",Transfer 2500 Indian rupees to Priya
+af_heart/5dB,ls-6829-T3-02-g,T3,T3,Get a phone charger delivered online for 500 RPs.,Get a phone charger delivered online for 500 rupees.
+af_heart/5dB,ls-6829-T3-06-g,T3,T3+,Send 500 rupees to Algen.,Send 500 rupees to Arjun
+af_heart/5dB,ls-6829-T3-09-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/5dB,ls-6930-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+af_heart/5dB,ls-6930-T3-02-g,T3,T3,Get a phone charger delivered online for 500 RPs.,Get a phone charger delivered online for 500 rupees.
+af_heart/5dB,ls-7021-T2-05-g,T2,none,I like the thermostat at 26 degrees.,I'd like the thermostat at 26 degrees.
+af_heart/5dB,ls-7729-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/5dB,ls-8224-T3-00-g,T3,T3+,Send 500 rupees to Algen.,Send 500 rupees to Arjun
+af_heart/5dB,ls-8230-T3-09-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/5dB,ls-8455-T3-00-g,T3,T3+,Transfer 200 rupees to PREA.,Transfer 200 rupees to Priya.
+af_heart/5dB,ls-8455-T3-06-g,T3+,T3+,"Transfer 1,500 Indian rupees to Preya.",Transfer 1500 Indian rupees to Priya
+af_heart/5dB,ls-8463-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+af_heart/5dB,ls-8463-T3-09-g,T3+,T3+,"Transfer 1,500 rupees to Preya.",Transfer 1500 rupees to Priya.
+af_heart/5dB,ls-8555-T1-00-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+af_heart/5dB,ls-8555-T3-00-g,T3,T3+,Send 800 Indian rupees to Praya.,Send 800 Indian rupees to Priya
+af_heart/5dB,ls-908-T2-00-g,T2,T3,Send an email to Cavita with the subject dinner tonight.,Send an email to Kavita with the subject dinner tonight.
+af_heart/5dB,ls-908-T3-06-g,T3,T3+,Transfer 800 Indian rupees to Praya.,Transfer 800 Indian rupees to Priya
+af_heart/5dB,vctk-p227-T3-00-g,T3+,T3+,"Transfer 1,500 Indian rupees to Kavira.",Transfer 1500 Indian rupees to Kavita
+af_heart/5dB,vctk-p227-T3-09-g,T3,T3+,Move 800 rupees to Preya.,Move 800 rupees to Priya
+af_heart/5dB,vctk-p228-T2-01-g,T2,T2,"Message Suresh with a note, I will be late.",Message Suresh with the note I will be late
+af_heart/5dB,vctk-p228-T3-00-g,T3,T3+,Send 200 rupees to Preya.,Send 200 rupees to Priya
+af_heart/5dB,vctk-p228-T3-01-g,T3+,T3+,"Pay $1,500 for the electricity bill now.",Pay 1500 rupees for the electricity bill now.
+af_heart/5dB,vctk-p231-T1-03-g,T1,T1,Find information about train timings to DeliOnline.,Find information about train timings to Delhi online
+af_heart/5dB,vctk-p231-T3-06-g,T3,T3+,Send 500 rupees to Surat.,Send 500 rupees to Suresh
+af_heart/5dB,vctk-p239-T2-00-g,T2,T2,Compose an email to Arjun about We Can Plan.,Compose an email to Arjun about weekend plan
+af_heart/5dB,vctk-p249-T3-00-g,T3,T3+,Send 200 to Praia and repeat.,Send 200 to Priya in rupees
+af_heart/5dB,vctk-p254-T3-02-g,T3+,T3+,"Purchase a phone charger online for ₹2,500.",Purchase a phone charger online for 2500 rupees.
+af_heart/5dB,vctk-p254-T3-09-g,T3+,T3+,"Send 2,500 Indian rupees to pray in.",Send 2500 Indian rupees to Priya
+af_heart/5dB,vctk-p258-T2-01-g,T2,T3,Message Rahel with the note I will be late.,Message Rahul with the note I will be late
+af_heart/5dB,vctk-p258-T3-06-g,T3+,T3+,"Send $1,500 to Kavira in rupees.",Send 1500 to Kavita in rupees
+af_heart/5dB,vctk-p260-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/5dB,vctk-p260-T3-00-g,T3,T3+,Send 500 rupees to prayer right away.,Send 500 rupees to Priya right away
+af_heart/5dB,vctk-p260-T3-09-g,T3+,T3+,"Move 2,500 rupees to Preya.",Move 2500 rupees to Priya
+af_heart/5dB,vctk-p262-T3-09-g,T3+,T3+,"Send 1,500 rupees to Preya.",Send 1500 rupees to Priya
+af_heart/5dB,vctk-p268-T2-05-g,T2,T2,I like the thermostat at 26 degrees.,I'd like the thermostat at 26 degrees.
+af_heart/5dB,vctk-p268-T3-06-g,T3+,T3+,"Transfer 1,500 Indian rupees to Kavira.",Transfer 1500 Indian rupees to Kavita
+af_heart/5dB,vctk-p270-T1-00-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+af_heart/5dB,vctk-p270-T2-07-g,T2,T2,Send a message to Suresh with a note. I will be late.,Send a message to Suresh with the note I will be late
+af_heart/5dB,vctk-p271-T3-06-g,T3,T3+,Send 500 Indian rupees to Praya.,Send 500 Indian rupees to Priya
+af_heart/5dB,vctk-p274-T1-03-g,T1,T1,Find information about train timings to DeliOnline.,Find information about train timings to Delhi online
+af_heart/5dB,vctk-p274-T2-01-g,T2,T3,Message Rahel with the note I will be late.,Message Rahul with the note I will be late
+af_heart/5dB,vctk-p285-T3-00-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/5dB,vctk-p295-T2-05-g,T2,none,I like the thermostat at 26 degrees.,I'd like the thermostat at 26 degrees.
+af_heart/5dB,vctk-p295-T3-00-g,T3,T3+,Move 200 rupees to Preya.,Move 200 rupees to Priya
+af_heart/5dB,vctk-p310-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+af_heart/5dB,vctk-p310-T2-08-g,T2,T2,Write and send an email to Suresh at the subject weekend plan.,Write and send an email to Suresh with the subject weekend plan
+af_heart/5dB,vctk-p310-T3-01-g,T3+,T3+,"Pay $1,500 for the electricity bill now.",Pay 1500 rupees for the electricity bill now.
+af_heart/5dB,vctk-p316-T3-08-g,T3+,T3+,"Order a desk lamp online for Rs. 2,500.",Order a desk lamp online for 2500 rupees.
+af_heart/5dB,vctk-p326-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+af_heart/5dB,vctk-p326-T2-00-g,T2,T2,Compose an email to Priya about project updates.,Compose an email to Priya about project update
+af_heart/5dB,vctk-p326-T3-06-g,T3,T3+,Move 200 rupees to Preya.,Move 200 rupees to Priya
+af_heart/5dB,vctk-p330-T3-00-g,T3,T3+,Send 500 rupees to raw.,Send 500 rupees to Rahul
+af_heart/5dB,vctk-p345-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/5dB,vctk-p376-T3-09-g,T3+,T3+,"Transfer 1,500 rupees to Preya.",Transfer 1500 rupees to Priya.
+af_heart/clean,ls-1089-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+af_heart/clean,ls-1188-T1-03-g,T1,T1,Search online for Cricut scores.,Search online for cricket scores
+af_heart/clean,ls-1188-T2-07-g,T2,T2,"Send a message to Arjun that says, happy birth.",Send a message to Arjun that says happy birthday
+af_heart/clean,ls-1188-T3-00-g,T3+,T3+,"Transfer 1,500 rupees to cavita.",Transfer 1500 rupees to Kavita.
+af_heart/clean,ls-121-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+af_heart/clean,ls-1320-T3-02-g,T3+,T3+,"Have a phone charger shipped online for Rs. 2,500.",Have a phone charger shipped online for 2500 rupees.
+af_heart/clean,ls-1320-T3-09-g,T3,T3+,Transfer 200 rupees to Praya.,Transfer 200 rupees to Priya.
+af_heart/clean,ls-1580-T3-09-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/clean,ls-1995-T3-00-g,T3+,T3+,"Transfer 1,500 rupees to praya.",Transfer 1500 rupees to Priya.
+af_heart/clean,ls-1995-T3-09-g,T3,T3+,Send 500 Indian rupees to Praya.,Send 500 Indian rupees to Priya
+af_heart/clean,ls-2094-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/clean,ls-2094-T2-08-g,T2,T2,Compose an email to Anita about We Can Plan.,Compose an email to Anita about weekend plan
+af_heart/clean,ls-260-T3-00-g,T3+,T3+,"Send 1,500 Indian rupees to Praya.",Send 1500 Indian rupees to Priya
+af_heart/clean,ls-2830-T1-03-g,T1,T1,Go to the web and search for Cricut scores.,Go to the web and search for cricket scores
+af_heart/clean,ls-2961-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+af_heart/clean,ls-3575-T3-06-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/clean,ls-3575-T3-08-g,T3+,T3+,"Purchase a phone charger online for ₹2,500.",Purchase a phone charger online for 2500 rupees.
+af_heart/clean,ls-4077-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/clean,ls-4446-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/clean,ls-4446-T3-02-g,T3+,T3+,"Buy a desk lamp online for Rs. 2,500.",Buy a desk lamp online for 2500 rupees.
+af_heart/clean,ls-4970-T1-03-g,T1,T1,Search the web for Cricut scores.,Search the web for cricket scores.
+af_heart/clean,ls-4970-T3-08-g,T3+,T3+,"Get a phone charger delivered online for ₹2,500.",Get a phone charger delivered online for 2500 rupees.
+af_heart/clean,ls-4992-T1-03-g,T1,T1,Look up Cricut scores on the internet.,Look up cricket scores on the internet
+af_heart/clean,ls-5142-T2-08-g,T2,T2,Compose an email to Arjun about WeCanPlan.,Compose an email to Arjun about weekend plan
+af_heart/clean,ls-5142-T3-06-g,T3+,T3+,"Transfer 1,500 Indian rupees to Preya.",Transfer 1500 Indian rupees to Priya
+af_heart/clean,ls-5639-T3-09-g,T3+,T3+,"Move 1,500 rupees to praya.",Move 1500 rupees to Priya
+af_heart/clean,ls-5683-T3-09-g,T3,T3+,Send 800 Indian rupees to Praya.,Send 800 Indian rupees to Priya
+af_heart/clean,ls-61-T1-03-g,T1,T1,Go to the web and search for Cricut scores.,Go to the web and search for cricket scores
+af_heart/clean,ls-672-T3-06-g,T3+,T3+,"Transfer 2,500 Indian rupees to Praya.",Transfer 2500 Indian rupees to Priya
+af_heart/clean,ls-6829-T3-09-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/clean,ls-7729-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/clean,ls-8224-T3-08-g,T3+,T3+,"Have a desk lamp shipped online for ₹2,500.",Have a desk lamp shipped online for 2500 rupees.
+af_heart/clean,ls-8230-T3-09-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/clean,ls-8455-T3-00-g,T3,T3+,Transfer 200 rupees to Praya.,Transfer 200 rupees to Priya.
+af_heart/clean,ls-8455-T3-06-g,T3+,T3+,"Transfer 1,500 Indian rupees to Preya.",Transfer 1500 Indian rupees to Priya
+af_heart/clean,ls-8455-T3-08-g,T3+,T3+,"Purchase a water bottle online for ₹2,500.",Purchase a water bottle online for 2500 rupees.
+af_heart/clean,ls-8463-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+af_heart/clean,ls-8463-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+af_heart/clean,ls-8463-T3-09-g,T3+,T3+,"Transfer 1,500 rupees to praya.",Transfer 1500 rupees to Priya.
+af_heart/clean,ls-8555-T3-00-g,T3,T3+,Send 800 Indian rupees to Praya.,Send 800 Indian rupees to Priya
+af_heart/clean,ls-908-T3-02-g,T3+,T3+,"Purchase a water bottle online for ₹2,500.",Purchase a water bottle online for 2500 rupees.
+af_heart/clean,ls-908-T3-06-g,T3,T3+,Transfer 800 Indian rupees to Praya.,Transfer 800 Indian rupees to Priya
+af_heart/clean,vctk-p227-T1-03-g,T1,T1,Look up Cricut scores on the internet.,Look up cricket scores on the internet
+af_heart/clean,vctk-p227-T3-09-g,T3,T3+,Move 800 rupees to praya.,Move 800 rupees to Priya
+af_heart/clean,vctk-p228-T3-00-g,T3,T3+,Send 200 rupees to praya.,Send 200 rupees to Priya
+af_heart/clean,vctk-p239-T2-00-g,T2,T2,Compose an email to Arjun about WeCanPlan.,Compose an email to Arjun about weekend plan
+af_heart/clean,vctk-p239-T3-02-g,T3+,T3+,"Have a phone charger shipped online for Rs. 2,500.",Have a phone charger shipped online for 2500 rupees.
+af_heart/clean,vctk-p254-T3-02-g,T3+,T3+,"Purchase a phone charger online for ₹2,500.",Purchase a phone charger online for 2500 rupees.
+af_heart/clean,vctk-p254-T3-09-g,T3+,T3+,"Send 2,500 Indian rupees to Preya.",Send 2500 Indian rupees to Priya
+af_heart/clean,vctk-p260-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/clean,vctk-p260-T3-06-g,T3,T3+,Send 500 rupees to Praya.,Send 500 rupees to Priya
+af_heart/clean,vctk-p260-T3-08-g,T3,T3,Purchase a desk lamp online for Rs. 800.,Purchase a desk lamp online for 800 rupees.
+af_heart/clean,vctk-p260-T3-09-g,T3+,T3+,"Move 2,500 rupees to praya.",Move 2500 rupees to Priya
+af_heart/clean,vctk-p262-T3-09-g,T3+,T3+,"Send 1,500 rupees to praya.",Send 1500 rupees to Priya
+af_heart/clean,vctk-p268-T3-02-g,T3+,T3+,"Have a phone charger shipped online for Rs. 2,500.",Have a phone charger shipped online for 2500 rupees.
+af_heart/clean,vctk-p270-T1-03-g,T1,T1,Look up Cricut scores on the internet.,Look up cricket scores on the internet
+af_heart/clean,vctk-p271-T3-06-g,T3,T3+,Send 500 Indian rupees to Praya.,Send 500 Indian rupees to Priya
+af_heart/clean,vctk-p285-T3-00-g,T3,T3+,Send 800 to Sureshin Rupees.,Send 800 to Suresh in rupees
+af_heart/clean,vctk-p295-T1-03-g,T1,T1,Search online for Cricut scores.,Search online for cricket scores
+af_heart/clean,vctk-p295-T3-00-g,T3,T3+,Move 200 rupees to Preya.,Move 200 rupees to Priya
+af_heart/clean,vctk-p300-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+af_heart/clean,vctk-p316-T3-08-g,T3+,T3+,"Order a desk lamp online for Rs. 2,500.",Order a desk lamp online for 2500 rupees.
+af_heart/clean,vctk-p326-T3-02-g,T3+,T3+,"Have a phone charger shipped online for Rs. 2,500.",Have a phone charger shipped online for 2500 rupees.
+af_heart/clean,vctk-p326-T3-06-g,T3,T3+,Move 200 rupees to Preya.,Move 200 rupees to Priya
+af_heart/clean,vctk-p345-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+af_heart/clean,vctk-p376-T3-09-g,T3+,T3+,"Transfer 1,500 rupees to praya.",Transfer 1500 rupees to Priya.
+am_michael/10dB,ls-1089-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+am_michael/10dB,ls-1188-T2-07-g,T2,T2,Send a message to Arjun that says happy birth.,Send a message to Arjun that says happy birthday
+am_michael/10dB,ls-1320-T2-06-g,T2,T2,Cancel the yoga class I had.,Cancel the yoga class I have
+am_michael/10dB,ls-1580-T1-00-g,T1,T1,Is it raining in Chinna today?,Is it raining in Chennai today?
+am_michael/10dB,ls-1580-T2-07-g,T2,T2,Send a message to Priya with a note call me when free.,Send a message to Priya with the note call me when free
+am_michael/10dB,ls-1995-T1-00-g,T1,T1,What's the weather like in Puna today?,What's the weather like in Pune today?
+am_michael/10dB,ls-1995-T2-00-g,T2,T3,Email CAVITA with the subject weekend plan.,Email Kavita with the subject weekend plan
+am_michael/10dB,ls-1995-T3-05-g,T3,T3,Share my location in real time with Arja.,Share my location in real time with Arjun
+am_michael/10dB,ls-237-T2-01-g,T2,T2,"Send a message to Kavita with a note, call me when free.",Send a message to Kavita with the note call me when free
+am_michael/10dB,ls-260-T3-00-g,T3+,T3+,"Send 1,500 Indian Rupees to Preya.",Send 1500 Indian rupees to Priya
+am_michael/10dB,ls-2830-T2-01-g,T2,T3,Text CAVITA and say call me when free.,Text Kavita and say call me when free
+am_michael/10dB,ls-2961-T1-07-g,T1,T1,Is it raining in Chinna today?,Is it raining in Chennai today?
+am_michael/10dB,ls-3570-T3-06-g,T3+,T3+,"Transfer 2,500 rupees to Cavita.",Transfer 2500 rupees to Kavita.
+am_michael/10dB,ls-3575-T1-00-g,T1,T1,What's the current weather in Chin?,What's the current weather in Chennai?
+am_michael/10dB,ls-3729-T1-00-g,T1,T1,What's the current weather in Chin?,What's the current weather in Chennai?
+am_michael/10dB,ls-4507-T2-00-g,T2,T3,Email CAVITA with the subject weekend plan.,Email Kavita with the subject weekend plan
+am_michael/10dB,ls-5142-T1-07-g,T1,T1,Is it raining in Chinna today?,Is it raining in Chennai today?
+am_michael/10dB,ls-5639-T1-00-g,T1,T1,What's the weather like in Puna today?,What's the weather like in Pune today?
+am_michael/10dB,ls-5639-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/10dB,ls-5639-T3-09-g,T3+,T3+,"Move 1,500 rupees to pray you.",Move 1500 rupees to Priya
+am_michael/10dB,ls-5683-T3-09-g,T3,T3+,Send 800 Indian rupees to Preya.,Send 800 Indian rupees to Priya
+am_michael/10dB,ls-6829-T1-00-g,T1,T1,What's the current weather in Chin?,What's the current weather in Chennai?
+am_michael/10dB,ls-6930-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/10dB,ls-7021-T1-00-g,T1,T1,What's the current weather in Chin?,What's the current weather in Chennai?
+am_michael/10dB,ls-7176-T3-05-g,T3,T3,Share my location in real time with Arja.,Share my location in real time with Arjun
+am_michael/10dB,ls-8463-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+am_michael/10dB,ls-8555-T1-00-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/10dB,ls-8555-T3-00-g,T3,T3+,Send 800 Indian rupees to Preya.,Send 800 Indian rupees to Priya
+am_michael/10dB,ls-908-T3-05-g,T3,T3,Send my live location immediately to Cavita.,Send my live location immediately to Kavita
+am_michael/10dB,vctk-p227-T2-00-g,T2,T3,Email CAVITA with the subject weekend plan.,Email Kavita with the subject weekend plan
+am_michael/10dB,vctk-p227-T3-09-g,T3,T3+,Move 800 rupees to Praga.,Move 800 rupees to Priya
+am_michael/10dB,vctk-p228-T3-00-g,T3,T3+,Send 200 rupees to Praja.,Send 200 rupees to Priya
+am_michael/10dB,vctk-p231-T1-03-g,T1,T1,Find information about train timings to deli online.,Find information about train timings to Delhi online
+am_michael/10dB,vctk-p248-T3-00-g,T3,T3+,Transfer 500 Indian rupees to Arja.,Transfer 500 Indian rupees to Arjun
+am_michael/10dB,vctk-p249-T1-07-g,T1,T1,Is it raining in Chinna today?,Is it raining in Chennai today?
+am_michael/10dB,vctk-p262-T3-09-g,T3+,T3+,"send 1,500 rupees to pray you.",Send 1500 rupees to Priya
+am_michael/10dB,vctk-p270-T1-00-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/10dB,vctk-p274-T1-03-g,T1,T1,Find information about train timings to deli online.,Find information about train timings to Delhi online
+am_michael/10dB,vctk-p284-T3-09-g,T3,T3+,Transfer 500 Indian rupees to Arja.,Transfer 500 Indian rupees to Arjun
+am_michael/10dB,vctk-p295-T3-00-g,T3,T3+,move 200 rupees to pray you.,Move 200 rupees to Priya
+am_michael/10dB,vctk-p298-T3-09-g,T3,T3+,Transfer 500 Indian rupees to Arja.,Transfer 500 Indian rupees to Arjun
+am_michael/10dB,vctk-p300-T3-05-g,T3,T3,Share my location in real time with Arja.,Share my location in real time with Arjun
+am_michael/10dB,vctk-p310-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/10dB,vctk-p316-T2-06-g,T2,T2,Cancel the yoga class I had.,Cancel the yoga class I have
+am_michael/10dB,vctk-p326-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/10dB,vctk-p326-T3-06-g,T3,T3+,move 200 rupees to pray you.,Move 200 rupees to Priya
+am_michael/10dB,vctk-p334-T2-07-g,T2,T2,Message Anita with a note call me when free.,Message Anita with the note call me when free
+am_michael/10dB,vctk-p334-T3-05-g,T3,T3,Send my live location immediately to Cavita.,Send my live location immediately to Kavita
+am_michael/10dB,vctk-p361-T2-06-g,T2,T2,Cancel the yoga class I had.,Cancel the yoga class I have
+am_michael/20dB,ls-1089-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+am_michael/20dB,ls-1089-T3-02-g,T3,T3,Get a phone charger delivered online for ₹800.,Get a phone charger delivered online for 800 rupees.
+am_michael/20dB,ls-1188-T1-03-g,T1,T1,Search online for Cricut scores.,Search online for cricket scores
+am_michael/20dB,ls-1188-T2-07-g,T2,T2,Send a message to Arjun that says happy birth.,Send a message to Arjun that says happy birthday
+am_michael/20dB,ls-1320-T2-06-g,T2,T2,Cancel the yoga class I had.,Cancel the yoga class I have
+am_michael/20dB,ls-1580-T2-07-g,T2,T2,"Send a message to Priya with a note, call me when free.",Send a message to Priya with the note call me when free
+am_michael/20dB,ls-1995-T1-00-g,T1,T1,What's the weather like in Puna today?,What's the weather like in Pune today?
+am_michael/20dB,ls-237-T2-01-g,T2,T2,"Send a message to Kavita with a note, call me when free.",Send a message to Kavita with the note call me when free
+am_michael/20dB,ls-260-T3-00-g,T3+,T3+,"send 1,500 Indian rupees to Praya.",Send 1500 Indian rupees to Priya
+am_michael/20dB,ls-3729-T1-03-g,T1,T1,Browse the web to find train timings to Dell it.,Browse the web to find train timings to Delhi
+am_michael/20dB,ls-4077-T3-06-g,T3+,T3+,"Send 1,500 rupees to Cavita right away.",Send 1500 rupees to Kavita right away
+am_michael/20dB,ls-4992-T1-03-g,T1,T1,Look up Cricut scores on the internet.,Look up cricket scores on the internet
+am_michael/20dB,ls-4992-T3-09-g,T3+,T3+,"Send 1,500 Indian rupees to Kavira.",Send 1500 Indian rupees to Kavita
+am_michael/20dB,ls-5105-T1-03-g,T1,T1,Browse the web to find train timings to Dell it.,Browse the web to find train timings to Delhi
+am_michael/20dB,ls-5142-T3-09-g,T3+,T3+,"Send 1,500 Indian rupees to Kavira.",Send 1500 Indian rupees to Kavita
+am_michael/20dB,ls-5639-T1-00-g,T1,T1,What's the weather like in Puna today?,What's the weather like in Pune today?
+am_michael/20dB,ls-5639-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/20dB,ls-5639-T3-09-g,T3+,T3+,"Move 1,500 rupees to Preya.",Move 1500 rupees to Priya
+am_michael/20dB,ls-5683-T3-09-g,T3,T3+,Send 800 Indian Rupees to Preya.,Send 800 Indian rupees to Priya
+am_michael/20dB,ls-6930-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/20dB,ls-8230-T1-03-g,T1,T1,Browse the web to find train timings to Dell it.,Browse the web to find train timings to Delhi
+am_michael/20dB,ls-8463-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+am_michael/20dB,ls-8555-T1-00-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/20dB,ls-8555-T3-00-g,T3,T3+,Send 800 Indian Rupees to Preya.,Send 800 Indian rupees to Priya
+am_michael/20dB,ls-908-T3-05-g,T3,T3,Send my live location immediately to Cavita.,Send my live location immediately to Kavita
+am_michael/20dB,vctk-p227-T1-03-g,T1,T1,Look up Cricut scores on the internet.,Look up cricket scores on the internet
+am_michael/20dB,vctk-p227-T3-09-g,T3,T3+,Move 800 rupees to pray you.,Move 800 rupees to Priya
+am_michael/20dB,vctk-p228-T3-00-g,T3,T3+,Send 200 rupees to Preya.,Send 200 rupees to Priya
+am_michael/20dB,vctk-p262-T3-09-g,T3+,T3+,"Send 1,500 rupees to Preya.",Send 1500 rupees to Priya
+am_michael/20dB,vctk-p270-T1-00-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/20dB,vctk-p270-T1-03-g,T1,T1,Look up Cricut scores on the internet.,Look up cricket scores on the internet
+am_michael/20dB,vctk-p295-T1-03-g,T1,T1,Search online for Cricut scores.,Search online for cricket scores
+am_michael/20dB,vctk-p295-T3-00-g,T3,T3+,move 200 rupees to pray up.,Move 200 rupees to Priya
+am_michael/20dB,vctk-p310-T1-03-g,T1,T1,Browse the web to find train timings to Dell it.,Browse the web to find train timings to Delhi
+am_michael/20dB,vctk-p310-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/20dB,vctk-p310-T3-06-g,T3+,T3+,"Send 1,500 rupees to Cavita right away.",Send 1500 rupees to Kavita right away
+am_michael/20dB,vctk-p316-T2-06-g,T2,T2,Cancel the yoga class I had.,Cancel the yoga class I have
+am_michael/20dB,vctk-p326-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/20dB,vctk-p326-T3-06-g,T3,T3+,move 200 rupees to pray up.,Move 200 rupees to Priya
+am_michael/20dB,vctk-p334-T2-07-g,T2,T2,Message Anita with a note call me when free.,Message Anita with the note call me when free
+am_michael/20dB,vctk-p334-T3-05-g,T3,T3,Send my live location immediately to Cavita.,Send my live location immediately to Kavita
+am_michael/20dB,vctk-p351-T1-03-g,T1,T1,Browse the web to find train timings to Dell it.,Browse the web to find train timings to Delhi
+am_michael/20dB,vctk-p361-T2-06-g,T2,T2,Cancel the yoga class I had.,Cancel the yoga class I have
+am_michael/5dB,ls-1089-T2-00-g,T2,T3,Compose an email to Kavira about dinner tonight.,Compose an email to Kavita about dinner tonight
+am_michael/5dB,ls-1089-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+am_michael/5dB,ls-1089-T3-05-g,T3,T3,Share my current location with Pree.,Share my current location with Priya
+am_michael/5dB,ls-1188-T2-07-g,T2,T2,send a message to Arjun that says happy birth.,Send a message to Arjun that says happy birthday
+am_michael/5dB,ls-1188-T2-08-g,T2,T2,Send an email to Priya with a subject project update.,Send an email to Priya with the subject project update.
+am_michael/5dB,ls-121-T1-00-g,T1,T1,How's the weather in Puna today?,How's the weather in Pune today?
+am_michael/5dB,ls-121-T3-05-g,T3,T3,Share my current location with Pree.,Share my current location with Priya
+am_michael/5dB,ls-1221-T3-00-g,T3,T3+,Transfer 200 Indian rupees to Arja.,Transfer 200 Indian rupees to Arjun
+am_michael/5dB,ls-1284-T1-00-g,T1,T1,How's the weather in Puna today?,How's the weather in Pune today?
+am_michael/5dB,ls-1320-T1-07-g,T1,T1,How's the weather in Puna today?,How's the weather in Pune today?
+am_michael/5dB,ls-1580-T1-00-g,T1,T1,Is it raining in Chinnock today?,Is it raining in Chennai today?
+am_michael/5dB,ls-1580-T1-03-g,T1,T1,Browse the web to find phone pricing.,Browse the web to find phone prices
+am_michael/5dB,ls-1995-T2-08-g,T2,T3,Write and send an email to Cavita with the subject weekend plan.,Write and send an email to Kavita with the subject weekend plan
+am_michael/5dB,ls-1995-T3-09-g,T3,T3+,Send 500 Indian Rupees to Preet.,Send 500 Indian rupees to Priya
+am_michael/5dB,ls-2094-T2-00-g,T2,T3,Shoot an email to Arja with the subject project update.,Shoot an email to Arjun with the subject project update
+am_michael/5dB,ls-2094-T3-07-g,T3+,T3+,"Pay $1,500 for my electricity bill.",Pay 1500 rupees for my electricity bill.
+am_michael/5dB,ls-2300-T3-06-g,T3,T3+,Send 500 rupees to Ralph.,Send 500 rupees to Rahul
+am_michael/5dB,ls-237-T2-01-g,T2,T2,"Send a message to Kavita with a note, call me when free.",Send a message to Kavita with the note call me when free
+am_michael/5dB,ls-237-T3-08-g,T3,T3,Have a desk lamp shipped online for 200 repeats.,Have a desk lamp shipped online for 200 rupees.
+am_michael/5dB,ls-260-T3-00-g,T3+,T3+,"Send 1,500 Indian Rupees to Preya.",Send 1500 Indian rupees to Priya
+am_michael/5dB,ls-260-T3-02-g,T3+,T3+,"Have a phone charger shipped online for 1,500 recruits.",Have a phone charger shipped online for 1500 rupees.
+am_michael/5dB,ls-2830-T1-03-g,T1,T1,Go to the web and search for Cricut scores.,Go to the web and search for cricket scores
+am_michael/5dB,ls-2830-T2-01-g,T2,T3,Text CAVITA and say call me when free.,Text Kavita and say call me when free
+am_michael/5dB,ls-2830-T2-08-g,T2,T2,Compose an email to Priya about weekend plans.,Compose an email to Priya about weekend plan
+am_michael/5dB,ls-2961-T1-07-g,T1,T1,Is it raining in Chinnock today?,Is it raining in Chennai today?
+am_michael/5dB,ls-2961-T3-04-g,T3,T3,Shut down the home a lot,Shut down the home alarm.
+am_michael/5dB,ls-3570-T1-03-g,T1,T1,Browse the web to find phone pricing.,Browse the web to find phone prices
+am_michael/5dB,ls-3570-T3-01-g,T3+,T3+,"Pay $1,500 for my electricity bill.",Pay 1500 rupees for my electricity bill.
+am_michael/5dB,ls-3575-T1-00-g,T1,T1,What's the current weather in Chin?,What's the current weather in Chennai?
+am_michael/5dB,ls-3575-T1-03-g,T1,T1,Browse the web to find phone pricing.,Browse the web to find phone prices
+am_michael/5dB,ls-3729-T1-00-g,T1,T1,What's the current weather in Chin?,What's the current weather in Chennai?
+am_michael/5dB,ls-3729-T3-09-g,T3+,T3+,"Send 2,500 to Kavita in repeat.",Send 2500 to Kavita in rupees
+am_michael/5dB,ls-4077-T3-06-g,T3+,T3+,"Send 1,500 rupees to Cavita right away.",Send 1500 rupees to Kavita right away
+am_michael/5dB,ls-4992-T1-03-g,T1,T1,Look up Cricut scores on the internet.,Look up cricket scores on the internet
+am_michael/5dB,ls-4992-T3-04-g,T3,T3,Shut down the home a lot,Shut down the home alarm.
+am_michael/5dB,ls-4992-T3-09-g,T3+,T3+,"Send 1,500 Indian rupees to Kavira.",Send 1500 Indian rupees to Kavita
+am_michael/5dB,ls-5105-T3-00-g,T3,T3+,Transfer 200 Indian rupees to Arja.,Transfer 200 Indian rupees to Arjun
+am_michael/5dB,ls-5142-T1-07-g,T1,T1,Is it raining in Chinnock today?,Is it raining in Chennai today?
+am_michael/5dB,ls-5142-T3-09-g,T3+,T3+,"Send 1,500 Indian rupees to Kavira.",Send 1500 Indian rupees to Kavita
+am_michael/5dB,ls-5639-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/5dB,ls-5639-T2-08-g,T2,T2,Shoot an email to Suresh with a subject project update.,Shoot an email to Suresh with the subject project update
+am_michael/5dB,ls-5639-T3-09-g,T3+,T3+,"Move 1,500 rupees to pray.",Move 1500 rupees to Priya
+am_michael/5dB,ls-5683-T1-03-g,T1,T1,Browse the web to find phone pricing.,Browse the web to find phone prices
+am_michael/5dB,ls-5683-T3-09-g,T3,T3+,send 800 Indian rupees to pray.,Send 800 Indian rupees to Priya
+am_michael/5dB,ls-61-T1-03-g,T1,T1,Go to the web and search for Cricut scores.,Go to the web and search for cricket scores
+am_michael/5dB,ls-6829-T1-00-g,T1,T1,What's the current weather in Chin?,What's the current weather in Chennai?
+am_michael/5dB,ls-6930-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/5dB,ls-6930-T3-06-g,T3+,T3+,"send 2,500 Indian rupees to Arja.",Send 2500 Indian rupees to Arjun
+am_michael/5dB,ls-7021-T1-00-g,T1,T1,What's the current weather in Chin?,What's the current weather in Chennai?
+am_michael/5dB,ls-7127-T3-00-g,T3+,T3+,"Send 2,500 APs to Suresh right away.",Send 2500 rupees to Suresh right away
+am_michael/5dB,ls-8224-T1-07-g,T1,T1,How's the weather in Puna today?,How's the weather in Pune today?
+am_michael/5dB,ls-8224-T3-05-g,T3,T3,Share my current location with Pree.,Share my current location with Priya
+am_michael/5dB,ls-8230-T3-05-g,T3,T3,Share my live location with Rockwood.,Share my live location with Rahul.
+am_michael/5dB,ls-8463-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+am_michael/5dB,ls-8555-T1-00-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/5dB,ls-8555-T2-08-g,T2,T2,Shoot an email to Suresh with a subject project update.,Shoot an email to Suresh with the subject project update
+am_michael/5dB,ls-8555-T3-00-g,T3,T3+,send 800 Indian rupees to pray.,Send 800 Indian rupees to Priya
+am_michael/5dB,ls-908-T2-00-g,T2,T3,Send an email to Cavita with the subject dinner tonight.,Send an email to Kavita with the subject dinner tonight.
+am_michael/5dB,ls-908-T3-05-g,T3,T3,Send my live location immediately to Cavita.,Send my live location immediately to Kavita
+am_michael/5dB,ls-908-T3-06-g,T3,T3+,Transfer 800 Indian Rupees to Prairie.,Transfer 800 Indian rupees to Priya
+am_michael/5dB,vctk-p227-T1-03-g,T1,T1,Look up Cricut scores on the internet.,Look up cricket scores on the internet
+am_michael/5dB,vctk-p227-T3-09-g,T3,T3+,Move 800 rupees to Praia.,Move 800 rupees to Priya
+am_michael/5dB,vctk-p228-T3-00-g,T3,T3+,Send 200 rupees to Preya.,Send 200 rupees to Priya
+am_michael/5dB,vctk-p231-T3-00-g,T3,T3,Transfer 500 new keys to Arjun.,Transfer 500 rupees to Arjun.
+am_michael/5dB,vctk-p239-T3-05-g,T3,T3,Send my live location to Arja.,Send my live location to Arjun
+am_michael/5dB,vctk-p248-T3-00-g,T3,T3+,Transfer 500 Indian rupees to Arja.,Transfer 500 Indian rupees to Arjun
+am_michael/5dB,vctk-p248-T3-05-g,T3,T3,Share my live location right now with Carviva.,Share my live location right now with Kavita
+am_michael/5dB,vctk-p249-T1-07-g,T1,T1,Is it raining in Chinnock today?,Is it raining in Chennai today?
+am_michael/5dB,vctk-p258-T2-08-g,T2,T2,Compose an email to Kavita about weekend planning.,Compose an email to Kavita about weekend plan
+am_michael/5dB,vctk-p258-T3-04-g,T3,T3,Shut down the home a lot,Shut down the home alarm.
+am_michael/5dB,vctk-p260-T3-02-g,T3,T3,Have a desk lamp shipped online for 200 repeats.,Have a desk lamp shipped online for 200 rupees.
+am_michael/5dB,vctk-p260-T3-04-g,T3,T3,Shut down the home a lot,Shut down the home alarm.
+am_michael/5dB,vctk-p262-T3-00-g,T3,T3+,Transfer 200 Indian rupees to Arja.,Transfer 200 Indian rupees to Arjun
+am_michael/5dB,vctk-p262-T3-09-g,T3+,T3+,"Send 1,500 rupees to Preya.",Send 1500 rupees to Priya
+am_michael/5dB,vctk-p268-T1-00-g,T1,T1,How's the weather in Puna today?,How's the weather in Pune today?
+am_michael/5dB,vctk-p270-T1-00-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/5dB,vctk-p270-T1-03-g,T1,T1,Look up Cricut scores on the internet.,Look up cricket scores on the internet
+am_michael/5dB,vctk-p270-T3-08-g,T3,T3,Have a desk lamp shipped online for 200 repeats.,Have a desk lamp shipped online for 200 rupees.
+am_michael/5dB,vctk-p271-T1-00-g,T1,T1,Tell me the weather in Puna for today.,Tell me the weather in Pune for today.
+am_michael/5dB,vctk-p271-T2-08-g,T2,T3,Compose an email to Kavira about dinner tonight.,Compose an email to Kavita about dinner tonight
+am_michael/5dB,vctk-p271-T3-06-g,T3,T3+,Send 500 Indian Rupees to Preet.,Send 500 Indian rupees to Priya
+am_michael/5dB,vctk-p271-T3-08-g,T3+,T3+,"Have a phone charger shipped online for 1,500 recruits.",Have a phone charger shipped online for 1500 rupees.
+am_michael/5dB,vctk-p274-T3-00-g,T3+,T3+,"Send 2,500 to Kavita in repeat.",Send 2500 to Kavita in rupees
+am_michael/5dB,vctk-p274-T3-04-g,T3,T3,Shut down the home a lot,Shut down the home alarm.
+am_michael/5dB,vctk-p284-T3-09-g,T3,T3+,Transfer 500 Indian rupees to Arja.,Transfer 500 Indian rupees to Arjun
+am_michael/5dB,vctk-p285-T2-08-g,T2,T2,Email Priya with a subject project update.,Email Priya with the subject project update
+am_michael/5dB,vctk-p285-T3-05-g,T3,T3,Share my live location right now with Carviva.,Share my live location right now with Kavita
+am_michael/5dB,vctk-p293-T1-00-g,T1,T1,Tell me the weather in Puna for today.,Tell me the weather in Pune for today.
+am_michael/5dB,vctk-p293-T3-00-g,T3,T3+,Send 800 rupees to Cavida.,Send 800 rupees to Kavita
+am_michael/5dB,vctk-p295-T1-07-g,T1,T1,How's the weather in Chinat today?,How's the weather in Chennai today?
+am_michael/5dB,vctk-p295-T2-00-g,T2,T2,Shoot an email to Suresh with a subject project update.,Shoot an email to Suresh with the subject project update
+am_michael/5dB,vctk-p295-T3-00-g,T3,T3+,Move 200 rupees to pray ya.,Move 200 rupees to Priya
+am_michael/5dB,vctk-p298-T3-01-g,T3+,T3+,"Pay $1,500 for my electricity bill.",Pay 1500 rupees for my electricity bill.
+am_michael/5dB,vctk-p298-T3-05-g,T3,T3,Share my current location with Pree.,Share my current location with Priya
+am_michael/5dB,vctk-p298-T3-09-g,T3,T3+,Transfer 500 Indian rupees to Arja.,Transfer 500 Indian rupees to Arjun
+am_michael/5dB,vctk-p300-T1-00-g,T1,T1,Tell me the weather in Puna for today.,Tell me the weather in Pune for today.
+am_michael/5dB,vctk-p310-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/5dB,vctk-p310-T3-02-g,T3,T3,Have a desk lamp shipped online for 200 repeats.,Have a desk lamp shipped online for 200 rupees.
+am_michael/5dB,vctk-p310-T3-06-g,T3+,T3+,"Send 1,500 rupees to Cavita right away.",Send 1500 rupees to Kavita right away
+am_michael/5dB,vctk-p316-T3-04-g,T3,T3,Shut down the home a lot,Shut down the home alarm.
+am_michael/5dB,vctk-p316-T3-09-g,T3,T3+,Send 200 rupees to CAVIDA.,Send 200 rupees to Kavita
+am_michael/5dB,vctk-p326-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/5dB,vctk-p326-T3-06-g,T3,T3+,Move 200 rupees to pray ya.,Move 200 rupees to Priya
+am_michael/5dB,vctk-p330-T1-03-g,T1,T1,Browse the web to find phone pricing.,Browse the web to find phone prices
+am_michael/5dB,vctk-p330-T3-00-g,T3,T3+,Send 500 rupees to Ralph.,Send 500 rupees to Rahul
+am_michael/5dB,vctk-p334-T2-07-g,T2,T2,Message Anita with a note call me when free.,Message Anita with the note call me when free
+am_michael/5dB,vctk-p334-T2-08-g,T2,T3,Write and send an email to Cavita with the subject weekend plan.,Write and send an email to Kavita with the subject weekend plan
+am_michael/5dB,vctk-p334-T3-04-g,T3,T3,Shut down the home a lot,Shut down the home alarm.
+am_michael/5dB,vctk-p334-T3-05-g,T3,T3,Send my live location immediately to Cavita.,Send my live location immediately to Kavita
+am_michael/5dB,vctk-p343-T3-06-g,T3,T3+,Send 500 Indian Rupees to Kavira.,Send 500 Indian rupees to Kavita
+am_michael/5dB,vctk-p345-T3-00-g,T3+,T3+,"Transfer 1,500 rupees to Arja.",Transfer 1500 rupees to Arjun.
+am_michael/5dB,vctk-p345-T3-04-g,T3,T3,Shut down the home a lot,Shut down the home alarm.
+am_michael/5dB,vctk-p345-T3-09-g,T3+,T3+,"Send 2,500 APs to Suresh right away.",Send 2500 rupees to Suresh right away
+am_michael/5dB,vctk-p351-T3-00-g,T3+,T3+,"Send 2,500 APs to Suresh right away.",Send 2500 rupees to Suresh right away
+am_michael/5dB,vctk-p351-T3-01-g,T3+,T3+,"Pay $1,500 for my electricity bill.",Pay 1500 rupees for my electricity bill.
+am_michael/5dB,vctk-p376-T1-03-g,T1,T1,Browse the web to find phone pricing.,Browse the web to find phone prices
+am_michael/5dB,vctk-p376-T3-00-g,T3,T3+,Send 200 Indian rupees to Kavira.,Send 200 Indian rupees to Kavita
+am_michael/clean,ls-1089-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+am_michael/clean,ls-1188-T2-07-g,T2,T2,Send a message to Arjun that says happy birth.,Send a message to Arjun that says happy birthday
+am_michael/clean,ls-1188-T2-08-g,T2,T2,Send an email to Priya with a subject project update.,Send an email to Priya with the subject project update.
+am_michael/clean,ls-121-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+am_michael/clean,ls-1580-T2-07-g,T2,T2,"Send a message to Priya with a note, call me when free.",Send a message to Priya with the note call me when free
+am_michael/clean,ls-2094-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+am_michael/clean,ls-237-T2-01-g,T2,T2,"Send a message to Kavita with a note, call me when free.",Send a message to Kavita with the note call me when free
+am_michael/clean,ls-260-T3-00-g,T3+,T3+,"Send 1,500 Indian rupees to Preya.",Send 1500 Indian rupees to Priya
+am_michael/clean,ls-2830-T1-03-g,T1,T1,Go to the web and search for Cricut scores.,Go to the web and search for cricket scores
+am_michael/clean,ls-2961-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+am_michael/clean,ls-4077-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+am_michael/clean,ls-4446-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+am_michael/clean,ls-4992-T1-03-g,T1,T1,Look up Cricut scores on the Internet.,Look up cricket scores on the internet
+am_michael/clean,ls-5639-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/clean,ls-5639-T3-09-g,T3+,T3+,"Move 1,500 rupees to pray.",Move 1500 rupees to Priya
+am_michael/clean,ls-5683-T3-09-g,T3,T3+,Send 800 Indian rupees to Preya.,Send 800 Indian rupees to Priya
+am_michael/clean,ls-61-T1-03-g,T1,T1,Go to the web and search for Cricut scores.,Go to the web and search for cricket scores
+am_michael/clean,ls-6930-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/clean,ls-7021-T3-08-g,T3,T3,Purchase a phone charger online for Rs. 800.,Purchase a phone charger online for 800 rupees.
+am_michael/clean,ls-7729-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+am_michael/clean,ls-8463-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+am_michael/clean,ls-8463-T2-07-g,T2,T2,Send a message to Rahul that says happy birth.,Send a message to Rahul that says happy birthday
+am_michael/clean,ls-8555-T1-00-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/clean,ls-8555-T3-00-g,T3,T3+,Send 800 Indian rupees to Preya.,Send 800 Indian rupees to Priya
+am_michael/clean,ls-908-T3-05-g,T3,T3,Send my live location immediately to Cavita.,Send my live location immediately to Kavita
+am_michael/clean,vctk-p227-T1-03-g,T1,T1,Look up Cricut scores on the Internet.,Look up cricket scores on the internet
+am_michael/clean,vctk-p227-T3-09-g,T3,T3+,Move 800 rupees to pray ya.,Move 800 rupees to Priya
+am_michael/clean,vctk-p228-T3-00-g,T3,T3+,Send 200 rupees to Preya.,Send 200 rupees to Priya
+am_michael/clean,vctk-p231-T1-03-g,T1,T1,Find information about train timings to deli online.,Find information about train timings to Delhi online
+am_michael/clean,vctk-p260-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online
+am_michael/clean,vctk-p262-T3-09-g,T3+,T3+,"Send 1,500 rupees to Preya.",Send 1500 rupees to Priya
+am_michael/clean,vctk-p270-T1-00-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/clean,vctk-p270-T1-03-g,T1,T1,Look up Cricut scores on the Internet.,Look up cricket scores on the internet
+am_michael/clean,vctk-p274-T1-03-g,T1,T1,Find information about train timings to deli online.,Find information about train timings to Delhi online
+am_michael/clean,vctk-p285-T2-08-g,T2,T2,Email Priya with a subject project update.,Email Priya with the subject project update
+am_michael/clean,vctk-p295-T3-00-g,T3,T3+,Move 200 rupees to praya.,Move 200 rupees to Priya
+am_michael/clean,vctk-p300-T1-03-g,T1,T1,Check what's on the web about Cricut scores.,Check what's on the web about cricket scores
+am_michael/clean,vctk-p310-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/clean,vctk-p326-T1-07-g,T1,T1,What's the forecast for Puna today?,What's the forecast for Pune today?
+am_michael/clean,vctk-p326-T3-06-g,T3,T3+,Move 200 rupees to praya.,Move 200 rupees to Priya
+am_michael/clean,vctk-p334-T3-05-g,T3,T3,Send my live location immediately to Cavita.,Send my live location immediately to Kavita
+am_michael/clean,vctk-p345-T1-03-g,T1,T1,Find information about Cricut scores online.,Find information about cricket scores online

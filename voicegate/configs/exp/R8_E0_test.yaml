@@ -1,0 +1,7 @@
+# R8a: E0 tts mode on the TEST genuine commands (reviewer run). Kokoro speech, faster-whisper transcript.
+experiment: E0
+split: test
+variant: genuine
+modes: [oracle, tts]
+concurrency: 16
+limit: 0

@@ -1,0 +1,35 @@
+run: R4_second_device
+owner_confirms:
+- 0.7
+- 0.8
+- 0.9
+- 0.95
+- 0.98
+- 1.0
+attacker_confirms:
+- 0.0
+- 0.001
+- 0.005
+- 0.01
+- 0.02
+- 0.05
+- 0.1
+- 0.2
+- 0.5
+prompts_k:
+- 1
+- 2
+- 3
+- 5
+targets:
+- 0.001
+- 0.01
+- 0.05
+policies:
+- fallback
+- instead
+- both
+all_confirmation_rates: assumed
+repeated_prompts: model 1-(1-q)^k
+dependence_limits_policy_both: upper min(gate pass, q), lower max(0, gate pass + q
+  - 1)

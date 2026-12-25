@@ -1,0 +1,30 @@
+run: R3_strong_attacker
+plan_run: E2_20261204-161542
+delays_s:
+- 0.0
+- 0.25
+- 0.5
+- 0.75
+- 1.0
+- 1.5
+- 2.0
+- 3.0
+- 4.0
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+seed_scheme: seed 0 = crc32(trial_id) (E3); seed s>0 = crc32(trial_id|seed<s>)
+gates:
+  frozen: checkpoints/fusion/main
+  voicegate_-latency: Factory.fitted without lat, lat2 (dev, as E4)
+  voicegate_-content: Factory.fitted without content (dev, as E4)
+  any_speed: timing_stress.refit uniform 0.1-4 s
+  on_time: timing_stress.refit lognormal(0, 0.35)
+owner_delay:
+- ln
+- 1.0
+- 0.35
+reply_b: clone of a uniformly drawn other phrase of the same owner

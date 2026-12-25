@@ -15,9 +15,9 @@ VoiceGate-Project/
 │   │   ├── agent/                ASR wrapper, LLM client, planner loop, tool registry, mock tools, SQLite state
 │   │   ├── gate/                 risk tiers, challenges, ASV, CM, content, latency, fusion, policy, gate variants
 │   │   ├── cm_train/             XLS-R + AASIST and AASIST models, augmentation, training, scoring
-│   │   ├── attacks/              cloner wrappers, replay, channels, adaptive attacker, clone quality checks
+│   │   ├── attacks/              cloner wrappers, replay, channels, splicing, voice conversion, adaptive attacker, clone quality checks
 │   │   ├── data/                 owner selection, clip extraction, command scripts, phrase bank
-│   │   ├── eval/                 experiments E0 to E11, metrics, paper tables and figures, number check
+│   │   ├── eval/                 experiments E0 to E11, runs R0 to R9 (rev_*.py), metrics, paper tables and figures, number check
 │   │   ├── config.py  runlog.py  config loading, run folders with provenance
 │   ├── configs/
 │   │   ├── base.yaml             paths, seed, LLM and agent settings
@@ -27,7 +27,7 @@ VoiceGate-Project/
 │   │   ├── prompts/              agent system prompt
 │   │   ├── gate/                 gate variants (none, wake_asv, static_asv_cm, challenge_no_cm, always_challenge, voicegate, ablations)
 │   │   ├── cm/                   CM training configs
-│   │   └── exp/                  one config per experiment (E0 to E10)
+│   │   └── exp/                  one config per experiment (E0 to E10, R8)
 │   ├── scripts/                  environment setup, downloads, LLM server, clone generation, experiment runners
 │   ├── tests/                    unit tests (make check)
 │   ├── envs/                     conda exports (*.yml) and pip freezes (*.txt) per environment
@@ -49,6 +49,8 @@ VoiceGate-Project/
 │   ├── example_trial/            the attacked transaction shown in the paper
 │   ├── latency_sensitivity/      owner acceptance under other genuine-latency assumptions
 │   ├── timing_stress/            E11: owner speed, attacker delay, refitted gates, second-device confirmation
+│   ├── R0_reproduction/ ... R9_voice_conversion/   further attacks and analyses, each with a README
+│   ├── RESULTS_R0_R9.md          main numbers of these runs, with file and key
 │   ├── gate/  smoke/  spotcheck/ wake-up threshold scores, model smoke tests, listening-check lists
 │   └── REGISTRY.csv              every run with status (final or superseded)
 │
